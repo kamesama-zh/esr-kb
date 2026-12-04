@@ -31,7 +31,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 | 装备强化 | `anointments.md`、`corruptions.md` |
 | 击杀记录 / 武器精通 | `kill_ledger.md`、`weapon_mastery.md` |
 | 通关地图 / 套装 | `maps.md`、`sets.md` |
-| 运维 / 插件工具链 | `ESR-D2RLoader-全局插件知识库-2026-12-05.md`（本机插件快照，含本机路径，非游戏问答内容） |
+| 运维 / 插件工具链 | `ESR-D2RLoader-全局插件知识库-2026-12-05.md`（本机插件快照，路径已全部相对化，非游戏属性问答内容） |
 
 根目录另有 `persona_prompt.md`（群机器人的人设与回答规则），可按需连同知识库一起拉取。
 
