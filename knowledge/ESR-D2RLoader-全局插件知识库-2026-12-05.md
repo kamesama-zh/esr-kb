@@ -2,6 +2,11 @@
 
 采集时间：2026-12-05 07:35 ｜ 采集方式：`plugin_info.py` 直读 DLL 的 `PluginInfo` + 加载器启动日志的 `[PLUGIN]` 清单 + 各插件 `config/*.toml`
 
+> **路径基准说明**：本文档所有路径均为相对路径，按前缀分两个基准：
+> - 游戏内路径（`d2rloader\…`、`Mods\…`、`logs\…`）→ 基准为**游戏安装目录**（即 D2RLoader 所在的游戏根目录）；例：`d2rloader\plugins` 为全局插件目录。
+> - 工程/工作区路径（`插件\…`）→ 基准为**模组工程根目录**（即含 `插件/` 与 `Mods/` 的项目根）；例：`插件\_工作区\ruffneckk-suite\src` 为其下源码目录。
+> - 构建用的 ASCII 门牌（junction）只写作用与所指相对路径，不写盘符。
+
 ## 0. 环境基线
 
 | 项 | 值 |
@@ -10,7 +15,7 @@
 | 加载器 | **D2RLoader v1.3.1-beta** |
 | 模组 | `Mods/Eastern_Sun_Resurrected`（ESR） |
 | 插件总数（本次启动） | **131 项**（含 mod 级） |
-| 两级插件目录 | **global**：`H:\gamess\Diablo3.3\d2rloader\plugins`（22 项）<br>**mod**：`Mods\Eastern_Sun_Resurrected\d2rloader\plugins`（其余，多为 CelestialRayOne 的模组功能包） |
+| 两级插件目录 | **global**：`d2rloader\plugins`（22 项）<br>**mod**：`Mods\Eastern_Sun_Resurrected\d2rloader\plugins`（其余，多为 CelestialRayOne 的模组功能包） |
 | 启用规则 | 看扩展名：`*.dll` 才加载；去掉 `.dll` = 停用（本机惯用，不留 `.bak`） |
 | 配置 | global → `d2rloader\config\<id>.toml`；mod → 同名机制 |
 
@@ -66,8 +71,8 @@
 
 ## 2. 你点名的两个模组级插件（详解）
 
-这两者不在 `d2rloader\plugins`，而在 **模组自己的插件目录**：
-`H:\gamess\Diablo3.3\Mods\Eastern_Sun_Resurrected\d2rloader\plugins\`
+这两者不在 `d2rloader\plugins`，而在 **模组自己的插件目录**（相对游戏安装目录）：
+`Mods\Eastern_Sun_Resurrected\d2rloader\plugins\`
 
 ### 2.1 ESR Wiki Overlay 1.7.0（作者 Sully）
 
@@ -143,8 +148,8 @@
 |---|---|
 | page-grid 变更与修复总结 | `插件\stash-page-grid\项目变更与修复总结-2026-12-05.md` |
 | page-grid 版本快照 | `插件\stash-page-grid\{0.5.51, 0.5.60~0.5.63, probe1~6}` |
-| MapSense 源码/构建 | `插件\_工作区\ruffneckk-suite\{src,build}`（`C:\rfsuite`、`C:\rfsuite_build` 为 ASCII 门牌） |
+| MapSense 源码/构建 | `插件\_工作区\ruffneckk-suite\{src,build}`（构建时分别以 ASCII 门牌 `rfsuite` / `rfsuite_build` 挂载到这两个相对路径，避免 MSVC 因非 ASCII 路径截断） |
 | MapSense 改动与回滚 | `插件\mapsense-extras\设计-哥布林与邪恶翁标记.md`、`原版-2.2.12\` |
 | 词条搜索逆向资料 | `插件\分析-stash-search\` |
 | 通用工具链 | `插件\_工具链\{toolchain,scripts,dist,patches,backup}` |
-| Wiki 插件本体与说明 | `Mods\Eastern_Sun_Resurrected\d2rloader\plugins\esr-wiki-overlay\README.md` |
+| Wiki 插件本体与说明 | 相对**游戏安装目录**：`Mods\Eastern_Sun_Resurrected\d2rloader\plugins\esr-wiki-overlay\README.md`（此项基准为游戏根，表内其余项基准为工程根） |
