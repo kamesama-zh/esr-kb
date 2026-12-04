@@ -3,6 +3,7 @@
 来源: d2r.dpdns.org /ascendancies（英文数据来自 easternsunresurrected.com/ascendancies.htm）
 中文阶级加成来源: 社区中文页面文本（pages_raw/ascendancy_zh_user.txt）
 「如何进行升华」部分来源: /ascendancy-challenges 官方中英对照页面
+更新（2026-12）: 第 4/5 阶挑战描述、巫妖王加成、简中译名对照来自官方 3.6 简中/英文页 easternsunresurrected.com/zhCN/ascendancies.htm（pages_raw/ascendancies_zhcn_official.html / ascendancies_us_official.html）
 格式: 中文为主, 英文原文附于括号内, 便于中英文检索。
 
 ## 如何进行升华（How to Unlock and Upgrade Ascendancies）
@@ -102,25 +103,55 @@ _The third tier is achieved by killing all of Uber Tristram bosses within one mi
 
 ### 第 4 阶挑战（Tier 4 Challenge）
 
-第四阶需要收集 10 颗 原始灵魂石 ，它们掉落于任何终局地图 BOSS。你每次只能将一颗原始灵魂石与升华之石合成。当升华之石中已捕获 10 颗原始灵魂石后，即可使用 2 枫叶合成以升华至第 4 阶。
+收集 10 颗从任意终局地图 BOSS 掉落的原始灵魂石（Primordial Soulstones），即可达成第 4 阶。收集满 10 颗后第 4 阶会自动解锁；灵魂石会储存在你的角色身上，你无法与它们互动，可在升华面板中查看进度。
 
-_The fourth tier is achieved by collecting 10 Primordial Soulstones that drop from any endgame map boss. You can only transmute one Primordial Stone at a time with the Ascendancy Stone. Once you have captured 10 Primordial Soulstones in the Ascendancy Stone, you will be able to transmute it with 2 Maple Leaves to ascend to tier 4._
+_The fourth tier is achieved by collecting 10 Primordial Soulstones that drop from any endgame map boss. Once you have captured 10 Primordial Soulstones, the tier 4 will be unlocked automatically. Note that the soulstones are stored on your character and you can't interact with them. You can check your progress in the ascendancy panel._
+
+旧版配方（官网 3.6 前，部分资料仍沿用，供参考）：
 
 - **输入 (Input)**: 升华之石 已捕获原始灵魂石：10/10 2 枫叶（Ascendancy Stone Primordial Soulstones Captured: 10/10 2 Maple Leaves）
   **输出 (Output)**: 升华之石 升级至第 4 阶（Ascendancy Stone Upgraded to Tier 4）
 
 ### 第 5 阶挑战（Tier 5 Challenge）
 
-第五阶需要击杀任一第 5 阶地图 BOSS，并使用 3 枫叶与升华之石合成。 你需要在角色身上带有漩涡效果时进行合成。
+击杀任意第 5 阶地图的头目，即可达成第 5 阶。
 
-_The fifth tier is achieved by killing any tier 5 map boss and transmuting the ascendancy stone with 3 Maple Leaves. You need to transmute it while you have the swirls active on your character._
+_The fifth tier is achieved by killing any tier 5 map boss._
+
+旧版配方（官网 3.6 前，部分资料仍沿用，供参考）：使用 3 枫叶与升华之石合成，且需在角色身上带有漩涡效果时进行。
 
 - **输入 (Input)**: 升华之石 3 枫叶（Ascendancy Stone 3 Maple Leaves）
   **输出 (Output)**: 升华之石 升级至第 5 阶（Ascendancy Stone Upgraded to Tier 5）
 
+### 巫妖王加成（Lich King Bonus）
+
+在 /players 8 难度下击杀巫妖王（Lich King），会解锁额外加成，使第 3 与第 4 阶层的属性成长加成提高 10%。
+
+_Killing the Lich King on /players 8 difficulty unlocks an additional bonus that increases the tier 3 and 4 stat scaling bonuses by 10%._
+
 ## 升华职业一览（Ascendancy Classes）
 
 共 15 个升华职业，每个职业 5 个阶级（15 classes x 5 tiers）。职业对应配方见上方「升华石合成配方」。
+
+以下职业采用社区常用译名，并附官网 3.6 简中译名对照（英文原名一致，便于检索）：
+
+| 本文译名 | 官网 3.6 简中译名 | 英文原名 |
+|---|---|---|
+| 战斗法师 | 战斗法师 | Battlemage |
+| 剑圣 | 剑术大师 | Blademaster |
+| 秘术师 | 奥术师 | Arcanist |
+| 血法师 | 血法师 | Bloodmage |
+| 觉醒 | 觉醒者 | Awakened |
+| 铁弩 | 铁弩 | Ironbolt |
+| 星裔 | 星辰之子 | Starborn |
+| 生命破坏者 | 破命者 | Lifebreaker |
+| 世界塑形者 | 塑界者 | Worldshaper |
+| 灵魂守卫 | 灵魂守卫 | Soul Warden |
+| 姿态舞者 | 架式舞者 | Stance Dancer |
+| 游牧 | 游牧者 | Nomad |
+| 神射手 | 神射手 | Sharpshooter |
+| 魔力守卫 | 法力守卫 | Mana Warden |
+| 狂战士 | 狂战士 | Berserker |
 
 ## 战斗法师（Battlemage）
 
