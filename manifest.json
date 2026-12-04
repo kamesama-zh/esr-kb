@@ -5,7 +5,7 @@
   "language": "zh-CN",
   "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
   "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
-  "file_count": 20,
+  "file_count": 21,
   "files": [
     {
       "file": "knowledge/anointments.md",
@@ -186,6 +186,15 @@
       "lines": 75,
       "bytes": 14519,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/weapon_mastery.md"
+    },
+    {
+      "file": "knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md",
+      "name_zh": "ESR/D2RLoader 插件知识库（本机快照）",
+      "category": "运维/插件工具链",
+      "description": "本机 22 个全局插件 + 2 个 mod 级插件（ESR Wiki Overlay/护身符背包）用途与用法、维护踩坑、更新检查清单、工程索引",
+      "lines": 150,
+      "bytes": 12655,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md"
     }
   ]
 }
