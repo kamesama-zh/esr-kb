@@ -1,0 +1,583 @@
+# ESR 独特装备资料 - unique_others
+
+来源: Eastern Sun Resurrected 官方数据库 (easternsunresurrected.com)
+本文件由攻略网原始数据整理, 供游戏群机器人检索回答使用。
+
+## 分类：大型咒符 (Large Charm)
+
+### Yello Jello 大型咒符 (Large Charm) (cm2) Gamble Item: N/A
+- **Name**: Yello Jello 大型咒符 (Large Charm) (cm2) Gamble Item: N/A
+- **Stats**: Item Level: 35 Required Level: 40
+- **Properties**: +(5 to 10)% Increased Attack Speed +(5 to 10)% Faster Cast Rate +(12 to 24) to Minimum Lightning Damage to Attacks +(48 to 72) to Maximum Lightning Damage to Attacks +(15 to 45) Maximum Stamina All Resistances +(5 to 10) Attacker Takes Lightning Damage of (15 to 30)
+
+### Something Wicked 大型咒符 (Large Charm) (cm2) Gamble Item: N/A
+- **Name**: Something Wicked 大型咒符 (Large Charm) (cm2) Gamble Item: N/A
+- **Stats**: Item Level: 70 Required Level: 80
+- **Properties**: +(0 to 1) to Amazon Skill Levels +(0 to 1) to Assassin Skill Levels +(0 to 1) to Barbarian Skill Levels +(0 to 1) to Druid Skill Levels +(0 to 1) to Necromancer Skill Levels +(0 to 1) to Paladin Skill Levels +(0 to 1) to Sorceress Skill Levels +1 to Mana (Based on Character Level) All Resistances +(10 to 15)
+
+### Hellfire Torch Old 大型咒符 (Large Charm) (cm2) Gamble Item: N/A
+- **Name**: Hellfire Torch Old 大型咒符 (Large Charm) (cm2) Gamble Item: N/A
+- **Stats**: Item Level: 99 Required Level: 85
+- **Properties**: +2 to Random Class Skill Levels +(20 to 30) to All Attributes +(10 to 20)% Bonus to All Attributes All Resistances +(20 to 30) +10 to Light Radius
+
+## 分类：特大咒符 (Grand Charm)
+
+### Lothar's Will 特大咒符 (Grand Charm) (cm3) Gamble Item: N/A
+- **Name**: Lothar's Will 特大咒符 (Grand Charm) (cm3) Gamble Item: N/A
+- **Stats**: Item Level: 35 Required Level: 40
+- **Properties**: +1 to All Skills +(6 to 12)% Faster Cast Rate Increase Maximum Mana +(6 to 12)% +(6 to 12)% Damage Taken Goes To Mana
+
+### Gheed's Fortune 特大咒符 (Grand Charm) (cm3) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gheed's Fortune 特大咒符 (Grand Charm) (cm3) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 70 Required Level: 62
+- **Properties**: +(4 to 8)% Increased Quantity of Items Found +(40 to 80)% Extra Gold from Monsters +(20 to 40)% Better Chance of Getting Magic Items
+
+### The Unknown Hero 特大咒符 (Grand Charm) (cm3) Gamble Item: N/A
+- **Name**: The Unknown Hero 特大咒符 (Grand Charm) (cm3) Gamble Item: N/A
+- **Stats**: Item Level: 70 Required Level: 80
+- **Properties**: +1 to All Skills +(10 to 20)% Increased Attack Speed +(10 to 20)% Faster Cast Rate +(10 to 20) to Strength +(10 to 20) to Dexterity +(10 to 20) to Energy Damage Reduced by (5 to 10) Magic Damage Reduced by (5 to 10) Attacker Takes Damage of (100 to 150)
+
+## 分类：特殊咒符 (Odd Charm)
+
+### Deviant Cell 特殊咒符 (Odd Charm) (cm4) Gamble Item: N/A
+- **Name**: Deviant Cell 特殊咒符 (Odd Charm) (cm4) Gamble Item: N/A
+- **Stats**: Item Level: 35 Required Level: 40
+- **Properties**: +2 to All Skills +0.25 to Maximum Damage to Attacks (Based on Character Level) +100 Defense +(10 to 15) to Strength +(10 to 15) to Dexterity Drain Life -15 +30% Better Chance of Getting Magic Items
+
+## 分类：小型咒符 (Small Charm)
+
+### The Perfect Cell 小型咒符 (Small Charm) (cm1) Gamble Item: N/A
+- **Name**: The Perfect Cell 小型咒符 (Small Charm) (cm1) Gamble Item: N/A
+- **Stats**: Item Level: 35 Required Level: 40
+- **Properties**: +(10 to 15)% Physical Damage Leeched as Mana +(10 to 15)% Physical Damage Leeched as Life Replenish Life +(150 to 200) Regenerate Mana +(50 to 100)% +(150 to 220) Maximum Stamina
+
+### Vlad Tepe's Sustenance 小型咒符 (Small Charm) (cm1) Gamble Item: N/A
+- **Name**: Vlad Tepe's Sustenance 小型咒符 (Small Charm) (cm1) Gamble Item: N/A
+- **Stats**: Item Level: 70 Required Level: 80
+- **Properties**: All Resistances +(20 to 30) Elemental Absorb (1 to 2)% Physical Resist: +(10 to 15)% Poison Length Reduced by +50% +(30 to 50)% Better Chance of Getting Magic Items
+
+### Annihilus 小型咒符 (Small Charm) (cm1) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Annihilus 小型咒符 (Small Charm) (cm1) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 99 Required Level: 85
+- **Properties**: +1 to All Skills +(10 to 20) to All Attributes Increase Maximum Life +(10 to 20)% Increase Maximum Mana +(10 to 20)% All Resistances +(10 to 20) +(5 to 10)% to Experience Gained
+
+## 分类：戒指 (Ring)
+
+### Fallen Star 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: Fallen Star 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 10 Required Level: 5
+- **Properties**: Slain Monsters Rest in Peace +(25 to 50) to Life +(15 to 30) to Mana All Resistances +(20 to 40) Magic Damage Reduced by (5 to 10) +(35 to 50)% Better Chance of Getting Magic Items
+
+### Dragon Eye 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: Dragon Eye 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 20 Required Level: 10
+- **Properties**: 2% Chance to Cast Level 5 Fire Surge on Striking 2% Chance to Cast Level 5 Cold Surge on Striking 2% Chance to Cast Level 5 Lightning Surge on Striking +(15 to 20)% to Fire Spell Damage +(15 to 20)% to Lightning Spell Damage +(15 to 20)% to Cold Spell Damage Replenish Life +(50 to 100) Regenerate Mana +(25 to 75)%
+
+### Ring of Vengeance 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: Ring of Vengeance 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 30 Required Level: 20
+- **Properties**: +(25 to 50)% Piercing Attack +15 to Minimum Damage to Attacks +25 to Maximum Damage to Attacks +0.5 to Maximum Damage to Attacks (Based on Character Level) +(15 to 30)% Bonus to Attack Rating +(6 to 10)% Physical Damage Leeched as Life +1 to Life (Based on Character Level) Attacker Takes Damage of (400 to 800)
+
+### Elemental Jewel 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: Elemental Jewel 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 40 Required Level: 30
+- **Properties**: Adds 200-300 Fire Damage to Attacks Adds 1-500 Lightning Damage to Attacks Adds 225-275 Cold Damage to Attacks over 10 Seconds +(1 to 2) to All Skills +(1 to 2)% to Maximum Magic Resist +(1 to 2)% to All Maximum Resistances All Resistances +(30 to 40) +50% Extra Gold from Monsters
+
+### Iron Thimble 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: Iron Thimble 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 50 Required Level: 40
+- **Properties**: 4% Chance to Cast Level 20 Thrown Axe on Striking +(25 to 50) to Maximum Damage to Attacks +(10 to 20) To Concentrate +5 Defense (Based on Character Level) +(25 to 50) to Strength +(25 to 50) to Vitality +(20 to 40) to Life Physical Resist: +(10 to 20)% Damage Reduced by (10 to 20)
+
+### Zodiac Band 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: Zodiac Band 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 60 Required Level: 50
+- **Properties**: +(1 to 3) to All Skills +20% Faster Run/Walk +20% Increased Attack Speed +20% Faster Cast Rate +(20 to 40) to All Attributes +(10 to 30)% Bonus to All Attributes +(20 to 40) to Mana after each Kill
+
+### The One Ring 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Name**: The One Ring 戒指 (Ring) (rin) Gamble Item: 戒指 (Ring) (rin)
+- **Stats**: Item Level: 75 Required Level: 60
+- **Properties**: Level (5 to 20) Cloak of Shadows Aura When Equipped +(1 to 3) to All Skills +(1 to 15) To Fade Increase Maximum Life +(15 to 30)% Drain Life (-250 to -1) Increase Maximum Mana +(15 to 30)% All Resistances +(1 to 40) Physical Resist: +(1 to 10)% Magic Damage Reduced by (1 to 50) +100% Better Chance of Getting Magic Items
+
+## 分类：亚马逊戒指 (Ama Ring)
+
+### Lily Petal 亚马逊戒指(职业) (Amazonian Loop) (zrn) Gamble Item: 亚马逊戒指(职业) (Amazonian Loop) (zrn)
+- **Name**: Lily Petal 亚马逊戒指(职业) (Amazonian Loop) (zrn) Gamble Item: 亚马逊戒指(职业) (Amazonian Loop) (zrn)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Amazon Skill Levels +20% Increased Attack Speed +(1 to 10) To Penetrate (Amazon Only) Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 40)% Extra Gold from Monsters Level 1 Teleport (7/7 Charges)
+
+### Elven Blessing 亚马逊戒指(职业) (Amazonian Loop) (zrn) Gamble Item: 亚马逊戒指(职业) (Amazonian Loop) (zrn)
+- **Name**: Elven Blessing 亚马逊戒指(职业) (Amazonian Loop) (zrn) Gamble Item: 亚马逊戒指(职业) (Amazonian Loop) (zrn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: 5% Chance to Cast Level 45 Fend on Melee Attack +2 to Amazon Skill Levels +20% Faster Run/Walk +20% Increased Attack Speed +20% Faster Hit Recovery +(200 to 300) to Attack Rating +0.75 to Attack Rating (Based on Character Level) +25 to Dexterity +25 to Energy All Resistances +(15 to 20) +(20 to 100)% Better Chance of Getting Magic Items
+
+### Dfuzzz's Fingerguard 亚马逊戒指(职业) (Amazonian Loop) (zrn) Gamble Item: 亚马逊戒指(职业) (Amazonian Loop) (zrn)
+- **Name**: Dfuzzz's Fingerguard 亚马逊戒指(职业) (Amazonian Loop) (zrn) Gamble Item: 亚马逊戒指(职业) (Amazonian Loop) (zrn)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: +(50 to 100)% Enhanced Damage 1% Chance to Cast Level 60 Time Stop on Striking +2 to Amazon Skill Levels +30% Increased Attack Speed +5 To Random Amazon Skill (Amazon Only) +(5 to 15) To Burst of Speed +5 To Random Amazon Skill (Amazon Only) +(5 to 15) To Athulua's Wisdom (Amazon Only) +1 to Dexterity (Based on Character Level) All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：法师戒指 (Sor Ring)
+
+### Forget-Me-Not Petal 法师戒指(职业) (Sorcerer's Band) (srn) Gamble Item: 法师戒指(职业) (Sorcerer's Band) (srn)
+- **Name**: Forget-Me-Not Petal 法师戒指(职业) (Sorcerer's Band) (srn) Gamble Item: 法师戒指(职业) (Sorcerer's Band) (srn)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Sorceress Skill Levels +20% Faster Cast Rate +(1 to 10) To Soul Shiver (Sorceress Only) Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 40)% Extra Gold from Monsters Level 5 Spirit of Nature (5/5 Charges)
+
+### Khelek's Crystal Band 法师戒指(职业) (Sorcerer's Band) (srn) Gamble Item: 法师戒指(职业) (Sorcerer's Band) (srn)
+- **Name**: Khelek's Crystal Band 法师戒指(职业) (Sorcerer's Band) (srn) Gamble Item: 法师戒指(职业) (Sorcerer's Band) (srn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Sorceress Skill Levels +(20 to 25)% Faster Cast Rate +(1 to 8) To Lower Resist +8 To Teleport (Sorceress Only) +8 To Time Stop (Sorceress Only) +2 to Mana (Based on Character Level) Magic Resist +(15 to 20)% All Resistances +(15 to 20) +(30 to 50)% Damage Taken Goes To Mana +(20 to 100)% Better Chance of Getting Magic Items
+
+### Killashandra Ree's Black Crystal 法师戒指(职业) (Sorcerer's Band) (srn) Gamble Item: 法师戒指(职业) (Sorcerer's Band) (srn)
+- **Name**: Killashandra Ree's Black Crystal 法师戒指(职业) (Sorcerer's Band) (srn) Gamble Item: 法师戒指(职业) (Sorcerer's Band) (srn)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 5% Chance to Cast Level 60 Time Stop when you Kill an Enemy +2 to Sorceress Skill Levels +30% Faster Cast Rate +5 To Random Sorceress Skill (Sorceress Only) +5 To Random Sorceress Skill (Sorceress Only) +(5 to 15) To Omnipotence (Sorceress Only) +5 Defense (Based on Character Level) +1 to Energy (Based on Character Level) Regenerate Mana +(100 to 200)% All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：死灵法师戒指 (Nec Ring)
+
+### Cactus Petal 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Name**: Cactus Petal 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Necromancer Skill Levels +(1 to 10) To Bone Armor (Necromancer Only) Regenerate Mana +35% Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 40)% Extra Gold from Monsters Level 1 Teleport (7/7 Charges)
+
+### Vorador's Essence 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Name**: Vorador's Essence 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Necromancer Skill Levels +20% Faster Run/Walk +20% Faster Cast Rate +(10 to 20)% to Summon Damage +(1 to 15) To Golem Mastery (Necromancer Only) +(1 to 15) To Skeleton Mastery (Necromancer Only) +(1 to 15) To Summon Resist (Necromancer Only) +1 To Magic Mastery +100% Enhanced Defense Increase Maximum Life +20% Increase Maximum Mana +20% Physical Resist: +(10 to 15)%
+
+### Vorador's Essence 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Name**: Vorador's Essence 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Necromancer Skill Levels +20% Faster Run/Walk +20% Faster Cast Rate +(10 to 20)% to Summon Damage +(1 to 15) To Golem Mastery (Necromancer Only) +(1 to 15) To Skeleton Mastery (Necromancer Only) +(1 to 15) To Summon Resist (Necromancer Only) +1 To Poison Mastery +100% Enhanced Defense Increase Maximum Life +20% Increase Maximum Mana +20% Physical Resist: +(10 to 15)%
+
+### BlackMage's Knucklebone 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Name**: BlackMage's Knucklebone 死灵法师戒指(职业) (Necromancer's Stone) (nrn) Gamble Item: 死灵法师戒指(职业) (Necromancer's Stone) (nrn)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 10% Chance to Cast Level 60 Bone Armor when you Kill an Enemy +2 to Necromancer Skill Levels +5 To Random Necromancer Skill (Necromancer Only) +(5 to 15) To Energy Shield +5 To Random Necromancer Skill (Necromancer Only) +(5 to 15) To Bone Mastery (Necromancer Only) +5 Defense (Based on Character Level) +1 to Energy (Based on Character Level) +200 to Mana All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：圣骑士戒指 (Pal Ring)
+
+### White Rose Petal 圣骑士戒指(职业) (Paladic Halo) (prn) Gamble Item: 圣骑士戒指(职业) (Paladic Halo) (prn)
+- **Name**: White Rose Petal 圣骑士戒指(职业) (Paladic Halo) (prn) Gamble Item: 圣骑士戒指(职业) (Paladic Halo) (prn)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Paladin Skill Levels +2% Increased Chance of Blocking +(1 to 10) To Holy Armor (Paladin Only) Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 40)% Extra Gold from Monsters Level 1 Teleport (7/7 Charges)
+
+### Rock of Aadeyen 圣骑士戒指(职业) (Paladic Halo) (prn) Gamble Item: 圣骑士戒指(职业) (Paladic Halo) (prn)
+- **Name**: Rock of Aadeyen 圣骑士戒指(职业) (Paladic Halo) (prn) Gamble Item: 圣骑士戒指(职业) (Paladic Halo) (prn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Paladin Skill Levels +20% Increased Attack Speed +0.75 to Attack Rating (Based on Character Level) -(10 to 15)% to Enemy Fire Resistance -(10 to 15)% to Enemy Cold Resistance -(10 to 15)% to Enemy Lightning Resistance +25 to Strength +25 to Dexterity Increase Maximum Life +30% +(1 to 2) Life on Striking All Resistances +(15 to 30) +(20 to 100)% Better Chance of Getting Magic Items
+
+### The Tipsy Donut 圣骑士戒指(职业) (Paladic Halo) (prn) Gamble Item: 圣骑士戒指(职业) (Paladic Halo) (prn)
+- **Name**: The Tipsy Donut 圣骑士戒指(职业) (Paladic Halo) (prn) Gamble Item: 圣骑士戒指(职业) (Paladic Halo) (prn)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: +5% Total Multiplier to Summon Damage Stat +(50 to 100)% Enhanced Damage 10% Chance to Cast Level 60 Fist of the Heavens when you Kill an Enemy +2 to Paladin Skill Levels +5 To Random Paladin Skill (Paladin Only) +(5 to 15) To Summon Grizzly +5 To Random Paladin Skill (Paladin Only) +(5 to 15) To Fanaticism (Paladin Only) +1 to Strength (Based on Character Level) All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：野蛮人戒指 (Bar Ring)
+
+### Violet Petal 野蛮人戒指(职业) (Barbaric Hoop) (brg) Gamble Item: 野蛮人戒指(职业) (Barbaric Hoop) (brg)
+- **Name**: Violet Petal 野蛮人戒指(职业) (Barbaric Hoop) (brg) Gamble Item: 野蛮人戒指(职业) (Barbaric Hoop) (brg)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Barbarian Skill Levels +(1 to 10) To Battle Orders (Barbarian Only) Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 30)% Damage Taken Goes To Mana +(20 to 40)% Extra Gold from Monsters Level 1 Teleport (7/7 Charges)
+
+### Madawc's Frenzy 野蛮人戒指(职业) (Barbaric Hoop) (brg) Gamble Item: 野蛮人戒指(职业) (Barbaric Hoop) (brg)
+- **Name**: Madawc's Frenzy 野蛮人戒指(职业) (Barbaric Hoop) (brg) Gamble Item: 野蛮人戒指(职业) (Barbaric Hoop) (brg)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Barbarian Skill Levels +30% Faster Run/Walk +30% Increased Attack Speed +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +0.5 to Maximum Damage to Attacks (Based on Character Level) +(7 to 10)% Physical Damage Leeched as Life -(10 to 20)% to Enemy Lightning Resistance +8 To Battle Command (Barbarian Only) +30 to Strength +(20 to 100)% Better Chance of Getting Magic Items
+
+### The Mad Celt's Shining Sparkly 野蛮人戒指(职业) (Barbaric Hoop) (brg) Gamble Item: 野蛮人戒指(职业) (Barbaric Hoop) (brg)
+- **Name**: The Mad Celt's Shining Sparkly 野蛮人戒指(职业) (Barbaric Hoop) (brg) Gamble Item: 野蛮人戒指(职业) (Barbaric Hoop) (brg)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: +(50 to 100)% Enhanced Damage 5% Chance to Cast Level 60 Plasma Rain when you Kill an Enemy +2 to Barbarian Skill Levels +30% Chance of Crushing Blow +5 To Random Barbarian Skill (Barbarian Only) +(5 to 15) To Athulua's Wisdom +5 To Random Barbarian Skill (Barbarian Only) +(5 to 15) To Natural Resistance (Barbarian Only) +1 to Strength (Based on Character Level) All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：德鲁伊戒指 (Dru Ring)
+
+### Dandelion Petal 德鲁伊戒指(职业) (Druid's Seal) (drn) Gamble Item: 德鲁伊戒指(职业) (Druid's Seal) (drn)
+- **Name**: Dandelion Petal 德鲁伊戒指(职业) (Druid's Seal) (drn) Gamble Item: 德鲁伊戒指(职业) (Druid's Seal) (drn)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Druid Skill Levels +(1 to 10) To Lycanthropy (Druid Only) Replenish Life +100 Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 40)% Extra Gold from Monsters Level 1 Teleport (7/7 Charges)
+
+### Alakashar Rahl 德鲁伊戒指(职业) (Druid's Seal) (drn) Gamble Item: 德鲁伊戒指(职业) (Druid's Seal) (drn)
+- **Name**: Alakashar Rahl 德鲁伊戒指(职业) (Druid's Seal) (drn) Gamble Item: 德鲁伊戒指(职业) (Druid's Seal) (drn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Druid Skill Levels +20% Faster Cast Rate +0.5 to Maximum Damage to Attacks (Based on Character Level) +0.75 to Attack Rating (Based on Character Level) +(10 to 20)% to Summon Resistances +(4 to 7)% to Summon Physical and Magic Resists +20% Chance of Crushing Blow +20% Deadly Strike +25% Enhanced Defense +25 to Strength +25 to Vitality +(20 to 100)% Better Chance of Getting Magic Items
+
+### Yagul's Wrath 德鲁伊戒指(职业) (Druid's Seal) (drn) Gamble Item: 德鲁伊戒指(职业) (Druid's Seal) (drn)
+- **Name**: Yagul's Wrath 德鲁伊戒指(职业) (Druid's Seal) (drn) Gamble Item: 德鲁伊戒指(职业) (Druid's Seal) (drn)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: +(50 to 100)% Enhanced Damage 5% Chance to Cast Level 60 Monsoon when you Kill an Enemy +2 to Druid Skill Levels +30% Deadly Strike +5 To Random Druid Skill (Druid Only) +(5 to 15) To Battle Command +5 To Random Druid Skill (Druid Only) +(5 to 15) To Fury (Druid Only) +1 to Vitality (Based on Character Level) All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：刺客戒指 (Ass Ring)
+
+### Red Rose Petal 刺客戒指(职业) (Assassin's Spiral) (arn) Gamble Item: 刺客戒指(职业) (Assassin's Spiral) (arn)
+- **Name**: Red Rose Petal 刺客戒指(职业) (Assassin's Spiral) (arn) Gamble Item: 刺客戒指(职业) (Assassin's Spiral) (arn)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to Assassin Skill Levels +20% Faster Hit Recovery +(1 to 10) To Blade Nova (Assassin Only) Cold Resist +0.5% (Based on Character Level) Lightning Resist +0.5% (Based on Character Level) Fire Resist +0.5% (Based on Character Level) Poison Resist +0.5% (Based on Character Level) +(5 to 10) Life after each Kill +(20 to 40)% Extra Gold from Monsters Level 1 Teleport (7/7 Charges)
+
+### Lilith's Heart 刺客戒指(职业) (Assassin's Spiral) (arn) Gamble Item: 刺客戒指(职业) (Assassin's Spiral) (arn)
+- **Name**: Lilith's Heart 刺客戒指(职业) (Assassin's Spiral) (arn) Gamble Item: 刺客戒指(职业) (Assassin's Spiral) (arn)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Assassin Skill Levels +20% Increased Attack Speed +20% Faster Hit Recovery -(30 to 50)% Target Defense +(10 to 30)% to Summon Damage Increase Maximum Life +15% +1.5 to Life (Based on Character Level) All Resistances +(15 to 20) Magic Damage Reduced by (15 to 25) +(20 to 100)% Better Chance of Getting Magic Items
+
+### Killjoy's Attitude 刺客戒指(职业) (Assassin's Spiral) (arn) Gamble Item: 刺客戒指(职业) (Assassin's Spiral) (arn)
+- **Name**: Killjoy's Attitude 刺客戒指(职业) (Assassin's Spiral) (arn) Gamble Item: 刺客戒指(职业) (Assassin's Spiral) (arn)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: +(50 to 100)% Enhanced Damage 10% Chance to Cast Level 60 Cold Blast when you Kill an Enemy +2 to Assassin Skill Levels -20% to Enemy Cold Resistance +5 To Random Assassin Skill (Assassin Only) +(5 to 15) To Critical Strike +5 To Random Assassin Skill (Assassin Only) +(5 to 15) To Shadow Master (Assassin Only) +1 to Vitality (Based on Character Level) All Resistances +(20 to 25) +3% to Experience Gained +(30 to 35)% Better Chance of Getting Magic Items
+
+## 分类：护身符 (Amulet)
+
+### Lovers' Pendant 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Lovers' Pendant 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 10 Required Level: 5
+- **Properties**: +(20 to 40)% Faster Run/Walk Replenish Life +(50 to 100) Regenerate Mana +(40 to 80)% +(10 to 20) Life after each Kill +(5 to 10) to Mana after each Kill +(50 to 100)% Better Chance of Getting Magic Items
+
+### Eye of the Witch 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Eye of the Witch 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 20 Required Level: 10
+- **Properties**: +(1 to 2) to All Skills +15% Faster Run/Walk +15% Faster Cast Rate +1 To Meditation +1 To Delayed Teleport +(50 to 100) to Mana Regenerate Mana +30% Cold Resist +(20 to 40)% Lightning Resist +(20 to 40)% Cannot Be Frozen +3 to Light Radius
+
+### Collar of the Minotaur 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Collar of the Minotaur 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 30 Required Level: 20
+- **Properties**: Level (5 to 10) Might Aura When Equipped +30% Faster Run/Walk -30% Increased Attack Speed +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(20 to 40)% Chance of Crushing Blow +(10 to 15) To Charge +(25 to 50) to Vitality Physical Resist: +(10 to 20)%
+
+### Beads of the Guardian 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Beads of the Guardian 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 40 Required Level: 30
+- **Properties**: 1% Chance to Cast Level 10 Time Lapse when Struck +10% Dodge Chance +(20 to 25) to Energy Shield (All Classes) +500 Defense Replenish Life +(300 to 400) Regenerate Mana +(100 to 150)% All Resistances +(40 to 60)
+
+### Roaring Thunder 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Roaring Thunder 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 50 Required Level: 40
+- **Properties**: 3% Chance to Cast Level 60 Lightning Surge when you Kill an Enemy +(4 to 5) to Lightning Skills +(150 to 200) to Attack Rating +1 to Minimum Lightning Damage to Attacks +(150 to 200) to Maximum Lightning Damage to Attacks +1 To Lightning Mastery +(5 to 10)% to Maximum Lightning Resist Lightning Resist +0.5% (Based on Character Level) Attacker Takes Lightning Damage of 75
+
+### Eye of the Beholder 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Eye of the Beholder 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 60 Required Level: 50
+- **Properties**: If your elemental resists are equal, gain elemental spell damage equal to 15% of that shared value +1 to All Skills +(5 to 15)% Skill Cooldown Reduction +(100 to 200) Defense +(20 to 30) to All Attributes +100 to Life +100 to Mana +1 Mana on Striking
+
+### Spellcasters Aide 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Name**: Spellcasters Aide 护身符 (Amulet) (amu) Gamble Item: 护身符 (Amulet) (amu)
+- **Stats**: Item Level: 75 Required Level: 60
+- **Properties**: While casting or channeling, nearby enemies' base run/walk speed and physical damage are reduced by 100% and you regenerate 2% of maximum life per second and gain 250% mana recovery bonus +(1 to 2) to All Skills +(40 to 60)% Faster Cast Rate +(1 to 5) To Glacial Focus Increase Maximum Mana +(20 to 30)% Magic Resist +(5 to 10)% Physical Resist: +(5 to 10)%
+
+## 分类：亚马逊护身符 (Ama Amulet)
+
+### Talisman of Benzaiten 亚马逊别针 (Amazonian Pin) (zam) Gamble Item: 亚马逊别针 (Amazonian Pin) (zam)
+- **Name**: Talisman of Benzaiten 亚马逊别针 (Amazonian Pin) (zam) Gamble Item: 亚马逊别针 (Amazonian Pin) (zam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Bow and Crossbow Skills (Amazon Only) +(0 to 1) to Passive and Magic Skills (Amazon Only) +(0 to 1) to Javelin and Spear Skills (Amazon Only) +5 Defense (Based on Character Level) +0.75 to Dexterity (Based on Character Level) +(10 to 20)% Bonus to All Attributes Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Valhalla's Pendant 亚马逊别针 (Amazonian Pin) (zam) Gamble Item: 亚马逊别针 (Amazonian Pin) (zam)
+- **Name**: Valhalla's Pendant 亚马逊别针 (Amazonian Pin) (zam) Gamble Item: 亚马逊别针 (Amazonian Pin) (zam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +(50 to 100)% Enhanced Damage 25% Chance to Cast Level 10 Shout of the Ancients when you Kill an Enemy +1 to Passive and Magic Skills (Amazon Only) +2 to Amazon Skill Levels +33% Deadly Strike +(5 to 10) To Valkyrie (Amazon Only) +50 to Strength +50 to Vitality +60 to Life Replenish Life +(50 to 150)
+
+### Plague's Last Arrowhead 亚马逊别针 (Amazonian Pin) (zam) Gamble Item: 亚马逊别针 (Amazonian Pin) (zam)
+- **Name**: Plague's Last Arrowhead 亚马逊别针 (Amazonian Pin) (zam) Gamble Item: 亚马逊别针 (Amazonian Pin) (zam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 1% Chance to Cast Level 60 Fire Flash when you Kill an Enemy 1% Chance to Cast Level 60 Cold Flash when you Kill an Enemy 1% Chance to Cast Level 60 Lightning Flash on Striking +1 to All Skills +1 to Amazon Skill Levels +30% Increased Attack Speed +(25 to 40) to All Attributes +(1 to 2) Mana on Striking +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：法师护身符 (Sor Amulet)
+
+### Talisman of Fukurokuju 法师护符 (Sorcerer's Talisman) (sam) Gamble Item: 法师护符 (Sorcerer's Talisman) (sam)
+- **Name**: Talisman of Fukurokuju 法师护符 (Sorcerer's Talisman) (sam) Gamble Item: 法师护符 (Sorcerer's Talisman) (sam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Fire Skills (Sorceress Only) +(0 to 1) to Lightning Skills (Sorceress Only) +(0 to 1) to Cold Skills (Sorceress Only) +5 Defense (Based on Character Level) +(10 to 20)% Bonus to All Attributes +0.75 to Energy (Based on Character Level) Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Jade's Locket 法师护符 (Sorcerer's Talisman) (sam) Gamble Item: 法师护符 (Sorcerer's Talisman) (sam)
+- **Name**: Jade's Locket 法师护符 (Sorcerer's Talisman) (sam) Gamble Item: 法师护符 (Sorcerer's Talisman) (sam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +2 to Sorceress Skill Levels +30% Faster Cast Rate +6 To Enchant (Sorceress Only) +60 to Life +60 to Mana Increase Maximum Mana +15% +5% to Maximum Poison Resist All Resistances +35 Physical Resist: +(10 to 20)% Magic Damage Reduced by (15 to 25) Poison Length Reduced by +(50 to 75)%
+
+### The Mistress' Leather Collar 法师护符 (Sorcerer's Talisman) (sam) Gamble Item: 法师护符 (Sorcerer's Talisman) (sam)
+- **Name**: The Mistress' Leather Collar 法师护符 (Sorcerer's Talisman) (sam) Gamble Item: 法师护符 (Sorcerer's Talisman) (sam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 3% Chance to Cast Level 25 Shackles on Striking 17% Chance to Cast Level 45 Multiple Shot when you Kill an Enemy +1 to All Skills +1 to Sorceress Skill Levels +30% Increased Attack Speed +(20 to 30) To Pierce Knockback +(25 to 40) to All Attributes +(2 to 5) Life on Striking +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：死灵法师护身符 (Nec Amulet)
+
+### Talisman of Ebisu 死亡之匣 (Death's Locket) (nam) Gamble Item: 死亡之匣 (Death's Locket) (nam)
+- **Name**: Talisman of Ebisu 死亡之匣 (Death's Locket) (nam) Gamble Item: 死亡之匣 (Death's Locket) (nam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Curses (Necromancer Only) +(0 to 1) to Poison and Bone Skills (Necromancer Only) +(0 to 1) to Summoning Skills (Necromancer Only) +5 Defense (Based on Character Level) +(10 to 20)% Bonus to All Attributes +0.75 to Energy (Based on Character Level) Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Daeveran's Stone 死亡之匣 (Death's Locket) (nam) Gamble Item: 死亡之匣 (Death's Locket) (nam)
+- **Name**: Daeveran's Stone 死亡之匣 (Death's Locket) (nam) Gamble Item: 死亡之匣 (Death's Locket) (nam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: 10% Chance to Cast Level 30 Cyclone Armor when Struck +2 to Necromancer Skill Levels +20% Faster Run/Walk +30% Faster Cast Rate +(5 to 10) To Bone Armor (Necromancer Only) +60 to Life Increase Maximum Life +15% Replenish Life +(50 to 150) Regenerate Mana +(50 to 100)% All Resistances +25 Physical Resist: +(10 to 20)%
+
+### The Cursed Donut 死亡之匣 (Death's Locket) (nam) Gamble Item: 死亡之匣 (Death's Locket) (nam)
+- **Name**: The Cursed Donut 死亡之匣 (Death's Locket) (nam) Gamble Item: 死亡之匣 (Death's Locket) (nam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 10% Chance to Cast Level 45 Lothar's Wrath on Melee Attack +1 to All Skills +1 to Necromancer Skill Levels +30% Increased Attack Speed +(40 to 60)% Physical Damage Leeched as Life +(20 to 30) To Holy Ward +(25 to 40) to All Attributes +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) Cannot Be Frozen +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：圣骑士护身符 (Pal Amulet)
+
+### Talisman of Daikokuten 神圣垂饰 (Holy Pendant) (pam) Gamble Item: 神圣垂饰 (Holy Pendant) (pam)
+- **Name**: Talisman of Daikokuten 神圣垂饰 (Holy Pendant) (pam) Gamble Item: 神圣垂饰 (Holy Pendant) (pam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Combat Skills (Paladin Only) +(0 to 1) to Offensive Auras (Paladin Only) +(0 to 1) to Defensive Auras (Paladin Only) +5 Defense (Based on Character Level) +0.75 to Strength (Based on Character Level) +(10 to 20)% Bonus to All Attributes Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Holy Deviant 神圣垂饰 (Holy Pendant) (pam) Gamble Item: 神圣垂饰 (Holy Pendant) (pam)
+- **Name**: Holy Deviant 神圣垂饰 (Holy Pendant) (pam) Gamble Item: 神圣垂饰 (Holy Pendant) (pam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: 2% Chance to Cast Level 50 Poison Nova on Striking +1 to Combat Skills (Paladin Only) +2 to Paladin Skill Levels +(4 to 8)% Physical Damage Leeched as Mana +(8 to 12)% Physical Damage Leeched as Life -(40 to 50)% to Enemy Poison Resistance +(1 to 7) To Poison Mastery +25 To Venom +20 to Strength +20 to Energy Magic Absorb +(1 to 3)%
+
+### BlackKnight's Holy Signet 神圣垂饰 (Holy Pendant) (pam) Gamble Item: 神圣垂饰 (Holy Pendant) (pam)
+- **Name**: BlackKnight's Holy Signet 神圣垂饰 (Holy Pendant) (pam) Gamble Item: 神圣垂饰 (Holy Pendant) (pam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 17% Chance to Cast Level 60 Reap Souls on Melee Attack +1 to All Skills +1 to Paladin Skill Levels +30% Faster Hit Recovery +(30 to 40) to Minimum Damage to Attacks +(25 to 40) to All Attributes +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) +(80 to 100) Life after each Kill +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：野蛮人护身符 (Bar Amulet)
+
+### Talisman of Bishamonten 图腾石 (Totemic Pebble) (bam) Gamble Item: 图腾石 (Totemic Pebble) (bam)
+- **Name**: Talisman of Bishamonten 图腾石 (Totemic Pebble) (bam) Gamble Item: 图腾石 (Totemic Pebble) (bam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Combat Skills (Barbarian Only) +(0 to 1) to Masteries (Barbarian Only) +(0 to 1) to Warcries (Barbarian Only) +5 Defense (Based on Character Level) +0.75 to Strength (Based on Character Level) +(10 to 20)% Bonus to All Attributes Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Khisanth 图腾石 (Totemic Pebble) (bam) Gamble Item: 图腾石 (Totemic Pebble) (bam)
+- **Name**: Khisanth 图腾石 (Totemic Pebble) (bam) Gamble Item: 图腾石 (Totemic Pebble) (bam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +(2 to 3) to Masteries (Barbarian Only) +2 to Barbarian Skill Levels +30% Increased Attack Speed +4 To Natural Resistance (Barbarian Only) +4 To Iron Skin (Barbarian Only) +25 to Strength +(10 to 20)% Bonus to Strength +1 to Life (Based on Character Level) Replenish Life +(50 to 150) Physical Resist: +(10 to 20)% Magic Damage Reduced by (15 to 25)
+
+### Smaqdoun's Painful Pride 图腾石 (Totemic Pebble) (bam) Gamble Item: 图腾石 (Totemic Pebble) (bam)
+- **Name**: Smaqdoun's Painful Pride 图腾石 (Totemic Pebble) (bam) Gamble Item: 图腾石 (Totemic Pebble) (bam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 5% Chance to Cast Level 1 Trophy of Physical Damage when Struck +1 to All Skills +1 to Barbarian Skill Levels +30% Increased Attack Speed +(20 to 30)% Physical Damage Leeched as Life +(1 to 10) To Critical Strike +(25 to 40) to All Attributes +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) Physical Resist: -(30 to 20)% +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：德鲁伊护身符 (Dru Amulet)
+
+### Talisman of Hotei 德鲁伊项链 (Druidic Necklace) (dam) Gamble Item: 德鲁伊项链 (Druidic Necklace) (dam)
+- **Name**: Talisman of Hotei 德鲁伊项链 (Druidic Necklace) (dam) Gamble Item: 德鲁伊项链 (Druidic Necklace) (dam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Summoning Skills (Druid Only) +(0 to 1) to Shape Shifting Skills (Druid Only) +(0 to 1) to Elemental Skills (Druid Only) +5 Defense (Based on Character Level) +0.75 to Vitality (Based on Character Level) +(10 to 20)% Bonus to All Attributes Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Grim Creaper 德鲁伊项链 (Druidic Necklace) (dam) Gamble Item: 德鲁伊项链 (Druidic Necklace) (dam)
+- **Name**: Grim Creaper 德鲁伊项链 (Druidic Necklace) (dam) Gamble Item: 德鲁伊项链 (Druidic Necklace) (dam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +1 to Summoning Skills (Druid Only) +2 to Druid Skill Levels +30% Faster Hit Recovery +(10 to 20)% to Summon Damage +(15 to 30)% Chance of Crushing Blow +7 To Raven (Druid Only) +(10 to 20) To Taunt +7 To Summon Spirit Wolf (Druid Only) +7 To Summon Dire Wolf (Druid Only) +100% Enhanced Defense +30 to Dexterity
+
+### Yagul's Bloody Rage 德鲁伊项链 (Druidic Necklace) (dam) Gamble Item: 德鲁伊项链 (Druidic Necklace) (dam)
+- **Name**: Yagul's Bloody Rage 德鲁伊项链 (Druidic Necklace) (dam) Gamble Item: 德鲁伊项链 (Druidic Necklace) (dam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: Doubles Primal Savagery bonuses but reduces duration to 1 second 8% Chance to Cast Level 45 Primal Savagery when you Kill an Enemy +1 to All Skills +1 to Druid Skill Levels +30% Faster Hit Recovery +(20 to 30)% Physical Damage Leeched as Life +(25 to 40) to All Attributes +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：刺客护身符 (Ass Amulet)
+
+### Talisman of Kisshoten 刺客颈链 (Assassin's Choker) (aam) Gamble Item: 刺客颈链 (Assassin's Choker) (aam)
+- **Name**: Talisman of Kisshoten 刺客颈链 (Assassin's Choker) (aam) Gamble Item: 刺客颈链 (Assassin's Choker) (aam)
+- **Stats**: Item Level: 45 Required Level: 45
+- **Properties**: +1 to All Skills +(0 to 1) to Traps (Assassin Only) +(0 to 1) to Shadow Disciplines (Assassin Only) +(0 to 1) to Martial Arts (Assassin Only) +5 Defense (Based on Character Level) +0.75 to Dexterity (Based on Character Level) +(10 to 20)% Bonus to All Attributes Replenish Life +(50 to 100) Physical Resist: +10% +(50 to 100)% Extra Gold from Monsters
+
+### Sub Sanity 刺客颈链 (Assassin's Choker) (aam) Gamble Item: 刺客颈链 (Assassin's Choker) (aam)
+- **Name**: Sub Sanity 刺客颈链 (Assassin's Choker) (aam) Gamble Item: 刺客颈链 (Assassin's Choker) (aam)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: +(50 to 100)% Enhanced Damage 5% Chance to Cast Level 30 Amplify Damage on Striking +1 to Martial Arts (Assassin Only) +2 to Assassin Skill Levels +4 To Fade (Assassin Only) +4 To Burst of Speed (Assassin Only) +4 To Shade Armor (Assassin Only) +20 to Dexterity +20 to Vitality +20 to Energy
+
+### Dweia's Revenge 刺客颈链 (Assassin's Choker) (aam) Gamble Item: 刺客颈链 (Assassin's Choker) (aam)
+- **Name**: Dweia's Revenge 刺客颈链 (Assassin's Choker) (aam) Gamble Item: 刺客颈链 (Assassin's Choker) (aam)
+- **Stats**: Item Level: 75 Required Level: 75
+- **Properties**: 5% Chance to Cast Level 40 Absolute Zero when you Kill an Enemy +1 to All Skills +1 to Assassin Skill Levels +30% Faster Cast Rate -(10 to 20)% to Enemy Cold Resistance Freezes target +5 +(25 to 40) to All Attributes +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances All Resistances +(30 to 50) Cannot Be Frozen +(35 to 50)% Better Chance of Getting Magic Items
+
+## 分类：珠宝 (Jewel)
+
+###  金都君珠宝 (Jindujun Jewel) (jew) Gamble Item: N/A
+- **Name**:  金都君珠宝 (Jindujun Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 45 Required Level: 40
+- **Properties**: +30% Faster Run/Walk +30% Increased Attack Speed +30% Faster Cast Rate +1% Increased Chance of Blocking +(25 to 30) to Dexterity
+
+### Ideal 制作珠宝 (Craft Jewel) (jew) Gamble Item: N/A
+- **Name**: Ideal 制作珠宝 (Craft Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 45 Required Level: 40
+- **Properties**: +(40 to 80)% Enhanced Damage +(15 to 30)% Increased Attack Speed +(25 to 50)% Bonus to Attack Rating Requirements -(25 to 15)%
+
+### Bohemian 石头珠宝 (Stone Jewel) (jew) Gamble Item: N/A
+- **Name**: Bohemian 石头珠宝 (Stone Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 50 Required Level: 45
+- **Properties**: Adds 750-1000 Poison Damage to Attacks over 1 Seconds 2% Chance to Cast Level 40 Poison Surge when you Kill an Enemy -(4 to 5)% to Enemy Poison Resistance Physical Resist: +(1 to 3)%
+
+### Lady Eboshi's 贪婪珠宝 (Greed Jewel) (jew) Gamble Item: N/A
+- **Name**: Lady Eboshi's 贪婪珠宝 (Greed Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 50 Required Level: 45
+- **Properties**: +(5 to 8)% Physical Damage Leeched as Mana +(5 to 8)% Physical Damage Leeched as Life All Resistances +(1 to 20) +(1 to 100)% Extra Gold from Monsters +(1 to 100)% Better Chance of Getting Magic Items
+
+### Nexus 星辰珠宝 (Star Jewel) (jew) Gamble Item: N/A
+- **Name**: Nexus 星辰珠宝 (Star Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 50 Required Level: 45
+- **Properties**: 2% Chance to Cast Level 40 Magic Surge when you Kill an Enemy +100 Minimum Magic Damage to Attacks +200 Maximum Magic Damage to Attacks +(5 to 10)% to Magic Spell Damage +1% to Maximum Magic Resist +1% to All Maximum Resistances All Resistances +(10 to 30)
+
+### Icestorm 碎片珠宝 (Shard Jewel) (jew) Gamble Item: N/A
+- **Name**: Icestorm 碎片珠宝 (Shard Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 55 Required Level: 50
+- **Properties**: Adds 150-225 Cold Damage to Attacks over 5 Seconds 2% Chance to Cast Level 40 Cold Surge when you Kill an Enemy -(4 to 5)% to Enemy Cold Resistance Regenerate Mana +(20 to 30)%
+
+### Salamander 石头珠宝 (Stone Jewel) (jew) Gamble Item: N/A
+- **Name**: Salamander 石头珠宝 (Stone Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 55 Required Level: 50
+- **Properties**: Adds 175-225 Fire Damage to Attacks 2% Chance to Cast Level 40 Fire Surge when you Kill an Enemy -(4 to 5)% to Enemy Fire Resistance Replenish Life +(25 to 50)
+
+### Sescheronya's 火花珠宝 (Spark Jewel) (jew) Gamble Item: N/A
+- **Name**: Sescheronya's 火花珠宝 (Spark Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 55 Required Level: 50
+- **Properties**: Adds 1-400 Lightning Damage to Attacks 2% Chance to Cast Level 40 Lightning Surge when you Kill an Enemy -(4 to 5)% to Enemy Lightning Resistance +(5 to 20) to Life +(5 to 20) to Mana
+
+### Smiiiff 石头珠宝 (Stone Jewel) (jew) Gamble Item: N/A
+- **Name**: Smiiiff 石头珠宝 (Stone Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 60 Required Level: 55
+- **Properties**: +(0 to 1) to Amazon Skill Levels +(0 to 1) to Assassin Skill Levels +(0 to 1) to Barbarian Skill Levels +(0 to 1) to Druid Skill Levels +(0 to 1) to Necromancer Skill Levels +(0 to 1) to Sorceress Skill Levels +(0 to 1) to Paladin Skill Levels Requirements -(10 to 5)%
+
+### Larias' Licentious 悲叹珠宝 (Lament Jewel) (jew) Gamble Item: N/A
+- **Name**: Larias' Licentious 悲叹珠宝 (Lament Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 60 Required Level: 55
+- **Properties**: +(1 to 20) to All Attributes +(1 to 5)% Bonus to All Attributes
+
+### Frozen 末日珠宝 (Apocalypse Jewel) (jew) Gamble Item: N/A
+- **Name**: Frozen 末日珠宝 (Apocalypse Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 92 Required Level: 50
+- **Properties**: +1 to All Skills -(4 to 8)% to Enemy Cold Resistance +1 To Cold Mastery Regenerate Mana +(10 to 100)% Cold Absorb +(1 to 2)% +20 Level Required
+
+### Infernal 宝石珠宝 (Gemstone Jewel) (jew) Gamble Item: N/A
+- **Name**: Infernal 宝石珠宝 (Gemstone Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 92 Required Level: 50
+- **Properties**: +1 to All Skills -(4 to 8)% to Enemy Fire Resistance +1 To Fire Mastery Replenish Life +(20 to 200) Fire Absorb +(1 to 2)% +20 Level Required
+
+### Electrifying 漩涡珠宝 (Vortex Jewel) (jew) Gamble Item: N/A
+- **Name**: Electrifying 漩涡珠宝 (Vortex Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 92 Required Level: 50
+- **Properties**: +1 to All Skills -(4 to 8)% to Enemy Lightning Resistance +1 To Lightning Mastery Lightning Absorb +(1 to 2)% +(10 to 80)% Better Chance of Getting Magic Items +20 Level Required
+
+### Intoxicating 水晶珠宝 (Crystal Jewel) (jew) Gamble Item: N/A
+- **Name**: Intoxicating 水晶珠宝 (Crystal Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 92 Required Level: 50
+- **Properties**: +1 to All Skills -(4 to 8)% to Enemy Poison Resistance +1 To Poison Mastery +(1 to 3)% to Maximum Poison Resist Poison Resist +(10 to 30)% +(10 to 80)% Extra Gold from Monsters +20 Level Required
+
+### Celestial 碎片珠宝 (Shard Jewel) (jew) Gamble Item: N/A
+- **Name**: Celestial 碎片珠宝 (Shard Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 92 Required Level: 50
+- **Properties**: +1 to All Skills +175 Minimum Magic Damage to Attacks +225 Maximum Magic Damage to Attacks +1 To Magic Mastery +(1 to 3)% to Maximum Magic Resist Magic Damage Reduced by (10 to 20) +20 Level Required
+
+### Demonic 虚空石珠宝 (Voidstone Jewel) (jew) Gamble Item: N/A
+- **Name**: Demonic 虚空石珠宝 (Voidstone Jewel) (jew) Gamble Item: N/A
+- **Stats**: Item Level: 92 Required Level: 50
+- **Properties**: +1 to All Skills +(2 to 10)% Deadly Strike +(1 to 10) To Weapon Mastery +1 To Physical Mastery Physical Resist: +(1 to 5)% +20 Level Required
+
+## 分类：LoD Amulet (soc)
+
+### Nokozan Relic 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Nokozan Relic 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 14 Required Level: 10
+- **Properties**: Adds 40-60 Fire Damage to Attacks 100% Chance to Cast Level 10 Fire Surge when you Kill an Enemy +30% Faster Run/Walk -(10 to 15)% to Enemy Fire Resistance +(5 to 10)% to Maximum Fire Resist Fire Resist +75%
+
+### The Eye of Etlich 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Eye of Etlich 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 20 Required Level: 15
+- **Properties**: +2 to All Skills Freezes target +1 +1 Mana on Striking +5 Life on Striking Cannot Be Frozen +(5 to 10) to Light Radius
+
+### The Mahim-Oak Curio 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Mahim-Oak Curio 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 34 Required Level: 25
+- **Properties**: +(40 to 50) to All Attributes +(10 to 20)% Bonus to All Attributes All Resistances +(20 to 40)
+
+### Saracen's Chance 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Saracen's Chance 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 55 Required Level: 47
+- **Properties**: You have a small chance to be favored by fortune +(1 to 10)% Dodge Chance +(1 to 50)% Deadly Strike +100% Extra Gold from Monsters Reduces all Vendor Prices +(1 to 5)% +100% Better Chance of Getting Magic Items
+- **Notes**: You have a 10% chance to get 1000% magic find, 1000% gold find, 2000% enhanced damage or 50% total spell damage and 1% chance to get dodge cap.
+
+### The Cat's Eye 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Cat's Eye 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 58 Required Level: 50
+- **Properties**: +50% Faster Run/Walk +30% Increased Attack Speed +(10 to 20) To Burst of Speed +1 To Dodge +(80 to 120) to Dexterity +(20 to 40)% Bonus to Dexterity
+
+### Crescent Moon 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Crescent Moon 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 58 Required Level: 50
+- **Properties**: 20% Chance to Cast Level 40 Fist of the Heavens when you Kill an Enemy +(1 to 3) to Magic Skills +(100 to 300)% Damage to Demons +(100 to 300)% Damage to Undead +(20 to 30)% to Magic Spell Damage +(2 to 3) Mana on Striking +(3 to 5) Life on Striking Magic Resist +(20 to 30)% +(100 to 150)% Damage Taken Goes To Mana
+
+### Atma's Scarab 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Atma's Scarab 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: 3% Chance to Cast Level 60 Amplify Damage on Striking +(40 to 50)% Faster Run/Walk +300% to Minimum Bleed Damage to Attacks +400% to Maximum Bleed Damage to Attacks Slows Target by +(20 to 40)% Replenish Life +(600 to 800) Poison Length Reduced by +(50 to 75)% +(50 to 75) Life after each Kill +(20 to 40) to Mana after each Kill
+
+### The Rising Sun 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Rising Sun 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 73 Required Level: 65
+- **Properties**: Adds 400-500 Fire Damage to Attacks +(2 to 4) to Fire Skills -(15 to 20)% to Enemy Fire Resistance +(1 to 10) To Fire Mastery Replenish Life +(600 to 800) Fire Absorb +(4 to 5)%
+
+### Highlord's Wrath 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Highlord's Wrath 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 73 Required Level: 65
+- **Properties**: 5% Chance to Cast Level 60 Taunt when Struck +(1 to 2) to All Skills +(30 to 50) to Minimum Damage to Attacks +(40 to 60) to Maximum Damage to Attacks +(20 to 40)% Physical Damage Leeched as Life +(50 to 100)% Deadly Strike
+
+### Seraph's Hymn 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Seraph's Hymn 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 73 Required Level: 65
+- **Properties**: 5% Chance to Cast Level 40 Battle Orders when you Kill an Enemy 5% Chance to Cast Level 40 Battle Command when you Kill an Enemy 5% Chance to Cast Level 40 Shout when you Kill an Enemy 5% Chance to Cast Level 60 Taunt when Struck 5% Chance to Cast Level 60 Howl when Struck +(1 to 3) to All Skills +(1 to 10) To Magic Mastery Cannot Be Frozen +(5 to 15)% to Experience Gained
+
+### Mara's Kaleidoscope 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Mara's Kaleidoscope 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 80 Required Level: 67
+- **Properties**: +2 to All Skills +(25 to 35)% Bonus to All Attributes All Resistances +(40 to 50) +(5 to 35)% to Experience Gained
+
+### Metalgrid 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Metalgrid 护身符 (Amulet) (au9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 85 Required Level: 81
+- **Properties**: -5 to Non-Unique Summons Limit +(1 to 3) to All Skills -20% to Summon Resistances +(10 to 20)% to Summon Physical and Magic Resists +(100 to 200)% to Summon Damage +1 To Delayed Teleport All Resistances -40 Physical Resist: +(10 to 20)% Socketed (1)
+
+## 分类：LoD Ring (soc)
+
+### Nagelring 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Nagelring 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 10 Required Level: 7
+- **Properties**: Damage Reduced by 20 Magic Damage Reduced by 20 +(100 to 150)% Extra Gold from Monsters +(100 to 150)% Better Chance of Getting Magic Items Socketed (1)
+
+### Manald Heal 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Manald Heal 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 20 Required Level: 15
+- **Properties**: +(50 to 100) to Life Replenish Life +(500 to 1000) +(50 to 100) to Mana Regenerate Mana +(200 to 300)%
+
+### The Stone of Jordan 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Stone of Jordan 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 40 Required Level: 45
+- **Properties**: +1 to All Skills +(20 to 30)% Faster Cast Rate +1 To Teleport +30 To Random Class Skill (Class Specific Only) +(50 to 100) to Mana Increase Maximum Mana +(30 to 50)% Socketed (1)
+
+### Dwarf Star 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Dwarf Star 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 45
+- **Properties**: Adds 400-500 Fire Damage to Attacks +75 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +(40 to 60)% to Fire Spell Damage +1 To Fire Mastery +(100 to 125) to Strength Increase Maximum Life -100% +200% Extra Gold from Monsters
+
+### Raven Frost 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Raven Frost 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 45
+- **Properties**: Adds 400-500 Cold Damage to Attacks over 5 Seconds +(150 to 200)% Enhanced Damage +(40 to 60)% to Cold Spell Damage +1 To Cold Mastery +(100 to 125) to Dexterity Increase Maximum Mana -100% Cannot Be Frozen +150% Better Chance of Getting Magic Items
+
+### Bul-Kathos' Wedding Band 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bul-Kathos' Wedding Band 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 66 Required Level: 58
+- **Properties**: +1 to All Skills +20% Physical Damage Leeched as Life +(10 to 20) To Strength of the Ancients +(10 to 20) To Natural Resistance +(20 to 30)% Bonus to Strength +(150 to 200) Maximum Stamina Damage Reduced by 50 Magic Damage Reduced by 30
+
+### Carrion Wind 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Carrion Wind 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 68 Required Level: 60
+- **Properties**: +(2 to 4) to Poison Skills -(15 to 25)% to Enemy Poison Resistance +(1 to 10) To Poison Mastery +(80 to 160) to Life +(1 to 4) Life on Striking Poison Resist +(40 to 60)% Poison Length Reduced by +(50 to 75)%
+
+### Nature's Peace 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Nature's Peace 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 77 Required Level: 69
+- **Properties**: +(10 to 20)% Total Multiplier to Summon Damage Stat -(3 to 2) to Non-Unique Summons Limit +(50 to 150)% Enhanced Damage Level (10 to 20) Redemption Aura When Equipped +(20 to 40)% to Summon Damage +(10 to 20) To Summon Grizzly +(1 to 3) Magic Absorb Elemental Absorb (1 to 3)% +(5 to 10)% to Experience Gained
+
+### Wisp Projector 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Wisp Projector 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 84 Required Level: 76
+- **Properties**: Level (1 to 10) Lightning Damage Aura Aura When Equipped +(0 to 3) to Lightning Skills -(10 to 15)% to Enemy Lightning Resistance +1 To Teleport Magic Resist +(5 to 10)% Lightning Absorb +(3 to 5)% (10 to 15)% Reanimate as: Ignis Fatuus +(5 to 10)% to Experience Gained
+
+### Constricting Ring 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Constricting Ring 戒指 (Ring) (rn9) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 95 Required Level: 95
+- **Properties**: +1 to All Skills Drain Life -30 +(2 to 7)% to Maximum Magic Resist +(2 to 7)% to All Maximum Resistances All Resistances +100 +(5 to 15)% to Experience Gained +200% Better Chance of Getting Magic Items
+
+## 分类：神话珠宝 (Mythical Jewel)
+
+### Ember of 创造珠宝 (Creation Jewel) (mjw) Gamble Item: N/A
+- **Name**: Ember of 创造珠宝 (Creation Jewel) (mjw) Gamble Item: N/A
+- **Stats**: Item Level: 100 Required Level: 60
+- **Properties**: +1 to Random Class Skill

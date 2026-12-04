@@ -1,0 +1,182 @@
+{
+  "name": "ESR 中文知识库",
+  "repo": "kamesama-zh/esr-kb",
+  "branch": "main",
+  "language": "zh-CN",
+  "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
+  "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
+  "file_count": 19,
+  "files": [
+    {
+      "file": "knowledge/anointments.md",
+      "name_zh": "装备祝福",
+      "category": "装备强化",
+      "description": "祝福之球/独特咒符 31 条祝福配方",
+      "lines": 103,
+      "bytes": 12858,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/anointments.md"
+    },
+    {
+      "file": "knowledge/ascendancies.md",
+      "name_zh": "升华职业",
+      "category": "升华职业",
+      "description": "升华流程 + 15 职业 75 阶级加成中英对照",
+      "lines": 598,
+      "bytes": 34976,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancies.md"
+    },
+    {
+      "file": "knowledge/ascendancy_challenges.md",
+      "name_zh": "升华试炼",
+      "category": "终局内容",
+      "description": "12 表/99 行，含击杀笔记 7+17 条配方",
+      "lines": 99,
+      "bytes": 10355,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancy_challenges.md"
+    },
+    {
+      "file": "knowledge/corruptions.md",
+      "name_zh": "装备腐化",
+      "category": "装备强化",
+      "description": "世界石碎片腐化 272 条腐化配方",
+      "lines": 826,
+      "bytes": 90494,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/corruptions.md"
+    },
+    {
+      "file": "knowledge/cube_recipes.md",
+      "name_zh": "盒子公式（美化版）",
+      "category": "盒子公式与道具",
+      "description": "d2r 美化版，26 表/2367 行",
+      "lines": 2367,
+      "bytes": 205340,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes.md"
+    },
+    {
+      "file": "knowledge/cube_recipes_official.md",
+      "name_zh": "盒子公式（官方3.6版）",
+      "category": "盒子公式与道具",
+      "description": "24 章节/641 配方，含 D-Stoning/Tinkering/Base Upgrades 三个新增章节",
+      "lines": 2257,
+      "bytes": 212741,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes_official.md"
+    },
+    {
+      "file": "knowledge/endgame_maps.md",
+      "name_zh": "终局地图",
+      "category": "终局内容",
+      "description": "BOSS/终局地图 2 表/98 行",
+      "lines": 98,
+      "bytes": 71657,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/endgame_maps.md"
+    },
+    {
+      "file": "knowledge/gems.md",
+      "name_zh": "宝石与汉符",
+      "category": "符文之语与宝石",
+      "description": "178 颗宝石 + 15 处汉符概念符文说明",
+      "lines": 902,
+      "bytes": 46267,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/gems.md"
+    },
+    {
+      "file": "knowledge/kill_ledger.md",
+      "name_zh": "击杀记录",
+      "category": "击杀记录/武器精通",
+      "description": "死亡笔记简介 + 击杀奖励 7 条+BOSS 奖励 17 条",
+      "lines": 88,
+      "bytes": 9118,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/kill_ledger.md"
+    },
+    {
+      "file": "knowledge/maps.md",
+      "name_zh": "通关地图",
+      "category": "通关地图/套装",
+      "description": "第 2/3/5 幕路线 49 节点 + 任务地点与注记（图文对照）",
+      "lines": 146,
+      "bytes": 7474,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/maps.md"
+    },
+    {
+      "file": "knowledge/materials.md",
+      "name_zh": "道具介绍",
+      "category": "盒子公式与道具",
+      "description": "12 表/441 行",
+      "lines": 441,
+      "bytes": 30504,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/materials.md"
+    },
+    {
+      "file": "knowledge/runewords.md",
+      "name_zh": "符文之语",
+      "category": "符文之语与宝石",
+      "description": "383 条符文之语配方",
+      "lines": 2823,
+      "bytes": 239519,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/runewords.md"
+    },
+    {
+      "file": "knowledge/sets.md",
+      "name_zh": "套装",
+      "category": "通关地图/套装",
+      "description": "69 套装×241 成员属性 + 部分/完整加成",
+      "lines": 831,
+      "bytes": 202389,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sets.md"
+    },
+    {
+      "file": "knowledge/skill_information.md",
+      "name_zh": "技能系统",
+      "category": "技能系统",
+      "description": "佣兵技能+Oskill+3 表/203 行",
+      "lines": 203,
+      "bytes": 17629,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/skill_information.md"
+    },
+    {
+      "file": "knowledge/unique_armors.md",
+      "name_zh": "独特护甲",
+      "category": "独特装备",
+      "description": "371 件独特护甲属性",
+      "lines": 1887,
+      "bytes": 204756,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_armors.md"
+    },
+    {
+      "file": "knowledge/unique_mythicals.md",
+      "name_zh": "神话装备",
+      "category": "神话装备",
+      "description": "40 件神话装备，含 Vessel of Souls 吞噬器官加成",
+      "lines": 240,
+      "bytes": 32999,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_mythicals.md"
+    },
+    {
+      "file": "knowledge/unique_others.md",
+      "name_zh": "其它独特",
+      "category": "独特装备",
+      "description": "戒指/护符/珠宝/护身符等 106 件",
+      "lines": 583,
+      "bytes": 59364,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_others.md"
+    },
+    {
+      "file": "knowledge/unique_weapons.md",
+      "name_zh": "独特武器",
+      "category": "独特装备",
+      "description": "554 件独特武器属性",
+      "lines": 2857,
+      "bytes": 320575,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_weapons.md"
+    },
+    {
+      "file": "knowledge/weapon_mastery.md",
+      "name_zh": "武器精通",
+      "category": "击杀记录/武器精通",
+      "description": "代币获取、通用配方 3 条+专精 18 条",
+      "lines": 75,
+      "bytes": 14519,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/weapon_mastery.md"
+    }
+  ]
+}

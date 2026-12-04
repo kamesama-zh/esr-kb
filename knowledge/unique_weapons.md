@@ -1,0 +1,2857 @@
+# ESR 独特装备资料 - unique_weapons
+
+来源: Eastern Sun Resurrected 官方数据库 (easternsunresurrected.com)
+本文件由攻略网原始数据整理, 供游戏群机器人检索回答使用。
+
+## 分类：斧类 (Axe)
+
+### Krok's Basher 手斧 (Hand Axe) (hax) Gamble Item: 手斧 (Hand Axe) (hax)
+- **Name**: Krok's Basher 手斧 (Hand Axe) (hax) Gamble Item: 手斧 (Hand Axe) (hax)
+- **Stats**: Item Level: 4 Required Level: 5
+- **Properties**: +(125 to 200)% Enhanced Damage +15% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +60 to Attack Rating +0.5 to Attack Rating (Based on Character Level) +(10 to 30)% Chance of Crushing Blow +1 To Stun All Resistances +10 Poison Length Reduced by +50%
+
+### Treefeller 斧类 (Axe) (axe) Gamble Item: 斧类 (Axe) (axe)
+- **Name**: Treefeller 斧类 (Axe) (axe) Gamble Item: 斧类 (Axe) (axe)
+- **Stats**: Item Level: 12 Required Level: 9
+- **Properties**: +(200 to 300)% Enhanced Damage -30% Increased Attack Speed +(20 to 40) to Maximum Damage to Attacks +1 to Maximum Damage to Attacks (Based on Character Level) +(20 to 30)% Chance of Crushing Blow +(25 to 50) to Strength Requirements +150%
+
+### The Skeleton Hunter 双刃斧 (Double Axe) (2ax) Gamble Item: 双刃斧 (Double Axe) (2ax)
+- **Name**: The Skeleton Hunter 双刃斧 (Double Axe) (2ax) Gamble Item: 双刃斧 (Double Axe) (2ax)
+- **Stats**: Item Level: 20 Required Level: 15
+- **Properties**: Attacks Ignore All Resistances of the Undead Ethereal (Cannot be Repaired) +20% Increased Attack Speed +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +1 to Maximum Damage to Attacks (Based on Character Level) +(300 to 400)% Damage to Undead Magic Resist +(10 to 20)% +(10 to 20) Life after each Kill
+
+### High-General's Pick 军用镐 (Military Pick) (mpi) Gamble Item: 军用镐 (Military Pick) (mpi)
+- **Name**: High-General's Pick 军用镐 (Military Pick) (mpi) Gamble Item: 军用镐 (Military Pick) (mpi)
+- **Stats**: Item Level: 28 Required Level: 21
+- **Properties**: 15% Chance to Cast Level 10 Thrown Axe on Striking +(20 to 30)% Faster Run/Walk +20% Increased Attack Speed +100% Deadly Strike +1 Life on Striking +(100 to 200) Maximum Stamina
+
+### Axe of Souls 征战斧 (War Axe) (wax) Gamble Item: 征战斧 (War Axe) (wax)
+- **Name**: Axe of Souls 征战斧 (War Axe) (wax) Gamble Item: 征战斧 (War Axe) (wax)
+- **Stats**: Item Level: 36 Required Level: 27
+- **Properties**: 5% Chance to Cast Level 5 Wrath of the Ancients on Striking Level (5 to 10) Sanctuary Aura When Equipped +(1 to 3) to Magic Skills +(20 to 30)% Increased Attack Speed +75 Minimum Magic Damage to Attacks +125 Maximum Magic Damage to Attacks +(5 to 10) To Howl (Barbarian Only) +(10 to 20) to Mana after each Kill
+
+### Glowblast 重斧 (Large Axe) (lax) Gamble Item: 重斧 (Large Axe) (lax)
+- **Name**: Glowblast 重斧 (Large Axe) (lax) Gamble Item: 重斧 (Large Axe) (lax)
+- **Stats**: Item Level: 6 Required Level: 8
+- **Properties**: 33% Chance to Cast Level 1 Lightning Surge when you Kill an Enemy 10% Chance to Cast Level 1 Nova when Struck +1 to Minimum Lightning Damage to Attacks +(50 to 500) to Maximum Lightning Damage to Attacks Lightning Absorb +15% +(5 to 10) to Light Radius
+
+### Murderous Axe 阔斧 (Broad Axe) (bax) Gamble Item: 阔斧 (Broad Axe) (bax)
+- **Name**: Murderous Axe 阔斧 (Broad Axe) (bax) Gamble Item: 阔斧 (Broad Axe) (bax)
+- **Stats**: Item Level: 14 Required Level: 14
+- **Properties**: +(170 to 210)% Enhanced Damage +(10 to 30)% Increased Attack Speed +15 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +15% Chance of Crushing Blow +30% Deadly Strike Freezes target +3 +25 to Strength +0.75 to Strength (Based on Character Level) +10 to Dexterity
+
+### Lord of Carnage 战斧 (Battle Axe) (btx) Gamble Item: 战斧 (Battle Axe) (btx)
+- **Name**: Lord of Carnage 战斧 (Battle Axe) (btx) Gamble Item: 战斧 (Battle Axe) (btx)
+- **Stats**: Item Level: 22 Required Level: 19
+- **Properties**: +(50 to 100)% Enhanced Damage 20% Chance to Cast Level 15 Fury when you Kill an Enemy +(30 to 50) to Minimum Damage to Attacks Ignore Target's Defense +(5 to 15)% Physical Damage Leeched as Life +(20 to 40) to Strength
+
+### Raka's Folly 巨斧 (Great Axe) (gax) Gamble Item: 巨斧 (Great Axe) (gax)
+- **Name**: Raka's Folly 巨斧 (Great Axe) (gax) Gamble Item: 巨斧 (Great Axe) (gax)
+- **Stats**: Item Level: 30 Required Level: 25
+- **Properties**: Adds 500-1000 Poison Damage to Attacks over 1 Seconds 5% Chance to Cast Level 10 Poison Surge on Striking +(1 to 2) to All Skills +(10 to 30)% Faster Run/Walk +(10 to 30)% Increased Attack Speed -(5 to 10)% to Enemy Poison Resistance +(5 to 10) To Pierce Flesh & Bone
+
+### The Annihilator 巨人斧 (Giant Axe) (gix) Gamble Item: 巨人斧 (Giant Axe) (gix)
+- **Name**: The Annihilator 巨人斧 (Giant Axe) (gix) Gamble Item: 巨人斧 (Giant Axe) (gix)
+- **Stats**: Item Level: 38 Required Level: 29
+- **Properties**: +(150 to 225)% Enhanced Damage 5% Chance to Cast Level 8 Amplify Damage on Striking 25% Chance to Cast Level 10 Concentrate when you Kill an Enemy Level (2 to 5) Blessed Aim Aura When Equipped +(50 to 100)% Bonus to Attack Rating +25% Deadly Strike Repairs 1 durability in 10 seconds
+
+### Axe of the Elements 短斧 (Hatchet) (9ha) Gamble Item: 手斧 (Hand Axe) (hax)
+- **Name**: Axe of the Elements 短斧 (Hatchet) (9ha) Gamble Item: 手斧 (Hand Axe) (hax)
+- **Stats**: Item Level: 29 Required Level: 36
+- **Properties**: Adds 300-500 Fire Damage to Attacks Adds 300-500 Lightning Damage to Attacks Adds 300-500 Cold Damage to Attacks over 24 Seconds Adds 600-1000 Poison Damage to Attacks over 1 Seconds +2 to All Skills +(20 to 40)% Increased Attack Speed +8 to Maximum Fire Damage to Attacks (Based on Character Level) +8 to Maximum Lightning Damage to Attacks (Based on Character Level) +8 to Maximum Cold Damage to Attacks (Based on Character Level) +8 to Maximum Poison Damage to Attacks (Based on Character Level) All Resistances +(15 to 45)
+
+### The Butcher's Cleaver 剁肉刀 (Cleaver) (9ax) Gamble Item: 斧类 (Axe) (axe)
+- **Name**: The Butcher's Cleaver 剁肉刀 (Cleaver) (9ax) Gamble Item: 斧类 (Axe) (axe)
+- **Stats**: Item Level: 37 Required Level: 39
+- **Properties**: +(180 to 230)% Enhanced Damage 100% Chance to Cast Level 1 Fury on Melee Attack +25% Increased Attack Speed +(20 to 30) to Minimum Damage to Attacks +(30 to 50) to Maximum Damage to Attacks Ignore Target's Defense +(10 to 20)% Physical Damage Leeched as Life +0.5% Chance of Crushing Blow (Based on Character Level) +(20 to 30) to Strength
+
+### Double Bite 双面斧 (Twin Axe) (92a) Gamble Item: 双刃斧 (Double Axe) (2ax)
+- **Name**: Double Bite 双面斧 (Twin Axe) (92a) Gamble Item: 双刃斧 (Double Axe) (2ax)
+- **Stats**: Item Level: 45 Required Level: 43
+- **Properties**: Adds 300-500 Fire Damage to Attacks Adds 1-800 Lightning Damage to Attacks 5% Chance to Cast Level 25 Fire Surge on Striking 5% Chance to Cast Level 25 Lightning Surge on Striking +(20 to 30)% Increased Attack Speed -(10 to 15)% to Enemy Fire Resistance -(10 to 15)% to Enemy Lightning Resistance
+
+### Sadistic Warlord 鹤嘴镐 (Crowbill) (9mp) Gamble Item: 军用镐 (Military Pick) (mpi)
+- **Name**: Sadistic Warlord 鹤嘴镐 (Crowbill) (9mp) Gamble Item: 军用镐 (Military Pick) (mpi)
+- **Stats**: Item Level: 53 Required Level: 45
+- **Properties**: +500% Enhanced Damage 8% Chance to Cast Level 20 Spike Nova when you Kill an Enemy +20 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks +20% Deadly Strike Knockback +(50 to 150) to Life Damage Reduced by (10 to 30) Requirements +100%
+
+### Hacker 那伽 (Naga) (9wa) Gamble Item: 征战斧 (War Axe) (wax)
+- **Name**: Hacker 那伽 (Naga) (9wa) Gamble Item: 征战斧 (War Axe) (wax)
+- **Stats**: Item Level: 56 Required Level: 48
+- **Properties**: +(150 to 200)% Enhanced Damage 25% Chance to Cast Level 25 Blade Nova when Struck Level (5 to 10) Fanaticism Aura When Equipped +30% Increased Attack Speed +(50 to 100) to Minimum Damage to Attacks +(10 to 20) To Axe Swarm +(2 to 3) Life on Striking
+
+### Wolf Claw 军斧 (Military Axe) (9la) Gamble Item: 重斧 (Large Axe) (lax)
+- **Name**: Wolf Claw 军斧 (Military Axe) (9la) Gamble Item: 重斧 (Large Axe) (lax)
+- **Stats**: Item Level: 31 Required Level: 35
+- **Properties**: +(150 to 225)% Enhanced Damage +(1 to 2) to All Skills +(40 to 60)% Increased Attack Speed +1.5 to Maximum Damage to Attacks (Based on Character Level) +100% Bonus to Attack Rating +(3 to 6)% Physical Damage Leeched as Life +(4 to 10) To Shock Wave (Druid Only) +(4 to 10) To Fury (Druid Only) +(4 to 10) To Lycanthropy (Druid Only) +(10 to 30) to Dexterity
+
+### Lifebane 钩斧 (Bearded Axe) (9ba) Gamble Item: 阔斧 (Broad Axe) (bax)
+- **Name**: Lifebane 钩斧 (Bearded Axe) (9ba) Gamble Item: 阔斧 (Broad Axe) (bax)
+- **Stats**: Item Level: 39 Required Level: 39
+- **Properties**: You gain +1 to maximum damage for every 100 maximum life Weapon Mastery Applied 5% Chance to Cast Level 25 Life Tap on Striking +(20 to 30)% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(25 to 50) Life after each Kill
+- **Notes**: Ritualistic Dagger Variant
+
+### Fleshchew 塔巴尔 (Tabar) (9bt) Gamble Item: 战斧 (Battle Axe) (btx)
+- **Name**: Fleshchew 塔巴尔 (Tabar) (9bt) Gamble Item: 战斧 (Battle Axe) (btx)
+- **Stats**: Item Level: 47 Required Level: 41
+- **Properties**: +(200 to 300)% Enhanced Damage 3% Chance to Cast Level 40 Amplify Damage on Striking +2 to Maximum Damage to Attacks (Based on Character Level) +(150 to 300) to Attack Rating +4 to Attack Rating (Based on Character Level) +(20 to 40)% Physical Damage Leeched as Life (-50 to -25) to Monster Defense Per Hit +(50 to 100) to Life
+
+### Griswold's Revenge 哥德斧 (Gothic Axe) (9ga) Gamble Item: 巨斧 (Great Axe) (gax)
+- **Name**: Griswold's Revenge 哥德斧 (Gothic Axe) (9ga) Gamble Item: 巨斧 (Great Axe) (gax)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: Your attack are severely slowed and you gain 3-5 cold damage to attacks per 1% cold resist +(200 to 300)% Enhanced Damage 50% Chance to Cast Level 35 Freezing Claws on Melee Attack 25% Chance to Cast Level 40 Cold Enhanced Spike Nova when you Kill an Enemy +(50 to 75) to Minimum Damage to Attacks Cold Resist +(50 to 75)% Cannot Be Frozen
+
+### Lifecleaver 上古斧 (Ancient Axe) (9gi) Gamble Item: 巨人斧 (Giant Axe) (gix)
+- **Name**: Lifecleaver 上古斧 (Ancient Axe) (9gi) Gamble Item: 巨人斧 (Giant Axe) (gix)
+- **Stats**: Item Level: 53 Required Level: 45
+- **Properties**: +(200 to 300)% Enhanced Damage 100% Chance to Cast Level 1 Taunt on Melee Attack 100% Chance to Cast Level 10 Spike Nova on Melee Attack -30% Increased Attack Speed +(5 to 10) To Battle Orders Increase Maximum Life +25% Damage Reduced by (20 to 30) +75 Life after each Kill
+
+### Rohmshun 野蛮战斧 (Barbarian Tomahawk) (0ha) Gamble Item: 手斧 (Hand Axe) (hax)
+- **Name**: Rohmshun 野蛮战斧 (Barbarian Tomahawk) (0ha) Gamble Item: 手斧 (Hand Axe) (hax)
+- **Stats**: Item Level: 54 Required Level: 63
+- **Properties**: 10% Chance to Cast Level 1 Static Field on Striking 5% Chance to Cast Level 40 Lightning Surge on Striking 1% Chance to Cast Level 60 Charged Claws on Striking +(1 to 5) to Lightning Skills +(50 to 100)% Increased Attack Speed +(1 to 500) to Maximum Damage to Attacks -(1 to 20)% to Enemy Lightning Resistance
+
+### Alea Jacta Est 精准劈刀 (Precision Cleaver) (0ax) Gamble Item: 斧类 (Axe) (axe)
+- **Name**: Alea Jacta Est 精准劈刀 (Precision Cleaver) (0ax) Gamble Item: 斧类 (Axe) (axe)
+- **Stats**: Item Level: 62 Required Level: 60
+- **Properties**: +(230 to 280)% Enhanced Damage Level (6 to 12) Divinity Aura When Equipped +1 to All Skills +100% Bonus to Attack Rating +(10 to 30)% Physical Damage Leeched as Life +(1 to 30) To Valkyrie +(1 to 30) To Valkyrie Mastery +(10 to 20) To Critical Strike +(50 to 100) to Strength +(50 to 100) to Dexterity +(10 to 30) to Light Radius
+
+### Thorgrim's Saviour 双刃斧 (Duo Axe) (82a) Gamble Item: 双刃斧 (Double Axe) (2ax)
+- **Name**: Thorgrim's Saviour 双刃斧 (Duo Axe) (82a) Gamble Item: 双刃斧 (Double Axe) (2ax)
+- **Stats**: Item Level: 70 Required Level: 64
+- **Properties**: Every melee attack grants you 10% life steal and damage reduced by 20 Maximum stacks: 10 +(200 to 300)% Enhanced Damage +(20 to 30)% Increased Attack Speed +50% Faster Hit Recovery Increase Maximum Life +(40 to 50)% Magic Resist +(10 to 20)% Poison Length Reduced by +(50 to 75)%
+
+### Gold Digger 剃刃斧 (Razor Axe) (0mp) Gamble Item: 军用镐 (Military Pick) (mpi)
+- **Name**: Gold Digger 剃刃斧 (Razor Axe) (0mp) Gamble Item: 军用镐 (Military Pick) (mpi)
+- **Stats**: Item Level: 73 Required Level: 68
+- **Properties**: Every monster killed drops extra gold which is unaffected by gold find +50% Faster Run/Walk +(40 to 50)% Increased Attack Speed +(1 to 150) to Minimum Damage to Attacks +(2 to 300) to Maximum Damage to Attacks +(40 to 50)% Deadly Strike +(150 to 200)% Extra Gold from Monsters +(150 to 200)% Better Chance of Getting Magic Items
+
+### Iceshard 维京战斧 (Viking Axe) (0wa) Gamble Item: 征战斧 (War Axe) (wax)
+- **Name**: Iceshard 维京战斧 (Viking Axe) (0wa) Gamble Item: 征战斧 (War Axe) (wax)
+- **Stats**: Item Level: 75 Required Level: 73
+- **Properties**: 5% Chance to Cast Level 60 Blizzard on Striking 17% Chance to Cast Level 60 Time Stop when you Kill an Enemy Level (10 to 30) Cold Pierce Aura When Equipped +(3 to 5) to Cold Skills -50% Target Defense -(10 to 30)% to Enemy Cold Resistance +(3 to 5) Mana on Striking +5% to Maximum Cold Resist Requirements +100%
+
+### Focus of Unlife 蛮力战斧 (Brawn Axe) (0la) Gamble Item: 重斧 (Large Axe) (lax)
+- **Name**: Focus of Unlife 蛮力战斧 (Brawn Axe) (0la) Gamble Item: 重斧 (Large Axe) (lax)
+- **Stats**: Item Level: 56 Required Level: 61
+- **Properties**: You gain 10% enhanced damage and 1% physical resist per kill but increased attack speed no longer applies Maximum stacks: 100 +(100 to 500)% Enhanced Damage 100% Chance to Cast Level 1 Devastating Shock Wave on Melee Attack -30% Increased Attack Speed +(1 to 350) to Maximum Damage to Attacks +(100 to 200) to Life +(80 to 100) Life after each Kill
+
+### Wicked Axe 重型战斧 (Heavy Axe) (0ba) Gamble Item: 阔斧 (Broad Axe) (bax)
+- **Name**: Wicked Axe 重型战斧 (Heavy Axe) (0ba) Gamble Item: 阔斧 (Broad Axe) (bax)
+- **Stats**: Item Level: 64 Required Level: 63
+- **Properties**: +(200 to 300)% Enhanced Damage Level (10 to 20) Concentration Aura When Equipped +(200 to 250) to Minimum Damage to Attacks +(20 to 40)% Physical Damage Leeched as Life +(100 to 200) to Vitality Increase Maximum Life +(30 to 50)% Replenish Life +(800 to 1000) Physical Resist: +(20 to 40)% +(150 to 200)% Better Chance of Getting Magic Items
+
+### Meat Cleaver 裂地斧 (Split Axe) (0bt) Gamble Item: 战斧 (Battle Axe) (btx)
+- **Name**: Meat Cleaver 裂地斧 (Split Axe) (0bt) Gamble Item: 战斧 (Battle Axe) (btx)
+- **Stats**: Item Level: 72 Required Level: 65
+- **Properties**: +(250 to 300)% Enhanced Damage 5% Chance to Cast Level 60 Concentrate on Striking +(1 to 2) to All Skills +40% Increased Attack Speed +(50 to 100)% Bonus to Attack Rating +(20 to 40)% Physical Damage Leeched as Life +(20 to 30) To Combat Mastery -100 to Monster Defense Per Hit +4 to Life (Based on Character Level) Requirements +50%
+
+### Wings of the Fallen Phoenix 断头斧 (Guillotine Axe) (0ga) Gamble Item: 巨斧 (Great Axe) (gax)
+- **Name**: Wings of the Fallen Phoenix 断头斧 (Guillotine Axe) (0ga) Gamble Item: 巨斧 (Great Axe) (gax)
+- **Stats**: Item Level: 73 Required Level: 70
+- **Properties**: +(150 to 200)% Enhanced Damage Adds 1500-2000 Fire Damage to Attacks 5% Chance to Cast Level 60 Scorch on Striking 10% Chance to Cast Level 60 Conflagrate on Melee Attack +3 to Fire Skills -(20 to 30)% to Enemy Fire Resistance +1 To Fire Mastery +4 to Life (Based on Character Level) Replenish Life +2000 Regenerate Mana +(100 to 150)% Fire Absorb +(3 to 5)%
+
+### Barbaric Devastator 屠戮战斧 (Slayer Axe) (0gi) Gamble Item: 巨人斧 (Giant Axe) (gix)
+- **Name**: Barbaric Devastator 屠戮战斧 (Slayer Axe) (0gi) Gamble Item: 巨人斧 (Giant Axe) (gix)
+- **Stats**: Item Level: 75 Required Level: 72
+- **Properties**: Weapon Mastery Applied +(300 to 400)% Enhanced Damage +30% Increased Attack Speed -100% Target Defense +(10 to 30)% Physical Damage Leeched as Life +(10 to 20) To Zeal (Paladin Only) +1 To Natural Resistance +30% Bonus to Strength
+- **Notes**: Blessed Edge Variant
+
+### The Gnasher 手斧 (Hand Axe) (p01) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Gnasher 手斧 (Hand Axe) (p01) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 7 Required Level: 3
+- **Properties**: 15% Chance to Cast Level 1 Fury on Melee Attack +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +50% Chance of Crushing Blow +50% Deadly Strike +(40 to 50) to Strength
+
+### Deathspade 斧类 (Axe) (p02) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Deathspade 斧类 (Axe) (p02) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 12 Required Level: 6
+- **Properties**: +(100 to 150)% Enhanced Damage 15% Chance to Cast Level 1 Wind Brand on Striking +(20 to 30)% Increased Attack Speed +(100 to 200) to Attack Rating +(5 to 10)% Physical Damage Leeched as Life
+
+### Bladebone 双刃斧 (Double Axe) (p03) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bladebone 双刃斧 (Double Axe) (p03) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 20 Required Level: 10
+- **Properties**: Attacks Ignore All Resistances of Demons +30% Faster Run/Walk +30% Increased Attack Speed +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +(400 to 500)% Damage to Demons +(400 to 500) to Attack Rating against Demons
+
+### Skull Splitter 军用镐 (Military Pick) (p04) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Skull Splitter 军用镐 (Military Pick) (p04) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 28 Required Level: 14
+- **Properties**: +100% Enhanced Damage -20% Increased Attack Speed +(30 to 50) to Minimum Damage to Attacks Ignore Target's Defense +100% Chance of Crushing Blow +25% Bonus to Strength
+
+### Rakescar 征战斧 (War Axe) (p05) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Rakescar 征战斧 (War Axe) (p05) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 18
+- **Properties**: +(100 to 150)% Enhanced Damage +1 to Maximum Damage to Attacks (Based on Character Level) +(80 to 120) to Attack Rating +100% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks Replenish Life +(100 to 150)
+
+### Axe of Fechmar 重斧 (Large Axe) (p06) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Axe of Fechmar 重斧 (Large Axe) (p06) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 11 Required Level: 5
+- **Properties**: +(100 to 125)% Enhanced Damage Adds 100-125 Cold Damage to Attacks over 4 Seconds 50% Chance to Cast Level 10 Freezing Claws on Melee Attack Freezes target +1 Replenish Life +150 All Resistances +(20 to 40)
+
+### Goreshovel 阔斧 (Broad Axe) (p07) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Goreshovel 阔斧 (Broad Axe) (p07) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 19 Required Level: 9
+- **Properties**: -50% Base Attack Speed 100% Chance to Cast Level 1 Concentrate on Melee Attack +50 to Minimum Damage to Attacks +75 to Maximum Damage to Attacks +400% to Minimum Bleed Damage to Attacks +500% to Maximum Bleed Damage to Attacks +(5 to 10)% Physical Damage Leeched as Life +1% Deadly Strike (Based on Character Level)
+
+### The Chieftain 战斧 (Battle Axe) (p08) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Chieftain 战斧 (Battle Axe) (p08) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 26 Required Level: 13
+- **Properties**: +100% Enhanced Damage 10% Chance to Cast Level 10 Battle Orders when you Kill an Enemy Level (5 to 10) Might Aura When Equipped +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +(20 to 30)% to Summon Damage +3 To Summon Holy Defender All Resistances +50
+
+### Brainhew 巨斧 (Great Axe) (p09) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Brainhew 巨斧 (Great Axe) (p09) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 34 Required Level: 17
+- **Properties**: 33% Chance to Cast Level 15 Fire Surge when you Kill an Enemy 33% Chance to Cast Level 15 Cold Surge when you Kill an Enemy 33% Chance to Cast Level 15 Lightning Surge when you Kill an Enemy +(20 to 30)% Increased Attack Speed +(10 to 20)% Physical Damage Leeched as Mana -(5 to 15)% to Enemy Fire Resistance -(5 to 15)% to Enemy Cold Resistance -(5 to 15)% to Enemy Lightning Resistance Cold Resist +(20 to 40)% Lightning Resist +(20 to 40)% Fire Resist +(20 to 40)%
+
+### Humongous 巨人斧 (Giant Axe) (p10) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Humongous 巨人斧 (Giant Axe) (p10) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 20
+- **Properties**: +(40 to 80) to Minimum Damage to Attacks +(50 to 100) to Maximum Damage to Attacks +33% Chance of Crushing Blow +33% Deadly Strike +(80 to 100) to Strength +(20 to 30)% Bonus to Strength Requirements +300%
+
+### Coldkill 短斧 (Hatchet) (q00) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Coldkill 短斧 (Hatchet) (q00) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 44 Required Level: 25
+- **Properties**: Adds 200-300 Cold Damage to Attacks over 2 Seconds 15% Chance to Cast Level 20 Cold Enhanced Axe on Striking +30% Increased Attack Speed +10 to Maximum Cold Damage to Attacks (Based on Character Level) -(20 to 30)% to Enemy Cold Resistance +5% to Maximum Cold Resist Cold Resist +75%
+
+### Butcher's Pupil 剁肉刀 (Cleaver) (q01) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Butcher's Pupil 剁肉刀 (Cleaver) (q01) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 27
+- **Properties**: +(200 to 300)% Enhanced Damage Indestructible 33% Chance to Cast Level 30 Fury when you Kill an Enemy +50 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +300% to Minimum Bleed Damage to Attacks +400% to Maximum Bleed Damage to Attacks +40% Chance of Crushing Blow +40% Deadly Strike Requirements +300%
+
+### Islestrike 双面斧 (Twin Axe) (q02) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Islestrike 双面斧 (Twin Axe) (q02) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 51 Required Level: 30
+- **Properties**: +(200 to 300)% Enhanced Damage 3% Chance to Cast Level 40 Whirlpool on Striking 1% Chance to Cast Level 40 Firestorm on Striking +2 to Druid Skill Levels +(20 to 30)% Increased Attack Speed -(20 to 30)% to Enemy Cold Resistance -(20 to 30)% to Enemy Fire Resistance
+
+### Pompeii's Wrath 鹤嘴镐 (Crowbill) (q03) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Pompeii's Wrath 鹤嘴镐 (Crowbill) (q03) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 31
+- **Properties**: +(100 to 200)% Enhanced Damage 2% Chance to Cast Level 40 Concentrate on Striking +(20 to 30)% Increased Attack Speed +(1 to 250) to Maximum Damage to Attacks Knockback +(25 to 50) Life after each Kill
+
+### Guardian Naga 那伽 (Naga) (q04) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Guardian Naga 那伽 (Naga) (q04) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 56 Required Level: 33
+- **Properties**: Adds 1000-1500 Poison Damage to Attacks over 4 Seconds +(100 to 200)% Enhanced Damage 3% Chance to Cast Level 25 Inner Sight on Striking +50% Faster Block Rate +(4 to 5)% Increased Chance of Blocking +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +150% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks -(15 to 25)% to Enemy Poison Resistance
+
+### Warlord's Trust 军斧 (Military Axe) (q05) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Warlord's Trust 军斧 (Military Axe) (q05) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 43 Required Level: 24
+- **Properties**: +(200 to 300)% Enhanced Damage -50% Base Run/Walk Speed -50% Base Attack Speed 17% Chance to Cast Level 20 Taunt when you Kill an Enemy 5% Chance to Cast Level 20 Shout when Struck +(75 to 100) to Minimum Damage to Attacks +(10 to 20)% Physical Damage Leeched as Life +(50 to 100)% Chance of Crushing Blow +(10 to 20) To Charge +(10 to 15) To Battle Orders Physical Resist: +(20 to 30)%
+
+### Spellsteel 钩斧 (Bearded Axe) (q06) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Spellsteel 钩斧 (Bearded Axe) (q06) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 27
+- **Properties**: 100% Chance to Cast Level 40 Glacial Spike on Melee Attack 100% Chance to Cast Level 40 Fire Ball on Melee Attack 100% Chance to Cast Level 40 Conduit on Melee Attack +50% Increased Attack Speed -(50 to 100)% Target Defense -(20 to 30)% to Enemy Fire Resistance -(20 to 30)% to Enemy Cold Resistance -(20 to 30)% to Enemy Lightning Resistance +1 To Whirlwind Magic Damage Reduced by (40 to 50) Requirements -100%
+
+### Stormrider 塔巴尔 (Tabar) (q07) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stormrider 塔巴尔 (Tabar) (q07) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 28
+- **Properties**: +(400 to 500)% Enhanced Damage 75% Chance to Cast Level 30 Charged Claws when Struck 5% Chance to Cast Level 30 Judgement on Melee Attack +50% Faster Run/Walk +50% Increased Attack Speed -(30 to 40)% to Enemy Lightning Resistance +(50 to 100) to Strength
+
+### Boneslayer Blade 哥德斧 (Gothic Axe) (q08) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Boneslayer Blade 哥德斧 (Gothic Axe) (q08) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking 3% Chance to Cast Level 30 Fist of the Heavens on Striking Level (10 to 20) Sanctuary Aura When Equipped +(100 to 500)% Damage to Demons +(20 to 30)% to Magic Spell Damage Magic Resist +(20 to 30)% Physical Resist: +(20 to 30)% Requirements +100%
+
+### The Minotaur 上古斧 (Ancient Axe) (q09) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Minotaur 上古斧 (Ancient Axe) (q09) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 31
+- **Properties**: +(200 to 400)% Enhanced Damage +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(100 to 150)% Bonus to Attack Rating +100% Chance of Crushing Blow +(5 to 10) To Overwhelm Slows Target by +50% +(150 to 200) to Strength +(40 to 50)% Bonus to Strength Requirements +300%
+
+### Hellslayer 斩首斧 (Decapitator) (7bt) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hellslayer 斩首斧 (Decapitator) (7bt) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 71 Required Level: 52
+- **Properties**: Adds 1500-2000 Fire Damage to Attacks +(200 to 300)% Enhanced Damage +30% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) -(40 to 60)% to Enemy Fire Resistance +(10 to 20) To Fire Whirlwind +(20 to 40)% Bonus to Strength Increase Maximum Life +(40 to 50)%
+
+### Messerschmidt's Reaver 豪杰斧 (Champion Axe) (7ga) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Messerschmidt's Reaver 豪杰斧 (Champion Axe) (7ga) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 75 Required Level: 56
+- **Properties**: Gain 1 maximum damage per 25 strength, but increased attack speed no longer applies +(400 to 500)% Enhanced Damage 100% Chance to Cast Level 1 Devastating Shock Wave on Melee Attack -50% Increased Attack Speed +(200 to 300) to Strength +75% Bonus to Strength +(200 to 300) to Life +(200 to 300)% Extra Gold from Monsters
+
+### Razor's Edge 战斧 (Tomahawk) (7ha) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Razor's Edge 战斧 (Tomahawk) (7ha) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 75 Required Level: 53
+- **Properties**: +(100 to 200)% Enhanced Damage 25% Chance to Cast Level 30 Spike Nova when Struck 10% Chance to Cast Level 20 Thrown Axe on Striking Level (10 to 30) Thorns Aura When Equipped +(100 to 200) to Minimum Damage to Attacks +(50 to 100)% Deadly Strike Attacker Takes Damage of 20 (Based on Character Level)
+
+### Rune Master 双头斧 (Ettin Axe) (72a) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Rune Master 双头斧 (Ettin Axe) (72a) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 80 Required Level: 72
+- **Properties**: Gain 25% enhanced damage, 5% spell damage, 5% maximum life and mana and 5% summon damage per socketed rune (null rune is worth 3 runes) At 20 runes: +20% total damage At 30 runes: +20% dodge chance At 40 runes: 5% life regen 10% Chance to Cast Level 30 Thrown Axe on Striking +(20 to 30)% to All Speeds +2% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) +(20 to 40)% to Summon Life -(10 to 20)% to Enemy Elemental And Poison Resistances +(10 to 20)% Bonus to All Attributes Socketed (1 to 6)
+
+### Death Cleaver 狂战斧 (Berserker Axe) (7wa) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Death Cleaver 狂战斧 (Berserker Axe) (7wa) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 78 Required Level: 56
+- **Properties**: On melee attack, gain 150% base attack speed. Every attack lowers your base attack speed by 10% and increases your total physical attack damage by 2%. Maximum stacks: 25 +(400 to 500)% Enhanced Damage +75 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks -33% Target Defense +250% to Minimum Bleed Damage to Attacks +350% to Maximum Bleed Damage to Attacks +(10 to 20)% Physical Damage Leeched as Life +33% Deadly Strike
+
+### Executioner's Justice 荣光斧 (Glorious Axe) (7gi) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Executioner's Justice 荣光斧 (Glorious Axe) (7gi) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 83 Required Level: 60
+- **Properties**: You have a 33% chance on kill to stun all nearby enemies, dealing 150% weapon damage and applying a 100% physical resist debuff Enemies you hit that are below 15% life die instantly +3% Enhanced Maximum Damage (Based on Character Level) +3 to Maximum Damage to Attacks (Based on Character Level) +400% to Minimum Bleed Damage to Attacks +500% to Maximum Bleed Damage to Attacks +50% Chance of Crushing Blow +(20 to 30)% Bonus to Strength +(150 to 200) Life after each Kill Requirements +(100 to 200)%
+
+### Ethereal Edge 银刃斧 (Silver-edged Axe) (7ba) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ethereal Edge 银刃斧 (Silver-edged Axe) (7ba) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 82 Required Level: 59
+- **Properties**: Gain 1% dodge for every 2% missing life, but your total defense is reduced by 100% Every 9 seconds, gain 100% total attack damage for 3 seconds Attacks Ignore All Resistances of Demons Attacks Ignore All Resistances of the Undead Ethereal (Cannot be Repaired) +(300 to 400)% Enhanced Damage +80% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +(20 to 30)% Physical Damage Leeched as Life Repairs 1 durability in 3 seconds
+
+### Cranebeak 征战镐 (War Spike) (7mp) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Cranebeak 征战镐 (War Spike) (7mp) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 71 Required Level: 50
+- **Properties**: Gain 20 maximum lightning damage to attacks for every 1% base movement speed or 4% faster run/walk +(50 to 75)% Faster Run/Walk +(40 to 80)% Increased Attack Speed +(100 to 200) to Maximum Damage to Attacks +3 to Maximum Damage to Attacks (Based on Character Level) -(10 to 30)% to Enemy Lightning Resistance +(40 to 50)% to Lightning Spell Damage +100% Deadly Strike +(10 to 20) To Lunge Slows Target by +(30 to 50)%
+
+## 分类：魔杖 (Wand)
+
+### The Green Lantern 魔杖 (Wand) (wnd) Gamble Item: 魔杖 (Wand) (wnd)
+- **Name**: The Green Lantern 魔杖 (Wand) (wnd) Gamble Item: 魔杖 (Wand) (wnd)
+- **Stats**: Item Level: 4 Required Level: 5
+- **Properties**: +1 to Poison and Bone Skills (Necromancer Only) +1 to Necromancer Skill Levels -(5 to 10)% to Enemy Poison Resistance +(2 to 4) To Amplify Damage (Necromancer Only) +1.5 Defense (Based on Character Level) +(30 to 60) Defense +(10 to 20) to Strength Replenish Life +10 Damage Reduced by (5 to 10) Magic Damage Reduced by (5 to 10) Poison Length Reduced by +50%
+
+### Necromonic Tool 紫杉杖 (Yew Wand) (ywn) Gamble Item: 紫杉杖 (Yew Wand) (ywn)
+- **Name**: Necromonic Tool 紫杉杖 (Yew Wand) (ywn) Gamble Item: 紫杉杖 (Yew Wand) (ywn)
+- **Stats**: Item Level: 17 Required Level: 14
+- **Properties**: +(1 to 2) to Summoning Skills (Necromancer Only) +1 to Necromancer Skill Levels +20% Faster Cast Rate +30% Faster Hit Recovery +(10 to 20)% to Summon Life +(2 to 4) To Skeleton Mastery (Necromancer Only) +(30 to 60) to Mana +(35 to 50)% Damage Taken Goes To Mana
+
+### Lucrecius' Power 骸骨魔杖 (Bone Wand) (bwn) Gamble Item: 骸骨魔杖 (Bone Wand) (bwn)
+- **Name**: Lucrecius' Power 骸骨魔杖 (Bone Wand) (bwn) Gamble Item: 骸骨魔杖 (Bone Wand) (bwn)
+- **Stats**: Item Level: 24 Required Level: 20
+- **Properties**: +1 to All Skills +30% Faster Cast Rate +(10 to 20)% to Magic Spell Damage +1 to Life (Based on Character Level) +(40 to 80) to Mana +1 to Mana (Based on Character Level) Cannot Be Frozen +(50 to 75)% Damage Taken Goes To Mana
+
+### Wand of Spirits 阴森魔杖 (Grim Wand) (gwn) Gamble Item: 阴森魔杖 (Grim Wand) (gwn)
+- **Name**: Wand of Spirits 阴森魔杖 (Grim Wand) (gwn) Gamble Item: 阴森魔杖 (Grim Wand) (gwn)
+- **Stats**: Item Level: 31 Required Level: 28
+- **Properties**: +1 to Summoning Skills (Druid Only) +1 to Summoning Skills (Necromancer Only) +1 to Druid Skill Levels +1 to Necromancer Skill Levels +20% Faster Cast Rate +(5 to 15)% to Summon Damage +(5 to 10) To Spirit of Nature +(5 to 10) To Blood Golem Regenerate Mana +50% All Resistances +(15 to 30)
+
+### Cinderspark 焦木魔杖 (Burnt Wand) (9wn) Gamble Item: 魔杖 (Wand) (wnd)
+- **Name**: Cinderspark 焦木魔杖 (Burnt Wand) (9wn) Gamble Item: 魔杖 (Wand) (wnd)
+- **Stats**: Item Level: 29 Required Level: 33
+- **Properties**: 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy +(2 to 3) to Fire Skills +(30 to 50)% Faster Cast Rate -(10 to 15)% to Enemy Fire Resistance +(20 to 40) to Energy +(80 to 100) to Life +(10 to 20) Life after each Kill +(5 to 10) to Mana after each Kill
+
+### Rusalka's Femur Petrified 魔杖 (Wand) (9yw) Gamble Item: 紫杉杖 (Yew Wand) (ywn)
+- **Name**: Rusalka's Femur Petrified 魔杖 (Wand) (9yw) Gamble Item: 紫杉杖 (Yew Wand) (ywn)
+- **Stats**: Item Level: 42 Required Level: 35
+- **Properties**: 5% Chance to Cast Level 40 Monsoon when you Kill an Enemy +20% Faster Cast Rate -(10 to 15)% to Enemy Cold Resistance +(50 to 100) to Life +(50 to 100) to Mana Socketed (2 to 3)
+
+### Wand of Rathma 古墓魔杖 (Tomb Wand) (9bw) Gamble Item: 骸骨魔杖 (Bone Wand) (bwn)
+- **Name**: Wand of Rathma 古墓魔杖 (Tomb Wand) (9bw) Gamble Item: 骸骨魔杖 (Bone Wand) (bwn)
+- **Stats**: Item Level: 44 Required Level: 36
+- **Properties**: +(1 to 2) to Necromancer Skill Levels +(30 to 50)% Faster Cast Rate +(20 to 40)% to Summon Damage +(10 to 20) To Summon Grizzly +1 To Feral Mastery Regenerate Mana +(50 to 100)%
+
+### Skull of Horazon 墓地魔杖 (Grave Wand) (9gw) Gamble Item: 阴森魔杖 (Grim Wand) (gwn)
+- **Name**: Skull of Horazon 墓地魔杖 (Grave Wand) (9gw) Gamble Item: 阴森魔杖 (Grim Wand) (gwn)
+- **Stats**: Item Level: 49 Required Level: 43
+- **Properties**: 33% Chance to Cast Level 40 Magic Surge when you Kill an Enemy +(20 to 30) To Bone Spirit (Necromancer Only) +1 To Magic Mastery Increase Maximum Life +(30 to 50)% Increase Maximum Mana +(40 to 80)% Regenerate Mana +(100 to 200)% +(20 to 40) to Mana after each Kill +(30 to 50) Life after each Kill
+
+### Arm of the Skeleton 神圣魔杖 (Sacred Wand) (0wn) Gamble Item: 魔杖 (Wand) (wnd)
+- **Name**: Arm of the Skeleton 神圣魔杖 (Sacred Wand) (0wn) Gamble Item: 魔杖 (Wand) (wnd)
+- **Stats**: Item Level: 54 Required Level: 73
+- **Properties**: +(1 to 3) to All Skills +(1 to 10) to Summoning Skills (Necromancer Only) +(1 to 10) to Summoning Skills (Druid Only) +50% Faster Cast Rate +(10 to 20) To Death Ritual Replenish Life +(400 to 500) +(100 to 200) to Mana Regenerate Mana +(100 to 200)% Magic Resist +(10 to 20)%
+
+### Secret of the Ooze 墓穴魔杖 (Sepulcher Wand) (0yw) Gamble Item: 紫杉杖 (Yew Wand) (ywn)
+- **Name**: Secret of the Ooze 墓穴魔杖 (Sepulcher Wand) (0yw) Gamble Item: 紫杉杖 (Yew Wand) (ywn)
+- **Stats**: Item Level: 67 Required Level: 75
+- **Properties**: Reduce the poison resist of nearby enemies by up to 50% This effect diminishes in power over time until you kill an enemy Affected enemies cannot heal 10% Chance to Cast Level 60 Poison Surge when you Kill an Enemy +(1 to 3) to All Skills +1 To Poison Mastery +(40 to 50) to All Attributes Replenish Life +(800 to 1000)
+
+### Essence of Trang-Oul 冷酷魔杖 (Callous Wand) (0bw) Gamble Item: 骸骨魔杖 (Bone Wand) (bwn)
+- **Name**: Essence of Trang-Oul 冷酷魔杖 (Callous Wand) (0bw) Gamble Item: 骸骨魔杖 (Bone Wand) (bwn)
+- **Stats**: Item Level: 74 Required Level: 77
+- **Properties**: 50% Chance to Cast Level 30 Fire Surge when you Kill an Enemy -(10 to 30)% to Enemy Fire Resistance +(10 to 20) To Incinerate +(20 to 40)% Bonus to Energy +(3 to 5)% to Maximum Fire Resist Cold Resist +(60 to 80)% Cannot Be Frozen +(50 to 100) Life after each Kill +(25 to 50) to Mana after each Kill
+
+### Song of the Damned 恶魔魔杖 (Demonic Wand) (0gw) Gamble Item: 阴森魔杖 (Grim Wand) (gwn)
+- **Name**: Song of the Damned 恶魔魔杖 (Demonic Wand) (0gw) Gamble Item: 阴森魔杖 (Grim Wand) (gwn)
+- **Stats**: Item Level: 81 Required Level: 80
+- **Properties**: 17% Chance to Cast Level 60 War Cry when you Kill an Enemy 5% Chance to Cast Level 60 Howl when you Kill an Enemy 5% Chance to Cast Level 60 Battle Command when you Kill an Enemy 5% Chance to Cast Level 60 Shout when Struck Level (10 to 25) Sanctuary Aura When Equipped +(1 to 3) to All Skills +1 To Magic Mastery +(10 to 20) To Battle Orders +(20 to 40) to All Attributes
+
+### Torch of Iro 魔杖 (Wand) (p11) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Torch of Iro 魔杖 (Wand) (p11) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 7 Required Level: 3
+- **Properties**: 100% Chance to Cast Level 1 Fire Surge when you Kill an Enemy 100% Chance to Cast Level 3 Blaze when you Kill an Enemy +(1 to 2) to Fire Skills +(10 to 20)% to Fire Spell Damage Regenerate Mana +(50 to 100)% +(10 to 20) Life after each Kill
+
+### Maelstrom 紫杉杖 (Yew Wand) (p12) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Maelstrom 紫杉杖 (Yew Wand) (p12) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 19 Required Level: 9
+- **Properties**: 100% Chance to Cast Level 5 Lightning Surge when you Kill an Enemy 100% Chance to Cast Level 15 Zap on Melee Attack +50% Increased Attack Speed -(1 to 15)% to Enemy Lightning Resistance +(1 to 100) to Life Damage Reduced by (1 to 20)
+
+### Gravenspine 骸骨魔杖 (Bone Wand) (p13) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gravenspine 骸骨魔杖 (Bone Wand) (p13) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 27 Required Level: 14
+- **Properties**: 50% Chance to Cast Level 15 Poison Explosion when you Kill an Enemy +2 to Necromancer Skill Levels -(10 to 15)% to Enemy Poison Resistance +(10 to 20) To Sacrificial Offering (Necromancer Only) +(10 to 20) to Mana after each Kill
+
+### Ume's Lament 阴森魔杖 (Grim Wand) (p14) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ume's Lament 阴森魔杖 (Grim Wand) (p14) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 38 Required Level: 23
+- **Properties**: 50% Chance to Cast Level 25 Poison Surge when Struck 50% Chance to Cast Level 25 Magic Surge when Struck +(2 to 7) to Curses (Necromancer Only) +(10 to 20)% to Poison Spell Damage +(10 to 20)% to Magic Spell Damage Regenerate Mana +(50 to 100)%
+
+### Suicide Branch 焦木魔杖 (Burnt Wand) (q10) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Suicide Branch 焦木魔杖 (Burnt Wand) (q10) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 41 Required Level: 23
+- **Properties**: 100% Chance to Cast Level 60 Volcano When you Die 100% Chance to Cast Level 60 Orb of Winter When you Die 100% Chance to Cast Level 60 Rain of Fire When you Die 100% Chance to Cast Level 60 Monsoon When you Die 100% Chance to Cast Level 60 Cataclysm When you Die 100% Chance to Cast Level 60 Storm Nexus When you Die 100% Chance to Cast Level 60 Conflagrate When you Die +50% Faster Run/Walk -(30 to 40)% to Enemy Elemental And Poison Resistances
+
+### Carin Shard Petrified 魔杖 (Wand) (q11) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Carin Shard Petrified 魔杖 (Wand) (q11) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 43 Required Level: 25
+- **Properties**: Level (5 to 10) Prayer Aura When Equipped +1 to All Skills +(30 to 40)% Faster Cast Rate +50% Faster Hit Recovery +2 to Life (Based on Character Level) Replenish Life +(400 to 500) +2 to Mana (Based on Character Level) Regenerate Mana +(100 to 200)%
+
+### Arm of King Leoric 古墓魔杖 (Tomb Wand) (q12) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Arm of King Leoric 古墓魔杖 (Tomb Wand) (q12) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 44 Required Level: 25
+- **Properties**: Skeleton King gains 3 times more damage and life, but the maximum number of all other summons reduced to 1 +(1 to 2) to All Skills +(20 to 40)% to Summon Damage -(15 to 25)% to Enemy Elemental And Poison Resistances +(10 to 15) to Summon Skeleton King (All Classes)
+
+### Blackhand Key 墓地魔杖 (Grave Wand) (q13) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blackhand Key 墓地魔杖 (Grave Wand) (q13) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 34
+- **Properties**: 50% Chance to Cast Level 30 Bone Wave when you Kill an Enemy 33% Chance to Cast Level 50 Pierce Flesh & Bone when Struck +2 to All Skills +(40 to 50)% Faster Cast Rate +(30 to 40)% to Magic Spell Damage +(20 to 30) To Bone Mastery +(20 to 30) To Bone Spirit +(100 to 200) to Life +(200 to 300) to Mana
+
+### Death's Web 埋骨魔杖 (Unearthed Wand) (7gw) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Death's Web 埋骨魔杖 (Unearthed Wand) (7gw) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 74 Required Level: 72
+- **Properties**: 25% Chance to Cast Level 1 Death's Web when you Kill an Enemy 100% Chance to Cast Level 60 Poison Surge when you Kill an Enemy +(2 to 4) to All Skills +(1 to 10) To Poison Mastery +(10 to 20) To Poison Explosion (Necromancer Only) +(100 to 200) Life after each Kill +(50 to 100) to Mana after each Kill
+
+### Boneshade 巫妖魔杖 (Lich Wand) (7bw) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Boneshade 巫妖魔杖 (Lich Wand) (7bw) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 84 Required Level: 63
+- **Properties**: Bone Spear and Bone Spirit deal 40% less damage, but are shadowed by a fire spear and a cold spirit dealing fire and cold damage equal to the magic damage 10% Chance to Cast Level 60 Bone Spear on Casting a Skill 10% Chance to Cast Level 60 Bone Spirit on Casting a Skill +(1 to 2) to All Skills -(20 to 40)% to Enemy Fire Resistance -(20 to 40)% to Enemy Cold Resistance +1 To Magic Mastery Magic Resist +(20 to 30)% Cold Resist +(60 to 80)% Fire Resist +(60 to 80)%
+
+## 分类：短棒 (Club)
+
+### Inifuss Branch 短棒 (Club) (clb) Gamble Item: 短棒 (Club) (clb)
+- **Name**: Inifuss Branch 短棒 (Club) (clb) Gamble Item: 短棒 (Club) (clb)
+- **Stats**: Item Level: 1 Required Level: 3
+- **Properties**: +3 to Life +1 to Mana All Resistances +50 +200% Extra Gold from Monsters
+
+### The Horror 狼牙棒 (Spiked Club) (spc) Gamble Item: 狼牙棒 (Spiked Club) (spc)
+- **Name**: The Horror 狼牙棒 (Spiked Club) (spc) Gamble Item: 狼牙棒 (Spiked Club) (spc)
+- **Stats**: Item Level: 7 Required Level: 5
+- **Properties**: +(30 to 60)% Enhanced Damage Adds 50-100 Cold Damage to Attacks over 6 Seconds 10% Chance to Cast Level 10 Decrepify on Striking +20% Increased Attack Speed +2 to Maximum Cold Damage to Attacks (Based on Character Level) +(15 to 30)% Chance of Crushing Blow
+
+### Koth's Cudgel 短棍 (Cudgel) (9cl) Gamble Item: 短棒 (Club) (clb)
+- **Name**: Koth's Cudgel 短棍 (Cudgel) (9cl) Gamble Item: 短棒 (Club) (clb)
+- **Stats**: Item Level: 26 Required Level: 34
+- **Properties**: Weapon Mastery Applied +(100 to 150)% Enhanced Damage 10% Chance to Cast Level 20 Judgement on Melee Attack +20% Increased Attack Speed +(5 to 10) To Zeal Regenerate Mana +200% +(20 to 30) Life after each Kill
+- **Notes**: Blessed Edge Variant
+
+### Blood Splinter 倒刺棍棒 (Barbed Club) (9sp) Gamble Item: 狼牙棒 (Spiked Club) (spc)
+- **Name**: Blood Splinter 倒刺棍棒 (Barbed Club) (9sp) Gamble Item: 狼牙棒 (Spiked Club) (spc)
+- **Stats**: Item Level: 35 Required Level: 38
+- **Properties**: 25% Chance to Cast Level 1 Spike Nova when you Kill an Enemy +30% Faster Run/Walk +(5 to 10)% Physical Damage Leeched as Life +100% Chance of Crushing Blow +(10 to 20) to Charge (All Classes) +(1 to 2) Life on Striking
+
+### Caveman's Fury 碎颅重锤 (Cranium Basher) (0cl) Gamble Item: 短棒 (Club) (clb)
+- **Name**: Caveman's Fury 碎颅重锤 (Cranium Basher) (0cl) Gamble Item: 短棒 (Club) (clb)
+- **Stats**: Item Level: 51 Required Level: 58
+- **Properties**: Every 5 melee attacks, unleash a Conflagrate wave Each hit reduces enemy fire resistance by 1%. Maximum stacks: 50 Conflagrate from this weapon deals 20% weapon damage as fire Adds 500-750 Fire Damage to Attacks +2% Enhanced Maximum Damage (Based on Character Level) +100 to Minimum Damage to Attacks +125 to Maximum Damage to Attacks +(10 to 20)% Physical Damage Leeched as Life -(10 to 20)% to Enemy Fire Resistance +(1 to 2) Life on Striking
+
+### Darth Maul 荆棘棍棒 (Thorned Club) (0sp) Gamble Item: 狼牙棒 (Spiked Club) (spc)
+- **Name**: Darth Maul 荆棘棍棒 (Thorned Club) (0sp) Gamble Item: 狼牙棒 (Spiked Club) (spc)
+- **Stats**: Item Level: 60 Required Level: 60
+- **Properties**: 20% Chance to Cast Level 50 Glacial Inferno on Melee Attack 5% Chance to Cast Level 60 Absolute Zero when you Kill an Enemy +30% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +100 to Minimum Damage to Attacks +125 to Maximum Damage to Attacks -(10 to 20)% to Enemy Cold Resistance +(10 to 20)% Bonus to All Attributes +(3 to 5) Mana on Striking
+
+### Felloak 短棒 (Club) (p15) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Felloak 短棒 (Club) (p15) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 4 Required Level: 2
+- **Properties**: Adds 40-60 Fire Damage to Attacks Adds 1-100 Lightning Damage to Attacks +(20 to 30)% Increased Attack Speed Knockback Lightning Resist +60% Fire Resist +60%
+
+### Stoutnail 狼牙棒 (Spiked Club) (p19) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stoutnail 狼牙棒 (Spiked Club) (p19) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 7 Required Level: 3
+- **Properties**: 20% Chance to Cast Level 1 Spike Nova when you Kill an Enemy 20% Chance to Cast Level 1 Arrow on Striking +40% Increased Attack Speed +10% Chance of Crushing Blow +1 Life on Striking Attacker Takes Damage of 5 (Based on Character Level)
+
+### Dark Clan Crusher 短棍 (Cudgel) (q14) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Dark Clan Crusher 短棍 (Cudgel) (q14) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 42 Required Level: 23
+- **Properties**: +(200 to 300)% Enhanced Damage 2% Chance to Cast Level 15 Fury on Striking 2% Chance to Cast Level 15 Stun on Striking +2 to Druid Skill Levels +2 to Barbarian Skill Levels +10 to Minimum Damage to Attacks +25 to Maximum Damage to Attacks +300% Damage to Demons +300% Damage to Undead
+
+### Fleshrender 倒刺棍棒 (Barbed Club) (q18) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Fleshrender 倒刺棍棒 (Barbed Club) (q18) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 46 Required Level: 26
+- **Properties**: +(150 to 250)% Enhanced Damage 17% Chance to Cast Level 1 Spike Nova on Melee Attack +1 to All Skills +250% to Minimum Bleed Damage to Attacks +300% to Maximum Bleed Damage to Attacks +(20 to 30)% Physical Damage Leeched as Life +50% Deadly Strike
+
+### Demon Limb 暴君棍棒 (Tyrant Club) (7sp) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Demon Limb 暴君棍棒 (Tyrant Club) (7sp) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 71 Required Level: 50
+- **Properties**: You have a 10% chance to crit for 1% more total attack damage for every 1% deadly strike over 100% +(200 to 300)% Enhanced Damage 5% Chance to Cast Level 20 Fire Enhanced Fury on Striking +2% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) -(20 to 30)% to Enemy Fire Resistance +(20 to 30)% Physical Damage Leeched as Life +(50 to 100)% Deadly Strike Fire Resist +75% +(80 to 100) Life after each Kill
+
+### Nord's Tenderizer 战仪杖 (Truncheon) (7cl) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Nord's Tenderizer 战仪杖 (Truncheon) (7cl) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 76 Required Level: 54
+- **Properties**: You have a 35% chance to release icy bolts on melee attack that seek enemies, dealing 25% weapon damage as cold and return to you Reduce enemies' cold resist by 0.5% on striking, up to 50% Gain 1-2 cold damage to attacks per 1% cold resist +(10 to 30)% Total Cold Resist +(300 to 400)% Enhanced Damage +(30 to 40)% Increased Attack Speed +150 to Minimum Damage to Attacks +200 to Maximum Damage to Attacks +(400 to 500) to Attack Rating -(20 to 30)% to Enemy Cold Resistance Freezes target +(20 to 30)
+
+## 分类：权杖 (Scepter)
+
+### Holy Icon 权杖 (Scepter) (scp) Gamble Item: 权杖 (Scepter) (scp)
+- **Name**: Holy Icon 权杖 (Scepter) (scp) Gamble Item: 权杖 (Scepter) (scp)
+- **Stats**: Item Level: 6 Required Level: 5
+- **Properties**: +1 to Paladin Skill Levels +30% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +150% Damage to Undead +2% Damage to Undead (Based on Character Level) +200 to Attack Rating against Undead +0.25 to Attack Rating against Undead (Based on Character Level) +(15 to 30) to Mana
+
+### Blessed Avenger 庄严权杖 (Grand Scepter) (gsc) Gamble Item: 庄严权杖 (Grand Scepter) (gsc)
+- **Name**: Blessed Avenger 庄严权杖 (Grand Scepter) (gsc) Gamble Item: 庄严权杖 (Grand Scepter) (gsc)
+- **Stats**: Item Level: 14 Required Level: 13
+- **Properties**: +1 to Paladin Skill Levels +20% Faster Hit Recovery +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +1.25 to Maximum Damage to Attacks (Based on Character Level) +(3 to 6) To Thorns (Paladin Only) Attacker Takes Damage of (200 to 400) Attacker Takes Damage of 20 (Based on Character Level)
+
+### Redeemer of the Light 巨型权杖 (Great Scepter) (gsp) Gamble Item: 巨型权杖 (Great Scepter) (gsp)
+- **Name**: Redeemer of the Light 巨型权杖 (Great Scepter) (gsp) Gamble Item: 巨型权杖 (Great Scepter) (gsp)
+- **Stats**: Item Level: 22 Required Level: 21
+- **Properties**: +1 to All Skills +(1 to 2) to Paladin Skill Levels +(20 to 40)% Faster Cast Rate Slain Monsters Rest in Peace All Resistances +(30 to 50) +(10 to 20) to Mana after each Kill +(5 to 10) to Light Radius
+
+### Demon Bane 征战权杖 (War Scepter) (wsp) Gamble Item: 征战权杖 (War Scepter) (wsp)
+- **Name**: Demon Bane 征战权杖 (War Scepter) (wsp) Gamble Item: 征战权杖 (War Scepter) (wsp)
+- **Stats**: Item Level: 30 Required Level: 23
+- **Properties**: +(1 to 2) to Paladin Skill Levels +20% Increased Attack Speed +20 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks +(400 to 500)% Damage to Demons +(400 to 500) to Attack Rating against Demons +(40 to 50)% Chance of Crushing Blow +(20 to 30) to All Attributes Replenish Life +(200 to 300)
+
+### Righteous Avenger 符文权杖 (Rune Scepter) (9sc) Gamble Item: 权杖 (Scepter) (scp)
+- **Name**: Righteous Avenger 符文权杖 (Rune Scepter) (9sc) Gamble Item: 权杖 (Scepter) (scp)
+- **Stats**: Item Level: 31 Required Level: 37
+- **Properties**: +(100 to 200)% Enhanced Damage +20 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks +(5 to 10) To Conviction (Paladin Only) All Resistances +(30 to 40) Damage Reduced by (20 to 30) Physical Resist: +(10 to 20)% Magic Damage Reduced by (20 to 30) +(20 to 40) Life after each Kill
+
+### Demon Slayer 圣水礼杖 (Holy Water Sprinkler) (9qs) Gamble Item: 庄严权杖 (Grand Scepter) (gsc)
+- **Name**: Demon Slayer 圣水礼杖 (Holy Water Sprinkler) (9qs) Gamble Item: 庄严权杖 (Grand Scepter) (gsc)
+- **Stats**: Item Level: 39 Required Level: 38
+- **Properties**: +(2 to 3) to All Skills +25% Increased Attack Speed +20% Faster Hit Recovery +(15 to 30) to Minimum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) +(200 to 300)% Damage to Demons +(200 to 300) to Attack Rating against Demons +(10 to 20) to Light Radius Socketed (2)
+
+### Liberation 奉献权杖 (Consecrated Scepter) (9gp) Gamble Item: 巨型权杖 (Great Scepter) (gsp)
+- **Name**: Liberation 奉献权杖 (Consecrated Scepter) (9gp) Gamble Item: 巨型权杖 (Great Scepter) (gsp)
+- **Stats**: Item Level: 47 Required Level: 42
+- **Properties**: +(220 to 260)% Enhanced Damage 2% Chance to Cast Level 40 Fist of the Heavens on Striking +(2 to 4) to Offensive Auras (Paladin Only) +2 to Paladin Skill Levels +30% Increased Attack Speed +(300 to 400)% Damage to Undead +(20 to 40) to Mana after each Kill +(20 to 40) Life after each Kill
+
+### Redemption 圣恩权杖 (Divine Scepter) (9ws) Gamble Item: 征战权杖 (War Scepter) (wsp)
+- **Name**: Redemption 圣恩权杖 (Divine Scepter) (9ws) Gamble Item: 征战权杖 (War Scepter) (wsp)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: You gain 5% magic damage on kill for 2 seconds, up to 100% Level (5 to 10) Redemption Aura When Equipped +(1 to 3) to Paladin Skill Levels +(20 to 30)% Faster Cast Rate +(3 to 5)% to Maximum Magic Resist +(3 to 5)% to All Maximum Resistances Damage Reduced by (25 to 40)
+
+### Agent of the Light 星辰权杖 (Celestial Scepter) (5sc) Gamble Item: 权杖 (Scepter) (scp)
+- **Name**: Agent of the Light 星辰权杖 (Celestial Scepter) (5sc) Gamble Item: 权杖 (Scepter) (scp)
+- **Stats**: Item Level: 56 Required Level: 64
+- **Properties**: 33% Chance to Cast Level 50 Blessed Hammer on Melee Attack 33% Chance to Cast Level 50 Fist of the Heavens on Melee Attack 33% Chance to Cast Level 50 Holy Bolt on Melee Attack +(30 to 50)% Increased Attack Speed +(1 to 5) To Magic Mastery Magic Resist +(10 to 20)% +(10 to 20) Cold Absorb +(10 to 20) Lightning Absorb +(10 to 20) Fire Absorb +(50 to 100) Life after each Kill +(20 to 40) to Light Radius
+
+### Judgement 圣洁权杖 (Holy Scepter) (0qs) Gamble Item: 庄严权杖 (Grand Scepter) (gsc)
+- **Name**: Judgement 圣洁权杖 (Holy Scepter) (0qs) Gamble Item: 庄严权杖 (Grand Scepter) (gsc)
+- **Stats**: Item Level: 64 Required Level: 67
+- **Properties**: Every time you hit an enemy, apply a judgement stack. At maximum stacks, lower the enemy's magic and physical resist by 100%. Maximum stacks: 50 Weapon Mastery Applied +(300 to 400)% Enhanced Damage 5% Chance to Cast Level 60 Judgement on Melee Attack -20% Increased Attack Speed +30 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks Slain Monsters Rest in Peace +(50 to 100) to Strength
+- **Notes**: Blessed Edge Variant
+
+### Instrument of Purification 炽天使权杖 (Seraphic Scepter) (0gp) Gamble Item: 巨型权杖 (Great Scepter) (gsp)
+- **Name**: Instrument of Purification 炽天使权杖 (Seraphic Scepter) (0gp) Gamble Item: 巨型权杖 (Great Scepter) (gsp)
+- **Stats**: Item Level: 72 Required Level: 71
+- **Properties**: Gain a purification stack for 3 seconds on kill. At 20 stacks, you have a 20% chance per attack to release a Purification Nova, dealing 100% weapon damage and lowering all resistances of all enemies by 30% +(300 to 400)% Enhanced Damage 15% Chance to Cast Level 60 Magic Surge when you Kill an Enemy +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +1000 Minimum Magic Damage to Attacks +1500 Maximum Magic Damage to Attacks +(50 to 100) Life after each Kill +(25 to 50) to Mana after each Kill
+
+### Scepter of the Sorcerer-Kings 祝福权杖 (Blessed Scepter) (0ws) Gamble Item: 征战权杖 (War Scepter) (wsp)
+- **Name**: Scepter of the Sorcerer-Kings 祝福权杖 (Blessed Scepter) (0ws) Gamble Item: 征战权杖 (War Scepter) (wsp)
+- **Stats**: Item Level: 80 Required Level: 76
+- **Properties**: 5% Chance to Cast Level 60 Fire Surge when you Kill an Enemy 5% Chance to Cast Level 60 Cold Surge when you Kill an Enemy 5% Chance to Cast Level 60 Lightning Surge when you Kill an Enemy 5% Chance to Cast Level 60 Poison Surge when you Kill an Enemy 5% Chance to Cast Level 60 Magic Surge when you Kill an Enemy 5% Chance to Cast Level 60 Wind Surge when you Kill an Enemy +(2 to 4) to All Skills +(25 to 75)% Faster Cast Rate +(20 to 40)% to Spell Damage +1 To Teleport
+
+### Knell Striker 权杖 (Scepter) (p16) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Knell Striker 权杖 (Scepter) (p16) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 7 Required Level: 3
+- **Properties**: Adds 25-50 Cold Damage to Attacks over 4 Seconds +(25 to 50)% Enhanced Damage +20% Faster Run/Walk +20% Increased Attack Speed +(50 to 100) to Attack Rating Slows Target by +(50 to 75)% +(10 to 20) to Dexterity
+
+### Rusthandle 庄严权杖 (Grand Scepter) (p17) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Rusthandle 庄严权杖 (Grand Scepter) (p17) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 23 Required Level: 11
+- **Properties**: +1 to Paladin Skill Levels +(10 to 20) To Thorns (Paladin Only) Damage Reduced by (5 to 10) Magic Damage Reduced by (5 to 10) Attacker Takes Damage of (200 to 300) Attacker Takes Damage of 5 (Based on Character Level)
+
+### Stormeye 征战权杖 (War Scepter) (p18) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stormeye 征战权杖 (War Scepter) (p18) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 31 Required Level: 16
+- **Properties**: Adds 1-500 Lightning Damage to Attacks 3% Chance to Cast Level 20 Call of the Ancients on Striking Level (10 to 20) Holy Shock Aura When Equipped +(20 to 60)% Increased Attack Speed -(10 to 15)% to Enemy Lightning Resistance +(20 to 40) to Energy
+
+### Zakarum's Hand 符文权杖 (Rune Scepter) (q15) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Zakarum's Hand 符文权杖 (Rune Scepter) (q15) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 45 Required Level: 25
+- **Properties**: +(300 to 400)% Enhanced Damage 10% Chance to Cast Level 40 Freezing Claws on Melee Attack Level (20 to 30) Holy Freeze Aura When Equipped +(3 to 5) to Combat Skills (Paladin Only) +(30 to 40)% Increased Attack Speed Ignore Target's Defense -(20 to 30)% to Enemy Cold Resistance +(2 to 3) Mana on Striking +(2 to 5) Life on Striking
+
+### The Fetid Sprinkler 圣水礼杖 (Holy Water Sprinkler) (q16) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Fetid Sprinkler 圣水礼杖 (Holy Water Sprinkler) (q16) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 46 Required Level: 26
+- **Properties**: Increased attack speed no longer applies +(250 to 300)% Enhanced Damage -50% Base Attack Speed 33% Chance to Cast Level 20 Devastating Shock Wave on Melee Attack 100% Chance to Cast Level 30 Amplify Damage on Melee Attack +100 to Minimum Damage to Attacks +150 to Maximum Damage to Attacks +900% to Minimum Bleed Damage to Attacks +1000% to Maximum Bleed Damage to Attacks +(10 to 15)% Physical Damage Leeched as Life Poison Resist +(50 to 75)% Poison Length Reduced by +(50 to 75)%
+
+### Hand of Blessed Light 圣恩权杖 (Divine Scepter) (q17) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hand of Blessed Light 圣恩权杖 (Divine Scepter) (q17) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: +(200 to 300)% Enhanced Damage Level (10 to 15) Redemption Aura When Equipped +2 to Paladin Skill Levels +50 to Minimum Damage to Attacks +70 to Maximum Damage to Attacks +200% Bonus to Attack Rating +(200 to 300)% Damage to Demons +(200 to 300)% Damage to Undead +(20 to 30)% to Magic Spell Damage Magic Resist +(10 to 20)% +(15 to 20) to Light Radius
+
+### Heaven's Light 强威权杖 (Mighty Scepter) (7sc) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Heaven's Light 强威权杖 (Mighty Scepter) (7sc) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 69 Required Level: 48
+- **Properties**: Your fist of the heavens no longer spawns holy bolts, but its cooldown is reduced by 75%, gains 3 times more damage and every cast applies a 5% magic resist reduction debuff, stacking up to 100% 15% Chance to Cast Level 60 Fist of the Heavens on Casting a Skill +(1 to 3) to Paladin Skill Levels +(20 to 40)% Faster Cast Rate +(100 to 600)% Damage to Demons +(100 to 600)% Damage to Undead +(10 to 15)% Skill Cooldown Reduction +(20 to 40)% Bonus to Energy Regenerate Mana +(100 to 150)% +(5 to 15)% to Experience Gained
+
+### Astreon's Iron Ward 神使之杖 (Caduceus) (7ws) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Astreon's Iron Ward 神使之杖 (Caduceus) (7ws) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 68 Required Level: 54
+- **Properties**: Gain 2000 attacker takes damage and 100 physical and magic damage reduction per second, up to 3 seconds. Moving resets the bonus You have a 35% chance to unleash the iron maiden on melee attack 3% Chance to Cast Level 60 Iron Maiden on Striking +4% Enhanced Maximum Damage (Based on Character Level) +125 to Minimum Damage to Attacks +175 to Maximum Damage to Attacks +(20 to 40) to Thorns (All Classes) Attacker Takes Damage of (1000 to 2500)
+
+### The Redeemer 强威权杖 (Mighty Scepter) (7sc) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Redeemer 强威权杖 (Mighty Scepter) (7sc) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 80 Required Level: 64
+- **Properties**: You have a 20% chance to redeem all nearby enemies on melee attack, freeing their soul and dealing 100% weapon damage as magic. You gain 50-100 magic damage to attacks for every soul for 3 seconds, stacking up to 50 15% Chance to Cast Level 30 Magic Enhanced Axe on Striking +125 to Minimum Damage to Attacks +150 to Maximum Damage to Attacks +3 to Maximum Damage to Attacks (Based on Character Level) +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +(30 to 50)% to Magic Spell Damage +(30 to 50) to All Attributes Magic Resist +(20 to 30)% +(100 to 120) Life after each Kill
+
+## 分类：钉锤 (Mace)
+
+### Bonemash 钉锤 (Mace) (mac) Gamble Item: 钉锤 (Mace) (mac)
+- **Name**: Bonemash 钉锤 (Mace) (mac) Gamble Item: 钉锤 (Mace) (mac)
+- **Stats**: Item Level: 12 Required Level: 9
+- **Properties**: +30% Increased Attack Speed +(400 to 500)% Damage to Undead +(400 to 500) to Attack Rating against Undead +(3 to 5)% Physical Damage Leeched as Mana +(10 to 20) Life after each Kill
+
+### Arc's Skewer 钉头锤 (Morning Star) (mst) Gamble Item: 钉头锤 (Morning Star) (mst)
+- **Name**: Arc's Skewer 钉头锤 (Morning Star) (mst) Gamble Item: 钉头锤 (Morning Star) (mst)
+- **Stats**: Item Level: 19 Required Level: 15
+- **Properties**: 40% Chance to Cast Level 20 Thrown Axe on Striking -(20 to 10)% Increased Attack Speed +(80 to 160) to Attack Rating Slows Target by +(20 to 40)% (-20 to -10) to Monster Defense Per Hit
+
+### Grimbold's Flail 链枷 (Flail) (fla) Gamble Item: 链枷 (Flail) (fla)
+- **Name**: Grimbold's Flail 链枷 (Flail) (fla) Gamble Item: 链枷 (Flail) (fla)
+- **Stats**: Item Level: 23 Required Level: 21
+- **Properties**: +(100 to 200)% Enhanced Damage 100% Chance to Cast Level 1 Stun on Melee Attack -(30 to 20)% Increased Attack Speed +(1 to 150) to Maximum Damage to Attacks +(20 to 40) to Strength Physical Resist: +(5 to 10)% Requirements +100%
+
+### Dreamflange 凸缘钉锤 (Flanged Mace) (9ma) Gamble Item: 钉锤 (Mace) (mac)
+- **Name**: Dreamflange 凸缘钉锤 (Flanged Mace) (9ma) Gamble Item: 钉锤 (Mace) (mac)
+- **Stats**: Item Level: 39 Required Level: 39
+- **Properties**: +(1 to 3) to All Skills +(25 to 35)% Faster Cast Rate +(50 to 75) to Life Increase Maximum Mana +(3 to 40)% +1 to Mana (Based on Character Level) All Resistances +(4 to 50) +(10 to 15) to Light Radius
+
+### Starshine 锯齿钉头锤 (Jagged Star) (9mt) Gamble Item: 钉头锤 (Morning Star) (mst)
+- **Name**: Starshine 锯齿钉头锤 (Jagged Star) (9mt) Gamble Item: 钉头锤 (Morning Star) (mst)
+- **Stats**: Item Level: 44 Required Level: 42
+- **Properties**: +(100 to 200)% Enhanced Damage 1% Chance to Cast Level 40 Magic Arrow on Striking Level (5 to 15) Sanctuary Aura When Equipped +(20 to 30)% Increased Attack Speed +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +(300 to 400)% Damage to Demons +1 Life on Striking
+
+### Demonfever 编鞭 (Knout) (9fl) Gamble Item: 链枷 (Flail) (fla)
+- **Name**: Demonfever 编鞭 (Knout) (9fl) Gamble Item: 链枷 (Flail) (fla)
+- **Stats**: Item Level: 48 Required Level: 45
+- **Properties**: 25% Chance to Cast Level 50 Poison Weapon when you Kill an Enemy +2% Enhanced Maximum Damage (Based on Character Level) +(1 to 50) to Maximum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) +(1 to 500) to Attack Rating -(10 to 20)% to Enemy Poison Resistance +(5 to 10)% to Maximum Poison Resist Poison Length Reduced by +75%
+
+### Caesar's Revenge 奥术锤 (Arcane Mace) (0ma) Gamble Item: 钉锤 (Mace) (mac)
+- **Name**: Caesar's Revenge 奥术锤 (Arcane Mace) (0ma) Gamble Item: 钉锤 (Mace) (mac)
+- **Stats**: Item Level: 64 Required Level: 63
+- **Properties**: +(250 to 350)% Enhanced Damage 50% Chance to Cast Level 40 Crucify when Struck +(20 to 40)% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +30 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +200 to Attack Rating +(6 to 10)% Physical Damage Leeched as Mana +(6 to 12)% Physical Damage Leeched as Life
+
+### Butcher's Tenderizer 锯齿星锤 (Serrated Star) (0mt) Gamble Item: 钉头锤 (Morning Star) (mst)
+- **Name**: Butcher's Tenderizer 锯齿星锤 (Serrated Star) (0mt) Gamble Item: 钉头锤 (Morning Star) (mst)
+- **Stats**: Item Level: 69 Required Level: 65
+- **Properties**: Each hit applies a debuff that makes your physical attacks deal 10 additional unscalable damage per hit for 2 seconds. Maximum stacks: 100 +(100 to 200)% Enhanced Damage Level (10 to 20) Might Aura When Equipped +60% Increased Attack Speed +(50 to 75) to Minimum Damage to Attacks +(76 to 100) to Maximum Damage to Attacks +(30 to 40)% Physical Damage Leeched as Life +(40 to 50)% Chance of Crushing Blow -100 to Monster Defense Per Hit
+
+### Thunder Star 恐怖连枷 (Dire Flail) (0fl) Gamble Item: 链枷 (Flail) (fla)
+- **Name**: Thunder Star 恐怖连枷 (Dire Flail) (0fl) Gamble Item: 链枷 (Flail) (fla)
+- **Stats**: Item Level: 73 Required Level: 69
+- **Properties**: Your attacks have 3% chance to deal 5 times more damage 15% Chance to Cast Level 45 Thunder Star on Melee Attack +(30 to 50)% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +(1 to 200) to Maximum Damage to Attacks -(10 to 20)% to Enemy Lightning Resistance +(10 to 20)% Skill Cooldown Reduction Slows Target by +(20 to 30)%
+
+### Crushflange 钉锤 (Mace) (p20) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Crushflange 钉锤 (Mace) (p20) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 12 Required Level: 6
+- **Properties**: +(100 to 150)% Enhanced Damage 100% Chance to Cast Level 1 Stun on Melee Attack +33% Chance of Crushing Blow Knockback +(30 to 40) to Strength All Resistances +(20 to 30)
+
+### Bloodrise 钉头锤 (Morning Star) (p21) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bloodrise 钉头锤 (Morning Star) (p21) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 20 Required Level: 10
+- **Properties**: 17% Chance to Cast Level 20 Spike Nova when you Kill an Enemy +4% Enhanced Maximum Damage (Based on Character Level) +(20 to 50) to Maximum Damage to Attacks +100% to Minimum Bleed Damage to Attacks +150% to Maximum Bleed Damage to Attacks Replenish Life +(150 to 200) +(1 to 2) Life on Striking Requirements +(50 to 100)%
+
+### The General's Tan Do Li Ga 链枷 (Flail) (p22) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The General's Tan Do Li Ga 链枷 (Flail) (p22) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 28 Required Level: 14
+- **Properties**: +100% Enhanced Damage 1% Chance to Cast Level 15 Battle Orders on Striking 1% Chance to Cast Level 15 Shout on Striking 1% Chance to Cast Level 15 Battle Command on Striking 5% Chance to Cast Level 15 Taunt when you Kill an Enemy +40% Increased Attack Speed +(1 to 100) to Maximum Damage to Attacks
+
+### Sureshrill Frost 凸缘钉锤 (Flanged Mace) (q19) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Sureshrill Frost 凸缘钉锤 (Flanged Mace) (q19) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 27
+- **Properties**: +(200 to 300)% Enhanced Damage 15% Chance to Cast Level 30 Cold Enhanced Axe on Striking 50% Chance to Cast Level 50 Time Stop when you Kill an Enemy 20% Chance to Cast Level 30 Freezing Claws when you Kill an Enemy +30 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks -(20 to 30)% to Enemy Cold Resistance Freezes target +3 Cannot Be Frozen
+
+### Moonfall 锯齿钉头锤 (Jagged Star) (q20) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Moonfall 锯齿钉头锤 (Jagged Star) (q20) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: Adds 400-600 Fire Damage to Attacks 3% Chance to Cast Level 40 Rain of Fire on Striking 20% Chance to Cast Level 30 Fire Claws when you Kill an Enemy +2 to All Skills -20% Increased Attack Speed -(20 to 30)% to Enemy Fire Resistance +1 To Fire Mastery Knockback
+
+### Baezil's Vortex 编鞭 (Knout) (q21) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Baezil's Vortex 编鞭 (Knout) (q21) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 31
+- **Properties**: Adds 1-1000 Lightning Damage to Attacks 17% Chance to Cast Level 40 Storm Nexus on Melee Attack 50% Chance to Cast Level 40 Nova when Struck 10% Chance to Cast Level 40 Conduit on Striking +40% Faster Run/Walk +20% Increased Attack Speed -(20 to 30)% to Enemy Lightning Resistance +(20 to 30)% Skill Cooldown Reduction +1 To Lightning Mastery
+
+### Baranar's Star 妖鬼钉头锤 (Devil Star) (7mt) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Baranar's Star 妖鬼钉头锤 (Devil Star) (7mt) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 70 Required Level: 52
+- **Properties**: +(300 to 400)% Enhanced Damage 25% Chance to Cast Level 50 Vengeance on Melee Attack 5% Chance to Cast Level 20 Fire Enhanced Axe on Striking 5% Chance to Cast Level 20 Cold Enhanced Axe on Striking 5% Chance to Cast Level 20 Lightning Enhanced Axe on Striking +50% Increased Attack Speed +1500 to Minimum Fire Damage to Attacks +2000 to Maximum Fire Damage to Attacks +1500 to Minimum Lightning Damage to Attacks +2000 to Maximum Lightning Damage to Attacks +1500 to Minimum Cold Damage to Attacks +2000 to Maximum Cold Damage to Attacks -(40 to 50)% to Enemy Elemental And Poison Resistances +(5 to 10) Life on Striking
+
+### Horizon's Tornado 天罚之锤 (Scourge) (7fl) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Horizon's Tornado 天罚之锤 (Scourge) (7fl) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 72 Required Level: 51
+- **Properties**: Gain 0.05% cold pierce and 1-2 cold damage to attacks for 2 seconds on striking. Maximum stacks: 1000. Every 5 seconds, summon a tornado that follows you and unleashes icy winds at nearby enemies, dealing 25% weapon damage as cold +(200 to 300)% Enhanced Damage +(50 to 60)% Increased Attack Speed +50 to Minimum Damage to Attacks +75 to Maximum Damage to Attacks +1 To Cold Mastery Freezes target +25 +1 Life on Striking Cannot Be Frozen
+
+### Stormlash 天罚之锤 (Scourge) (7fl) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stormlash 天罚之锤 (Scourge) (7fl) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 86 Required Level: 73
+- **Properties**: Ball Lightning periodically forms around you and when you are close enough, arcs back to you, dealing 25% weapon damage as lightning to the first enemy in its path 1% Chance to Cast Level 60 Static Field on Striking 20% Chance to Cast Level 60 Lightning Enhanced Axe on Striking 3% Chance to Cast Level 60 Supernova when Struck +(40 to 80)% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) +(1000 to 2000) to Maximum Lightning Damage to Attacks -(10 to 30)% to Enemy Lightning Resistance
+
+## 分类：重槌 (Hammer)
+
+### Silver Rule 战锤 (War Hammer) (whm) Gamble Item: 战锤 (War Hammer) (whm)
+- **Name**: Silver Rule 战锤 (War Hammer) (whm) Gamble Item: 战锤 (War Hammer) (whm)
+- **Stats**: Item Level: 28 Required Level: 27
+- **Properties**: 50% Chance to Cast Level 10 Holy Bolt on Melee Attack +1 to All Skills +(10 to 30)% Faster Run/Walk +(20 to 30)% Increased Attack Speed +(100 to 200)% Damage to Demons +(100 to 200)% Damage to Undead +(10 to 30) to Strength Damage Reduced by (10 to 15)
+
+### Bul-Kathos' Rage 大槌 (Maul) (mau) Gamble Item: 大槌 (Maul) (mau)
+- **Name**: Bul-Kathos' Rage 大槌 (Maul) (mau) Gamble Item: 大槌 (Maul) (mau)
+- **Stats**: Item Level: 32 Required Level: 24
+- **Properties**: +(50 to 125)% Enhanced Damage +1 to All Skills +(40 to 50)% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +(25 to 50)% Bonus to Attack Rating +(2 to 3)% Physical Damage Leeched as Mana +(5 to 10) To Overwhelm All Resistances +30
+
+### Arreat's Peak 巨型重锤 (Great Maul) (gma) Gamble Item: 巨型重锤 (Great Maul) (gma)
+- **Name**: Arreat's Peak 巨型重锤 (Great Maul) (gma) Gamble Item: 巨型重锤 (Great Maul) (gma)
+- **Stats**: Item Level: 37 Required Level: 29
+- **Properties**: +(200 to 300)% Enhanced Damage 100% Chance to Cast Level 1 Overwhelm on Melee Attack -40% Increased Attack Speed +100% Chance of Crushing Blow +(5 to 10) To Strength of the Ancients +(75 to 125) to Strength Requirements +100%
+
+### Schaefer's Hammer 战斗铁锤 (Battle Hammer) (9wh) Gamble Item: 战锤 (War Hammer) (whm)
+- **Name**: Schaefer's Hammer 战斗铁锤 (Battle Hammer) (9wh) Gamble Item: 战锤 (War Hammer) (whm)
+- **Stats**: Item Level: 51 Required Level: 43
+- **Properties**: Adds 1-500 Lightning Damage to Attacks 25% Chance to Cast Level 30 Thunder Strike on Melee Attack +30% Increased Attack Speed +1.25 to Attack Rating (Based on Character Level) +8 to Maximum Lightning Damage to Attacks (Based on Character Level) -(10 to 20)% to Enemy Lightning Resistance +(25 to 75) to Life +(1 to 3)% to Maximum Lightning Resist Lightning Resist +100% Requirements +50%
+
+### Vulcan's Piledriver 征战重锤 (War Club) (9m9) Gamble Item: 大槌 (Maul) (mau)
+- **Name**: Vulcan's Piledriver 征战重锤 (War Club) (9m9) Gamble Item: 大槌 (Maul) (mau)
+- **Stats**: Item Level: 56 Required Level: 48
+- **Properties**: +(50 to 100)% Enhanced Damage Adds 300-500 Fire Damage to Attacks 5% Chance to Cast Level 20 Fire Surge on Striking +(2 to 4) to Fire Skills +40% Increased Attack Speed +7.5 to Maximum Fire Damage to Attacks (Based on Character Level) -(10 to 20)% to Enemy Fire Resistance +(1 to 3)% to Maximum Fire Resist Fire Resist +(40 to 80)% Requirements +50%
+
+### Justicar Militiari 长柄战锤 (Martel de Fer) (9gm) Gamble Item: 巨型重锤 (Great Maul) (gma)
+- **Name**: Justicar Militiari 长柄战锤 (Martel de Fer) (9gm) Gamble Item: 巨型重锤 (Great Maul) (gma)
+- **Stats**: Item Level: 53 Required Level: 45
+- **Properties**: +(400 to 500)% Enhanced Damage 1% Chance to Cast Level 60 Crucify on Striking Level (10 to 20) Concentration Aura When Equipped +40% Faster Run/Walk -30% Increased Attack Speed +(40 to 80) to Minimum Damage to Attacks (-150 to -100) to Monster Defense Per Hit +(75 to 150) to Strength +(15 to 30)% Bonus to Strength +(40 to 60) Life after each Kill Requirements +200%
+
+### Miller's Hammer 军用战锤 (Military Hammer) (0wh) Gamble Item: 战锤 (War Hammer) (whm)
+- **Name**: Miller's Hammer 军用战锤 (Military Hammer) (0wh) Gamble Item: 战锤 (War Hammer) (whm)
+- **Stats**: Item Level: 78 Required Level: 79
+- **Properties**: +(70 to 100)% Enhanced Damage 3% Chance to Cast Level 50 Blessed Hammer on Striking +(1 to 2) to All Skills +(25 to 50)% Increased Attack Speed +1.75% Enhanced Maximum Damage (Based on Character Level) +(15 to 30)% Bonus to Attack Rating +(30 to 50)% to Magic Spell Damage +33% Chance of Crushing Blow +(5 to 25) to Light Radius
+
+### Hammer of Bogardan 远古大槌 (Ancient Maul) (0m0) Gamble Item: 大槌 (Maul) (mau)
+- **Name**: Hammer of Bogardan 远古大槌 (Ancient Maul) (0m0) Gamble Item: 大槌 (Maul) (mau)
+- **Stats**: Item Level: 82 Required Level: 71
+- **Properties**: +(300 to 400)% Enhanced Damage -50% Increased Attack Speed +2 to Maximum Damage to Attacks (Based on Character Level) -(20 to 40)% to Enemy Fire Resistance +(10 to 20) To Emberquake +(30 to 50)% Bonus to Strength Fire Absorb +(3 to 5)% Physical Resist: +(10 to 20)% +(50 to 100) Life after each Kill
+
+### Thor's Hammer 泰坦大槌 (Titan's Maul) (0gm) Gamble Item: 巨型重锤 (Great Maul) (gma)
+- **Name**: Thor's Hammer 泰坦大槌 (Titan's Maul) (0gm) Gamble Item: 巨型重锤 (Great Maul) (gma)
+- **Stats**: Item Level: 84 Required Level: 74
+- **Properties**: Adds 1-5000 Lightning Damage to Attacks +(200 to 300)% Enhanced Damage 15% Chance to Cast Level 50 Judgement on Melee Attack +80% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) -(10 to 40)% to Enemy Lightning Resistance +(200 to 300) to Strength +(10 to 40)% Bonus to Strength Requirements +300%
+
+### Ironstone 战锤 (War Hammer) (p23) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ironstone 战锤 (War Hammer) (p23) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 18
+- **Properties**: +(100 to 300)% Enhanced Damage 100% Chance to Cast Level 1 Stun when you Kill an Enemy -10% Faster Run/Walk +(40 to 50)% Faster Hit Recovery Ignore Target's Defense +(80 to 100) to Strength +(10 to 20)% Bonus to Strength
+
+### Bonesnap 大槌 (Maul) (p24) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bonesnap 大槌 (Maul) (p24) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 32 Required Level: 16
+- **Properties**: +(200 to 300)% Enhanced Damage 50% Chance to Cast Level 1 Berserk on Melee Attack +40% Chance of Crushing Blow Freezes target +3 Cold Resist +75% Fire Resist +75%
+
+### Steeldriver 巨型重锤 (Great Maul) (p25) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Steeldriver 巨型重锤 (Great Maul) (p25) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 20
+- **Properties**: +(150 to 250)% Enhanced Damage 25% Chance to Cast Level 20 Thunder Strike on Melee Attack +(40 to 50)% Faster Run/Walk +40% Increased Attack Speed -(15 to 20)% to Enemy Lightning Resistance Heal Stamina Plus +25% Requirements -100%
+
+### Earthshaker 战斗铁锤 (Battle Hammer) (q22) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Earthshaker 战斗铁锤 (Battle Hammer) (q22) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 51 Required Level: 30
+- **Properties**: +(200 to 300)% Enhanced Damage 3% Chance to Cast Level 40 Cataclysm on Striking 3% Chance to Cast Level 40 Amplify Damage on Striking 10% Chance to Cast Level 20 Thrown Axe on Striking +(30 to 40)% Increased Attack Speed +30 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks +(20 to 30)% Bonus to Strength Damage Reduced by (20 to 30) Magic Damage Reduced by (20 to 30)
+
+### Bloodtree Stump 征战重锤 (War Club) (q23) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bloodtree Stump 征战重锤 (War Club) (q23) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 56 Required Level: 33
+- **Properties**: +(300 to 400)% Enhanced Damage 2% Chance to Cast Level 40 Stun on Striking +200% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks +50% Chance of Crushing Blow +(5 to 10) To Shout +(200 to 300) to Life +(80 to 100) Life after each Kill
+
+### The Gavel of Pain 长柄战锤 (Martel de Fer) (q24) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Gavel of Pain 长柄战锤 (Martel de Fer) (q24) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 31
+- **Properties**: +(400 to 500)% Enhanced Damage 3% Chance to Cast Level 40 Weaken on Striking +100% Chance of Crushing Blow +100% Deadly Strike +(20 to 30)% Bonus to All Attributes Elemental Absorb (5 to 10)% Physical Resist: +(15 to 20)% Requirements +100%
+
+### Schaefer's Hammer 传说战锤 (Legendary Mallet) (7wh) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Schaefer's Hammer 传说战锤 (Legendary Mallet) (7wh) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 83 Required Level: 71
+- **Properties**: 33% chance on melee attack to call down a devastating lightning bolt that releases a nova. Gains synergy damage from all direct lightning spells, plus 1% damage per 50 maximum mana. Instantly drains all your mana 1% Chance to Cast Level 60 Static Field on Striking Indestructible +50% Increased Attack Speed -(20 to 30)% to Enemy Lightning Resistance +1 To Lightning Mastery +(10 to 20) To Strength of the Ancients Increase Maximum Life +(20 to 40)% Increase Maximum Mana +(50 to 100)% Lightning Resist +75%
+
+### The Cranium Basher 雷霆重锤 (Thunder Maul) (7gm) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Cranium Basher 雷霆重锤 (Thunder Maul) (7gm) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 85 Required Level: 69
+- **Properties**: Gain 1 minimum damage and 1% bleed damage over 1 second for every 1% crushing blow Indestructible 5% Chance to Cast Level 50 Amplify Damage on Striking 50% Chance to Cast Level 40 Stun on Melee Attack +3% Enhanced Maximum Damage (Based on Character Level) +3 to Maximum Damage to Attacks (Based on Character Level) +100% Chance of Crushing Blow +(10 to 15) To Strength of the Ancients +1 To Natural Resistance All Resistances +50
+
+### Stone Crusher 传说战锤 (Legendary Mallet) (7wh) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stone Crusher 传说战锤 (Legendary Mallet) (7wh) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 76 Required Level: 54
+- **Properties**: You have a 17% chance to unleash a trail of spikes on melee attack, dealing 25% weapon damage. Enemies struck take 10 additional unscalable physical damage on hit. Maximum stacks: 100 +(400 to 500)% Enhanced Damage +50 to Minimum Damage to Attacks +75 to Maximum Damage to Attacks +200% to Minimum Bleed Damage to Attacks +300% to Maximum Bleed Damage to Attacks +(10 to 20)% Physical Damage Leeched as Life +(50 to 100)% Chance of Crushing Blow -50 to Monster Defense Per Hit +(20 to 30)% Bonus to Strength Physical Resist: +20%
+
+### Windhammer 巨魔重锤 (Ogre Maul) (7m7) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Windhammer 巨魔重锤 (Ogre Maul) (7m7) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 76 Required Level: 54
+- **Properties**: While moving or channeling, tornadoes manifest around you that seek nearby enemies, deal 25% weapon damage and reduce physical resist by 1% per hit, up to 50% Indestructible +(80 to 100)% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +(75 to 100) to Maximum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) +(10 to 20)% Physical Damage Leeched as Life +(10 to 20) To Typhoon
+
+### Earth Shifter 雷霆重锤 (Thunder Maul) (7gm) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Earth Shifter 雷霆重锤 (Thunder Maul) (7gm) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 77 Required Level: 55
+- **Properties**: While attacking or channeling, crack the earth around you. Releasing the pressure sends forth eartly spikes that seek enemies and deal 25% weapon damage Attack speed bonuses no longer work and base attack speed is slowed by 50% Total physical attack damage is lowered by 50% but you gain fire damage to attacks equal to your physical damage +3% Enhanced Maximum Damage (Based on Character Level) +5 to Maximum Damage to Attacks (Based on Character Level) -(40 to 60)% to Enemy Fire Resistance +100% Chance of Crushing Blow +1 To Release Pressure
+
+## 分类：刀剑 (Sword)
+
+### Umbar's Blade 短剑 (Short Sword) (ssd) Gamble Item: 短剑 (Short Sword) (ssd)
+- **Name**: Umbar's Blade 短剑 (Short Sword) (ssd) Gamble Item: 短剑 (Short Sword) (ssd)
+- **Stats**: Item Level: 2 Required Level: 2
+- **Properties**: Level 1 Cloak of Shadows Aura When Equipped +30% Increased Attack Speed +1% Enhanced Maximum Damage (Based on Character Level) +(20 to 30) to Maximum Damage to Attacks +1 Life on Striking Damage Reduced by (3 to 6)
+
+### The Rising Sun 弯刀 (Scimitar) (scm) Gamble Item: 弯刀 (Scimitar) (scm)
+- **Name**: The Rising Sun 弯刀 (Scimitar) (scm) Gamble Item: 弯刀 (Scimitar) (scm)
+- **Stats**: Item Level: 7 Required Level: 7
+- **Properties**: Adds 40-60 Fire Damage to Attacks 25% Chance to Cast Level 3 Fire Bolt on Melee Attack 5% Chance to Cast Level 3 Fire Ball on Melee Attack +(20 to 30)% Increased Attack Speed +(10 to 15) to All Attributes Replenish Life +(50 to 100)
+
+### Tavern's Blade 弯刀 (Sabre) (sbr) Gamble Item: 弯刀 (Sabre) (sbr)
+- **Name**: Tavern's Blade 弯刀 (Sabre) (sbr) Gamble Item: 弯刀 (Sabre) (sbr)
+- **Stats**: Item Level: 12 Required Level: 10
+- **Properties**: +(50 to 100)% Enhanced Damage +1 to All Skills +30% Increased Attack Speed +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +(100 to 200) to Attack Rating +2 Defense (Based on Character Level) +(50 to 100) Defense vs. Melee +(10 to 30)% Damage Taken Goes To Mana
+
+### Ironslice 法尔辛剑 (Falchion) (flc) Gamble Item: 法尔辛剑 (Falchion) (flc)
+- **Name**: Ironslice 法尔辛剑 (Falchion) (flc) Gamble Item: 法尔辛剑 (Falchion) (flc)
+- **Stats**: Item Level: 17 Required Level: 13
+- **Properties**: +100% Enhanced Damage -30% Increased Attack Speed +50 to Minimum Damage to Attacks +75 to Maximum Damage to Attacks +(5 to 10)% Physical Damage Leeched as Life +(50 to 100) Defense +100% Extra Gold from Monsters +50% Better Chance of Getting Magic Items
+
+### Rainbow's Power 水晶剑 (Crystal Sword) (crs) Gamble Item: 水晶剑 (Crystal Sword) (crs)
+- **Name**: Rainbow's Power 水晶剑 (Crystal Sword) (crs) Gamble Item: 水晶剑 (Crystal Sword) (crs)
+- **Stats**: Item Level: 18 Required Level: 13
+- **Properties**: 15% Chance to Cast Level 5 Fire Surge when you Kill an Enemy 15% Chance to Cast Level 5 Cold Surge when you Kill an Enemy 15% Chance to Cast Level 5 Lightning Surge when you Kill an Enemy +40% Increased Attack Speed +2 to Maximum Fire Damage to Attacks (Based on Character Level) +2 to Maximum Lightning Damage to Attacks (Based on Character Level) +2 to Maximum Cold Damage to Attacks (Based on Character Level) -(5 to 10)% to Enemy Fire Resistance -(5 to 10)% to Enemy Cold Resistance -(5 to 10)% to Enemy Lightning Resistance
+
+### Numenorean Iron 阔剑 (Broad Sword) (bsd) Gamble Item: 阔剑 (Broad Sword) (bsd)
+- **Name**: Numenorean Iron 阔剑 (Broad Sword) (bsd) Gamble Item: 阔剑 (Broad Sword) (bsd)
+- **Stats**: Item Level: 23 Required Level: 17
+- **Properties**: +(100 to 200)% Enhanced Damage 3% Chance to Cast Level 20 Amplify Damage on Striking +20% Faster Run/Walk +(20 to 30)% Increased Attack Speed +50% Deadly Strike Magic Resist +(8 to 10)%
+
+### Storm's Charge 长剑 (Long Sword) (lsd) Gamble Item: 长剑 (Long Sword) (lsd)
+- **Name**: Storm's Charge 长剑 (Long Sword) (lsd) Gamble Item: 长剑 (Long Sword) (lsd)
+- **Stats**: Item Level: 30 Required Level: 22
+- **Properties**: 3% Chance to Cast Level 30 Lightning Flash on Striking +(30 to 40)% Faster Run/Walk +(1 to 2) to Minimum Lightning Damage to Attacks +(200 to 300) to Maximum Lightning Damage to Attacks -(5 to 15)% to Enemy Lightning Resistance +(1 to 10) To Charge +(10 to 20) Life after each Kill +(5 to 10) to Mana after each Kill
+
+### Tribesman's Focus 征战剑 (War Sword) (wsd) Gamble Item: 征战剑 (War Sword) (wsd)
+- **Name**: Tribesman's Focus 征战剑 (War Sword) (wsd) Gamble Item: 征战剑 (War Sword) (wsd)
+- **Stats**: Item Level: 37 Required Level: 29
+- **Properties**: +(100 to 200)% Enhanced Damage +(1 to 2) to All Skills +20% Faster Run/Walk +(40 to 60)% Increased Attack Speed +15% Increased Chance of Blocking +(10 to 20)% Chance of Crushing Blow +(25 to 50) to Strength +(25 to 50) to Dexterity +50 to Life
+
+### Darkteflan 轻剑 (Two-Handed Sword) (2hs) Gamble Item: 轻剑 (Two-Handed Sword) (2hs)
+- **Name**: Darkteflan 轻剑 (Two-Handed Sword) (2hs) Gamble Item: 轻剑 (Two-Handed Sword) (2hs)
+- **Stats**: Item Level: 5 Required Level: 12
+- **Properties**: +(100 to 150)% Enhanced Damage 20% Chance to Cast Level 5 Poison Weapon on Melee Attack +30% Increased Attack Speed +(50 to 100)% Bonus to Attack Rating Freezes target +1 Cold Resist +(20 to 40)% Poison Resist +(20 to 40)%
+
+### Devilish Fear 双手大剑 (Claymore) (clm) Gamble Item: 双手大剑 (Claymore) (clm)
+- **Name**: Devilish Fear 双手大剑 (Claymore) (clm) Gamble Item: 双手大剑 (Claymore) (clm)
+- **Stats**: Item Level: 11 Required Level: 19
+- **Properties**: +(50 to 100)% Enhanced Damage 5% Chance to Cast Level 10 Howl on Melee Attack +50% Increased Attack Speed +(200 to 300)% Damage to Demons +(200 to 300)% Damage to Undead +75 Minimum Magic Damage to Attacks +150 Maximum Magic Damage to Attacks
+
+### Falcon's Pride 大剑 (Giant Sword) (gis) Gamble Item: 大剑 (Giant Sword) (gis)
+- **Name**: Falcon's Pride 大剑 (Giant Sword) (gis) Gamble Item: 大剑 (Giant Sword) (gis)
+- **Stats**: Item Level: 18 Required Level: 23
+- **Properties**: +(50 to 100)% Enhanced Damage +35% Increased Attack Speed +1.5 to Maximum Damage to Attacks (Based on Character Level) +(100 to 200) to Attack Rating +1 to Attack Rating (Based on Character Level) +33% Deadly Strike +(5 to 10) To Zeal (Paladin Only) +(5 to 10) To Crucify (Paladin Only) +(50 to 100) to Life +(1 to 2) Life on Striking
+
+### Gonnermouth's Blade 重剑 (Bastard Sword) (bsw) Gamble Item: 重剑 (Bastard Sword) (bsw)
+- **Name**: Gonnermouth's Blade 重剑 (Bastard Sword) (bsw) Gamble Item: 重剑 (Bastard Sword) (bsw)
+- **Stats**: Item Level: 24 Required Level: 26
+- **Properties**: +(50 to 75)% Enhanced Damage 50% Chance to Cast Level 20 Amplify Damage when you Kill an Enemy -30% Increased Attack Speed +50 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +(30 to 50)% Bonus to Strength Increase Maximum Life +(20 to 30)% +(20 to 40) Life after each Kill Requirements +100%
+
+### Blizzard's Sword 焰形剑 (Flamberge) (flb) Gamble Item: 焰形剑 (Flamberge) (flb)
+- **Name**: Blizzard's Sword 焰形剑 (Flamberge) (flb) Gamble Item: 焰形剑 (Flamberge) (flb)
+- **Stats**: Item Level: 31 Required Level: 26
+- **Properties**: Adds 100-150 Cold Damage to Attacks over 2 Seconds 5% Chance to Cast Level 20 Blizzard on Striking 5% Chance to Cast Level 20 Time Stop when you Kill an Enemy 17% Chance to Cast Level 10 Cold Surge when you Kill an Enemy +40% Increased Attack Speed -(5 to 15)% to Enemy Cold Resistance Damage Reduced by (10 to 20) Cannot Be Frozen
+
+### The Barbaric Totem 巨剑 (Great Sword) (gsd) Gamble Item: 巨剑 (Great Sword) (gsd)
+- **Name**: The Barbaric Totem 巨剑 (Great Sword) (gsd) Gamble Item: 巨剑 (Great Sword) (gsd)
+- **Stats**: Item Level: 38 Required Level: 29
+- **Properties**: +(90 to 140)% Enhanced Damage +(1 to 4) to Warcries (Barbarian Only) +2 to Barbarian Skill Levels +40% Faster Cast Rate +1 to Maximum Damage to Attacks (Based on Character Level) +(25 to 50)% Bonus to Attack Rating +(150 to 250) Defense vs. Melee +1 to Strength (Based on Character Level) +(10 to 15) to Vitality
+
+### Magma 罗马短剑 (Spike Gladius) (9ss) Gamble Item: 短剑 (Short Sword) (ssd)
+- **Name**: Magma 罗马短剑 (Spike Gladius) (9ss) Gamble Item: 短剑 (Short Sword) (ssd)
+- **Stats**: Item Level: 27 Required Level: 30
+- **Properties**: 5% Chance to Cast Level 30 Conflagrate on Melee Attack 17% Chance to Cast Level 20 Fire Surge when you Kill an Enemy +(1 to 3) to Fire Skills -(10 to 15)% to Enemy Fire Resistance +(1 to 2) Life on Striking Fire Resist +(30 to 50)% Physical Resist: +(10 to 15)%
+
+### Scourge of the Twin 海浪弯刀 (Seas Cutlass) (9sm) Gamble Item: 弯刀 (Scimitar) (scm)
+- **Name**: Scourge of the Twin 海浪弯刀 (Seas Cutlass) (9sm) Gamble Item: 弯刀 (Scimitar) (scm)
+- **Stats**: Item Level: 32 Required Level: 31
+- **Properties**: +(150 to 200)% Enhanced Damage 10% Chance to Cast Level 35 Fire Ball on Striking 10% Chance to Cast Level 35 Glacial Spike on Striking +30% Increased Attack Speed Increase Maximum Life +(15 to 30)% Increase Maximum Mana +(25 to 50)% +(50 to 100)% Extra Gold from Monsters +(50 to 100)% Better Chance of Getting Magic Items
+
+###  魂锻弯刀 (Soulforge Shamshir) (9sb) Gamble Item: 弯刀 (Sabre) (sbr)
+- **Name**:  魂锻弯刀 (Soulforge Shamshir) (9sb) Gamble Item: 弯刀 (Sabre) (sbr)
+- **Stats**: Item Level: 37 Required Level: 33
+- **Properties**: 3% Chance to Cast Level 15 Pierce Flesh & Bone on Striking 5% Chance to Cast Level 30 Magic Surge on Striking 5% Chance to Cast Level 25 Howl on Melee Attack +20% Increased Attack Speed +(200 to 300) to Attack Rating Replenish Life +(400 to 500) Magic Resist +(10 to 20)% Physical Resist: +(10 to 20)%
+
+### The Desert 疾风弯刀 (Wind Tulwar) (9fc) Gamble Item: 法尔辛剑 (Falchion) (flc)
+- **Name**: The Desert 疾风弯刀 (Wind Tulwar) (9fc) Gamble Item: 法尔辛剑 (Falchion) (flc)
+- **Stats**: Item Level: 42 Required Level: 35
+- **Properties**: 5% Chance to Cast Level 30 Twister on Striking 17% Chance to Cast Level 25 Sandstorm when you Kill an Enemy +100% Increased Attack Speed +(10 to 30)% to Physical Spell Damage +1 To Dodge (-50 to -25) to Monster Defense Per Hit +(1 to 2) Life on Striking
+
+### Frost Shard 次元刃 (Dimensional Blade) (9cr) Gamble Item: 水晶剑 (Crystal Sword) (crs)
+- **Name**: Frost Shard 次元刃 (Dimensional Blade) (9cr) Gamble Item: 水晶剑 (Crystal Sword) (crs)
+- **Stats**: Item Level: 45 Required Level: 37
+- **Properties**: 50% Chance to Cast Level 30 Glacial Spike on Melee Attack Level (10 to 20) Cold Pierce Aura When Equipped +(20 to 30)% Increased Attack Speed +(50 to 100)% Bonus to Attack Rating -(10 to 20)% to Enemy Cold Resistance Increase Maximum Mana +(50 to 100)% +(3 to 5)% to Maximum Cold Resist Cold Resist +(60 to 80)% Cannot Be Frozen
+
+### Zakarum Blade 战斗长剑 (Battle Sword) (9bs) Gamble Item: 阔剑 (Broad Sword) (bsd)
+- **Name**: Zakarum Blade 战斗长剑 (Battle Sword) (9bs) Gamble Item: 阔剑 (Broad Sword) (bsd)
+- **Stats**: Item Level: 47 Required Level: 39
+- **Properties**: +(150 to 200)% Enhanced Damage +(1 to 3) to Paladin Skill Levels +(200 to 300)% Damage to Demons +(150 to 200) to Attack Rating against Demons +(200 to 300)% Damage to Undead +(100 to 200) to Attack Rating against Undead +(15 to 25)% Skill Cooldown Reduction +(10 to 20)% to Magic Spell Damage Increase Maximum Life +(10 to 20)% +(5 to 10) to Light Radius
+
+### Celestial Avenger 符文剑 (Rune Sword) (9ls) Gamble Item: 长剑 (Long Sword) (lsd)
+- **Name**: Celestial Avenger 符文剑 (Rune Sword) (9ls) Gamble Item: 长剑 (Long Sword) (lsd)
+- **Stats**: Item Level: 49 Required Level: 41
+- **Properties**: 3% Chance to Cast Level 50 Pierce Flesh & Bone on Striking 33% Chance to Cast Level 40 Magic Surge when you Kill an Enemy +(1 to 2) to All Skills +1000 Minimum Magic Damage to Attacks +2000 Maximum Magic Damage to Attacks +(3 to 5)% to Maximum Magic Resist +(3 to 5)% to All Maximum Resistances All Resistances +(30 to 50) Requirements +100%
+
+### Mithril Sword 上古剑 (Ancient Sword) (9wd) Gamble Item: 征战剑 (War Sword) (wsd)
+- **Name**: Mithril Sword 上古剑 (Ancient Sword) (9wd) Gamble Item: 征战剑 (War Sword) (wsd)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: +50% Faster Run/Walk +50% Increased Attack Speed +50% Faster Cast Rate +200% Bonus to Attack Rating +100% Chance of Crushing Blow +100% Deadly Strike Damage Reduced by (15 to 30) Magic Damage Reduced by (15 to 30) Requirements -100%
+
+### The 吸血长剑 (Vampire Espandon) (92h) Gamble Item: 轻剑 (Two-Handed Sword) (2hs)
+- **Name**: The 吸血长剑 (Vampire Espandon) (92h) Gamble Item: 轻剑 (Two-Handed Sword) (2hs)
+- **Stats**: Item Level: 30 Required Level: 42
+- **Properties**: +(150 to 300)% Enhanced Damage 3% Chance to Cast Level 40 Decrepify on Striking +(15 to 25)% Physical Damage Leeched as Mana +(15 to 25)% Physical Damage Leeched as Life Replenish Life +(800 to 1000) +(1 to 2) Mana on Striking Regenerate Mana +(150 to 300)% +(2 to 3) Life on Striking
+
+### Black Death 达西安长刀 (Dacian Falx) (9cm) Gamble Item: 双手大剑 (Claymore) (clm)
+- **Name**: Black Death 达西安长刀 (Dacian Falx) (9cm) Gamble Item: 双手大剑 (Claymore) (clm)
+- **Stats**: Item Level: 36 Required Level: 43
+- **Properties**: +(125 to 150)% Enhanced Damage 100% Chance to Cast Level 15 Poison Surge on Melee Attack +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks -(10 to 20)% to Enemy Poison Resistance +(5 to 10) To Werewolf +(10 to 20) To Rabies Poison Length Reduced by +75%
+
+### Stone Brenner 长牙剑 (Tusk Sword) (9gs) Gamble Item: 大剑 (Giant Sword) (gis)
+- **Name**: Stone Brenner 长牙剑 (Tusk Sword) (9gs) Gamble Item: 大剑 (Giant Sword) (gis)
+- **Stats**: Item Level: 43 Required Level: 44
+- **Properties**: 10% Chance to Cast Level 40 Concentrate when Struck +150 to Minimum Damage to Attacks +(10 to 20)% Physical Damage Leeched as Life +500 Defense +(2 to 4)% to Maximum Magic Resist +(2 to 4)% to All Maximum Resistances Physical Resist: +(40 to 50)% Damage Reduced by (25 to 35) Requirements +(100 to 200)%
+
+### Jeldaria's Focus 哥德剑 (Gothic Sword) (9b9) Gamble Item: 重剑 (Bastard Sword) (bsw)
+- **Name**: Jeldaria's Focus 哥德剑 (Gothic Sword) (9b9) Gamble Item: 重剑 (Bastard Sword) (bsw)
+- **Stats**: Item Level: 49 Required Level: 45
+- **Properties**: +(50 to 100)% Enhanced Damage -50% Base Attack Speed 100% Chance to Cast Level 20 Berserk on Melee Attack -30% Increased Attack Speed +(100 to 150) to Minimum Damage to Attacks +(10 to 20)% Skill Cooldown Reduction +100% Deadly Strike
+
+### Inarius' Fall 双手剑 (Zweihander) (9fb) Gamble Item: 焰形剑 (Flamberge) (flb)
+- **Name**: Inarius' Fall 双手剑 (Zweihander) (9fb) Gamble Item: 焰形剑 (Flamberge) (flb)
+- **Stats**: Item Level: 54 Required Level: 46
+- **Properties**: +(100 to 200)% Enhanced Damage 50% Chance to Cast Level 10 Hailstorm on Melee Attack Level (5 to 10) Conviction Aura When Equipped +20% Increased Attack Speed +50 to Strength +50 to Dexterity +50 to Vitality +15% Bonus to Strength +15% Bonus to Dexterity +15% Bonus to Vitality
+
+### Terminus Est 处刑剑 (Executioner Sword) (9gd) Gamble Item: 巨剑 (Great Sword) (gsd)
+- **Name**: Terminus Est 处刑剑 (Executioner Sword) (9gd) Gamble Item: 巨剑 (Great Sword) (gsd)
+- **Stats**: Item Level: 55 Required Level: 48
+- **Properties**: Gain 1% base attack and movement speed per hit for 4 seconds, up to 50% +200% Enhanced Damage +20% Faster Run/Walk +20% Increased Attack Speed +(40 to 50)% Chance of Crushing Blow +(40 to 50)% Deadly Strike (-75 to -50) to Monster Defense Per Hit
+
+### Slave Warrior's Edge 角斗之刃 (Gladiator Blade) (0ss) Gamble Item: 短剑 (Short Sword) (ssd)
+- **Name**: Slave Warrior's Edge 角斗之刃 (Gladiator Blade) (0ss) Gamble Item: 短剑 (Short Sword) (ssd)
+- **Stats**: Item Level: 52 Required Level: 58
+- **Properties**: Grants 1% physical resist, base attack and movement speed and 10% enhanced damage for 10 seconds on striking. Maximum stacks: 100 -15% Base Attack Speed -15% Base Run/Walk Speed +30% Faster Run/Walk +80 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +(20 to 30)% Physical Damage Leeched as Life +(150 to 200) to Life Physical Resist: -15%
+
+### Twinkle 沙漠之剑 (Desert Sword) (0sm) Gamble Item: 弯刀 (Scimitar) (scm)
+- **Name**: Twinkle 沙漠之剑 (Desert Sword) (0sm) Gamble Item: 弯刀 (Scimitar) (scm)
+- **Stats**: Item Level: 57 Required Level: 59
+- **Properties**: Striking an enemy grants you 50 maximum lightning damage and -0.5% to enemy lightning resistance for 5 seconds. Twinkle procs spawn more charged bolts at 50 and 100 stacks, respectively. Maximum stacks: 100 20% Chance to Cast Level 45 Twinkle on Melee Attack 10% Chance to Cast Level 60 Lightning Flash when you Kill an Enemy +50% Increased Attack Speed +4% Enhanced Maximum Damage (Based on Character Level) +(50 to 250) to Maximum Damage to Attacks +(1 to 100)% Deadly Strike Lightning Resist +75% Cannot Be Frozen
+
+### Icing Death 细剑 (Rapier) (0sb) Gamble Item: 弯刀 (Sabre) (sbr)
+- **Name**: Icing Death 细剑 (Rapier) (0sb) Gamble Item: 弯刀 (Sabre) (sbr)
+- **Stats**: Item Level: 62 Required Level: 61
+- **Properties**: Adds 1000-1500 Cold Damage to Attacks over 10 Seconds 5% Chance to Cast Level 60 Cold Surge on Striking +(30 to 40)% Increased Attack Speed +(20 to 30) To Hurricane (Druid Only) +(10 to 20) To Werewolf +(10 to 20) To Freezing Claws Freezes target +1 Cold Resist +75% +(80 to 120) Life after each Kill
+
+### The Executioner's Blade 奥克里斯刃 (Okrist) (0fc) Gamble Item: 法尔辛剑 (Falchion) (flc)
+- **Name**: The Executioner's Blade 奥克里斯刃 (Okrist) (0fc) Gamble Item: 法尔辛剑 (Falchion) (flc)
+- **Stats**: Item Level: 67 Required Level: 62
+- **Properties**: Hits apply a 100% physical resist debuff for 1 second on enemies below 25% life. Attacks have a 3% chance to deal 5 times more damage +(100 to 200)% Enhanced Damage +200 to Minimum Damage to Attacks -(40 to 50)% Target Defense Slows Target by +(20 to 30)% +(20 to 30)% Bonus to Vitality +200 Life after each Kill Requirements +200%
+
+### Diamondedge 宝石之刃 (Jeweled Edge) (0cr) Gamble Item: 水晶剑 (Crystal Sword) (crs)
+- **Name**: Diamondedge 宝石之刃 (Jeweled Edge) (0cr) Gamble Item: 水晶剑 (Crystal Sword) (crs)
+- **Stats**: Item Level: 72 Required Level: 64
+- **Properties**: This weapon has a small chance to break on striking lowering total physical attack damage by 100% for 0.4 seconds +(250 to 300)% Enhanced Damage +50% Increased Attack Speed +200 to Minimum Damage to Attacks +300 to Maximum Damage to Attacks +4 to Maximum Damage to Attacks (Based on Character Level) +(50 to 100)% Deadly Strike Damage Reduced by 100 Magic Damage Reduced by 100 Socketed (2 to 3)
+
+### Glacial Form 维京长剑 (Viking Sword) (0bs) Gamble Item: 阔剑 (Broad Sword) (bsd)
+- **Name**: Glacial Form 维京长剑 (Viking Sword) (0bs) Gamble Item: 阔剑 (Broad Sword) (bsd)
+- **Stats**: Item Level: 76 Required Level: 66
+- **Properties**: Gain glacial form, increasing 10% cold spell damage per second, up to 100% cold damage The glacial form is lost when hit, resetting the bonus. This effect can stack 3% Chance to Cast Level 60 Absolute Zero when Struck +(1 to 2) to Cold Skills -(20 to 30)% to Enemy Cold Resistance +(20 to 30)% Skill Cooldown Reduction +(10 to 20) To Ice Blink +5% to Maximum Cold Resist Cannot Be Frozen
+
+### Soul Singer 奥术之剑 (Arcane Sword) (0ls) Gamble Item: 长剑 (Long Sword) (lsd)
+- **Name**: Soul Singer 奥术之剑 (Arcane Sword) (0ls) Gamble Item: 长剑 (Long Sword) (lsd)
+- **Stats**: Item Level: 77 Required Level: 69
+- **Properties**: 25% Chance to Cast Level 60 War Cry when you Kill an Enemy 1% Chance to Cast Level 60 Battle Command when you Kill an Enemy +(2 to 4) to Warcries (Barbarian Only) +(40 to 50)% Faster Cast Rate +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +(20 to 40)% to Magic Spell Damage +25% Skill Cooldown Reduction
+
+### Rome's Victory 特洛伊之剑 (Trojan Sword) (0wd) Gamble Item: 征战剑 (War Sword) (wsd)
+- **Name**: Rome's Victory 特洛伊之剑 (Trojan Sword) (0wd) Gamble Item: 征战剑 (War Sword) (wsd)
+- **Stats**: Item Level: 78 Required Level: 70
+- **Properties**: Each kill heals you for 5% of maximum life and grants 50% enhanced damage and 5% base attack speed for 2 seconds. Maximum stacks: 20 +(400 to 500)% Enhanced Damage -50% Base Attack Speed +100 to Minimum Damage to Attacks +200 to Maximum Damage to Attacks +(40 to 50)% Bonus to Strength +(150 to 200)% Extra Gold from Monsters +(100 to 150)% Better Chance of Getting Magic Items Requirements +500%
+
+### Blade of Righteousness 审判之刃 (Judgement Blade) (02h) Gamble Item: 轻剑 (Two-Handed Sword) (2hs)
+- **Name**: Blade of Righteousness 审判之刃 (Judgement Blade) (02h) Gamble Item: 轻剑 (Two-Handed Sword) (2hs)
+- **Stats**: Item Level: 55 Required Level: 64
+- **Properties**: Gain 12.5-25 magic damage to attacks for every 1% maximum life missing 5% Chance to Cast Level 45 Judgement on Melee Attack +(2 to 3) to All Skills +40% Increased Attack Speed +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +(20 to 40)% to Magic Spell Damage All Resistances +(50 to 75) Damage Reduced by (50 to 100) Magic Damage Reduced by (50 to 100)
+
+### Reins of Power 泰坦匕首 (Titan's Dagger) (0cm) Gamble Item: 双手大剑 (Claymore) (clm)
+- **Name**: Reins of Power 泰坦匕首 (Titan's Dagger) (0cm) Gamble Item: 双手大剑 (Claymore) (clm)
+- **Stats**: Item Level: 61 Required Level: 67
+- **Properties**: Gain 500% enhanced damage when you are at full hit points +(30 to 40)% Increased Attack Speed +150 to Minimum Damage to Attacks +200 to Maximum Damage to Attacks +(40 to 50)% Deadly Strike +(4 to 5)% to Maximum Magic Resist +(4 to 5)% to All Maximum Resistances All Resistances +(40 to 50) Requirements +(100 to 200)%
+
+### Mitsurugi's Aide 轻盈之刃 (Lithe Blade) (0gs) Gamble Item: 大剑 (Giant Sword) (gis)
+- **Name**: Mitsurugi's Aide 轻盈之刃 (Lithe Blade) (0gs) Gamble Item: 大剑 (Giant Sword) (gis)
+- **Stats**: Item Level: 68 Required Level: 74
+- **Properties**: 33% Chance to Cast Level 45 Undead Frenzy when you Kill an Enemy Level (5 to 10) Blessed Aim Aura When Equipped Level (5 to 10) Might Aura When Equipped Level (5 to 10) Fanaticism Aura When Equipped +50% Faster Cast Rate +(40 to 50)% to Summon Life +(20 to 30) To Summon Holy Defender Physical Resist: +(10 to 20)%
+
+### Blackened Blade of Arkanon 暗黑之剑 (Dark Sword) (0b0) Gamble Item: 重剑 (Bastard Sword) (bsw)
+- **Name**: Blackened Blade of Arkanon 暗黑之剑 (Dark Sword) (0b0) Gamble Item: 重剑 (Bastard Sword) (bsw)
+- **Stats**: Item Level: 74 Required Level: 70
+- **Properties**: +(250 to 300)% Enhanced Damage 10% Chance to Cast Level 60 Poison Weapon on Melee Attack +1.5 to Maximum Damage to Attacks (Based on Character Level) +(150 to 200) to Attack Rating +0.75 to Attack Rating (Based on Character Level) -(30 to 40)% to Enemy Poison Resistance +25% Chance of Crushing Blow +40% Deadly Strike +(40 to 50) To Venom Slows Target by +30%
+
+### The Fires of Sunlight 地狱火剑 (Hellfire Sword) (0fb) Gamble Item: 焰形剑 (Flamberge) (flb)
+- **Name**: The Fires of Sunlight 地狱火剑 (Hellfire Sword) (0fb) Gamble Item: 焰形剑 (Flamberge) (flb)
+- **Stats**: Item Level: 81 Required Level: 73
+- **Properties**: Adds 2000-8000 Fire Damage to Attacks 33% Chance to Cast Level 60 Fire Surge when you Kill an Enemy 1% Chance to Cast Level 60 Conflagrate on Striking +(3 to 6) to Fire Skills +50% Increased Attack Speed -(20 to 40)% to Enemy Fire Resistance +(3 to 5) Life on Striking All Resistances +(40 to 60) +(100 to 200) Life after each Kill Requirements +300%
+
+### The Grandfather 死亡之刃 (Death Blade) (0gd) Gamble Item: 巨剑 (Great Sword) (gsd)
+- **Name**: The Grandfather 死亡之刃 (Death Blade) (0gd) Gamble Item: 巨剑 (Great Sword) (gsd)
+- **Stats**: Item Level: 84 Required Level: 80
+- **Properties**: Increases your total physical attack damage by 50% Increased attack speed no longer applies +500% Enhanced Damage 33% Chance to Cast Level 15 Overwhelm on Melee Attack Level (10 to 20) Might Aura When Equipped +(100 to 150) to Vitality +(50 to 60)% Bonus to Strength +(50 to 60)% Bonus to Vitality Requirements +200%
+
+### Rixot's Keen 短剑 (Short Sword) (p26) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Rixot's Keen 短剑 (Short Sword) (p26) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 3 Required Level: 1
+- **Properties**: +100% Enhanced Damage +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +100% Bonus to Attack Rating +(5 to 10)% Physical Damage Leeched as Mana +50% Chance of Crushing Blow +0.5% Deadly Strike (Based on Character Level) +100 Defense
+
+### Blood Crescent 弯刀 (Scimitar) (p27) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blood Crescent 弯刀 (Scimitar) (p27) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 10 Required Level: 4
+- **Properties**: +(20 to 30)% Increased Attack Speed +50% to Minimum Bleed Damage to Attacks +100% to Maximum Bleed Damage to Attacks +50% Physical Damage Leeched as Life +33% Deadly Strike +(50 to 100) to Life
+
+### Skewer of Krintiz 弯刀 (Sabre) (p28) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Skewer of Krintiz 弯刀 (Sabre) (p28) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 14 Required Level: 7
+- **Properties**: +(100 to 150)% Enhanced Damage +(20 to 30)% Increased Attack Speed +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks Ignore Target's Defense +(20 to 30) to All Attributes +(10 to 20)% Bonus to All Attributes
+
+### Gleamscythe 法尔辛剑 (Falchion) (p29) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gleamscythe 法尔辛剑 (Falchion) (p29) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 18 Required Level: 9
+- **Properties**: 25% Chance to Cast Level 1 Magic Enhanced Axe on Striking +30% Faster Run/Walk +100% Increased Attack Speed +30% Faster Hit Recovery +50 Minimum Magic Damage to Attacks +100 Maximum Magic Damage to Attacks +(5 to 10)% Physical Damage Leeched as Mana +(10 to 20)% Skill Cooldown Reduction
+
+### Griswold's Edge 阔剑 (Broad Sword) (p31) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Griswold's Edge 阔剑 (Broad Sword) (p31) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 23 Required Level: 11
+- **Properties**: +(100 to 200)% Enhanced Damage 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy -(30 to 20)% Faster Run/Walk -(30 to 20)% Increased Attack Speed +(100 to 200) to Minimum Fire Damage to Attacks +(150 to 300) to Maximum Fire Damage to Attacks Knockback +(80 to 100) to Strength All Resistances +(20 to 30) Physical Resist: +(10 to 20)% Magic Damage Reduced by (5 to 10)
+
+### Hellplague 长剑 (Long Sword) (p32) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hellplague 长剑 (Long Sword) (p32) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 30 Required Level: 15
+- **Properties**: +(100 to 200)% Enhanced Damage 5% Chance to Cast Level 10 Poison Weapon on Striking 5% Chance to Cast Level 10 Crucify on Striking -(10 to 15)% to Enemy Fire Resistance -(10 to 15)% to Enemy Poison Resistance Fire Resist +(25 to 50)% Poison Resist +(25 to 50)%
+
+### Culwen's Point 征战剑 (War Sword) (p33) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Culwen's Point 征战剑 (War Sword) (p33) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 20
+- **Properties**: +(100 to 150)% Enhanced Damage +2 to All Skills +(20 to 30)% Faster Run/Walk +(30 to 40)% Increased Attack Speed +(30 to 40)% Faster Hit Recovery +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +(200 to 300) to Attack Rating Poison Length Reduced by +50%
+
+### Shadowfang 轻剑 (Two-Handed Sword) (p34) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Shadowfang 轻剑 (Two-Handed Sword) (p34) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 16 Required Level: 8
+- **Properties**: +(100 to 150)% Enhanced Damage 10% Chance to Cast Level 25 Freezing Claws on Striking +(10 to 20)% Physical Damage Leeched as Mana -(15 to 20)% to Enemy Cold Resistance +(10 to 20)% Physical Damage Leeched as Life Freezes target +3 +(2 to 5)% to Maximum Magic Resist +(2 to 5)% to All Maximum Resistances
+
+### Soulflay 双手大剑 (Claymore) (p35) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Soulflay 双手大剑 (Claymore) (p35) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 26 Required Level: 13
+- **Properties**: 25% Chance to Cast Level 10 Bone Spirit when you Kill an Enemy 100% Chance to Cast Level 10 Magic Surge when you Kill an Enemy 5% Chance to Cast Level 20 Confuse on Striking Level (10 to 15) Sanctuary Aura When Equipped +(20 to 30)% Increased Attack Speed +(1 to 3) Mana on Striking Magic Resist +10%
+
+### Kinemil's Awl 大剑 (Giant Sword) (p36) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Kinemil's Awl 大剑 (Giant Sword) (p36) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 31 Required Level: 16
+- **Properties**: 25% Chance to Cast Level 15 Crucify on Melee Attack Level (10 to 15) Holy Fire Aura When Equipped +(25 to 35)% Faster Run/Walk -(15 to 20)% to Enemy Fire Resistance +(40 to 50) to Strength Damage Reduced by (10 to 15) Magic Damage Reduced by (10 to 15)
+
+### Blacktongue 重剑 (Bastard Sword) (p37) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blacktongue 重剑 (Bastard Sword) (p37) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 35 Required Level: 18
+- **Properties**: 100% Chance to Cast Level 20 Poison Surge on Melee Attack +(20 to 30)% Increased Attack Speed +(30 to 40)% Faster Hit Recovery +20 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks -(10 to 15)% to Enemy Poison Resistance +1 To Stun Poison Length Reduced by +75%
+
+### Ripsaw 焰形剑 (Flamberge) (p38) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ripsaw 焰形剑 (Flamberge) (p38) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 35 Required Level: 18
+- **Properties**: +(100 to 150)% Enhanced Damage 20% Chance to Cast Level 10 Fend on Melee Attack +(20 to 30) to Minimum Damage to Attacks +1% Deadly Strike (Based on Character Level) +(5 to 10) To Blade Nova +(30 to 50) Life after each Kill
+
+### The Patriarch 巨剑 (Great Sword) (p39) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Patriarch 巨剑 (Great Sword) (p39) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 20
+- **Properties**: 15% Chance to Cast Level 20 Concentrate on Melee Attack 15% Chance to Cast Level 20 Dragon Blade on Melee Attack Level (10 to 15) Fanaticism Aura When Equipped +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +50 to All Attributes All Resistances +(20 to 40) Damage Reduced by (10 to 20) Magic Damage Reduced by (10 to 20)
+
+### Bloodletter 罗马短剑 (Gladius) (q25) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bloodletter 罗马短剑 (Gladius) (q25) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 38 Required Level: 25
+- **Properties**: +(150 to 200)% Enhanced Damage +30 to Minimum Damage to Attacks +60 to Maximum Damage to Attacks +500 to Attack Rating +80% to Minimum Bleed Damage to Attacks +120% to Maximum Bleed Damage to Attacks +(20 to 30)% Physical Damage Leeched as Life +(5 to 10) To Weapon Mastery +(100 to 200) to Life
+
+### Coldsteel Eye 弯刀 (Cutlass) (q26) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Coldsteel Eye 弯刀 (Cutlass) (q26) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 25
+- **Properties**: +(200 to 250)% Enhanced Damage +50% Increased Attack Speed -(20 to 30)% to Enemy Cold Resistance +50% Deadly Strike Freezes target +1 Slows Target by +30% +(20 to 30)% Bonus to Dexterity +(10 to 15) Mana on Striking
+
+### Hexfire 弯刀 (Shamshir) (q27) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hexfire 弯刀 (Shamshir) (q27) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 41 Required Level: 23
+- **Properties**: +(100 to 150)% Enhanced Damage 3% Chance to Cast Level 40 Lower Resist on Striking 2% Chance to Cast Level 45 Crucify on Striking +50 to Minimum Damage to Attacks +60 to Maximum Damage to Attacks Ignore Target's Defense -(15 to 20)% to Enemy Fire Resistance +5% to Maximum Fire Resist Fire Resist +90%
+
+### Blade of Ali Baba 弯刀 (Tulwar) (q28) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blade of Ali Baba 弯刀 (Tulwar) (q28) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 43 Required Level: 35
+- **Properties**: +40% Faster Run/Walk +60% Increased Attack Speed +(100 to 150) to Maximum Damage to Attacks +(6 to 12)% Increased Quantity of Items Found +4% Extra Gold from Monsters (Based on Character Level) +2% Better Chance of Getting Magic Items (Based on Character Level) Socketed (2)
+
+### Ginther's Rift 次元刃 (Dimensional Blade) (q29) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ginther's Rift 次元刃 (Dimensional Blade) (q29) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 45 Required Level: 25
+- **Properties**: Indestructible 3% Chance to Cast Level 40 Pierce Flesh & Bone on Striking 20% Chance to Cast Level 30 Magic Enhanced Axe on Striking +50% Increased Attack Speed +500 Minimum Magic Damage to Attacks +1000 Maximum Magic Damage to Attacks +(20 to 30)% to Magic Spell Damage Magic Resist +(15 to 30)% Magic Damage Reduced by (20 to 30)
+
+### Headstriker 战斗长剑 (Battle Sword) (q30) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Headstriker 战斗长剑 (Battle Sword) (q30) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 27
+- **Properties**: 50% Chance to Cast Level 20 Stun on Melee Attack -20% Increased Attack Speed +3 to Maximum Damage to Attacks (Based on Character Level) +100% Deadly Strike +(100 to 150) to Strength +(10 to 20)% Bonus to Strength Damage Reduced by (20 to 30) Requirements +100%
+
+### Plague Bearer 符文剑 (Rune Sword) (q31) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Plague Bearer 符文剑 (Rune Sword) (q31) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 28
+- **Properties**: Adds 1500-2000 Poison Damage to Attacks over 10.24 Seconds 10% Chance to Cast Level 30 Spike Nova when you Kill an Enemy 15% Chance to Cast Level 20 Thrown Axe on Striking -(15 to 25)% to Enemy Poison Resistance +1 To Poison Mastery -50 to Monster Defense Per Hit Poison Resist +(50 to 75)% Poison Length Reduced by +(50 to 75)%
+
+### The Atlantean 上古剑 (Ancient Sword) (q32) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Atlantean 上古剑 (Ancient Sword) (q32) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: +(50 to 125)% Enhanced Damage +2 to All Skills +(40 to 50)% Increased Attack Speed +(80 to 100) to Maximum Damage to Attacks +(15 to 20) To Judgement (Paladin Only) +(40 to 50) to Dexterity +(40 to 50) to Vitality +(30 to 40)% Bonus to Strength
+
+### Crainte Vomir 长剑 (Espandon) (q33) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Crainte Vomir 长剑 (Espandon) (q33) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: Adds 600-800 Cold Damage to Attacks over 4 Seconds 5% Chance to Cast Level 25 Permafrost on Melee Attack 100% Chance to Cast Level 15 Cold Surge when you Kill an Enemy +(1 to 2) to Cold Skills -(10 to 20)% to Enemy Cold Resistance Freezes target +5 Slows Target by +35% +(1 to 2) Mana on Striking
+
+### Bing Sz Wang 达西安长刀 (Dacian Falx) (q34) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bing Sz Wang 达西安长刀 (Dacian Falx) (q34) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 51 Required Level: 30
+- **Properties**: +(300 to 350)% Enhanced Damage 33% Chance to Cast Level 30 Freezing Claws on Melee Attack -(20 to 30)% to Enemy Cold Resistance +1 To Werewolf +1 To Primal Savagery Freezes target +3 +(3 to 6) Mana on Striking +(5 to 10) Life on Striking
+
+### The Vile Husk 长牙剑 (Tusk Sword) (q35) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Vile Husk 长牙剑 (Tusk Sword) (q35) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 52 Required Level: 30
+- **Properties**: +(200 to 300)% Enhanced Damage 3% Chance to Cast Level 45 Amplify Damage on Striking -100% Target Defense +(10 to 20)% Physical Damage Leeched as Mana +(10 to 20) To Athulua's Power +(40 to 50) to All Attributes Increase Maximum Life +(40 to 50)%
+
+### Cloudcrack 哥德剑 (Gothic Sword) (q36) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Cloudcrack 哥德剑 (Gothic Sword) (q36) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 53 Required Level: 31
+- **Properties**: 2% Chance to Cast Level 40 Fist of the Heavens on Striking 15% Chance to Cast Level 30 Magic Enhanced Axe on Striking Level (15 to 30) Sanctuary Aura When Equipped +2 to Paladin Skill Levels +30% Increased Attack Speed +(50 to 400)% Damage to Undead +400 Minimum Magic Damage to Attacks +500 Maximum Magic Damage to Attacks +(20 to 30)% to Magic Spell Damage Magic Resist +(20 to 30)% Lightning Resist +(40 to 50)%
+
+### Todesfaelle Flamme 双手剑 (Zweihander) (q37) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Todesfaelle Flamme 双手剑 (Zweihander) (q37) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 54 Required Level: 32
+- **Properties**: 10% Chance to Cast Level 50 Blaze when Struck 10% Chance to Cast Level 30 Conflagrate on Melee Attack +(3 to 4) to Fire Skills -(30 to 40)% to Enemy Fire Resistance +(15 to 20) Life on Striking All Resistances +(45 to 60) Physical Resist: +(20 to 30)%
+
+### Swordguard 处刑剑 (Executioner Sword) (q38) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Swordguard 处刑剑 (Executioner Sword) (q38) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 55 Required Level: 33
+- **Properties**: 50% Chance to Cast Level 30 Spike Nova when Struck Level (10 to 30) Thorns Aura When Equipped +(30 to 40)% Increased Attack Speed +50% Faster Hit Recovery +100% Faster Block Rate +(10 to 20)% Increased Chance of Blocking +80 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks Attacker Takes Damage of 20 (Based on Character Level)
+
+### Lightsabre 幻化之刃 (Phase Blade) (7cr) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Lightsabre 幻化之刃 (Phase Blade) (7cr) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 66 Required Level: 46
+- **Properties**: Every 3 attacks, unleash a deadly flurry of bolts that seek nearby enemies, dealing 75% weapon damage as lightning and that return to you Adds 1-2000 Lightning Damage to Attacks 50% Chance to Cast Level 60 Lightning Enhanced Axe on Striking Level (10 to 25) Conviction Aura When Equipped +(200 to 300) to Maximum Damage to Attacks +3 to Maximum Damage to Attacks (Based on Character Level) -(20 to 30)% to Enemy Lightning Resistance Magic Resist +(10 to 20)% Lightning Absorb +(4 to 5)%
+
+### Doombringer 豪杰大剑 (Champion Sword) (7b7) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Doombringer 豪杰大剑 (Champion Sword) (7b7) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 75 Required Level: 55
+- **Properties**: Each attack applies a 200% debuff to a random elemental resistance for 2 seconds, but the other two are increased by 400%. Your surges deal triple damage 33% Chance to Cast Level 60 Fire Surge on Melee Attack 33% Chance to Cast Level 60 Cold Surge on Melee Attack 33% Chance to Cast Level 60 Lightning Surge on Melee Attack +(40 to 50)% Increased Attack Speed +(200 to 300) to Attack Rating +1 To Whirlwind Increase Maximum Life +(40 to 50)% +(10 to 20) Life on Striking
+
+### The Grandfather 巨神刃 (Colossus Blade) (7gd) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Grandfather 巨神刃 (Colossus Blade) (7gd) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 85 Required Level: 72
+- **Properties**: You have a 2% chance to deal 10 times more total physical attack damage Total physical minimum attack damage is reduced by 100% Gain 1 maximum damage per 10 strength +2% Enhanced Maximum Damage (Based on Character Level) +(1 to 100) to Maximum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) +1% to Minimum Bleed Damage to Attacks +1000% to Maximum Bleed Damage to Attacks +(20 to 30)% Physical Damage Leeched as Life +(20 to 30)% Bonus to All Attributes +(400 to 500) to Life +(10 to 30)% to Experience Gained
+
+### Bloodmoon 典雅弯刀 (Elegant Blade) (7sb) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bloodmoon 典雅弯刀 (Elegant Blade) (7sb) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 69 Required Level: 48
+- **Properties**: +(300 to 400)% Enhanced Damage 33% Chance to Cast Level 30 Fury on Melee Attack +50% Increased Attack Speed +100 to Minimum Damage to Attacks +125 to Maximum Damage to Attacks +150% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks +(50 to 75)% Physical Damage Leeched as Life +(40 to 80)% Deadly Strike
+
+### Djinn Slayer 土耳其剑 (Ataghan) (7sm) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Djinn Slayer 土耳其剑 (Ataghan) (7sm) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 73 Required Level: 52
+- **Properties**: +(200 to 300)% Enhanced Damage 20% Chance to Cast Level 1 Fire Swarm on Melee Attack 50% Chance to Cast Level 1 Chain Lightning on Melee Attack +125 to Minimum Damage to Attacks +150 to Maximum Damage to Attacks +(250 to 350) to Attack Rating -(20 to 30)% to Enemy Fire Resistance -(20 to 30)% to Enemy Lightning Resistance +(10 to 20) To Dual Attunement Lightning Absorb +(2 to 4)% Fire Absorb +(2 to 4)% +(5 to 10)% to Experience Gained
+
+### Azurewrath 幻化之刃 (Phase Blade) (7cr) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Azurewrath 幻化之刃 (Phase Blade) (7cr) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 87 Required Level: 76
+- **Properties**: You have a 50% chance to cast a flurry of magic bolts on melee attack that swarm around you. The swarm gains 5% more total damage per 1% magic resist you have 5% Chance to Cast Level 40 Shout of the Ancients on Melee Attack Level (20 to 40) Sanctuary Aura When Equipped +(2 to 4) to All Skills +(30 to 50)% Increased Attack Speed +(10 to 20) To Whirlwind Freezes target +30 +(20 to 30)% Bonus to All Attributes Increase Maximum Life +(50 to 60)% +(10 to 25)% to Experience Gained
+
+### Flamebellow 炎魔之刃 (Balrog Blade) (7gs) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Flamebellow 炎魔之刃 (Balrog Blade) (7gs) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 79 Required Level: 56
+- **Properties**: Gain 10% fire pierce per second while not stationary, up to 50% At maximum stacks, you have a 5% chance to summon fires below enemies on striking, dealing 125% weapon damage per second as fire damage +(100 to 200)% Enhanced Damage +4% Enhanced Maximum Damage (Based on Character Level) +(20 to 40)% Bonus to Strength +(200 to 300) to Life Replenish Life +(800 to 1000) +(5 to 10) Life on Striking +(4 to 5)% to Maximum Fire Resist Fire Absorb +(4 to 5)%
+
+### Frostwind 绝秘剑 (Cryptic Sword) (7ls) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Frostwind 绝秘剑 (Cryptic Sword) (7ls) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 78 Required Level: 56
+- **Properties**: You have a 5% chance to unleash icy winds on melee attack or skill cast The winds freeze any enemies for 1 second, increased by cold pierce, and deal either 25% weapon damage as cold or cold spell damage based on the trigger 10% Chance to Cast Level 60 Whirlpool on Melee Attack 10% Chance to Cast Level 60 Whirlpool on Casting a Skill +50% Increased Attack Speed +50% Faster Cast Rate +150 to Minimum Damage to Attacks +250 to Maximum Damage to Attacks +(10 to 20)% Skill Cooldown Reduction -(10 to 40)% to Enemy Cold Resistance Cannot Be Frozen
+
+## 分类：匕首 (Knife)
+
+### Yegg's Firedagger 匕首 (Dagger) (dgr) Gamble Item: 匕首 (Dagger) (dgr)
+- **Name**: Yegg's Firedagger 匕首 (Dagger) (dgr) Gamble Item: 匕首 (Dagger) (dgr)
+- **Stats**: Item Level: 2 Required Level: 4
+- **Properties**: 100% Chance to Cast Level 2 Fire Bolt on Melee Attack 25% Chance to Cast Level 1 Fire Ball on Melee Attack +(20 to 30)% Increased Attack Speed Replenish Life +(30 to 50) Fire Resist +45%
+
+### Requier's Skill 匕首 (Dirk) (dir) Gamble Item: 匕首 (Dirk) (dir)
+- **Name**: Requier's Skill 匕首 (Dirk) (dir) Gamble Item: 匕首 (Dirk) (dir)
+- **Stats**: Item Level: 10 Required Level: 11
+- **Properties**: +(90 to 180)% Enhanced Damage +1 to All Skills +(20 to 30)% Increased Attack Speed +30% Faster Block Rate +1 to Maximum Damage to Attacks (Based on Character Level) All Resistances +(10 to 20)
+
+### The Golden Spike 克里斯刃 (Kris) (kri) Gamble Item: 克里斯刃 (Kris) (kri)
+- **Name**: The Golden Spike 克里斯刃 (Kris) (kri) Gamble Item: 克里斯刃 (Kris) (kri)
+- **Stats**: Item Level: 19 Required Level: 19
+- **Properties**: 1% Chance to Cast Level 10 Storm Nexus on Striking 50% Chance to Cast Level 10 Zap on Melee Attack +30% Increased Attack Speed +100% Bonus to Attack Rating +(10 to 20)% to Lightning Spell Damage Damage Reduced by (5 to 10) Magic Damage Reduced by (5 to 10)
+
+### Anguirel 刃 (Blade) (bld) Gamble Item: 刃 (Blade) (bld)
+- **Name**: Anguirel 刃 (Blade) (bld) Gamble Item: 刃 (Blade) (bld)
+- **Stats**: Item Level: 28 Required Level: 25
+- **Properties**: Adds 500-1000 Poison Damage to Attacks over 10.24 Seconds 5% Chance to Cast Level 15 Poison Surge on Striking +(15 to 25)% Increased Attack Speed +150 to Attack Rating +5 to Maximum Poison Damage to Attacks (Based on Character Level) +50 to Mana All Resistances +20
+
+### Sirian's Infinite Knives 匕首 (Poignard) (9dg) Gamble Item: 匕首 (Dagger) (dgr)
+- **Name**: Sirian's Infinite Knives 匕首 (Poignard) (9dg) Gamble Item: 匕首 (Dagger) (dgr)
+- **Stats**: Item Level: 27 Required Level: 32
+- **Properties**: +(75 to 125)% Enhanced Damage 3% Chance to Cast Level 25 Twister on Striking 16% Chance to Cast Level 20 Crucify when you Kill an Enemy 8% Chance to Cast Level 20 Spike Nova when you Kill an Enemy +(40 to 80)% Increased Attack Speed +(75 to 125) to Maximum Damage to Attacks
+
+### Trang'Oul's Claw 圆头爪 (Rondel) (9di) Gamble Item: 匕首 (Dirk) (dir)
+- **Name**: Trang'Oul's Claw 圆头爪 (Rondel) (9di) Gamble Item: 匕首 (Dirk) (dir)
+- **Stats**: Item Level: 35 Required Level: 36
+- **Properties**: +(125 to 180)% Enhanced Damage +1 to All Skills +(2 to 3) to Necromancer Skill Levels +1.25 to Maximum Damage to Attacks (Based on Character Level) +(50 to 100)% Bonus to Attack Rating -(10 to 20)% to Enemy Poison Resistance +(50 to 100)% Deadly Strike Poison Length Reduced by +100% -2 to Light Radius
+
+###  法师尖刺辛奎迪亚 (Wizardspike Cinquedeas) (9kr) Gamble Item: 克里斯刃 (Kris) (kri)
+- **Name**:  法师尖刺辛奎迪亚 (Wizardspike Cinquedeas) (9kr) Gamble Item: 克里斯刃 (Kris) (kri)
+- **Stats**: Item Level: 44 Required Level: 38
+- **Properties**: 2% Chance to Cast Level 1 Teleport on Striking 1% Chance to Cast Level 20 Orb of Winter on Striking 1% Chance to Cast Level 20 Rain of Fire on Striking 1% Chance to Cast Level 20 Storm Nexus on Striking -15% to Enemy Fire Resistance -15% to Enemy Cold Resistance -15% to Enemy Lightning Resistance +(10 to 25)% to Fire Spell Damage +(10 to 25)% to Cold Spell Damage +(10 to 25)% to Lightning Spell Damage All Resistances +50
+
+###  割喉短剑 (Throatslitter Stiletto) (9bl) Gamble Item: 刃 (Blade) (bld)
+- **Name**:  割喉短剑 (Throatslitter Stiletto) (9bl) Gamble Item: 刃 (Blade) (bld)
+- **Stats**: Item Level: 49 Required Level: 41
+- **Properties**: +(75 to 125)% Enhanced Damage 50% Chance to Cast Level 20 Dragon Blade on Melee Attack +(20 to 40)% Increased Attack Speed +50 to Minimum Damage to Attacks +(20 to 40)% Chance of Crushing Blow +(25 to 50) to Dexterity +(75 to 150) to Life +(25 to 50) Life after each Kill
+
+### The Horn of Balor 雕骨刀 (Carved Bone) (0dg) Gamble Item: 匕首 (Dagger) (dgr)
+- **Name**: The Horn of Balor 雕骨刀 (Carved Bone) (0dg) Gamble Item: 匕首 (Dagger) (dgr)
+- **Stats**: Item Level: 52 Required Level: 60
+- **Properties**: 1% Chance to Cast Level 60 Crucify on Striking +(1 to 2) to All Skills +(2 to 3) to Paladin Skill Levels +(3 to 60)% Increased Attack Speed +40 to Minimum Damage to Attacks +60 to Maximum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) -(20 to 40)% to Enemy Fire Resistance -150 to Monster Defense Per Hit
+
+### Rathma's Blade 秘银刀 (Mithral Knife) (0di) Gamble Item: 匕首 (Dirk) (dir)
+- **Name**: Rathma's Blade 秘银刀 (Mithral Knife) (0di) Gamble Item: 匕首 (Dirk) (dir)
+- **Stats**: Item Level: 60 Required Level: 61
+- **Properties**: Weapon Mastery Applied 25% Chance to Cast Level 60 Petrify when you Kill an Enemy 10% Chance to Cast Level 30 Howl when Struck +(1 to 3) to Necromancer Skill Levels +(30 to 50)% Faster Cast Rate +(1 to 5) To Magic Mastery +(10 to 20) To Bone Spirit (Necromancer Only) Drain Life -500 +(50 to 100) Life after each Kill
+- **Notes**: Wretched Scythe Variant
+
+### Famine 毒牙刀 (Fang Knife) (0kr) Gamble Item: 克里斯刃 (Kris) (kri)
+- **Name**: Famine 毒牙刀 (Fang Knife) (0kr) Gamble Item: 克里斯刃 (Kris) (kri)
+- **Stats**: Item Level: 69 Required Level: 65
+- **Properties**: +(300 to 500)% Enhanced Damage 3% Chance to Cast Level 50 Decrepify on Striking Level (5 to 10) Fanaticism Aura When Equipped +(20 to 40)% Physical Damage Leeched as Mana +(3 to 5) Life on Striking +(4 to 8) Magic Absorb Physical Resist: +(10 to 20)%
+
+### Mordenkainen's Dagger 远古尖刺刀 (Ancient Spike) (0bl) Gamble Item: 刃 (Blade) (bld)
+- **Name**: Mordenkainen's Dagger 远古尖刺刀 (Ancient Spike) (0bl) Gamble Item: 刃 (Blade) (bld)
+- **Stats**: Item Level: 76 Required Level: 69
+- **Properties**: Your summons are immune to curses -2 to Non-Unique Summons Limit +(1 to 3) to All Skills +(40 to 60)% to Summon Damage -(10 to 20)% to Enemy Elemental And Poison Resistances +(20 to 30) to Enchant (All Classes)
+
+### Gull 匕首 (Dagger) (p40) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gull 匕首 (Dagger) (p40) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 6 Required Level: 4
+- **Properties**: +(5 to 10) To Find Treasure +1 To Luck of the Ancients -5 to Mana +(100 to 150)% Extra Gold from Monsters +(100 to 150)% Better Chance of Getting Magic Items
+
+### The Diggler 匕首 (Dirk) (p41) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Diggler 匕首 (Dirk) (p41) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 15 Required Level: 7
+- **Properties**: +(50 to 100)% Enhanced Damage +(60 to 80)% Increased Attack Speed Ignore Target's Defense +1 To Dodge +(20 to 30) to Dexterity +(10 to 20)% Bonus to Dexterity All Resistances +(30 to 40)
+
+### The Jade Tan Do 克里斯刃 (Kris) (p42) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Jade Tan Do 克里斯刃 (Kris) (p42) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 26 Required Level: 13
+- **Properties**: Adds 1000 Poison Damage to Attacks over 10.24 Seconds +(200 to 300) to Attack Rating -(10 to 15)% to Enemy Poison Resistance +(10 to 20) to All Attributes +5% to Maximum Poison Resist Poison Resist +95% Cannot Be Frozen
+
+### Spectral Shard 刃 (Blade) (p43) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Spectral Shard 刃 (Blade) (p43) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 34 Required Level: 17
+- **Properties**: +50% Faster Cast Rate Replenish Life +(400 to 500) +50 to Mana Regenerate Mana +(100 to 200)% +(2 to 4)% to Maximum Magic Resist +(2 to 4)% to All Maximum Resistances All Resistances +(40 to 50) Damage Reduced by (10 to 15) Magic Damage Reduced by (10 to 15)
+
+### Spineripper 匕首 (Poignard) (q39) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Spineripper 匕首 (Poignard) (q39) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 40 Required Level: 22
+- **Properties**: 17% Chance to Cast Level 30 Spike Nova when you Kill an Enemy +(20 to 30)% Increased Attack Speed +(200 to 250) to Attack Rating +160% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks +(30 to 50)% Deadly Strike +(30 to 50) to Dexterity
+
+### Heart Carver 圆头爪 (Rondel) (q40) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Heart Carver 圆头爪 (Rondel) (q40) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 44 Required Level: 25
+- **Properties**: +500% Enhanced Damage 5% Chance to Cast Level 30 Find Rejuvenation on Striking +50% Increased Attack Speed Ignore Target's Defense +50% Physical Damage Leeched as Life +50% Chance of Crushing Blow +20 Life on Striking
+
+### Blackbog's Sharp 辛奎迪亚 (Cinquedeas) (q41) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blackbog's Sharp 辛奎迪亚 (Cinquedeas) (q41) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 46 Required Level: 26
+- **Properties**: 25% Chance to Cast Level 45 Poison Nova when you Kill an Enemy 25% Chance to Cast Level 45 Poison Explosion when you Kill an Enemy +(1 to 2) to All Skills -(20 to 30)% to Enemy Poison Resistance +1 To Poison Mastery +1 To Fade Requirements +200% Socketed (1 to 2)
+
+### Stormspike 短剑 (Stiletto) (q42) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stormspike 短剑 (Stiletto) (q42) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 28
+- **Properties**: 100% Chance to Cast Level 30 Conduit when you Kill an Enemy +(40 to 50)% Faster Cast Rate -(15 to 25)% to Enemy Lightning Resistance +(5 to 10) To Storm Nexus (Sorceress Only) Increase Maximum Mana +(20 to 30)% +5% to Maximum Lightning Resist Lightning Resist +75% +(30 to 50) to Mana after each Kill
+
+### Wizardspike 骸骨小刀 (Bone Knife) (7dg) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Wizardspike 骸骨小刀 (Bone Knife) (7dg) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 69 Required Level: 58
+- **Properties**: Your spells have a 15% chance to crit for 1% more total damage per 500 maximum mana 10% Chance to Cast Level 60 Time Stop when you Kill an Enemy +(40 to 50)% Faster Cast Rate +1 To Teleport Increase Maximum Mana +(40 to 50)% Regenerate Mana +(150 to 200)% Magic Resist +(10 to 20)% All Resistances +75 Magic Damage Reduced by (40 to 50)
+
+### Fleshripper 尖齿小刀 (Fanged Knife) (7kr) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Fleshripper 尖齿小刀 (Fanged Knife) (7kr) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 76 Required Level: 54
+- **Properties**: Gain 2%-2% bleed damage over 1 second for every 1% life steal you have 17% Chance to Cast Level 40 Spike Nova when you Kill an Enemy +(200 to 250) to Minimum Damage to Attacks +100% to Minimum Bleed Damage to Attacks +150% to Maximum Bleed Damage to Attacks +(40 to 60)% Physical Damage Leeched as Life +50% Chance of Crushing Blow +50% Deadly Strike +1 To Weapon Mastery
+
+### Ghostflame 传说尖刀 (Legend Spike) (7bl) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ghostflame 传说尖刀 (Legend Spike) (7bl) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 70 Required Level: 66
+- **Properties**: Gain magic damage to attacks equal to your fire damage to attacks You have a 1% chance to release a converging spirit nova on striking, dealing 25% weapon damage Ethereal (Cannot be Repaired) Adds 1500-2000 Fire Damage to Attacks +(200 to 300)% Enhanced Damage Ignore Target's Defense -(20 to 30)% to Enemy Fire Resistance +(40 to 50)% to Magic Spell Damage +(5 to 10) To Molten Focus +(2 to 5) Life on Striking
+
+## 分类：投掷刀 (Throwing Knife)
+
+### The Trainee's Shuriken 飞刀 (Throwing Knife) (tkf) Gamble Item: 飞刀 (Throwing Knife) (tkf)
+- **Name**: The Trainee's Shuriken 飞刀 (Throwing Knife) (tkf) Gamble Item: 飞刀 (Throwing Knife) (tkf)
+- **Stats**: Item Level: 2 Required Level: 3
+- **Properties**: +(100 to 150)% Enhanced Damage 15% Chance to Cast Level 20 Thrown Axe on Striking +(1 to 2) to Assassin Skill Levels +(20 to 30)% Increased Attack Speed +10% Piercing Attack +1 to Maximum Damage to Attacks (Based on Character Level) +(5 to 10)% Physical Damage Leeched as Mana
+
+### The Surgeon 平衡飞刀 (Balanced Knife) (bkf) Gamble Item: 平衡飞刀 (Balanced Knife) (bkf)
+- **Name**: The Surgeon 平衡飞刀 (Balanced Knife) (bkf) Gamble Item: 平衡飞刀 (Balanced Knife) (bkf)
+- **Stats**: Item Level: 13 Required Level: 9
+- **Properties**: +(50 to 80)% Enhanced Damage 1% Chance to Cast Level 10 Poison Weapon on Striking +100% Piercing Attack +(20 to 30) to Minimum Damage to Attacks -(10 to 15)% to Enemy Poison Resistance +(1 to 50)% Deadly Strike +3 to Life (Based on Character Level)
+
+### Morgue 战斗飞镖 (Battle Dart) (9tk) Gamble Item: 飞刀 (Throwing Knife) (tkf)
+- **Name**: Morgue 战斗飞镖 (Battle Dart) (9tk) Gamble Item: 飞刀 (Throwing Knife) (tkf)
+- **Stats**: Item Level: 29 Required Level: 24
+- **Properties**: +(100 to 150)% Enhanced Damage 17% Chance to Cast Level 25 Ricochet when you Kill an Enemy +2 to All Skills +30% Faster Cast Rate +30% Faster Hit Recovery +15% Piercing Attack +1.5% Enhanced Maximum Damage (Based on Character Level) +1.5 to Maximum Damage to Attacks (Based on Character Level) +(5 to 10)% Physical Damage Leeched as Mana +(25 to 50) Life after each Kill
+
+### The Hurricane 征战飞镖 (War Dart) (9bk) Gamble Item: 平衡飞刀 (Balanced Knife) (bkf)
+- **Name**: The Hurricane 征战飞镖 (War Dart) (9bk) Gamble Item: 平衡飞刀 (Balanced Knife) (bkf)
+- **Stats**: Item Level: 39 Required Level: 30
+- **Properties**: 1% Chance to Cast Level 45 Whirlpool on Striking 10% Chance to Cast Level 40 Wind Surge when you Kill an Enemy 10% Chance to Cast Level 40 Cold Surge when you Kill an Enemy 1% Chance to Cast Level 45 Sandstorm on Striking +(30 to 50)% Increased Attack Speed +100% Piercing Attack +(150 to 250)% Bonus to Attack Rating +(15 to 30)% to Physical Spell Damage -(10 to 20)% to Enemy Cold Resistance +(10 to 20) To Ricochet
+
+### The Assassin's Stiletto 暗影飞刀 (Throwing Dagger) (0tk) Gamble Item: 飞刀 (Throwing Knife) (tkf)
+- **Name**: The Assassin's Stiletto 暗影飞刀 (Throwing Dagger) (0tk) Gamble Item: 飞刀 (Throwing Knife) (tkf)
+- **Stats**: Item Level: 54 Required Level: 54
+- **Properties**: Your attacks apply a 100% physical resist reduction debuff against enemies above 75% life for one second +(300 to 400)% Enhanced Damage +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks -(20 to 30)% Target Defense +(300 to 400) to Attack Rating +(20 to 30)% Skill Cooldown Reduction +50% Deadly Strike +(20 to 30) To Pierce +(50 to 100) Life after each Kill
+
+### Unicorn's Horn 平衡匕首 (Balanced Dagger) (0bk) Gamble Item: 平衡飞刀 (Balanced Knife) (bkf)
+- **Name**: Unicorn's Horn 平衡匕首 (Balanced Dagger) (0bk) Gamble Item: 平衡飞刀 (Balanced Knife) (bkf)
+- **Stats**: Item Level: 75 Required Level: 64
+- **Properties**: This item cannot be modified by any cube recipe +(1 to 500)% Enhanced Damage +(0 to 5) to All Skills +(1 to 100)% Increased Attack Speed +(1 to 255) to Minimum Damage to Attacks +(1 to 512) to Maximum Damage to Attacks +(1 to 100)% Deadly Strike +(1 to 50)% Bonus to All Attributes +(1 to 200) Life after each Kill Socketed (0 to 2)
+
+### Deathbit 战斗飞镖 (Battle Dart) (q71) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Deathbit 战斗飞镖 (Battle Dart) (q71) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 52 Required Level: 35
+- **Properties**: Each hit applies a debuff that makes your physical attacks deal 5 additional unscalable damage per hit for 2 seconds. Maximum stacks: 100 50% Chance to Cast Level 20 Thrown Axe on Striking +(50 to 80)% Increased Attack Speed +1 Mana on Striking +(2 to 3) Life on Striking
+
+### Warshrike 刃翼飞刀 (Winged Knife) (7bk) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Warshrike 刃翼飞刀 (Winged Knife) (7bk) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 83 Required Level: 60
+- **Properties**: Your attacks have 3% chance to deal 5 times more damage 5% Chance to Cast Level 1 Execute Discharge when you Kill an Enemy 3% Chance to Cast Level 30 Phantom Hatchets on Striking +5% Enhanced Maximum Damage (Based on Character Level) +(75 to 100) to Maximum Damage to Attacks +(50 to 100)% Deadly Strike Requirements +300%
+
+## 分类：投掷斧 (Throwing Axe)
+
+### The Lumberjack's Toy 飞斧 (Throwing Axe) (tax) Gamble Item: 飞斧 (Throwing Axe) (tax)
+- **Name**: The Lumberjack's Toy 飞斧 (Throwing Axe) (tax) Gamble Item: 飞斧 (Throwing Axe) (tax)
+- **Stats**: Item Level: 7 Required Level: 5
+- **Properties**: Adds 30-100 Fire Damage to Attacks +30% Increased Attack Speed +50% Piercing Attack +5 to Maximum Fire Damage to Attacks (Based on Character Level) +15 to Strength +15 to Dexterity +40 to Life
+
+### The Miner 平衡飞斧 (Balanced Axe) (bal) Gamble Item: 平衡飞斧 (Balanced Axe) (bal)
+- **Name**: The Miner 平衡飞斧 (Balanced Axe) (bal) Gamble Item: 平衡飞斧 (Balanced Axe) (bal)
+- **Stats**: Item Level: 16 Required Level: 12
+- **Properties**: +(50 to 100)% Enhanced Damage 3% Chance to Cast Level 30 Amplify Damage on Striking +25% Piercing Attack +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +1 to Maximum Damage to Attacks (Based on Character Level) +(3 to 6) To Precision Mastery (Barbarian Only) +50 to Life
+
+### Battle Hymn 弗朗西斯卡斧 (Francisca) (9ta) Gamble Item: 飞斧 (Throwing Axe) (tax)
+- **Name**: Battle Hymn 弗朗西斯卡斧 (Francisca) (9ta) Gamble Item: 飞斧 (Throwing Axe) (tax)
+- **Stats**: Item Level: 34 Required Level: 27
+- **Properties**: +(100 to 150)% Enhanced Damage 1% Chance to Cast Level 40 Battle Command when you Kill an Enemy +(2 to 5) to Masteries (Barbarian Only) +20% Increased Attack Speed +50% Piercing Attack +1.5 to Maximum Damage to Attacks (Based on Character Level) +(50 to 150)% Bonus to Attack Rating +(200 to 300) to Attack Rating +(10 to 20)% Bonus to Dexterity
+
+### Minotaur's 侧投锤 (Sidearm Hurlbat) (9b8) Gamble Item: 平衡飞斧 (Balanced Axe) (bal)
+- **Name**: Minotaur's 侧投锤 (Sidearm Hurlbat) (9b8) Gamble Item: 平衡飞斧 (Balanced Axe) (bal)
+- **Stats**: Item Level: 41 Required Level: 32
+- **Properties**: +(100 to 200)% Enhanced Damage Level (5 to 15) Might Aura When Equipped +30% Faster Run/Walk +(10 to 15) To Strength of the Ancients (Barbarian Only) +(20 to 40) to Strength +(50 to 100) to Dexterity +(15 to 30)% Bonus to Strength Damage Reduced by (10 to 20) Physical Resist: +(5 to 10)%
+
+### Dark Knight's Dread 投掷飞斧 (Throwing Hatchet) (0ta) Gamble Item: 飞斧 (Throwing Axe) (tax)
+- **Name**: Dark Knight's Dread 投掷飞斧 (Throwing Hatchet) (0ta) Gamble Item: 飞斧 (Throwing Axe) (tax)
+- **Stats**: Item Level: 56 Required Level: 57
+- **Properties**: Weapon Mastery Applied +(200 to 250)% Enhanced Damage 3% Chance to Cast Level 60 Decrepify on Striking 10% Chance to Cast Level 45 Taunt when Struck +80 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +(10 to 20) To Phantom Hatchets +(10 to 20) To Hatchet Flurry Freezes target +5 (-30 to -20) to Monster Defense Per Hit +(1 to 2) Life on Striking
+- **Notes**: Tribal Hatchet Variant
+
+### Hephasto's Last Project 平衡飞斧 (Balanced Hatchet) (0b6) Gamble Item: 平衡飞斧 (Balanced Axe) (bal)
+- **Name**: Hephasto's Last Project 平衡飞斧 (Balanced Hatchet) (0b6) Gamble Item: 平衡飞斧 (Balanced Axe) (bal)
+- **Stats**: Item Level: 80 Required Level: 67
+- **Properties**: 1% Chance to Cast Level 60 Cataclysm on Striking 2% Chance to Cast Level 30 Inner Sight on Striking 50% Chance to Cast Level 40 Corpse Explosion when you Kill an Enemy 10% Chance to Cast Level 60 Wind Surge when you Kill an Enemy +100% Piercing Attack +2000 Minimum Magic Damage to Attacks +3000 Maximum Magic Damage to Attacks +(10 to 20) To Hatchet Flurry Freezes target +5
+
+### The Scalper 弗朗西斯卡斧 (Francisca) (q72) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Scalper 弗朗西斯卡斧 (Francisca) (q72) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 65 Required Level: 45
+- **Properties**: +3% Enhanced Maximum Damage (Based on Character Level) +(50 to 100) to Maximum Damage to Attacks +(150 to 175) to Attack Rating +75% to Minimum Bleed Damage to Attacks +125% to Maximum Bleed Damage to Attacks +33% Deadly Strike +(30 to 40) Life after each Kill
+
+### Lacerator 刃翼飞斧 (Winged Axe) (7b8) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Lacerator 刃翼飞斧 (Winged Axe) (7b8) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 76 Required Level: 54
+- **Properties**: Gain 1%-2% bleed damage for 0.4 seconds for every 1% deadly strike over the cap You have 10% chance on striking to throw an axe that deals 100% weapon damage and returns back Each axe caught increases the bleed bonus by 4%, up to 100% +(100 to 200)% Enhanced Damage 3% Chance to Cast Level 60 Amplify Damage on Striking +100% Piercing Attack +2% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) +(200 to 400) to Attack Rating +(20 to 30)% Physical Damage Leeched as Life
+
+### Gimmershred 高速飞斧 (Flying Axe) (7ta) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gimmershred 高速飞斧 (Flying Axe) (7ta) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 78 Required Level: 56
+- **Properties**: Your elemental damage to attacks can crit for 1% more damage per 100 difference between your highest and lowest elemental damage to attacks Adds 1000-1500 Fire Damage to Attacks Adds 1200-1300 Cold Damage to Attacks over 8 Seconds Adds 1-2500 Lightning Damage to Attacks 1% Chance to Cast Level 45 Vengeance on Striking +40% Increased Attack Speed -(30 to 40)% to Enemy Elemental And Poison Resistances Increase Maximum Life +(20 to 30)% +(3 to 5) Life on Striking
+
+## 分类：标枪 (Javelin)
+
+### Hail of Bolts 标枪 (Javelin) (jav) Gamble Item: 标枪 (Javelin) (jav)
+- **Name**: Hail of Bolts 标枪 (Javelin) (jav) Gamble Item: 标枪 (Javelin) (jav)
+- **Stats**: Item Level: 1 Required Level: 1
+- **Properties**: +100% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) Replenish Life +(25 to 50) +1 Mana on Striking
+
+### LED 锐矛标枪 (Pilum) (pil) Gamble Item: 锐矛标枪 (Pilum) (pil)
+- **Name**: LED 锐矛标枪 (Pilum) (pil) Gamble Item: 锐矛标枪 (Pilum) (pil)
+- **Stats**: Item Level: 8 Required Level: 4
+- **Properties**: +(50 to 100)% Enhanced Damage 100% Chance to Cast Level 1 Fire Surge when you Kill an Enemy 3% Chance to Cast Level 5 Fire Bolt on Striking 1% Chance to Cast Level 2 Fire Ball on Striking +(10 to 20)% Increased Attack Speed +(5 to 10)% Physical Damage Leeched as Mana
+
+### Ric's Faith 短矛 (Short Spear) (ssp) Gamble Item: 短矛 (Short Spear) (ssp)
+- **Name**: Ric's Faith 短矛 (Short Spear) (ssp) Gamble Item: 短矛 (Short Spear) (ssp)
+- **Stats**: Item Level: 14 Required Level: 9
+- **Properties**: 1% Chance to Cast Level 15 Lightning Surge on Striking +20% to All Speeds +(40 to 60) to Maximum Damage to Attacks +(5 to 10)% to Lightning Spell Damage +(3 to 5)% Physical Damage Leeched as Life
+
+### Free Lance 长刃标枪 (Glaive) (glv) Gamble Item: 长刃标枪 (Glaive) (glv)
+- **Name**: Free Lance 长刃标枪 (Glaive) (glv) Gamble Item: 长刃标枪 (Glaive) (glv)
+- **Stats**: Item Level: 19 Required Level: 14
+- **Properties**: +1 to All Skills +1 to Javelin and Spear Skills (Amazon Only) +40% Faster Run/Walk +(20 to 40)% Increased Attack Speed +15 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks Requirements -100%
+
+### Flying Impaler 飞矛 (Throwing Spear) (tsp) Gamble Item: 飞矛 (Throwing Spear) (tsp)
+- **Name**: Flying Impaler 飞矛 (Throwing Spear) (tsp) Gamble Item: 飞矛 (Throwing Spear) (tsp)
+- **Stats**: Item Level: 25 Required Level: 19
+- **Properties**: +(50 to 100)% Enhanced Damage +20% Increased Attack Speed +100% Piercing Attack +(15 to 20) to Maximum Damage to Attacks +1 to Maximum Damage to Attacks (Based on Character Level) Ignore Target's Defense +(2 to 4)% Physical Damage Leeched as Mana +(5 to 10) To Splintering Javelin (Amazon Only) Requirements +50%
+
+### Gilded Spikes 征战标枪 (War Javelin) (9ja) Gamble Item: 标枪 (Javelin) (jav)
+- **Name**: Gilded Spikes 征战标枪 (War Javelin) (9ja) Gamble Item: 标枪 (Javelin) (jav)
+- **Stats**: Item Level: 28 Required Level: 25
+- **Properties**: 25% Chance to Cast Level 40 Lightning Enhanced Arrow on Striking +(40 to 60)% Increased Attack Speed +10 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks -(5 to 15)% to Enemy Lightning Resistance +(20 to 30)% Chance of Crushing Blow Socketed (1 to 2)
+
+### Septic Needle 重型标枪 (Great Pilum) (9pi) Gamble Item: 锐矛标枪 (Pilum) (pil)
+- **Name**: Septic Needle 重型标枪 (Great Pilum) (9pi) Gamble Item: 锐矛标枪 (Pilum) (pil)
+- **Stats**: Item Level: 33 Required Level: 32
+- **Properties**: 33% Chance to Cast Level 20 Poison Surge when you Kill an Enemy +(2 to 4) to Poison Skills +(20 to 30)% Increased Attack Speed +(5 to 10)% Physical Damage Leeched as Mana -(10 to 15)% to Enemy Poison Resistance Slows Target by +(10 to 20)% Poison Length Reduced by +75%
+
+### Revenant's Spear of the 吸血鬼辛比兰 (Vampyr Simbilan) (9s9) Gamble Item: 短矛 (Short Spear) (ssp)
+- **Name**: Revenant's Spear of the 吸血鬼辛比兰 (Vampyr Simbilan) (9s9) Gamble Item: 短矛 (Short Spear) (ssp)
+- **Stats**: Item Level: 39 Required Level: 35
+- **Properties**: +(150 to 200)% Enhanced Damage 5% Chance to Cast Level 20 Decrepify on Striking +(20 to 60) to Maximum Damage to Attacks +250% Damage to Demons +250% Damage to Undead +33% Deadly Strike Drain Life -150 +(10 to 20) to Mana after each Kill +(20 to 40) Life after each Kill
+
+### Futurebreeze 斯皮库伦 (Spiculum) (9gl) Gamble Item: 长刃标枪 (Glaive) (glv)
+- **Name**: Futurebreeze 斯皮库伦 (Spiculum) (9gl) Gamble Item: 长刃标枪 (Glaive) (glv)
+- **Stats**: Item Level: 44 Required Level: 41
+- **Properties**: 1% Chance to Cast Level 30 Orb of Winter on Striking 3% Chance to Cast Level 30 Blizzard on Striking +(20 to 30)% Increased Attack Speed +(50 to 100)% Bonus to Attack Rating +(100 to 200) to Attack Rating -(10 to 15)% to Enemy Cold Resistance +(10 to 20) To Hailstorm +(1 to 2) Mana on Striking
+
+### Olympus Hand 鱼叉 (Harpoon) (9ts) Gamble Item: 飞矛 (Throwing Spear) (tsp)
+- **Name**: Olympus Hand 鱼叉 (Harpoon) (9ts) Gamble Item: 飞矛 (Throwing Spear) (tsp)
+- **Stats**: Item Level: 50 Required Level: 46
+- **Properties**: +(150 to 200)% Enhanced Damage 3% Chance to Cast Level 50 Amplify Damage on Striking +2 to All Skills +30% Increased Attack Speed +80 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +50 to Strength +50 to Vitality Fire Resist +(25 to 75)% Poison Length Reduced by +75% Requirements +150%
+
+### The Opilus Apprentice 远古碎片标枪 (Ancient Shards) (0ja) Gamble Item: 标枪 (Javelin) (jav)
+- **Name**: The Opilus Apprentice 远古碎片标枪 (Ancient Shards) (0ja) Gamble Item: 标枪 (Javelin) (jav)
+- **Stats**: Item Level: 53 Required Level: 57
+- **Properties**: 1% Chance to Cast Level 50 Lightning Cascade on Striking +60% Increased Attack Speed +1.5% Enhanced Maximum Damage (Based on Character Level) +(50 to 100) to Maximum Damage to Attacks +1.5 to Maximum Damage to Attacks (Based on Character Level) +(5 to 15) To Maelstrom Cascade (Amazon Only) +10% to Maximum Lightning Resist +(10 to 20) Lightning Absorb
+
+### Olympian's Javelin 恐怖标枪 (Dire Pilum) (0pi) Gamble Item: 锐矛标枪 (Pilum) (pil)
+- **Name**: Olympian's Javelin 恐怖标枪 (Dire Pilum) (0pi) Gamble Item: 锐矛标枪 (Pilum) (pil)
+- **Stats**: Item Level: 58 Required Level: 59
+- **Properties**: This weapon has a much slower attack rate +(300 to 400)% Enhanced Damage -30% Increased Attack Speed +200 to Minimum Damage to Attacks +300 to Maximum Damage to Attacks +(10 to 20) To Iron Salvo +(100 to 200) to Strength +50% Bonus to Strength Requirements +500%
+
+### Johan's Picket 灵动长矛 (Lissom Spear) (0s9) Gamble Item: 短矛 (Short Spear) (ssp)
+- **Name**: Johan's Picket 灵动长矛 (Lissom Spear) (0s9) Gamble Item: 短矛 (Short Spear) (ssp)
+- **Stats**: Item Level: 64 Required Level: 63
+- **Properties**: +(200 to 300)% Enhanced Damage +(20 to 30)% Increased Attack Speed +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(80 to 120)% Bonus to Attack Rating +(200 to 300) to Attack Rating +(20 to 40)% Deadly Strike +(10 to 20) To Rebounding Javelin +(15 to 30)% Bonus to Dexterity +(80 to 120)% Better Chance of Getting Magic Items
+
+### Rainbow Rocket 亚哈长矛 (Ahab Spear) (0gl) Gamble Item: 长刃标枪 (Glaive) (glv)
+- **Name**: Rainbow Rocket 亚哈长矛 (Ahab Spear) (0gl) Gamble Item: 长刃标枪 (Glaive) (glv)
+- **Stats**: Item Level: 69 Required Level: 68
+- **Properties**: 2% Chance to Cast Level 50 Pyre Javelin on Striking 2% Chance to Cast Level 50 Lightning Fury on Striking 2% Chance to Cast Level 50 Frost Javelin on Striking 4% Chance to Cast Level 40 Lower Resist on Striking +(40 to 80)% Increased Attack Speed +50% Piercing Attack -(10 to 35)% to Enemy Fire Resistance -(10 to 35)% to Enemy Cold Resistance -(10 to 35)% to Enemy Lightning Resistance Requirements +100%
+
+### Moby's Demise 猎鲸者 (Whale Hunter) (0ts) Gamble Item: 飞矛 (Throwing Spear) (tsp)
+- **Name**: Moby's Demise 猎鲸者 (Whale Hunter) (0ts) Gamble Item: 飞矛 (Throwing Spear) (tsp)
+- **Stats**: Item Level: 75 Required Level: 71
+- **Properties**: Reduces target's physical resistance by 3% per 4% of its current life for 5 second -20% Increased Attack Speed +4% Enhanced Maximum Damage (Based on Character Level) +(75 to 125) to Maximum Damage to Attacks +(10 to 20) to Pierce (All Classes) Socketed (1 to 2)
+
+### Gargoyle's Bite 飞翼鱼叉 (Winged Harpoon) (7ts) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gargoyle's Bite 飞翼鱼叉 (Winged Harpoon) (7ts) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 78 Required Level: 56
+- **Properties**: Gain 50% of physical damage to attack bonuses as extra poison damage to attacks that is dealt instantly +(100 to 200)% Enhanced Damage 17% Chance to Cast Level 40 Spike Nova when you Kill an Enemy +2% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) -(10 to 20)% to Enemy Poison Resistance +(123 to 321) to Life +(80 to 100) Life after each Kill
+
+### Demon's Arch 炎魔长矛 (Balrog Spear) (7s7) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Demon's Arch 炎魔长矛 (Balrog Spear) (7s7) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 76 Required Level: 54
+- **Properties**: Cinders appear every second. Touching one opens a demonic portal that launches fire bolts at nearby enemies for 25% weapon damage as fire Number of bolts increase the lower your life is Adds 1000-1500 Fire Damage to Attacks +(300 to 400)% Enhanced Damage 5% Chance to Cast Level 60 Fire Bolt on Striking -(10 to 40)% to Enemy Fire Resistance +1 To Fire Mastery +(15 to 25) to Inferno Fury (All Classes)
+
+### Wraith Flight 鬼魂刃枪 (Ghost Glaive) (7gl) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Wraith Flight 鬼魂刃枪 (Ghost Glaive) (7gl) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 84 Required Level: 60
+- **Properties**: You have a 1% chance to release a malevolent spirit storm on striking, dealing devastating magic damage that deals 1% more total damage for every 10 energy Ethereal (Cannot be Repaired) +(1 to 3) to All Skills +60% Increased Attack Speed +(500 to 1000)% Damage to Undead +1 To Magic Mastery +(20 to 40)% Bonus to Energy +(1 to 2) Mana on Striking +(2 to 4) Life on Striking
+
+## 分类：长矛 (Spear)
+
+### Supercharged Rod 长矛 (Spear) (spr) Gamble Item: 长矛 (Spear) (spr)
+- **Name**: Supercharged Rod 长矛 (Spear) (spr) Gamble Item: 长矛 (Spear) (spr)
+- **Stats**: Item Level: 5 Required Level: 8
+- **Properties**: 1% Chance to Cast Level 10 Supernova on Striking +(15 to 25)% Faster Run/Walk +50% Increased Attack Speed +1 to Minimum Lightning Damage to Attacks +(100 to 200) to Maximum Lightning Damage to Attacks +1 to Maximum Lightning Damage to Attacks (Based on Character Level)
+
+### Poseidon's Trident 三叉戟 (Trident) (tri) Gamble Item: 三叉戟 (Trident) (tri)
+- **Name**: Poseidon's Trident 三叉戟 (Trident) (tri) Gamble Item: 三叉戟 (Trident) (tri)
+- **Stats**: Item Level: 10 Required Level: 12
+- **Properties**: Adds 100-150 Cold Damage to Attacks 50% Chance to Cast Level 2 Cold Wave on Melee Attack Freezes target +1 +(20 to 40) to Strength +(20 to 40) to Dexterity Replenish Life +(25 to 50) Regenerate Mana +(50 to 100)%
+
+### Forzan's Rage 布兰迪长枪 (Brandistock) (brn) Gamble Item: 布兰迪长枪 (Brandistock) (brn)
+- **Name**: Forzan's Rage 布兰迪长枪 (Brandistock) (brn) Gamble Item: 布兰迪长枪 (Brandistock) (brn)
+- **Stats**: Item Level: 16 Required Level: 17
+- **Properties**: +(50 to 100)% Enhanced Damage +1 to All Skills +(10 to 20)% Increased Attack Speed +2 to Maximum Damage to Attacks (Based on Character Level) +(30 to 50)% Chance of Crushing Blow +(30 to 50)% Deadly Strike +(75 to 150) Defense +(20 to 40) to Life
+
+### Rogerio's Lance 三叉戟 (Spetum) (spt) Gamble Item: 三叉戟 (Spetum) (spt)
+- **Name**: Rogerio's Lance 三叉戟 (Spetum) (spt) Gamble Item: 三叉戟 (Spetum) (spt)
+- **Stats**: Item Level: 21 Required Level: 22
+- **Properties**: +100% Enhanced Damage 25% Chance to Cast Level 10 Concentrate on Melee Attack +(5 to 10)% Physical Damage Leeched as Life Increase Maximum Life +(10 to 20)% All Resistances +(30 to 40) Physical Resist: +(10 to 20)%
+
+### Uthuala's Crest 长枪 (Pike) (pik) Gamble Item: 长枪 (Pike) (pik)
+- **Name**: Uthuala's Crest 长枪 (Pike) (pik) Gamble Item: 长枪 (Pike) (pik)
+- **Stats**: Item Level: 32 Required Level: 27
+- **Properties**: +(100 to 150)% Enhanced Damage -20% Increased Attack Speed +(50 to 100) to Minimum Damage to Attacks -50% Target Defense +(5 to 10)% Physical Damage Leeched as Life +100% Chance of Crushing Blow +(50 to 100) to Strength Requirements +100%
+
+### Zerae's Point 征战长矛 (War Spear) (9sr) Gamble Item: 长矛 (Spear) (spr)
+- **Name**: Zerae's Point 征战长矛 (War Spear) (9sr) Gamble Item: 长矛 (Spear) (spr)
+- **Stats**: Item Level: 30 Required Level: 31
+- **Properties**: +(230 to 270)% Enhanced Damage 7% Chance to Cast Level 30 Conduit on Striking Level (5 to 20) Holy Shock Aura When Equipped +(1 to 2) to All Skills +(20 to 40)% Increased Attack Speed +(200 to 300) to Attack Rating +10 to Maximum Lightning Damage to Attacks (Based on Character Level) -(15 to 25)% to Enemy Lightning Resistance +(1 to 3)% to Maximum Lightning Resist Lightning Resist +50%
+
+### Gift of the 海神鱼叉 (Sea Fuscina) (9tr) Gamble Item: 三叉戟 (Trident) (tri)
+- **Name**: Gift of the 海神鱼叉 (Sea Fuscina) (9tr) Gamble Item: 三叉戟 (Trident) (tri)
+- **Stats**: Item Level: 35 Required Level: 33
+- **Properties**: Weapon Mastery Applied +(220 to 260)% Enhanced Damage 5% Chance to Cast Level 45 Blizzard on Striking 5% Chance to Cast Level 20 Elemental Nova on Melee Attack +40% Increased Attack Speed -(15 to 25)% to Enemy Cold Resistance All Resistances +20 Socketed (2)
+- **Notes**: Mana Blade Variant
+
+### Kaihlanna's Pride 征战军叉 (War Fork) (9br) Gamble Item: 布兰迪长枪 (Brandistock) (brn)
+- **Name**: Kaihlanna's Pride 征战军叉 (War Fork) (9br) Gamble Item: 布兰迪长枪 (Brandistock) (brn)
+- **Stats**: Item Level: 41 Required Level: 35
+- **Properties**: +(100 to 150)% Enhanced Damage +1 to All Skills +(20 to 30)% Faster Run/Walk +(20 to 30)% Increased Attack Speed +(20 to 30)% Faster Hit Recovery +(50 to 75) to All Attributes +(15 to 25)% Bonus to All Attributes All Resistances +(20 to 40)
+
+### Tears of Pain 枪 (Yari) (9st) Gamble Item: 三叉戟 (Spetum) (spt)
+- **Name**: Tears of Pain 枪 (Yari) (9st) Gamble Item: 三叉戟 (Spetum) (spt)
+- **Stats**: Item Level: 45 Required Level: 37
+- **Properties**: +(100 to 200)% Enhanced Damage 15% Chance to Cast Level 30 Spike Nova when you Kill an Enemy 20% Chance to Cast Level 30 Arrow on Striking 3% Chance to Cast Level 40 Amplify Damage on Striking +(20 to 40)% Increased Attack Speed +(50 to 100)% Bonus to Attack Rating +(50 to 100) to Dexterity +1 Life on Striking
+
+### Illusionary Pain 长枪 (Lance) (9p9) Gamble Item: 长枪 (Pike) (pik)
+- **Name**: Illusionary Pain 长枪 (Lance) (9p9) Gamble Item: 长枪 (Pike) (pik)
+- **Stats**: Item Level: 47 Required Level: 39
+- **Properties**: 3% Chance to Cast Level 40 Lightning Fury on Striking 3% Chance to Cast Level 40 Pyre Javelin on Striking 3% Chance to Cast Level 40 Frost Javelin on Striking +40% Increased Attack Speed +(200 to 400) to Attack Rating -(10 to 30)% to Enemy Fire Resistance -(10 to 30)% to Enemy Cold Resistance -(10 to 30)% to Enemy Lightning Resistance Socketed (2)
+
+### Backbiter 长柄钩镰 (Guisarme) (0sr) Gamble Item: 长矛 (Spear) (spr)
+- **Name**: Backbiter 长柄钩镰 (Guisarme) (0sr) Gamble Item: 长矛 (Spear) (spr)
+- **Stats**: Item Level: 55 Required Level: 61
+- **Properties**: +(1 to 400)% Enhanced Damage +(1 to 5) to All Skills +(1 to 100)% Increased Attack Speed +(1 to 300) to Maximum Damage to Attacks +(1 to 100)% Chance of Crushing Blow +(1 to 100)% Deadly Strike +(1 to 30) To Eagle Eye (Amazon Only) +(1 to 150) to Strength +(1 to 150) to Dexterity
+
+### Defense of 亚特兰蒂斯抓钩 (Atlantis Grapnel) (0tr) Gamble Item: 三叉戟 (Trident) (tri)
+- **Name**: Defense of 亚特兰蒂斯抓钩 (Atlantis Grapnel) (0tr) Gamble Item: 三叉戟 (Trident) (tri)
+- **Stats**: Item Level: 60 Required Level: 64
+- **Properties**: +(100 to 200)% Enhanced Damage 100% Chance to Cast Level 60 Concentrate on Melee Attack Level (10 to 20) Defiance Aura When Equipped -40% Increased Attack Speed +(200 to 250) to Minimum Damage to Attacks +(10 to 20) To Shout +(1000 to 2000) Defense +(3 to 5)% to Maximum Magic Resist +(3 to 5)% to All Maximum Resistances Physical Resist: +(20 to 30)% Magic Damage Reduced by (40 to 50)
+
+### Dragon's Breath 龙矛 (Dragon Spear) (0br) Gamble Item: 布兰迪长枪 (Brandistock) (brn)
+- **Name**: Dragon's Breath 龙矛 (Dragon Spear) (0br) Gamble Item: 布兰迪长枪 (Brandistock) (brn)
+- **Stats**: Item Level: 66 Required Level: 66
+- **Properties**: Every attack increases the number of fires of Dragon's Breath by 1, up to 20 2% Chance to Cast Level 50 Dragon's Breath on Striking Level (10 to 20) Fire Pierce Aura Aura When Equipped +40% Increased Attack Speed -(10 to 20)% to Enemy Fire Resistance +(5 to 10) To Fire Mastery +(5 to 10) To Molten Focus +(100 to 200) to Life Increase Maximum Life +(20 to 30)%
+
+### Storm Seeker 长柄尖枪 (Ranseur) (0st) Gamble Item: 三叉戟 (Spetum) (spt)
+- **Name**: Storm Seeker 长柄尖枪 (Ranseur) (0st) Gamble Item: 三叉戟 (Spetum) (spt)
+- **Stats**: Item Level: 71 Required Level: 70
+- **Properties**: 5% Chance to Cast Level 45 Storm Nexus on Melee Attack 10% Chance to Cast Level 60 Conduit on Striking +(30 to 50)% Faster Run/Walk +50% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +(300 to 400) to Maximum Damage to Attacks -(10 to 30)% to Enemy Lightning Resistance +(5 to 10) To Lightning Mastery
+
+### Rotting 碎片穿刺枪 (Splinter Impaler) (0p0) Gamble Item: 长枪 (Pike) (pik)
+- **Name**: Rotting 碎片穿刺枪 (Splinter Impaler) (0p0) Gamble Item: 长枪 (Pike) (pik)
+- **Stats**: Item Level: 82 Required Level: 75
+- **Properties**: Gain 1% poison pierce on striking for 4 seconds, stacking up to 100% Adds 10000-20000 Poison Damage to Attacks over 10.24 Seconds 33% Chance to Cast Level 60 Poison Surge when you Kill an Enemy -(25 to 50)% Target Defense +(200 to 300)% Bonus to Attack Rating -(20 to 40)% to Enemy Poison Resistance +(30 to 50) To Venom Physical Resist: +(10 to 20)% Poison Length Reduced by +(75 to 125)%
+
+### The Dragon Chang 长矛 (Spear) (p44) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Dragon Chang 长矛 (Spear) (p44) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 11 Required Level: 5
+- **Properties**: +(80 to 120)% Enhanced Damage 20% Chance to Cast Level 25 Fire Enhanced Axe on Striking +(10 to 20)% Increased Attack Speed +(10 to 20) to Minimum Damage to Attacks +(25 to 40) to Maximum Damage to Attacks -(15 to 20)% to Enemy Fire Resistance
+
+### Razortine 三叉戟 (Trident) (p45) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Razortine 三叉戟 (Trident) (p45) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 16 Required Level: 8
+- **Properties**: Level (10 to 20) Thorns Aura When Equipped +30% Increased Attack Speed -100% Target Defense Slows Target by +25% Attacker Takes Damage of (100 to 200) Attacker Takes Damage of 10 (Based on Character Level)
+
+### Bloodthief 布兰迪长枪 (Brandistock) (p46) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bloodthief 布兰迪长枪 (Brandistock) (p46) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 23 Required Level: 11
+- **Properties**: +(100 to 250)% Enhanced Damage +(10 to 20)% Physical Damage Leeched as Life +35% Chance of Crushing Blow +(40 to 80) to Strength +(50 to 100) to Life Socketed (1 to 2)
+
+### Lance of Yaggai 三叉戟 (Spetum) (p47) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Lance of Yaggai 三叉戟 (Spetum) (p47) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 30 Required Level: 15
+- **Properties**: Adds 1-250 Lightning Damage to Attacks 50% Chance to Cast Level 1 Charged Claws on Melee Attack +(30 to 40)% Faster Run/Walk +40% Increased Attack Speed +15 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks -(15 to 20)% to Enemy Lightning Resistance Replenish Life +(200 to 300)
+
+### The Tannr Gorerod 长枪 (Pike) (p48) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Tannr Gorerod 长枪 (Pike) (p48) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 18
+- **Properties**: +(250 to 300)% Enhanced Damage 25% Chance to Cast Level 20 Fend on Melee Attack 100% Chance to Cast Level 20 Corpse Explosion when you Kill an Enemy -30% Increased Attack Speed +150% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks Physical Resist: +(20 to 30)% +(30 to 50) Life after each Kill
+
+### The Impaler 征战长矛 (War Spear) (q43) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Impaler 征战长矛 (War Spear) (q43) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 21
+- **Properties**: Weapon Mastery Applied +(150 to 200)% Enhanced Damage 20% Chance to Cast Level 30 Dance of Death on Melee Attack -30% Increased Attack Speed +150% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks +100% Deadly Strike +(5 to 10) Life on Striking
+- **Notes**: Maiden Spear Variant
+
+### Kelpie Snare 鱼叉 (Fuscina) (q44) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Kelpie Snare 鱼叉 (Fuscina) (q44) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 41 Required Level: 23
+- **Properties**: +(150 to 200)% Enhanced Damage 50% Chance to Cast Level 20 Stun on Melee Attack 10% Chance to Cast Level 15 Cold Enhanced Axe on Striking +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks -(20 to 30)% to Enemy Cold Resistance Freezes target +3 Slows Target by +35%
+
+### Soulfeast Tine 征战军叉 (War Fork) (q45) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Soulfeast Tine 征战军叉 (War Fork) (q45) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 43 Required Level: 25
+- **Properties**: 50% Chance to Cast Level 30 Reap Souls when you Kill an Enemy Level (10 to 30) Sanctuary Aura When Equipped +(100 to 300)% Damage to Demons +(100 to 300)% Damage to Undead +500 Minimum Magic Damage to Attacks +1000 Maximum Magic Damage to Attacks +(10 to 30)% to Magic Spell Damage +(10 to 30) To Soul Reaper Mastery +(5 to 10) Life on Striking
+
+### Hone Sundan 枪 (Yari) (q46) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hone Sundan 枪 (Yari) (q46) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 45 Required Level: 31
+- **Properties**: Gain 1% Minimum and Maximum Bleed Damage over 1 second for every 1% crushing blow you have +(100 to 150)% Enhanced Damage Indestructible +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +50% Chance of Crushing Blow +2% Chance of Crushing Blow (Based on Character Level) +1 Life on Striking
+
+### Spire of Honor 长枪 (Lance) (q47) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Spire of Honor 长枪 (Lance) (q47) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 33
+- **Properties**: +(200 to 300)% Enhanced Damage 20% Chance to Cast Level 40 Judgement on Melee Attack Level (10 to 20) Might Aura When Equipped -30% Increased Attack Speed +(30 to 50)% Faster Hit Recovery +(60 to 75)% Bonus to Strength +(60 to 75)% Bonus to Dexterity Requirements +300%
+
+### Viperfork 捕人叉 (Mancatcher) (7br) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Viperfork 捕人叉 (Mancatcher) (7br) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 79 Required Level: 56
+- **Properties**: Adds 19200-38400 Poison Damage to Attacks over 3 Seconds +(2 to 4) to All Skills +50% Faster Run/Walk +2% Enhanced Maximum Damage (Based on Character Level) +(100 to 200) to Maximum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) +450% to Minimum Bleed Damage to Attacks +525% to Maximum Bleed Damage to Attacks -(30 to 50)% to Enemy Poison Resistance +(20 to 30)% Physical Damage Leeched as Life +(1 to 20) To Poison Mastery +1 To Lunge
+
+### Steel Pillar 征战长枪 (War Pike) (7p7) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Steel Pillar 征战长枪 (War Pike) (7p7) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 77 Required Level: 55
+- **Properties**: You have a 100% chance to launch a penetrating, 200% weapon damage spear on melee attack that stuns for 1 second You gain 2%-5% bleed damage over 3 seconds for every 1% physical resist while not moving or while channeling Indestructible +(100 to 200) to Maximum Damage to Attacks +4 to Maximum Damage to Attacks (Based on Character Level) -50% Target Defense +100% Chance of Crushing Blow +(10 to 20)% Bonus to Strength +(20 to 30)% Bonus to Vitality Physical Resist: +(30 to 50)%
+
+### Arioc's Needle 亥伯龙矛 (Hyperion Spear) (7sr) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Arioc's Needle 亥伯龙矛 (Hyperion Spear) (7sr) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 85 Required Level: 64
+- **Properties**: You gain 1%-2% bleed damage over 1 second per 5 dexterity Dexterity no longer grants attack rating You have a 35% chance to release 5 needles dealing 100% weapon damage and return to you +(2 to 4) to All Skills +(20 to 30)% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +3 to Maximum Damage to Attacks (Based on Character Level) +(25 to 50)% Deadly Strike +(10 to 20) To Blade Nova +(20 to 30)% Bonus to Dexterity
+
+## 分类：长柄武器 (Polearm)
+
+### Eron's Bardiche 长戟 (Bardiche) (bar) Gamble Item: 长戟 (Bardiche) (bar)
+- **Name**: Eron's Bardiche 长戟 (Bardiche) (bar) Gamble Item: 长戟 (Bardiche) (bar)
+- **Stats**: Item Level: 4 Required Level: 8
+- **Properties**: +(50 to 100)% Enhanced Damage +20% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +(10 to 20) to Strength +1.5 to Strength (Based on Character Level) +(10 to 20) to Dexterity +1.5 to Dexterity (Based on Character Level)
+
+### Lawful Arm 长柄斧 (Voulge) (vou) Gamble Item: 长柄斧 (Voulge) (vou)
+- **Name**: Lawful Arm 长柄斧 (Voulge) (vou) Gamble Item: 长柄斧 (Voulge) (vou)
+- **Stats**: Item Level: 10 Required Level: 14
+- **Properties**: +(70 to 120)% Enhanced Damage Level (5 to 10) Sanctuary Aura When Equipped +1 to All Skills +(100 to 200)% Damage to Demons +(100 to 200)% Damage to Undead All Resistances +(20 to 30)
+
+### Blade of Oblivion 镰刀 (Scythe) (scy) Gamble Item: 镰刀 (Scythe) (scy)
+- **Name**: Blade of Oblivion 镰刀 (Scythe) (scy) Gamble Item: 镰刀 (Scythe) (scy)
+- **Stats**: Item Level: 17 Required Level: 19
+- **Properties**: +(2 to 4) to Summoning Skills (Necromancer Only) +(2 to 4) to Summoning Skills (Druid Only) +25% Increased Attack Speed +1.5 to Maximum Damage to Attacks (Based on Character Level) +3% Damage to Undead (Based on Character Level) +(50 to 100) Defense +1 to Life (Based on Character Level) +1 to Mana (Based on Character Level)
+
+### Hewson's Poleaxe 长柄战斧 (Poleaxe) (pax) Gamble Item: 长柄战斧 (Poleaxe) (pax)
+- **Name**: Hewson's Poleaxe 长柄战斧 (Poleaxe) (pax) Gamble Item: 长柄战斧 (Poleaxe) (pax)
+- **Stats**: Item Level: 23 Required Level: 25
+- **Properties**: 3% Chance to Cast Level 20 Amplify Damage on Striking +20% Increased Attack Speed +2 to Maximum Damage to Attacks (Based on Character Level) +(20 to 40)% Deadly Strike +(15 to 20) to All Attributes
+
+### Infidel's Rule 戟 (Halberd) (hal) Gamble Item: 戟 (Halberd) (hal)
+- **Name**: Infidel's Rule 戟 (Halberd) (hal) Gamble Item: 戟 (Halberd) (hal)
+- **Stats**: Item Level: 30 Required Level: 28
+- **Properties**: +(130 to 180)% Enhanced Damage +50% Faster Hit Recovery +(100 to 200) to Attack Rating +3% to Maximum Magic Resist +3% to All Maximum Resistances All Resistances +50 Damage Reduced by (10 to 15) Magic Damage Reduced by (10 to 15)
+
+### Eternal Rest 征战镰刀 (War Scythe) (wsc) Gamble Item: 征战镰刀 (War Scythe) (wsc)
+- **Name**: Eternal Rest 征战镰刀 (War Scythe) (wsc) Gamble Item: 征战镰刀 (War Scythe) (wsc)
+- **Stats**: Item Level: 37 Required Level: 29
+- **Properties**: +(50 to 150)% Enhanced Damage +2 to All Skills +20% Faster Cast Rate +1.5 to Maximum Damage to Attacks (Based on Character Level) +40% Chance of Crushing Blow +20% Deadly Strike +(1 to 3) To Reap Souls Increase Maximum Mana +20%
+
+### Defender of the Highlands 钩斧 (Lochaber Axe) (9b7) Gamble Item: 长戟 (Bardiche) (bar)
+- **Name**: Defender of the Highlands 钩斧 (Lochaber Axe) (9b7) Gamble Item: 长戟 (Bardiche) (bar)
+- **Stats**: Item Level: 29 Required Level: 41
+- **Properties**: +(100 to 200)% Enhanced Damage +2 to All Skills +(10 to 20)% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +(5 to 10)% Physical Damage Leeched as Life +(5 to 10) To Shout Knockback +5 Defense (Based on Character Level) +250 Defense Replenish Life +(300 to 500)
+
+### Bill of the Crane 萨满钩镰 (Shamans Bill) (9vo) Gamble Item: 长柄斧 (Voulge) (vou)
+- **Name**: Bill of the Crane 萨满钩镰 (Shamans Bill) (9vo) Gamble Item: 长柄斧 (Voulge) (vou)
+- **Stats**: Item Level: 35 Required Level: 42
+- **Properties**: +(100 to 300)% Enhanced Damage +(3 to 7) to Barbarian Skill Levels +(3 to 7) to Druid Skill Levels +(3 to 7) to Sorceress Skill Levels +40% Faster Cast Rate +(3 to 9)% Physical Damage Leeched as Mana +25% Deadly Strike +50 to Mana +1 to Mana (Based on Character Level) +(10 to 20) to Mana after each Kill
+
+### Reaver of Darkness 战斗镰刀 (Battle Scythe) (9s8) Gamble Item: 镰刀 (Scythe) (scy)
+- **Name**: Reaver of Darkness 战斗镰刀 (Battle Scythe) (9s8) Gamble Item: 镰刀 (Scythe) (scy)
+- **Stats**: Item Level: 42 Required Level: 42
+- **Properties**: +(100 to 150)% Enhanced Damage 1% Chance to Cast Level 10 Fury on Striking +2 to All Skills +30% Increased Attack Speed +2 to Maximum Damage to Attacks (Based on Character Level) Ignore Target's Defense +(12 to 25)% Physical Damage Leeched as Mana +(5 to 10) To Energy Shield +(10 to 20) to Mana after each Kill -4 to Light Radius Requirements -50%
+
+### Partizan of 轻长戟 (Light Partizan) (9pa) Gamble Item: 长柄战斧 (Poleaxe) (pax)
+- **Name**: Partizan of 轻长戟 (Light Partizan) (9pa) Gamble Item: 长柄战斧 (Poleaxe) (pax)
+- **Stats**: Item Level: 48 Required Level: 43
+- **Properties**: +(100 to 200)% Enhanced Damage 5% Chance to Cast Level 20 Maelstrom Cascade on Striking Level (1 to 10) Divinity Aura When Equipped Replenish Life +(200 to 300) Magic Damage Reduced by (20 to 30) +(1 to 10) to Light Radius
+
+### The Will of Hatred 渡鸦喙 (Bec-de-Corbin) (9h9) Gamble Item: 戟 (Halberd) (hal)
+- **Name**: The Will of Hatred 渡鸦喙 (Bec-de-Corbin) (9h9) Gamble Item: 戟 (Halberd) (hal)
+- **Stats**: Item Level: 52 Required Level: 44
+- **Properties**: +(100 to 150)% Enhanced Damage 2% Chance to Cast Level 30 Confuse on Striking 2% Chance to Cast Level 30 Cloak of Shadows on Striking +20% Increased Attack Speed +4% Enhanced Maximum Damage (Based on Character Level) +(50 to 100)% Bonus to Attack Rating +(25 to 50)% Deadly Strike
+
+### Instrument of Destruction 阴森镰刀 (Grim Scythe) (9wc) Gamble Item: 征战镰刀 (War Scythe) (wsc)
+- **Name**: Instrument of Destruction 阴森镰刀 (Grim Scythe) (9wc) Gamble Item: 征战镰刀 (War Scythe) (wsc)
+- **Stats**: Item Level: 52 Required Level: 45
+- **Properties**: Weapon Mastery Applied +(150 to 250)% Enhanced Damage 20% Chance to Cast Level 30 Singularity on Melee Attack 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking +(5 to 10) To Reap Souls (Necromancer Only) Increase Maximum Life +(20 to 40)% +(20 to 40) Life after each Kill
+- **Notes**: Ritualistic Dagger Variant
+
+### Call of the 守护者乌格罗什 (Guardian Urgrosh) (0b7) Gamble Item: 长戟 (Bardiche) (bar)
+- **Name**: Call of the 守护者乌格罗什 (Guardian Urgrosh) (0b7) Gamble Item: 长戟 (Bardiche) (bar)
+- **Stats**: Item Level: 54 Required Level: 60
+- **Properties**: +(150 to 200)% Enhanced Damage 1% Chance to Cast Level 40 Supernova when Struck 1% Chance to Cast Level 30 Battle Command on Striking 1% Chance to Cast Level 30 Shout on Striking 1% Chance to Cast Level 30 Battle Orders on Striking +30% Increased Attack Speed +20% Faster Hit Recovery +1% Enhanced Maximum Damage (Based on Character Level) +500 Defense +250 Defense vs. Missile All Resistances +40
+
+### Nine Lives Stealer 左撇杆矛 (Pole Gauche) (0vo) Gamble Item: 长柄斧 (Voulge) (vou)
+- **Name**: Nine Lives Stealer 左撇杆矛 (Pole Gauche) (0vo) Gamble Item: 长柄斧 (Voulge) (vou)
+- **Stats**: Item Level: 60 Required Level: 64
+- **Properties**: +(400 to 500)% Enhanced Damage 15% Chance to Cast Level 45 Fury when you Kill an Enemy 3% Chance to Cast Level 40 Decrepify on Striking 5% Chance to Cast Level 30 Burst of Speed on Striking +(20 to 40)% Physical Damage Leeched as Life Slows Target by +(20 to 40)% Drain Life (-1000 to -800) +(100 to 200) Life after each Kill
+
+### Soul Reaver 暗影镰刀 (Shadow Scythe) (0s8) Gamble Item: 镰刀 (Scythe) (scy)
+- **Name**: Soul Reaver 暗影镰刀 (Shadow Scythe) (0s8) Gamble Item: 镰刀 (Scythe) (scy)
+- **Stats**: Item Level: 67 Required Level: 61
+- **Properties**: 1% Chance to Cast Level 30 Spiritstorm on Striking +3% Enhanced Maximum Damage (Based on Character Level) +3 to Maximum Damage to Attacks (Based on Character Level) +(200 to 300)% Damage to Demons +(200 to 300)% Damage to Undead +(200 to 300) to Life Magic Resist +(20 to 30)%
+
+### Sultan's Conqueror 皇家长戟 (Royal Partizan) (0pa) Gamble Item: 长柄战斧 (Poleaxe) (pax)
+- **Name**: Sultan's Conqueror 皇家长戟 (Royal Partizan) (0pa) Gamble Item: 长柄战斧 (Poleaxe) (pax)
+- **Stats**: Item Level: 70 Required Level: 67
+- **Properties**: +(220 to 260)% Enhanced Damage 3% Chance to Cast Level 60 Fist of the Heavens on Striking +(30 to 50)% Increased Attack Speed +0.5% Chance of Crushing Blow (Based on Character Level) +0.75% Deadly Strike (Based on Character Level) +(1 to 5) To Magic Mastery Replenish Life +300 +(5 to 25) to Light Radius
+
+### Keeper of the 潮汐守护者 (Tides Guardian) (0h0) Gamble Item: 戟 (Halberd) (hal)
+- **Name**: Keeper of the 潮汐守护者 (Tides Guardian) (0h0) Gamble Item: 戟 (Halberd) (hal)
+- **Stats**: Item Level: 73 Required Level: 70
+- **Properties**: +(200 to 300)% Enhanced Damage 5% Chance to Cast Level 60 Whirlpool on Striking 20% Chance to Cast Level 60 Cold Surge when you Kill an Enemy Level (10 to 30) Cold Pierce Aura When Equipped +3% Enhanced Maximum Damage (Based on Character Level) -(10 to 20)% to Enemy Cold Resistance +(10 to 25) To Energy Shield +(30 to 50)% Bonus to Energy +(3 to 5) Mana on Striking Magic Damage Reduced by (15 to 50)
+
+### Eternal Reign 死亡收割者 (Death Reaper) (0wc) Gamble Item: 征战镰刀 (War Scythe) (wsc)
+- **Name**: Eternal Reign 死亡收割者 (Death Reaper) (0wc) Gamble Item: 征战镰刀 (War Scythe) (wsc)
+- **Stats**: Item Level: 75 Required Level: 71
+- **Properties**: +(300 to 500)% Enhanced Damage 100% Chance to Cast Level 1 Time Lapse when you Kill an Enemy Level (10 to 30) Sanctuary Aura When Equipped +(200 to 250) to Minimum Damage to Attacks +(200 to 800)% Damage to Demons +(200 to 800)% Damage to Undead +500 Minimum Magic Damage to Attacks +2000 Maximum Magic Damage to Attacks +(10 to 20) To Combat Mastery Physical Resist: +(20 to 30)% Requirements +200%
+
+### Dimoak's Hew 长戟 (Bardiche) (p49) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Dimoak's Hew 长戟 (Bardiche) (p49) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 11 Required Level: 5
+- **Properties**: +(100 to 200)% Enhanced Damage +(40 to 50)% Increased Attack Speed +(10 to 40)% Chance of Crushing Blow +(40 to 50) to Strength +(40 to 50) to Dexterity Socketed (1 to 2)
+
+### Steelgoad 长柄斧 (Voulge) (p50) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Steelgoad 长柄斧 (Voulge) (p50) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 19 Required Level: 9
+- **Properties**: +20% Faster Run/Walk +50% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +100% Deadly Strike Damage Reduced by (10 to 20)
+
+### Soul Harvest 镰刀 (Scythe) (p51) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Soul Harvest 镰刀 (Scythe) (p51) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 26 Required Level: 13
+- **Properties**: 3% Chance to Cast Level 30 Amplify Damage on Striking +(50 to 100) to Maximum Damage to Attacks +50% Chance of Crushing Blow +(5 to 10) To Bone Armor (Necromancer Only) +(5 to 10) To Soul Reaper Mastery (Necromancer Only) +(40 to 80) Life after each Kill +(20 to 40) to Mana after each Kill
+
+### The Battlebranch 长柄战斧 (Poleaxe) (p52) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Battlebranch 长柄战斧 (Poleaxe) (p52) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 34 Required Level: 17
+- **Properties**: +(50 to 100)% Enhanced Damage +1 to All Skills +(20 to 30)% to All Speeds +(25 to 50) to All Attributes Replenish Life +(300 to 500) All Resistances +(25 to 50)
+
+### Woestave 戟 (Halberd) (p53) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Woestave 戟 (Halberd) (p53) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 38 Required Level: 19
+- **Properties**: +50% Faster Hit Recovery +30 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks -50% Target Defense +50% Chance of Crushing Blow +50% Deadly Strike Freezes target +1 Slows Target by +50%
+
+### The Grim Reaper 征战镰刀 (War Scythe) (p54) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Grim Reaper 征战镰刀 (War Scythe) (p54) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 20
+- **Properties**: +(50 to 100)% Enhanced Damage 100% Chance to Cast Level 20 Magic Surge when you Kill an Enemy 5% Chance to Cast Level 20 Hell's Gate on Striking 1% Chance to Cast Level 10 Time Lapse when Struck +(10 to 20)% to Magic Spell Damage +(20 to 40)% Chance of Crushing Blow
+
+### The Meat Scraper 钩斧 (Lochaber Axe) (q48) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Meat Scraper 钩斧 (Lochaber Axe) (q48) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 28
+- **Properties**: +(200 to 300)% Enhanced Damage 20% Chance to Cast Level 30 Find Rejuvenation when you Kill an Enemy +(40 to 50)% Increased Attack Speed Increase Maximum Life +(40 to 50)% +(10 to 15) Life on Striking +(10 to 20)% Increased Quantity of Items Found +(100 to 150)% Better Chance of Getting Magic Items
+
+### Blackleach Blade 钩镰 (Bill) (q49) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blackleach Blade 钩镰 (Bill) (q49) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: +(100 to 200)% Enhanced Damage 3% Chance to Cast Level 50 Weaken on Striking 10% Chance to Cast Level 30 Howl when Struck 10% Chance to Cast Level 30 Taunt when Struck Slows Target by +25% +(5 to 10) Mana on Striking Socketed (3)
+
+### Athena's Wrath 战斗镰刀 (Battle Scythe) (q50) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Athena's Wrath 战斗镰刀 (Battle Scythe) (q50) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 29
+- **Properties**: 10% Chance to Cast Level 20 Thrown Axe on Striking +(2 to 4) to Druid Skill Levels +(40 to 50)% Increased Attack Speed +1.5 to Maximum Damage to Attacks (Based on Character Level) +(15 to 20) To Maul (Druid Only) +(15 to 20) To Feral Rage (Druid Only) +(40 to 50)% Bonus to Dexterity
+
+### Pierre Tombale Couant 战戟 (Partizan) (q51) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Pierre Tombale Couant 战戟 (Partizan) (q51) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 51 Required Level: 30
+- **Properties**: +(150 to 250)% Enhanced Damage 15% Chance to Cast Level 30 Stun on Melee Attack 15% Chance to Cast Level 30 Fury on Melee Attack 15% Chance to Cast Level 30 Zeal on Melee Attack +1 to All Skills +30% Faster Run/Walk +30% Increased Attack Speed +30% Chance of Crushing Blow +30% Deadly Strike +(10 to 20) To Weapon Mastery
+
+### Husoldal Evo 渡鸦喙 (Bec-de-Corbin) (q52) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Husoldal Evo 渡鸦喙 (Bec-de-Corbin) (q52) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 52 Required Level: 30
+- **Properties**: 10% Chance to Cast Level 40 Monsoon on Melee Attack 2% Chance to Cast Level 40 Frozen Blast on Striking 25% Chance to Cast Level 40 Ice Explosion when you Kill an Enemy -(30 to 40)% to Enemy Cold Resistance Replenish Life +1000 All Resistances +(40 to 50) Damage Reduced by (30 to 40)
+
+### Grim's Burning Dead 阴森镰刀 (Grim Scythe) (q53) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Grim's Burning Dead 阴森镰刀 (Grim Scythe) (q53) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 52 Required Level: 31
+- **Properties**: 25% Chance to Cast Level 40 Fire Enhanced Spike Nova when you Kill an Enemy +2% Enhanced Maximum Damage (Based on Character Level) +(1 to 400) to Maximum Damage to Attacks +(100 to 200)% Bonus to Attack Rating -(40 to 50)% to Enemy Fire Resistance Replenish Life +(800 to 1000) +(5 to 10) Life on Striking Requirements +200%
+
+### Stormspire 巨型斩镰 (Giant Thresher) (7wc) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stormspire 巨型斩镰 (Giant Thresher) (7wc) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 78 Required Level: 76
+- **Properties**: You have a 50% chance on melee attack to unleash a flurry of lightning bolts that arc and return to you. Each bolt that returns successfully empowers the next flurry to release more bolts. Each bolt deals 25% weapon damage as lightning Adds 1-2000 Lightning Damage to Attacks +50% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +(200 to 300) to Maximum Damage to Attacks +(400 to 500) to Attack Rating -(30 to 50)% to Enemy Lightning Resistance +(1 to 2) Life on Striking Lightning Resist +75%
+
+### Tomb Reaver 绝秘斧 (Cryptic Axe) (7pa) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Tomb Reaver 绝秘斧 (Cryptic Axe) (7pa) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 86 Required Level: 84
+- **Properties**: Enemies you kill have a 1% chance to drop a big pile of gold The gold dropped is not affected by gold find Ethereal (Cannot be Repaired) +(200 to 300)% Enhanced Damage 17% Chance to Cast Level 45 Reap Souls when you Kill an Enemy +(100 to 200) Life after each Kill +(1 to 300)% Better Chance of Getting Magic Items Socketed (1 to 6)
+
+### The Reaper's Toll 锐利之斧 (Thresher) (7s8) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Reaper's Toll 锐利之斧 (Thresher) (7s8) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 83 Required Level: 67
+- **Properties**: At maximum stacks, unleash a barrage of souls on melee attacks dealing 25% weapon damage, half converted to magic Stacks reset after 5 seconds Gain a soul stack on kill. At 100 stacks, you have a 25% chance to crit for 2% bonus total damage per 1% deadly strike +4% Enhanced Maximum Damage (Based on Character Level) +4 to Maximum Damage to Attacks (Based on Character Level) +(50 to 100)% Deadly Strike Slows Target by +(30 to 40)% Physical Resist: +(10 to 30)% +(100 to 200) Life after each Kill
+
+### Bonehew 巨魔斧 (Ogre Axe) (7o7) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bonehew 巨魔斧 (Ogre Axe) (7o7) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 72 Required Level: 51
+- **Properties**: You gain 1%-2% bleed damage over 1 second for every 2% physical spell damage +(200 to 300)% Enhanced Damage 5% Chance to Cast Level 60 Corpse Explosion on Striking +40% Increased Attack Speed +150 to Minimum Damage to Attacks +200 to Maximum Damage to Attacks -(30 to 50)% Target Defense +(100 to 200)% Bonus to Attack Rating +(1 to 10) To Physical Mastery +(150 to 300) to Life +(100 to 200) Life after each Kill
+
+## 分类：法杖 (Staff)
+
+### Zann Esu's Raiment 短杖 (Short Staff) (sst) Gamble Item: 短杖 (Short Staff) (sst)
+- **Name**: Zann Esu's Raiment 短杖 (Short Staff) (sst) Gamble Item: 短杖 (Short Staff) (sst)
+- **Stats**: Item Level: 2 Required Level: 5
+- **Properties**: +2 to Cold Skills +(15 to 30) to Life +1 to Life (Based on Character Level) +(15 to 30) to Mana +2 to Mana (Based on Character Level) All Resistances +(10 to 25)
+
+### The Fradstik 长杖 (Long Staff) (lst) Gamble Item: 长杖 (Long Staff) (lst)
+- **Name**: The Fradstik 长杖 (Long Staff) (lst) Gamble Item: 长杖 (Long Staff) (lst)
+- **Stats**: Item Level: 9 Required Level: 9
+- **Properties**: +1 to Fire Skills +(10 to 30)% Faster Cast Rate +(3 to 6) To Fire Ball (Sorceress Only) +(3 to 6) To Fire Bolt (Sorceress Only) +4 Defense (Based on Character Level) +(45 to 90) Defense
+
+### Phenom's Rule 木节法杖 (Gnarled Staff) (cst) Gamble Item: 木节法杖 (Gnarled Staff) (cst)
+- **Name**: Phenom's Rule 木节法杖 (Gnarled Staff) (cst) Gamble Item: 木节法杖 (Gnarled Staff) (cst)
+- **Stats**: Item Level: 16 Required Level: 18
+- **Properties**: -50% Base Run/Walk Speed +(1 to 2) to All Skills -20% Faster Cast Rate +(40 to 50)% to Spell Damage Half Freeze Duration +(10 to 20) to Mana after each Kill
+
+### Morquan's Aura 战斗法杖 (Battle Staff) (bst) Gamble Item: 战斗法杖 (Battle Staff) (bst)
+- **Name**: Morquan's Aura 战斗法杖 (Battle Staff) (bst) Gamble Item: 战斗法杖 (Battle Staff) (bst)
+- **Stats**: Item Level: 23 Required Level: 21
+- **Properties**: Level (1 to 5) Salvation Aura When Equipped +(1 to 2) to Sorceress Skill Levels +(10 to 20)% Faster Cast Rate Replenish Life +(100 to 200) Physical Resist: +(10 to 20)% +(10 to 20) to Mana after each Kill
+
+### Yoyo's Sanity 征战法杖 (War Staff) (wst) Gamble Item: 征战法杖 (War Staff) (wst)
+- **Name**: Yoyo's Sanity 征战法杖 (War Staff) (wst) Gamble Item: 征战法杖 (War Staff) (wst)
+- **Stats**: Item Level: 30 Required Level: 28
+- **Properties**: Every 5 seconds you gain 100% spell damage attuned to fire, cold or lightning +(0 to 1) to All Skills +(0 to 40)% Faster Cast Rate -(0 to 10)% to Enemy Fire Resistance -(0 to 10)% to Enemy Cold Resistance -(0 to 10)% to Enemy Lightning Resistance +(0 to 40) to All Attributes Regenerate Mana +(0 to 100)%
+
+### Staff of the Horadrim 棍杖 (Jo Staff) (8ss) Gamble Item: 短杖 (Short Staff) (sst)
+- **Name**: Staff of the Horadrim 棍杖 (Jo Staff) (8ss) Gamble Item: 短杖 (Short Staff) (sst)
+- **Stats**: Item Level: 27 Required Level: 28
+- **Properties**: Weapon Mastery Applied +(5 to 10) To Zap (Sorceress Only) +(5 to 10) To Scorch (Sorceress Only) +(5 to 10) To Ice Bolt (Sorceress Only) +(5 to 10) To Raging Gale (Sorceress Only) +(5 to 10) To Fire Bolt (Sorceress Only) +(5 to 10) To Telekinesis (Sorceress Only) All Resistances +(20 to 30) Damage Reduced by (10 to 20)
+
+### The Staff of Aesculapius 长杖 (Quarterstaff) (8ls) Gamble Item: 长杖 (Long Staff) (lst)
+- **Name**: The Staff of Aesculapius 长杖 (Quarterstaff) (8ls) Gamble Item: 长杖 (Long Staff) (lst)
+- **Stats**: Item Level: 34 Required Level: 31
+- **Properties**: Level (5 to 10) Cleansing Aura When Equipped +(1 to 2) to Poison Skills +(50 to 100) to Life Replenish Life +(100 to 200) Regenerate Mana +(80 to 100)% Poison Length Reduced by +(50 to 75)% Curse Duration Reduced by 50%
+
+### Doomspire 杉木法杖 (Cedar Staff) (8cs) Gamble Item: 木节法杖 (Gnarled Staff) (cst)
+- **Name**: Doomspire 杉木法杖 (Cedar Staff) (8cs) Gamble Item: 木节法杖 (Gnarled Staff) (cst)
+- **Stats**: Item Level: 41 Required Level: 35
+- **Properties**: +(150 to 200)% Enhanced Damage +3 to All Skills +30% Increased Attack Speed +30% Faster Cast Rate +2 to Maximum Damage to Attacks (Based on Character Level) +(10 to 15)% Physical Damage Leeched as Mana +1.5 to Life (Based on Character Level) +1.5 to Mana (Based on Character Level) Regenerate Mana +(25 to 75)% All Resistances +30
+
+### The Staff of Erana 哥德法杖 (Gothic Staff) (8bs) Gamble Item: 战斗法杖 (Battle Staff) (bst)
+- **Name**: The Staff of Erana 哥德法杖 (Gothic Staff) (8bs) Gamble Item: 战斗法杖 (Battle Staff) (bst)
+- **Stats**: Item Level: 47 Required Level: 39
+- **Properties**: +4 to Sorceress Skill Levels +(10 to 20) To Power Overwhelming (Sorceress Only) +10 Defense (Based on Character Level) +1000 Defense Regenerate Mana +(250 to 500)% All Resistances +50 +(25 to 50) Life after each Kill Requirements +100%
+
+### Tal Rasha's Walking Stick 符文法杖 (Rune Staff) (8ws) Gamble Item: 征战法杖 (War Staff) (wst)
+- **Name**: Tal Rasha's Walking Stick 符文法杖 (Rune Staff) (8ws) Gamble Item: 征战法杖 (War Staff) (wst)
+- **Stats**: Item Level: 49 Required Level: 41
+- **Properties**: 25% Chance to Cast Level 2 Time Lapse when Struck +(2 to 4) to All Skills +(40 to 50)% Faster Cast Rate Replenish Life +(300 to 500) Increase Maximum Mana +(20 to 40)% Regenerate Mana +(50 to 150)% All Resistances +(50 to 75) Damage Reduced by (30 to 50)
+
+### Burning Sands 长老手杖 (Elder Cane) (1ss) Gamble Item: 短杖 (Short Staff) (sst)
+- **Name**: Burning Sands 长老手杖 (Elder Cane) (1ss) Gamble Item: 短杖 (Short Staff) (sst)
+- **Stats**: Item Level: 52 Required Level: 59
+- **Properties**: 17% Chance to Cast Level 50 Raging Gale when you Kill an Enemy 17% Chance to Cast Level 50 Scorch when you Kill an Enemy +(20 to 40)% Faster Run/Walk +(20 to 40)% Faster Cast Rate -(15 to 30)% to Enemy Fire Resistance -(15 to 30)% to Enemy Cold Resistance +1 To Fire Mastery +1 To Cold Mastery Cannot Be Frozen
+
+### Magelord's Assistant 神秘法杖 (Mystic Staff) (1ls) Gamble Item: 长杖 (Long Staff) (lst)
+- **Name**: Magelord's Assistant 神秘法杖 (Mystic Staff) (1ls) Gamble Item: 长杖 (Long Staff) (lst)
+- **Stats**: Item Level: 59 Required Level: 63
+- **Properties**: Level (5 to 10) Meditation Aura When Equipped Level (5 to 10) Resist Fire Aura When Equipped Level (5 to 10) Resist Cold Aura When Equipped Level (5 to 10) Resist Lightning Aura When Equipped Level (10 to 20) Conviction Aura When Equipped +(20 to 40)% to Summon Damage +(20 to 30) To Raise Skeletal Mage +(20 to 30) To Skeleton Mastery
+
+### The Protector Petrified 法杖 (Staff) (1cs) Gamble Item: 木节法杖 (Gnarled Staff) (cst)
+- **Name**: The Protector Petrified 法杖 (Staff) (1cs) Gamble Item: 木节法杖 (Gnarled Staff) (cst)
+- **Stats**: Item Level: 66 Required Level: 67
+- **Properties**: +(100 to 200)% Enhanced Damage +4 to All Skills +40% Increased Attack Speed +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +3.5 to Maximum Damage to Attacks (Based on Character Level) +1% Deadly Strike (Based on Character Level) +(5 to 10) To Shock Armor +(5 to 10) To Shiver Armor +(5 to 10) To Fire Armor +1.5 to Life (Based on Character Level) Physical Resist: +30%
+
+### Dragon Staff 法师法杖 (Mage Staff) (1bs) Gamble Item: 战斗法杖 (Battle Staff) (bst)
+- **Name**: Dragon Staff 法师法杖 (Mage Staff) (1bs) Gamble Item: 战斗法杖 (Battle Staff) (bst)
+- **Stats**: Item Level: 73 Required Level: 71
+- **Properties**: Weapon Mastery Applied 25% Chance to Cast Level 60 Fanatic Swing on Melee Attack -(40 to 50)% Target Defense +(400 to 500) to Attack Rating -(20 to 30)% to Enemy Fire Resistance -(20 to 30)% to Enemy Cold Resistance -(20 to 30)% to Enemy Lightning Resistance +1 To Fire Mastery +1 To Cold Mastery +1 To Lightning Mastery +(10 to 20) To Whirlwind +(2 to 3) Mana on Striking +(4 to 5) Life on Striking
+- **Notes**: Mana Blade Variant
+
+### Vizjereis' Knowledge 奥术法杖 (Arcane Staff) (1ws) Gamble Item: 征战法杖 (War Staff) (wst)
+- **Name**: Vizjereis' Knowledge 奥术法杖 (Arcane Staff) (1ws) Gamble Item: 征战法杖 (War Staff) (wst)
+- **Stats**: Item Level: 80 Required Level: 75
+- **Properties**: Every kill grants you 1% experience gained for 5 seconds, up to 100% +7 to Sorceress Skill Levels +60% Faster Cast Rate +(20 to 30) To Athulua's Wisdom +2000 Defense +(200 to 250) to Vitality +(200 to 250) to Energy +(20 to 30)% Bonus to Energy Replenish Life +(500 to 1000) Regenerate Mana +(200 to 250)%
+
+### Bane Ash 短杖 (Short Staff) (p55) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bane Ash 短杖 (Short Staff) (p55) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 7 Required Level: 3
+- **Properties**: 50% Chance to Cast Level 3 Scorch on Casting a Skill +(1 to 3) to Fire Skills +(10 to 20)% Faster Cast Rate Regenerate Mana +(50 to 100)% Fire Resist +(30 to 50)% +(10 to 20) Life after each Kill
+
+### Serpent Lord 长杖 (Long Staff) (p56) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Serpent Lord 长杖 (Long Staff) (p56) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 12 Required Level: 6
+- **Properties**: Adds 200-300 Poison Damage to Attacks over 1 Seconds 100% Chance to Cast Level 5 Poison Surge when you Kill an Enemy +100% Physical Damage Leeched as Mana -(15 to 20)% to Enemy Poison Resistance +1 To Charge Poison Resist +50%
+
+### Spire of Lazarus 木节法杖 (Gnarled Staff) (p57) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Spire of Lazarus 木节法杖 (Gnarled Staff) (p57) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 24 Required Level: 12
+- **Properties**: 100% Chance to Cast Level 10 Lightning Surge when you Kill an Enemy 1% Chance to Cast Level 25 Time Lapse when Struck +(5 to 10) To Conduit (Sorceress Only) +(5 to 10) To Storm Nexus (Sorceress Only) +5% to Maximum Lightning Resist Lightning Resist +75% +(20 to 30) to Mana after each Kill
+
+### The Salamander 战斗法杖 (Battle Staff) (p58) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Salamander 战斗法杖 (Battle Staff) (p58) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 28 Required Level: 14
+- **Properties**: 25% Chance to Cast Level 5 Firestorm when you Kill an Enemy +1 to All Skills +(1 to 2) to Fire Skills +(20 to 40)% Faster Cast Rate -(10 to 15)% to Enemy Fire Resistance Replenish Life +300 Cold Resist -20% Fire Resist +75%
+
+### The Iron Jang Bong 征战法杖 (War Staff) (p59) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Iron Jang Bong 征战法杖 (War Staff) (p59) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 38 Required Level: 19
+- **Properties**: 3% Chance to Cast Level 40 Wind Surge when you Kill an Enemy 25% Chance to Cast Level 10 Sandstorm when you Kill an Enemy 100% Chance to Cast Level 5 Warm Up when you Kill an Enemy +25% to Minimum Bleed Damage to Attacks +50% to Maximum Bleed Damage to Attacks +(10 to 20)% to Physical Spell Damage +(5 to 10) To Twister (Druid Only) Physical Resist: +(10 to 20)%
+
+### Razorswitch 棍杖 (Jo Staff) (q54) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Razorswitch 棍杖 (Jo Staff) (q54) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 21
+- **Properties**: Level (25 to 30) Thorns Aura When Equipped +(2 to 3) to All Skills +30% Faster Cast Rate +(150 to 200) to Life +(150 to 200) to Mana All Resistances +50 Magic Damage Reduced by (20 to 30)
+
+### Ribcracker 长杖 (Quarterstaff) (q55) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ribcracker 长杖 (Quarterstaff) (q55) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 31
+- **Properties**: +(1 to 300)% Enhanced Damage 33% Chance to Cast Level 20 Stun on Melee Attack +50% Increased Attack Speed +50% Faster Hit Recovery +(1 to 250) to Minimum Damage to Attacks +(1 to 100)% Chance of Crushing Blow +300% Enhanced Defense +(200 to 300) Defense +(1 to 100) to Strength +(1 to 100) to Dexterity
+
+### Chromatic Ire 杉木法杖 (Cedar Staff) (q56) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Chromatic Ire 杉木法杖 (Cedar Staff) (q56) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 43 Required Level: 25
+- **Properties**: +(1 to 3) to All Skills +(30 to 40)% Faster Cast Rate +1 To Fire Mastery +1 To Cold Mastery +1 To Lightning Mastery Increase Maximum Life +(40 to 50)% Increase Maximum Mana +(40 to 50)% Socketed (2 to 3)
+
+### Warpspear 哥德法杖 (Gothic Staff) (q57) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Warpspear 哥德法杖 (Gothic Staff) (q57) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 27
+- **Properties**: 50% Chance to Cast Level 40 Time Stop when you Kill an Enemy +(1 to 2) to All Skills -(20 to 30)% to Enemy Lightning Resistance -(20 to 30)% to Enemy Cold Resistance +1 To Teleport +(15 to 20) To Energy Shield (Sorceress Only) Increase Maximum Mana +(80 to 100)%
+
+### Skull Collector 符文法杖 (Rune Staff) (q58) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Skull Collector 符文法杖 (Rune Staff) (q58) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 28
+- **Properties**: 75% Chance to Cast Level 40 Bone Spirit when you Kill an Enemy 17% Chance to Cast Level 40 Bone Armor when Struck +(1 to 5) To Magic Mastery +(10 to 50)% Bonus to Energy +(75 to 150) Life after each Kill +(25 to 75) to Mana after each Kill
+
+### Mang Song's Lesson 统御者法杖 (Archon Staff) (6ws) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Mang Song's Lesson 统御者法杖 (Archon Staff) (6ws) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 86 Required Level: 65
+- **Properties**: Gain 1% total spell damage for every 2 unspent skill points Gain 1 life and mana for every point of your lowest elemental spell damage +(3 to 6) to All Skills +(5 to 10)% Dodge Chance +1 To Fire Mastery +1 To Cold Mastery +1 To Lightning Mastery +1 To Teleport Increase Maximum Life +(20 to 30)% Increase Maximum Mana +(20 to 30)% +50% to Experience Gained
+
+### Ondal's Wisdom 长者法杖 (Elder Staff) (6cs) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ondal's Wisdom 长者法杖 (Elder Staff) (6cs) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 74 Required Level: 52
+- **Properties**: Your spells have a 10% chance to crit for 1% more total damage for every 1% experience gained 25% Chance to Cast Level 60 Elemental Nova on Casting a Skill 1% Chance to Cast Level 45 Battle Command when you Kill an Enemy +(1 to 3) to All Skills +50% Faster Cast Rate +(500 to 1000) Defense +(50 to 150) to Energy +(20 to 30)% Bonus to Energy Magic Damage Reduced by (30 to 40)
+
+## 分类：弓 (Bow)
+
+### Frostarc 短弓 (Short Bow) (sbw) Gamble Item: 短弓 (Short Bow) (sbw)
+- **Name**: Frostarc 短弓 (Short Bow) (sbw) Gamble Item: 短弓 (Short Bow) (sbw)
+- **Stats**: Item Level: 2 Required Level: 3
+- **Properties**: Adds 10-15 Cold Damage to Attacks over 8 Seconds +(10 to 20)% Increased Attack Speed +5 to Minimum Damage to Attacks +50 to Attack Rating +4 to Maximum Cold Damage to Attacks (Based on Character Level) +(1 to 4) To Cold Arrow (Amazon Only) Knockback +(10 to 20) to Mana +1 to Mana (Based on Character Level) Socketed (1 to 2)
+
+### Firebrander 猎弓 (Hunter's Bow) (hbw) Gamble Item: 猎弓 (Hunter's Bow) (hbw)
+- **Name**: Firebrander 猎弓 (Hunter's Bow) (hbw) Gamble Item: 猎弓 (Hunter's Bow) (hbw)
+- **Stats**: Item Level: 5 Required Level: 9
+- **Properties**: Adds 20-40 Fire Damage to Attacks +(70 to 100)% Enhanced Damage 5% Chance to Cast Level 1 Fire Surge on Striking +100 to Attack Rating +4 to Maximum Fire Damage to Attacks (Based on Character Level) Fire Resist +20% Fire Resist +1% (Based on Character Level)
+
+### Bakou's Sharpshooter 长弓 (Long Bow) (lbw) Gamble Item: 长弓 (Long Bow) (lbw)
+- **Name**: Bakou's Sharpshooter 长弓 (Long Bow) (lbw) Gamble Item: 长弓 (Long Bow) (lbw)
+- **Stats**: Item Level: 9 Required Level: 14
+- **Properties**: +30% Increased Attack Speed +(20 to 30) to Minimum Damage to Attacks +(100 to 200) to Attack Rating +100% Deadly Strike +(1 to 3) To Multiple Shot +(20 to 30) to Dexterity +1 Mana on Striking
+
+### Ancient Piercer 战斗短弓 (Short Battle Bow) (sbb) Gamble Item: 战斗短弓 (Short Battle Bow) (sbb)
+- **Name**: Ancient Piercer 战斗短弓 (Short Battle Bow) (sbb) Gamble Item: 战斗短弓 (Short Battle Bow) (sbb)
+- **Stats**: Item Level: 16 Required Level: 25
+- **Properties**: +(120 to 170)% Enhanced Damage +30% Increased Attack Speed +50% Piercing Attack +(10 to 15) to Minimum Damage to Attacks +(20 to 20) to Maximum Damage to Attacks +200% Damage to Undead +10 To Inner Sight (Amazon Only) -10 to Monster Defense Per Hit +20 to Life Regenerate Mana +40%
+
+### Plaguebearer 复合弓 (Composite Bow) (cbw) Gamble Item: 复合弓 (Composite Bow) (cbw)
+- **Name**: Plaguebearer 复合弓 (Composite Bow) (cbw) Gamble Item: 复合弓 (Composite Bow) (cbw)
+- **Stats**: Item Level: 12 Required Level: 20
+- **Properties**: +(40 to 80)% Enhanced Damage Adds 500 Poison Damage to Attacks over 10.24 Seconds 17% Chance to Cast Level 5 Poison Nova when Struck 5% Chance to Cast Level 5 Poison Surge on Striking 17% Chance to Cast Level 5 Pierce Flesh & Bone when you Kill an Enemy +(20 to 30)% Increased Attack Speed +(5 to 10)% Physical Damage Leeched as Mana
+
+### Quiveraiden 战斗长弓 (Long Battle Bow) (lbb) Gamble Item: 战斗长弓 (Long Battle Bow) (lbb)
+- **Name**: Quiveraiden 战斗长弓 (Long Battle Bow) (lbb) Gamble Item: 战斗长弓 (Long Battle Bow) (lbb)
+- **Stats**: Item Level: 19 Required Level: 26
+- **Properties**: +(75 to 150)% Enhanced Damage 5% Chance to Cast Level 10 Arrow on Striking 3% Chance to Cast Level 15 Inner Sight on Striking +1 to All Skills +20% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level)
+
+### Sparkraven 征战短弓 (Short War Bow) (swb) Gamble Item: 征战短弓 (Short War Bow) (swb)
+- **Name**: Sparkraven 征战短弓 (Short War Bow) (swb) Gamble Item: 征战短弓 (Short War Bow) (swb)
+- **Stats**: Item Level: 23 Required Level: 27
+- **Properties**: 5% Chance to Cast Level 10 Lightning Surge on Striking +(1 to 2) to All Skills +100% Piercing Attack Ignore Target's Defense +(100 to 300) to Attack Rating +(5 to 10)% Physical Damage Leeched as Mana -(5 to 15)% to Enemy Lightning Resistance +(5 to 10) To Multiple Shot
+
+### Bow of the Stars 征战长弓 (Long War Bow) (lwb) Gamble Item: 征战长弓 (Long War Bow) (lwb)
+- **Name**: Bow of the Stars 征战长弓 (Long War Bow) (lwb) Gamble Item: 征战长弓 (Long War Bow) (lwb)
+- **Stats**: Item Level: 33 Required Level: 28
+- **Properties**: +(100 to 200)% Enhanced Damage 5% Chance to Cast Level 10 Magic Arrow on Striking 3% Chance to Cast Level 15 Petrify on Striking +(1 to 2) to Amazon Skill Levels +1 to Dexterity (Based on Character Level) +1 to Life (Based on Character Level) +1 to Mana (Based on Character Level)
+
+### Rotstring 锐弓 (Edge Bow) (8sb) Gamble Item: 短弓 (Short Bow) (sbw)
+- **Name**: Rotstring 锐弓 (Edge Bow) (8sb) Gamble Item: 短弓 (Short Bow) (sbw)
+- **Stats**: Item Level: 27 Required Level: 28
+- **Properties**: +(100 to 120)% Enhanced Damage Adds 300-600 Poison Damage to Attacks over 2 Seconds 5% Chance to Cast Level 10 Poison Nova on Striking 17% Chance to Cast Level 10 Poison Explosion when you Kill an Enemy +(20 to 30)% Increased Attack Speed -50% Target Defense +(200 to 300) to Attack Rating -(10 to 15)% to Enemy Poison Resistance
+
+### Raven's Cord 剃刀弓 (Razor Bow) (8hb) Gamble Item: 猎弓 (Hunter's Bow) (hbw)
+- **Name**: Raven's Cord 剃刀弓 (Razor Bow) (8hb) Gamble Item: 猎弓 (Hunter's Bow) (hbw)
+- **Stats**: Item Level: 30 Required Level: 31
+- **Properties**: 20% Chance to Cast Level 20 Fire Enhanced Arrow on Striking +(60 to 80)% Increased Attack Speed +(20 to 30) to Minimum Damage to Attacks +(31 to 50) to Maximum Damage to Attacks -(10 to 20)% to Enemy Fire Resistance +1 Mana on Striking Requirements +(50 to 100)%
+
+### Titan's Wake 杉木弓 (Cedar Bow) (8lb) Gamble Item: 长弓 (Long Bow) (lbw)
+- **Name**: Titan's Wake 杉木弓 (Cedar Bow) (8lb) Gamble Item: 长弓 (Long Bow) (lbw)
+- **Stats**: Item Level: 34 Required Level: 33
+- **Properties**: +(300 to 400)% Enhanced Damage 5% Chance to Cast Level 40 Wind Surge on Striking 3% Chance to Cast Level 30 Inner Sight on Striking 5% Chance to Cast Level 30 Sandstorm on Striking 17% Chance to Cast Level 30 Taunt when Struck -20% Faster Run/Walk -20% Increased Attack Speed +100% Piercing Attack +(5 to 10) To Physical Mastery +(20 to 30) To Tornado Shot Requirements +300%
+
+### The Harp of Souls 双曲弓 (Double Bow) (8cb) Gamble Item: 复合弓 (Composite Bow) (cbw)
+- **Name**: The Harp of Souls 双曲弓 (Double Bow) (8cb) Gamble Item: 复合弓 (Composite Bow) (cbw)
+- **Stats**: Item Level: 37 Required Level: 36
+- **Properties**: 3% Chance to Cast Level 30 War Cry on Striking 5% Chance to Cast Level 30 Howl when Struck Level (10 to 20) Sanctuary Aura When Equipped +(20 to 40)% Increased Attack Speed +(100 to 300)% Damage to Demons +(100 to 300)% Damage to Undead +(20 to 30)% to Magic Spell Damage +(10 to 20) To Strafe Damage Reduced by (10 to 30) +(30 to 50) Life after each Kill
+
+### The Keening 攻城短弓 (Short Siege Bow) (8s8) Gamble Item: 战斗短弓 (Short Battle Bow) (sbb)
+- **Name**: The Keening 攻城短弓 (Short Siege Bow) (8s8) Gamble Item: 战斗短弓 (Short Battle Bow) (sbb)
+- **Stats**: Item Level: 41 Required Level: 39
+- **Properties**: +(100 to 200)% Enhanced Damage 25% Chance to Cast Level 30 Freezing Arrow when you Kill an Enemy Level (5 to 10) Cold Damage Aura Aura When Equipped +(30 to 40)% Increased Attack Speed -(10 to 15)% to Enemy Cold Resistance +(5 to 15) To Sharpened Focus (Amazon Only) Cold Resist +(30 to 50)% Fire Resist +(30 to 50)%
+
+### Eaglehorn 攻城长弓 (Large Siege Bow) (8l8) Gamble Item: 战斗长弓 (Long Battle Bow) (lbb)
+- **Name**: Eaglehorn 攻城长弓 (Large Siege Bow) (8l8) Gamble Item: 战斗长弓 (Long Battle Bow) (lbb)
+- **Stats**: Item Level: 44 Required Level: 41
+- **Properties**: +100% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +(50 to 100) to Maximum Damage to Attacks +100% Bonus to Attack Rating +(150 to 250) to Dexterity +(10 to 30)% Bonus to Dexterity Requirements -100%
+
+### Zerae's Gift 符文弓 (Rune Bow) (8sw) Gamble Item: 征战短弓 (Short War Bow) (swb)
+- **Name**: Zerae's Gift 符文弓 (Rune Bow) (8sw) Gamble Item: 征战短弓 (Short War Bow) (swb)
+- **Stats**: Item Level: 48 Required Level: 43
+- **Properties**: 25% Chance to Cast Level 40 Lightning Surge when you Kill an Enemy Level (2 to 8) Lightning Damage Aura Aura When Equipped +(40 to 50)% Increased Attack Speed +(100 to 200)% Bonus to Attack Rating +(200 to 400) to Attack Rating +1 to Minimum Lightning Damage to Attacks +(500 to 1000) to Maximum Lightning Damage to Attacks -(10 to 15)% to Enemy Lightning Resistance +(10 to 20) To Lightning Arrow (Amazon Only)
+
+### Heartseeker 哥德弓 (Gothic Bow) (8lw) Gamble Item: 征战长弓 (Long War Bow) (lwb)
+- **Name**: Heartseeker 哥德弓 (Gothic Bow) (8lw) Gamble Item: 征战长弓 (Long War Bow) (lwb)
+- **Stats**: Item Level: 54 Required Level: 46
+- **Properties**: +(50 to 100)% Piercing Attack +3% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) +50% Chance of Crushing Blow +(10 to 20) To Legendary Arrow +30 to Pierce (All Classes)
+
+### Karaniis' Bow of Incandescence 蛛丝弓 (Spiderwoven Bow) (1sb) Gamble Item: 短弓 (Short Bow) (sbw)
+- **Name**: Karaniis' Bow of Incandescence 蛛丝弓 (Spiderwoven Bow) (1sb) Gamble Item: 短弓 (Short Bow) (sbw)
+- **Stats**: Item Level: 52 Required Level: 59
+- **Properties**: 5% Chance to Cast Level 50 Lightning Surge on Striking 25% Chance to Cast Level 50 Fire Surge when you Kill an Enemy 2% Chance to Cast Level 40 Death Sentry on Striking Level (5 to 10) Fire Damage Aura Aura When Equipped +(30 to 50)% Increased Attack Speed -(50 to 100)% Target Defense -(10 to 20)% to Enemy Fire Resistance -(10 to 20)% to Enemy Lightning Resistance +(1 to 5) To Lightning Mastery
+
+### Gnat Sting 锐利弓 (Sharp Bow) (1hb) Gamble Item: 猎弓 (Hunter's Bow) (hbw)
+- **Name**: Gnat Sting 锐利弓 (Sharp Bow) (1hb) Gamble Item: 猎弓 (Hunter's Bow) (hbw)
+- **Stats**: Item Level: 55 Required Level: 61
+- **Properties**: +(270 to 310)% Enhanced Damage 20% Chance to Cast Level 25 Arrow on Striking +100% Increased Attack Speed +100% Piercing Attack +(15 to 30) to Minimum Damage to Attacks
+
+### Bloodraven's Arch 暗影弓 (Shade Bow) (1lb) Gamble Item: 长弓 (Long Bow) (lbw)
+- **Name**: Bloodraven's Arch 暗影弓 (Shade Bow) (1lb) Gamble Item: 长弓 (Long Bow) (lbw)
+- **Stats**: Item Level: 59 Required Level: 62
+- **Properties**: +(300 to 400)% Enhanced Damage +(1 to 3) to All Skills +(30 to 50)% Increased Attack Speed +(100 to 200)% Bonus to Attack Rating +(20 to 40)% to Summon Life +(50 to 100)% to Summon Damage +(10 to 20) To Summon Skeleton King +(10 to 20) To Skeleton Mastery +(20 to 40) To Raise Skeletal Mage +(20 to 30) To Sharpened Focus (Amazon Only)
+
+### Moonbeam 黑暗弓 (Dark Bow) (1cb) Gamble Item: 复合弓 (Composite Bow) (cbw)
+- **Name**: Moonbeam 黑暗弓 (Dark Bow) (1cb) Gamble Item: 复合弓 (Composite Bow) (cbw)
+- **Stats**: Item Level: 62 Required Level: 65
+- **Properties**: 1% Chance to Cast Level 60 Fist of the Heavens on Striking 3% Chance to Cast Level 60 Petrify on Striking +(40 to 60)% Faster Run/Walk +(40 to 60)% Increased Attack Speed +(5 to 10)% Dodge Chance +(1 to 10) To Magic Mastery +1 To Delayed Teleport +1 Mana on Striking
+
+### Undead's Blight 盗贼弓 (Rogue Bow) (1s8) Gamble Item: 战斗短弓 (Short Battle Bow) (sbb)
+- **Name**: Undead's Blight 盗贼弓 (Rogue Bow) (1s8) Gamble Item: 战斗短弓 (Short Battle Bow) (sbb)
+- **Stats**: Item Level: 66 Required Level: 67
+- **Properties**: Attacks Ignore All Resistances of the Undead +(200 to 250)% Enhanced Damage 2% Chance to Cast Level 40 Holy Rain on Striking Level (20 to 30) Sanctuary Aura When Equipped +(1 to 2) to All Skills +3 to Maximum Damage to Attacks (Based on Character Level) +(800 to 1000)% Damage to Undead +(800 to 1000) to Attack Rating against Undead
+
+### Wild Airs of the Elements 神射弓 (Marksman Bow) (1l8) Gamble Item: 战斗长弓 (Long Battle Bow) (lbb)
+- **Name**: Wild Airs of the Elements 神射弓 (Marksman Bow) (1l8) Gamble Item: 战斗长弓 (Long Battle Bow) (lbb)
+- **Stats**: Item Level: 69 Required Level: 70
+- **Properties**: Every second, shoot a random elemental arrow at a nearby enemy The aura level determines the level of the arrows 10% Chance to Cast Level 60 Fire Surge when you Kill an Enemy 10% Chance to Cast Level 60 Cold Surge when you Kill an Enemy 10% Chance to Cast Level 60 Lightning Surge when you Kill an Enemy Level (25 to 50) Wild Airs of the Elements Aura When Equipped +80% Faster Run/Walk +(20 to 40)% Increased Attack Speed -(20 to 40)% to Enemy Fire Resistance -(20 to 40)% to Enemy Cold Resistance -(20 to 40)% to Enemy Lightning Resistance
+
+### The Guardian 奥术弓 (Arcane Bow) (1sw) Gamble Item: 征战短弓 (Short War Bow) (swb)
+- **Name**: The Guardian 奥术弓 (Arcane Bow) (1sw) Gamble Item: 征战短弓 (Short War Bow) (swb)
+- **Stats**: Item Level: 73 Required Level: 73
+- **Properties**: +(200 to 300)% Enhanced Damage Level (10 to 20) Defiance Aura When Equipped +(50 to 100) to Minimum Damage to Attacks +(20 to 40)% Chance of Crushing Blow +(10 to 20) To Multiple Shot Ballista +(10 to 20) To Harpoon Ballista +300% Enhanced Defense +(500 to 1000) Defense Socketed (1 to 2)
+
+### Enigma 远古弓 (Ancient Bow) (1lw) Gamble Item: 征战长弓 (Long War Bow) (lwb)
+- **Name**: Enigma 远古弓 (Ancient Bow) (1lw) Gamble Item: 征战长弓 (Long War Bow) (lwb)
+- **Stats**: Item Level: 83 Required Level: 77
+- **Properties**: +50% Faster Cast Rate +4% Enhanced Maximum Damage (Based on Character Level) +(75 to 125) to Maximum Damage to Attacks +(80 to 120)% Bonus to Attack Rating +(20 to 30)% Physical Damage Leeched as Mana +(10 to 30)% Skill Cooldown Reduction +(20 to 30)% Physical Damage Leeched as Life +(20 to 40)% Deadly Strike +(10 to 20) To Rift Shot
+
+### Pluckeye 短弓 (Short Bow) (p60) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Pluckeye 短弓 (Short Bow) (p60) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 10 Required Level: 4
+- **Properties**: +(50 to 150)% Enhanced Damage 25% Chance to Cast Level 5 Arrow on Striking +(20 to 30)% Increased Attack Speed +75% to Minimum Bleed Damage to Attacks +100% to Maximum Bleed Damage to Attacks +(5 to 10)% Physical Damage Leeched as Life
+
+### Witherstring 猎弓 (Hunter's Bow) (p61) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Witherstring 猎弓 (Hunter's Bow) (p61) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 18 Required Level: 9
+- **Properties**: 3% Chance to Cast Level 20 Petrify on Striking +20% Faster Run/Walk +(40 to 50)% Increased Attack Speed +(20 to 30) to Minimum Damage to Attacks +(100 to 200) to Attack Rating Slows Target by +50% -25 to Monster Defense Per Hit
+
+### Raven Claw 长弓 (Long Bow) (p62) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Raven Claw 长弓 (Long Bow) (p62) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 20 Required Level: 10
+- **Properties**: Adds 100-150 Fire Damage to Attacks +(100 to 200)% Enhanced Damage +(2 to 3) to Bow and Crossbow Skills (Amazon Only) +(20 to 30)% Increased Attack Speed +(3 to 5)% Physical Damage Leeched as Mana 100% Reanimate as: Horror +(10 to 20) Life after each Kill
+
+### Rogue's Bow 复合弓 (Composite Bow) (p63) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Rogue's Bow 复合弓 (Composite Bow) (p63) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 27 Required Level: 14
+- **Properties**: +50% Increased Attack Speed +100% Piercing Attack +(5 to 10)% Physical Damage Leeched as Mana +(40 to 50)% Chance of Crushing Blow +(40 to 50)% Deadly Strike +(5 to 10) To Multiple Shot
+
+### Stormstrike 战斗短弓 (Short Battle Bow) (p64) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stormstrike 战斗短弓 (Short Battle Bow) (p64) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 34 Required Level: 17
+- **Properties**: 100% Chance to Cast Level 3 Lightning Surge on Striking +(30 to 50)% Increased Attack Speed +100% Bonus to Attack Rating -(10 to 15)% to Enemy Lightning Resistance +(20 to 30) to All Attributes +1 Life on Striking
+
+### Wizendraw 战斗长弓 (Long Battle Bow) (p65) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Wizendraw 战斗长弓 (Long Battle Bow) (p65) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 35 Required Level: 18
+- **Properties**: +2 to All Skills +(1 to 2) to Bow and Crossbow Skills (Amazon Only) -(20 to 10)% Increased Attack Speed +50% Piercing Attack -(20 to 30)% to Enemy Cold Resistance +(20 to 30)% to Cold Spell Damage Requirements +200%
+
+### Hellclap 征战短弓 (Short War Bow) (p66) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hellclap 征战短弓 (Short War Bow) (p66) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 18
+- **Properties**: +(100 to 150)% Enhanced Damage 1% Chance to Cast Level 20 Fire Claws on Striking 25% Chance to Cast Level 20 Fire Surge when you Kill an Enemy +(20 to 30)% Increased Attack Speed -(15 to 20)% to Enemy Fire Resistance Knockback +(40 to 50) to Dexterity Fire Resist +75%
+
+### Blastbark 征战长弓 (Long War Bow) (p67) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blastbark 征战长弓 (Long War Bow) (p67) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 38 Required Level: 19
+- **Properties**: 25% Chance to Cast Level 5 Berserk when you Kill an Enemy 2% Chance to Cast Level 15 Bone Wave on Striking +(2 to 3) to Amazon Skill Levels +(20 to 30)% Faster Run/Walk +150 Minimum Magic Damage to Attacks +200 Maximum Magic Damage to Attacks +(5 to 10) To Bone Mastery +(3 to 5) Mana on Striking Physical Resist: +20%
+
+### Skystrike 锐弓 (Edge Bow) (q59) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Skystrike 锐弓 (Edge Bow) (q59) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 21
+- **Properties**: Adds 1-500 Lightning Damage to Attacks 5% Chance to Cast Level 30 Zap on Striking 5% Chance to Cast Level 30 Conduit on Striking +1 to All Skills +(10 to 60)% Increased Attack Speed -(30 to 50)% Target Defense +(5 to 10) To Storm Nexus +(10 to 50) Lightning Absorb
+
+### Riphook 剃刀弓 (Razor Bow) (q60) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Riphook 剃刀弓 (Razor Bow) (q60) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 39 Required Level: 22
+- **Properties**: +(100 to 150)% Enhanced Damage 20% Chance to Cast Level 30 Arrow on Striking 17% Chance to Cast Level 30 Spike Nova when you Kill an Enemy +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +100% to Minimum Bleed Damage to Attacks +150% to Maximum Bleed Damage to Attacks Requirements +100%
+
+### Kuko Shakaku 杉木弓 (Cedar Bow) (q61) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Kuko Shakaku 杉木弓 (Cedar Bow) (q61) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 41 Required Level: 23
+- **Properties**: 5% Chance to Cast Level 30 Immolation Arrow on Striking +(10 to 30)% Increased Attack Speed +(50 to 150)% Bonus to Attack Rating -(20 to 30)% to Enemy Fire Resistance +1 To Fire Mastery +(1 to 2) Mana on Striking +(40 to 80) Life after each Kill
+
+### Endlesshail 双曲弓 (Double Bow) (q62) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Endlesshail 双曲弓 (Double Bow) (q62) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 44 Required Level: 25
+- **Properties**: Adds 300-400 Cold Damage to Attacks over 4 Seconds +(50 to 100)% Enhanced Damage 2% Chance to Cast Level 40 Hailstorm on Striking +2 to All Skills +30% Faster Hit Recovery +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(5 to 10)% Physical Damage Leeched as Mana -(20 to 30)% to Enemy Cold Resistance
+
+### Witchwild String 攻城短弓 (Short Siege Bow) (q63) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Witchwild String 攻城短弓 (Short Siege Bow) (q63) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 47 Required Level: 33
+- **Properties**: +(150 to 250)% Enhanced Damage 1% Chance to Cast Level 30 Magic Arrow on Striking 1% Chance to Cast Level 35 Pierce Flesh & Bone on Striking +350 Minimum Magic Damage to Attacks +500 Maximum Magic Damage to Attacks +1% Deadly Strike (Based on Character Level) All Resistances +(40 to 50) Socketed (1 to 2)
+
+### Cliffkiller 攻城长弓 (Large Siege Bow) (q64) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Cliffkiller 攻城长弓 (Large Siege Bow) (q64) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 49 Required Level: 28
+- **Properties**: +(300 to 400)% Enhanced Damage 33% Chance to Cast Level 30 Overwhelm when you Kill an Enemy +(1 to 4) to All Skills -(50 to 30)% Increased Attack Speed +(1 to 400) to Maximum Damage to Attacks +(80 to 100) to Strength +(80 to 100) to Dexterity Increase Maximum Life +(40 to 50)% Requirements +200%
+
+### Magewrath 符文弓 (Rune Bow) (q65) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Magewrath 符文弓 (Rune Bow) (q65) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 51 Required Level: 30
+- **Properties**: +(1 to 2) to All Skills +(2 to 3) to Amazon Skill Levels +(40 to 50)% Increased Attack Speed -(20 to 30)% to Enemy Elemental And Poison Resistances +(1 to 20) To Energy Shield +(100 to 200) to Mana Increase Maximum Mana +(50 to 100)% +(5 to 10) Mana on Striking All Resistances +(20 to 30)
+
+### Goldstrike Arch 哥德弓 (Gothic Bow) (q66) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Goldstrike Arch 哥德弓 (Gothic Bow) (q66) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 54 Required Level: 32
+- **Properties**: Enemies have a 10% chance to drop gold on striking them which is unaffected by gold find Gain 200% attack speed if you have no gold in your inventory Adds 1-500 Lightning Damage to Attacks 33% Chance to Cast Level 60 Lightning Enhanced Arrow on Striking +30% Faster Run/Walk +(100 to 200) to Attack Rating -(20 to 30)% to Enemy Lightning Resistance +(20 to 40) to Dexterity
+
+### Eaglehorn 圣教军长弓 (Crusader Bow) (6l7) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Eaglehorn 圣教军长弓 (Crusader Bow) (6l7) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 77 Required Level: 55
+- **Properties**: Gain 75%-150% bleed damage per second while not moving, up to 5 stacks At maximum stacks, you have a 10% chance to fire a 200% weapon damage arrow on striking Stacks decay over time while moving Your attacks have 3% chance to deal 5 times more damage +3% Enhanced Maximum Damage (Based on Character Level) +75 to Minimum Damage to Attacks +125 to Maximum Damage to Attacks +3 to Maximum Damage to Attacks (Based on Character Level) +(500 to 1000) to Attack Rating +100% Deadly Strike +(40 to 50)% Bonus to Dexterity
+
+### Windforce 多头蛇弓 (Hydra Bow) (6lw) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Windforce 多头蛇弓 (Hydra Bow) (6lw) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 80 Required Level: 65
+- **Properties**: While moving, gain 5% Total Attack Damage per second, up to 25% and tornadoes spawn nearby that seek out enemies, dealing 25% Weapon Damage Enemies pinned to walls have 35% Chance to take 100% extra Weapon Damage on striking 1% Chance to Cast Level 60 Tornado Shot on Striking +50% Faster Run/Walk +50% Increased Attack Speed +4% Enhanced Maximum Damage (Based on Character Level) +4 to Maximum Damage to Attacks (Based on Character Level) Knockback
+
+### Widowmaker 庇护弓 (Ward Bow) (6sw) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Widowmaker 庇护弓 (Ward Bow) (6sw) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 73 Required Level: 52
+- **Properties**: Gain +1 to maximum damage for every 1000 attack rating 2% Chance to Cast Level 40 Legendary Arrow on Striking +(40 to 50)% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) +(1 to 100) to Maximum Damage to Attacks +2 to Maximum Damage to Attacks (Based on Character Level) +(100 to 200)% Bonus to Attack Rating +(400 to 500) to Attack Rating +(10 to 20) To Widowmaker +(20 to 30)% Bonus to Dexterity
+
+## 分类：弩 (Crossbow)
+
+### Rapid Frenzy 轻弩 (Light Crossbow) (lxb) Gamble Item: 轻弩 (Light Crossbow) (lxb)
+- **Name**: Rapid Frenzy 轻弩 (Light Crossbow) (lxb) Gamble Item: 轻弩 (Light Crossbow) (lxb)
+- **Stats**: Item Level: 5 Required Level: 9
+- **Properties**: +40% Increased Attack Speed +30 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +1 To Bonus Crossbow Damage +(10 to 20) to Strength +(10 to 20) to Dexterity +0.5 to Dexterity (Based on Character Level) +(15 to 30) to Life +1.5 to Life (Based on Character Level)
+
+### Firespitter 弩 (Crossbow) (mxb) Gamble Item: 弩 (Crossbow) (mxb)
+- **Name**: Firespitter 弩 (Crossbow) (mxb) Gamble Item: 弩 (Crossbow) (mxb)
+- **Stats**: Item Level: 13 Required Level: 18
+- **Properties**: Adds 100-250 Fire Damage to Attacks +(60 to 100)% Enhanced Damage 10% Chance to Cast Level 5 Flameburst on Striking +4 to Maximum Fire Damage to Attacks (Based on Character Level) +1 To Bonus Crossbow Damage Fire Absorb +75%
+
+### Polar Boltcaster 重弩 (Heavy Crossbow) (hxb) Gamble Item: 重弩 (Heavy Crossbow) (hxb)
+- **Name**: Polar Boltcaster 重弩 (Heavy Crossbow) (hxb) Gamble Item: 重弩 (Heavy Crossbow) (hxb)
+- **Stats**: Item Level: 21 Required Level: 27
+- **Properties**: +(150 to 200)% Enhanced Damage 1% Chance to Cast Level 45 Cold Flash on Striking -20% Increased Attack Speed +(200 to 300) to Attack Rating +(20 to 30)% Chance of Crushing Blow +1 To Bonus Crossbow Damage Freezes target +1 +(20 to 30) Life after each Kill
+
+### Unholy Dartgun 连弩 (Repeating Crossbow) (rxb) Gamble Item: 连弩 (Repeating Crossbow) (rxb)
+- **Name**: Unholy Dartgun 连弩 (Repeating Crossbow) (rxb) Gamble Item: 连弩 (Repeating Crossbow) (rxb)
+- **Stats**: Item Level: 29 Required Level: 28
+- **Properties**: 5% Chance to Cast Level 20 Holy Rain on Striking +50% Increased Attack Speed +(200 to 300) to Attack Rating +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +1 To Bonus Crossbow Damage
+
+### The 针弩 (Needler Arbalest) (8lx) Gamble Item: 轻弩 (Light Crossbow) (lxb)
+- **Name**: The 针弩 (Needler Arbalest) (8lx) Gamble Item: 轻弩 (Light Crossbow) (lxb)
+- **Stats**: Item Level: 30 Required Level: 32
+- **Properties**: +100% Enhanced Damage 50% Chance to Cast Level 30 Arrow on Striking +50% Increased Attack Speed +100% Bonus to Attack Rating +1 To Bonus Crossbow Damage Slows Target by +(10 to 20)%
+
+### Cataclysm 攻城弩 (Siege Crossbow) (8mx) Gamble Item: 弩 (Crossbow) (mxb)
+- **Name**: Cataclysm 攻城弩 (Siege Crossbow) (8mx) Gamble Item: 弩 (Crossbow) (mxb)
+- **Stats**: Item Level: 38 Required Level: 36
+- **Properties**: Adds 100-200 Fire Damage to Attacks Adds 140-160 Cold Damage to Attacks over 4 Seconds Adds 1-300 Lightning Damage to Attacks 1% Chance to Cast Level 15 Hailstorm on Striking 3% Chance to Cast Level 15 Maelstrom Cascade on Striking 1% Chance to Cast Level 15 Inferno Fury on Striking +(20 to 30)% Increased Attack Speed -(10 to 20)% to Enemy Fire Resistance -(10 to 20)% to Enemy Cold Resistance -(10 to 20)% to Enemy Lightning Resistance +1 To Bonus Crossbow Damage
+
+###  马格努姆弩炮 (Magnium Ballista) (8hx) Gamble Item: 重弩 (Heavy Crossbow) (hxb)
+- **Name**:  马格努姆弩炮 (Magnium Ballista) (8hx) Gamble Item: 重弩 (Heavy Crossbow) (hxb)
+- **Stats**: Item Level: 46 Required Level: 41
+- **Properties**: +(400 to 500)% Enhanced Damage 5% Chance to Cast Level 30 Spike Nova when you Kill an Enemy +50 to Minimum Damage to Attacks +75 to Maximum Damage to Attacks +1 To Bonus Crossbow Damage +(100 to 200) to Life Requirements +100%
+
+### Qoto's Bow of Fortuitous Battle 诸葛弩 (Chu-Ko-Nu) (8rx) Gamble Item: 连弩 (Repeating Crossbow) (rxb)
+- **Name**: Qoto's Bow of Fortuitous Battle 诸葛弩 (Chu-Ko-Nu) (8rx) Gamble Item: 连弩 (Repeating Crossbow) (rxb)
+- **Stats**: Item Level: 54 Required Level: 49
+- **Properties**: +(100 to 200)% Enhanced Damage 1% Chance to Cast Level 60 Burst of Speed on Striking 1% Chance to Cast Level 60 Eagle Eye on Striking 1% Chance to Cast Level 40 Stun on Striking +(10 to 50)% Increased Attack Speed +(1 to 25)% Chance of Crushing Blow +(1 to 25)% Deadly Strike +1 To Bonus Crossbow Damage +(50 to 150)% Extra Gold from Monsters +(50 to 150)% Better Chance of Getting Magic Items
+
+### Deadly Hunter 精选弩 (Choice Crossbow) (1lx) Gamble Item: 轻弩 (Light Crossbow) (lxb)
+- **Name**: Deadly Hunter 精选弩 (Choice Crossbow) (1lx) Gamble Item: 轻弩 (Light Crossbow) (lxb)
+- **Stats**: Item Level: 55 Required Level: 61
+- **Properties**: Each hit applies a debuff that lowers enemy physical resist and movement speed by 5% for 0.2 seconds. Maximum stacks: 100 +(200 to 300)% Enhanced Damage 1% Chance to Cast Level 30 Shackles on Striking +60% Faster Run/Walk +60% Increased Attack Speed +(10 to 20) To Blade Nova +1 To Bonus Crossbow Damage
+
+### Scope of the Hawk 神射弩 (Marksman Crossbow) (1mx) Gamble Item: 弩 (Crossbow) (mxb)
+- **Name**: Scope of the Hawk 神射弩 (Marksman Crossbow) (1mx) Gamble Item: 弩 (Crossbow) (mxb)
+- **Stats**: Item Level: 63 Required Level: 78
+- **Properties**: 10% Chance to Cast Level 40 Spike Nova when you Kill an Enemy Level (5 to 15) Fanaticism Aura When Equipped +(30 to 40)% Increased Attack Speed +5% Enhanced Maximum Damage (Based on Character Level) +2 to Maximum Damage to Attacks (Based on Character Level) -(50 to 100)% Target Defense +(100 to 300)% Bonus to Attack Rating +(10 to 20)% Physical Damage Leeched as Life +1 To Bonus Crossbow Damage
+
+### Chaos Launcher 奥德赛弩 (Odysseus Crossbow) (1hx) Gamble Item: 重弩 (Heavy Crossbow) (hxb)
+- **Name**: Chaos Launcher 奥德赛弩 (Odysseus Crossbow) (1hx) Gamble Item: 重弩 (Heavy Crossbow) (hxb)
+- **Stats**: Item Level: 71 Required Level: 66
+- **Properties**: 2% Chance to Cast Level 60 Freezing Arrow on Striking 2% Chance to Cast Level 60 Lightning Arrow on Striking 2% Chance to Cast Level 60 Immolation Arrow on Striking -100% Target Defense -(10 to 30)% to Enemy Fire Resistance -(10 to 30)% to Enemy Cold Resistance -(10 to 30)% to Enemy Lightning Resistance +1 To Fire Mastery +1 To Cold Mastery +1 To Lightning Mastery +1 To Bonus Crossbow Damage
+
+### Deadly Precision 刺客弩 (Assassin Crossbow) (1rx) Gamble Item: 连弩 (Repeating Crossbow) (rxb)
+- **Name**: Deadly Precision 刺客弩 (Assassin Crossbow) (1rx) Gamble Item: 连弩 (Repeating Crossbow) (rxb)
+- **Stats**: Item Level: 78 Required Level: 71
+- **Properties**: You have a small chance to launch a cascade of bolts every 4 attacks when hitting an enemy, each bolt dealing 25% weapon damage Weapon Mastery Applied +3% Enhanced Maximum Damage (Based on Character Level) +(50 to 150) to Maximum Damage to Attacks +(25 to 50)% Chance of Crushing Blow +(10 to 20) To Strafe +1 To Bonus Crossbow Damage
+- **Notes**: Reflex Bow Variant
+
+### Leadcrow 轻弩 (Light Crossbow) (p68) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Leadcrow 轻弩 (Light Crossbow) (p68) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 12 Required Level: 6
+- **Properties**: +(100 to 200)% Enhanced Damage 5% Chance to Cast Level 10 Multiple Shot on Striking +(25 to 50)% Deadly Strike +1 To Bonus Crossbow Damage Knockback +(30 to 40) to Dexterity +(50 to 100) to Life
+
+### Ichorsting 弩 (Crossbow) (p69) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Ichorsting 弩 (Crossbow) (p69) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 24 Required Level: 12
+- **Properties**: +(50 to 100)% Enhanced Damage 50% Chance to Cast Level 1 Bone Armor when Struck +25 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +(50 to 100)% Bonus to Attack Rating +150% to Minimum Bleed Damage to Attacks +200% to Maximum Bleed Damage to Attacks +1 To Bonus Crossbow Damage +(20 to 40) to Dexterity
+
+### Hellcast 重弩 (Heavy Crossbow) (p70) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hellcast 重弩 (Heavy Crossbow) (p70) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 36 Required Level: 18
+- **Properties**: +(150 to 250)% Enhanced Damage 25% Chance to Cast Level 20 Exploding Arrow when you Kill an Enemy 15% Chance to Cast Level 15 Fire Surge on Striking +(80 to 100)% Increased Attack Speed +(5 to 8)% Physical Damage Leeched as Mana -(10 to 15)% to Enemy Fire Resistance +1 To Bonus Crossbow Damage +(40 to 50) to Dexterity
+
+### Doomslinger 连弩 (Repeating Crossbow) (p71) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Doomslinger 连弩 (Repeating Crossbow) (p71) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 38 Required Level: 19
+- **Properties**: 2% Chance to Cast Level 15 Rain of Fire on Striking 2% Chance to Cast Level 15 Orb of Winter on Striking 2% Chance to Cast Level 15 Storm Nexus on Striking +(40 to 50)% Increased Attack Speed -(15 to 20)% to Enemy Elemental And Poison Resistances +(1 to 5) To Elemental Fury +1 To Bonus Crossbow Damage +(5 to 10) Mana on Striking
+
+### Langer Briser 弩 (Arbalest) (q67) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Langer Briser 弩 (Arbalest) (q67) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 40 Required Level: 22
+- **Properties**: +(300 to 400)% Enhanced Damage 1% Chance to Cast Level 40 Spike Nova on Striking -30% Increased Attack Speed +(50 to 100) to Maximum Damage to Attacks +150% to Minimum Bleed Damage to Attacks +250% to Maximum Bleed Damage to Attacks +(25 to 50)% Deadly Strike +1 To Bonus Crossbow Damage Knockback
+
+### Pus Spitter 攻城弩 (Siege Crossbow) (q68) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Pus Spitter 攻城弩 (Siege Crossbow) (q68) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 44 Required Level: 25
+- **Properties**: 3% Chance to Cast Level 30 Poison Weapon on Striking 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking +40% Increased Attack Speed -100% Target Defense -(20 to 30)% to Enemy Poison Resistance +33% Deadly Strike +1 To Bonus Crossbow Damage Requirements -50%
+
+### Buriza-Do Kyanon 弩炮 (Ballista) (q69) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Buriza-Do Kyanon 弩炮 (Ballista) (q69) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 59 Required Level: 41
+- **Properties**: 2% Chance to Cast Level 60 Hailstorm on Striking 10% Chance to Cast Level 60 Absolute Zero when you Kill an Enemy +200% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +3 to Maximum Damage to Attacks (Based on Character Level) +(30 to 50)% Physical Damage Leeched as Mana -(30 to 40)% to Enemy Cold Resistance +1 To Bonus Crossbow Damage Freezes target +20
+
+### Demon Machine 诸葛弩 (Chu-Ko-Nu) (q70) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Demon Machine 诸葛弩 (Chu-Ko-Nu) (q70) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 57 Required Level: 34
+- **Properties**: 10% Chance to Cast Level 40 Conflagrate when you Kill an Enemy 10% Chance to Cast Level 60 Fire Surge on Striking Ignore Target's Defense +(100 to 200)% Bonus to Attack Rating -(20 to 30)% to Enemy Fire Resistance +1 To Bonus Crossbow Damage +1 To Fire Mastery +(400 to 500) Defense +(3 to 5) Life on Striking
+
+### Gut Siphon 恶魔弩 (Demon Crossbow) (6rx) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Gut Siphon 恶魔弩 (Demon Crossbow) (6rx) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 79 Required Level: 56
+- **Properties**: Each hit drains 1% movement and attack speed and 10% enhanced damage from the enemy. Stacks up to 100 times. +(100 to 200)% Enhanced Damage 2% Chance to Cast Level 25 Shuriken Trap on Striking +(80 to 120) to Minimum Damage to Attacks +(120 to 180) to Maximum Damage to Attacks +1 To Bonus Crossbow Damage
+
+### Hellrack 巨神弩 (Colossus Crossbow) (6hx) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Hellrack 巨神弩 (Colossus Crossbow) (6hx) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 84 Required Level: 60
+- **Properties**: Enemies lose 1% elemental resistances per 500 fire damage 5% chance to freeze (including bosses) for 0.04 seconds per 1000 cold damage 5% + 1% chance per 1000 lightning damage to deal an additional 100% weapon damage Adds 1500-2000 Cold Damage to Attacks over 10 Seconds Adds 1-3500 Lightning Damage to Attacks Adds 1500-2000 Fire Damage to Attacks +(40 to 60)% Increased Attack Speed +(400 to 500) to Attack Rating -(20 to 30)% to Enemy Fire Resistance -(20 to 30)% to Enemy Cold Resistance -(20 to 30)% to Enemy Lightning Resistance +1 To Bonus Crossbow Damage
+
+## 分类：武学手套 I (Hand to Hand 1)
+
+### Ghoul's Touch 拳剑 (Katar) (ktr) Gamble Item: 拳剑 (Katar) (ktr)
+- **Name**: Ghoul's Touch 拳剑 (Katar) (ktr) Gamble Item: 拳剑 (Katar) (ktr)
+- **Stats**: Item Level: 1 Required Level: 5
+- **Properties**: Adds 25-50 Cold Damage to Attacks over 1 Seconds +(75 to 100)% Enhanced Damage 10% Chance to Cast Level 1 Decrepify on Striking +20% Increased Attack Speed +(3 to 5)% Physical Damage Leeched as Life
+
+### Diamond Cuff 腕刃 (Wrist Blade) (wrb) Gamble Item: 腕刃 (Wrist Blade) (wrb)
+- **Name**: Diamond Cuff 腕刃 (Wrist Blade) (wrb) Gamble Item: 腕刃 (Wrist Blade) (wrb)
+- **Stats**: Item Level: 7 Required Level: 9
+- **Properties**: +(40 to 50)% Enhanced Damage +(1 to 2) to Martial Arts (Assassin Only) +20% Faster Run/Walk +40% Increased Attack Speed +(15 to 25) to Maximum Damage to Attacks +1 to Minimum Lightning Damage to Attacks +(150 to 200) to Maximum Lightning Damage to Attacks
+
+### Shadow Slice 斧手 (Hatchet Hands) (axf) Gamble Item: 斧手 (Hatchet Hands) (axf)
+- **Name**: Shadow Slice 斧手 (Hatchet Hands) (axf) Gamble Item: 斧手 (Hatchet Hands) (axf)
+- **Stats**: Item Level: 12 Required Level: 12
+- **Properties**: +(80 to 120)% Enhanced Damage +(1 to 2) to Shadow Disciplines (Assassin Only) +75 Minimum Magic Damage to Attacks +150 Maximum Magic Damage to Attacks +(4 to 8)% Physical Damage Leeched as Mana Slows Target by +(15 to 30)% Damage Reduced by (5 to 10)
+
+### Soulsear 拳套 (Cestus) (ces) Gamble Item: 拳套 (Cestus) (ces)
+- **Name**: Soulsear 拳套 (Cestus) (ces) Gamble Item: 拳套 (Cestus) (ces)
+- **Stats**: Item Level: 15 Required Level: 13
+- **Properties**: Adds 50-100 Fire Damage to Attacks Adds 40-80 Cold Damage to Attacks over 3 Seconds Adds 1-180 Lightning Damage to Attacks 3% Chance to Cast Level 20 Lower Resist on Striking 15% Chance to Cast Level 5 Fire Surge when you Kill an Enemy 15% Chance to Cast Level 5 Cold Surge when you Kill an Enemy 15% Chance to Cast Level 5 Lightning Surge when you Kill an Enemy +30% Increased Attack Speed
+
+### Scratch of Persia 爪 (Claws) (clw) Gamble Item: 爪 (Claws) (clw)
+- **Name**: Scratch of Persia 爪 (Claws) (clw) Gamble Item: 爪 (Claws) (clw)
+- **Stats**: Item Level: 18 Required Level: 15
+- **Properties**: +(100 to 150)% Enhanced Damage +10% Increased Attack Speed +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +(4 to 8) To Dragon Fury (Assassin Only) +(4 to 8) To Execute (Assassin Only) All Resistances +10 +(50 to 100)% Extra Gold from Monsters +(30 to 60)% Better Chance of Getting Magic Items
+
+### Threaded Spines 刃爪 (Blade Talons) (btl) Gamble Item: 刃爪 (Blade Talons) (btl)
+- **Name**: Threaded Spines 刃爪 (Blade Talons) (btl) Gamble Item: 刃爪 (Blade Talons) (btl)
+- **Stats**: Item Level: 21 Required Level: 19
+- **Properties**: 15% Chance to Cast Level 1 Spike Nova when you Kill an Enemy Level (5 to 15) Thorns Aura When Equipped +(10 to 20)% Increased Attack Speed +15 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +(25 to 50)% Deadly Strike Attacker Takes Damage of (250 to 400) Attacker Takes Damage of 5 (Based on Character Level)
+
+### Royal Grapple 剪刃 (Scissors Katar) (skr) Gamble Item: 剪刃 (Scissors Katar) (skr)
+- **Name**: Royal Grapple 剪刃 (Scissors Katar) (skr) Gamble Item: 剪刃 (Scissors Katar) (skr)
+- **Stats**: Item Level: 24 Required Level: 22
+- **Properties**: +(2 to 3) to Traps (Assassin Only) +(2 to 3) to Martial Arts (Assassin Only) +20% Faster Run/Walk +50% Increased Attack Speed +20% Faster Cast Rate +(10 to 15)% to Fire Spell Damage +(10 to 15)% to Cold Spell Damage +(10 to 15)% to Lightning Spell Damage All Resistances +(20 to 40) Requirements +100%
+
+### Ensnare 库哈布 (Quhab) (9ar) Gamble Item: 拳剑 (Katar) (ktr)
+- **Name**: Ensnare 库哈布 (Quhab) (9ar) Gamble Item: 拳剑 (Katar) (ktr)
+- **Stats**: Item Level: 32 Required Level: 32
+- **Properties**: +(100 to 150)% Enhanced Damage 3% Chance to Cast Level 25 Petrify on Striking 3% Chance to Cast Level 25 Decrepify on Striking +(2 to 4) to Traps (Assassin Only) +1 to Assassin Skill Levels +(20 to 30)% Increased Attack Speed Slows Target by +(20 to 40)% Replenish Life +(400 to 500) +(80 to 120) to Mana Regenerate Mana +(80 to 100)%
+
+### Quill Giant's Spine 腕刺 (Wrist Spike) (9wb) Gamble Item: 腕刃 (Wrist Blade) (wrb)
+- **Name**: Quill Giant's Spine 腕刺 (Wrist Spike) (9wb) Gamble Item: 腕刃 (Wrist Blade) (wrb)
+- **Stats**: Item Level: 32 Required Level: 29
+- **Properties**: +(80 to 100)% Enhanced Damage 33% Chance to Cast Level 20 Arrow on Striking 20% Chance to Cast Level 20 Spike Nova when you Kill an Enemy +(20 to 30) to Minimum Damage to Attacks +(40 to 50) to Maximum Damage to Attacks +(5 to 10) To Blade Nova (Assassin Only) +(5 to 10) To Dragon Talon (Assassin Only) +(80 to 100) to Life
+
+###  火花束带 (Sparkmonger Fascia) (9xf) Gamble Item: 斧手 (Hatchet Hands) (axf)
+- **Name**:  火花束带 (Sparkmonger Fascia) (9xf) Gamble Item: 斧手 (Hatchet Hands) (axf)
+- **Stats**: Item Level: 36 Required Level: 32
+- **Properties**: 5% Chance to Cast Level 20 Static Field when you Kill an Enemy 10% Chance to Cast Level 20 Shock Web when you Kill an Enemy 1% Chance to Cast Level 25 Claws of Thunder Discharge on Striking +50% Increased Attack Speed -(5 to 15)% to Enemy Lightning Resistance +(5 to 15) To Claws of Thunder (Assassin Only) +1 Mana on Striking Lightning Resist +(60 to 75)% Damage Reduced by (20 to 40)
+
+## 分类：武学手套 II (Hand to Hand 2)
+
+### Doom's Apprentice 手镰 (Hand Scythe) (9cs) Gamble Item: 拳套 (Cestus) (ces)
+- **Name**: Doom's Apprentice 手镰 (Hand Scythe) (9cs) Gamble Item: 拳套 (Cestus) (ces)
+- **Stats**: Item Level: 41 Required Level: 35
+- **Properties**: +(0 to 1) to Trap Limit +(100 to 200)% Enhanced Damage 3% Chance to Cast Level 30 Amplify Damage on Striking 50% Chance to Cast Level 30 Death Sentry when you Kill an Enemy +30 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(10 to 20)% to Fire Spell Damage +(5 to 10)% Physical Damage Leeched as Life +(25 to 50)% Chance of Crushing Blow Physical Resist: +(5 to 10)%
+
+### Scratch of the Elements 巨爪 (Greater Claws) (9lw) Gamble Item: 爪 (Claws) (clw)
+- **Name**: Scratch of the Elements 巨爪 (Greater Claws) (9lw) Gamble Item: 爪 (Claws) (clw)
+- **Stats**: Item Level: 45 Required Level: 38
+- **Properties**: Weapon Mastery Applied +50% Increased Attack Speed -(1 to 20)% to Enemy Fire Resistance -(1 to 20)% to Enemy Cold Resistance -(1 to 20)% to Enemy Lightning Resistance +(10 to 15) To Phoenix Strike (Assassin Only) Replenish Life +(300 to 400) Cold Resist +(30 to 50)% Lightning Resist +(30 to 50)% Fire Resist +(30 to 50)% Damage Reduced by (10 to 20)
+
+### Fangs of the King Cobra 巨鹰爪 (Greater Talons) (9tw) Gamble Item: 刃爪 (Blade Talons) (btl)
+- **Name**: Fangs of the King Cobra 巨鹰爪 (Greater Talons) (9tw) Gamble Item: 刃爪 (Blade Talons) (btl)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: You have 5% chance to gain 500% poison spell damage. This effect can stack Adds 4000-5000 Poison Damage to Attacks over 10.24 Seconds +(125 to 150)% Enhanced Damage +(200 to 300) to Attack Rating (-50 to -40) to Monster Defense Per Hit Poison Resist +50% Poison Length Reduced by +50% +(40 to 60) Life after each Kill
+
+### Warpfist 格斗剪刃 (Scissors Quhab) (9qr) Gamble Item: 剪刃 (Scissors Katar) (skr)
+- **Name**: Warpfist 格斗剪刃 (Scissors Quhab) (9qr) Gamble Item: 剪刃 (Scissors Katar) (skr)
+- **Stats**: Item Level: 54 Required Level: 45
+- **Properties**: 20% Chance to Cast Level 30 Magic Enhanced Axe on Striking +60% Increased Attack Speed +(20 to 40)% Faster Cast Rate +600 Minimum Magic Damage to Attacks +800 Maximum Magic Damage to Attacks +(10 to 20)% Skill Cooldown Reduction +(20 to 40) To Umbral Flight +(1 to 5) To Magic Mastery Magic Resist +(5 to 15)%
+
+### Clavo Platino 苏瓦亚 (Suwayyah) (7ar) Gamble Item: 拳剑 (Katar) (ktr)
+- **Name**: Clavo Platino 苏瓦亚 (Suwayyah) (7ar) Gamble Item: 拳剑 (Katar) (ktr)
+- **Stats**: Item Level: 52 Required Level: 55
+- **Properties**: You have a 1% chance to deal ten times more physical attack damage +(1 to 300)% Enhanced Damage 1% Chance to Cast Level 40 Amplify Damage on Striking +40 to Minimum Damage to Attacks +60 to Maximum Damage to Attacks +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +(50 to 100)% Deadly Strike Requirements +100%
+
+### Excalibria 腕剑 (Wrist Sword) (7wb) Gamble Item: 腕刃 (Wrist Blade) (wrb)
+- **Name**: Excalibria 腕剑 (Wrist Sword) (7wb) Gamble Item: 腕刃 (Wrist Blade) (wrb)
+- **Stats**: Item Level: 57 Required Level: 56
+- **Properties**: +(400 to 500)% Enhanced Damage 25% Chance to Cast Level 50 Spike Nova when you Kill an Enemy -30% Increased Attack Speed +150 to Minimum Damage to Attacks +200 to Maximum Damage to Attacks +(30 to 50)% Physical Damage Leeched as Life +(20 to 30)% Skill Cooldown Reduction +(20 to 30)% Bonus to All Attributes Requirements +800%
+
+### Polar Edge 征战拳套 (War Fist) (7xf) Gamble Item: 斧手 (Hatchet Hands) (axf)
+- **Name**: Polar Edge 征战拳套 (War Fist) (7xf) Gamble Item: 斧手 (Hatchet Hands) (axf)
+- **Stats**: Item Level: 62 Required Level: 58
+- **Properties**: Phoenix Strike procs from this weapon always discharge the cold charge Phoenix strike procs from this weapon are affected by weapon mastery bonus Adds 1500-2000 Cold Damage to Attacks over 10 Seconds 1% Chance to Cast Level 60 Phoenix Strike on Striking -(10 to 20)% to Enemy Cold Resistance +(10 to 15)% Skill Cooldown Reduction +1 To Cold Mastery Freezes target +5 Replenish Life +(600 to 800) Cannot Be Frozen
+
+### The Freedom of Imprisonment 战斗刃拳 (Battle Cestus) (7cs) Gamble Item: 拳套 (Cestus) (ces)
+- **Name**: The Freedom of Imprisonment 战斗刃拳 (Battle Cestus) (7cs) Gamble Item: 拳套 (Cestus) (ces)
+- **Stats**: Item Level: 67 Required Level: 61
+- **Properties**: Attacks with this weapon have 15% chance to deal double damage and decrease enemy physical resist by 3% and movement speed by 5%. Maximum stacks: 20 +(150 to 200)% Enhanced Damage +40% Faster Run/Walk +40% Increased Attack Speed +40% Faster Hit Recovery +(75 to 125) to Maximum Damage to Attacks +(10 to 20)% Physical Damage Leeched as Life +(30 to 50)% Deadly Strike (-50 to -25) to Monster Defense Per Hit
+
+### Raja's Majesty 蛮兽爪 (Feral Claws) (7lw) Gamble Item: 爪 (Claws) (clw)
+- **Name**: Raja's Majesty 蛮兽爪 (Feral Claws) (7lw) Gamble Item: 爪 (Claws) (clw)
+- **Stats**: Item Level: 72 Required Level: 65
+- **Properties**: +(200 to 300)% Enhanced Damage 1% Chance to Cast Level 60 Cloak of Shadows on Striking 1% Chance to Cast Level 60 Magic Arrow on Striking +(20 to 30)% Increased Attack Speed +(50 to 100) to Maximum Damage to Attacks +(10 to 20)% Skill Cooldown Reduction Physical Resist: +(10 to 20)% Damage Reduced by (30 to 50) +(50 to 100) Life after each Kill
+
+### Viz-Jaq'taar's Invention 符文之爪 (Runic Talons) (7tw) Gamble Item: 刃爪 (Blade Talons) (btl)
+- **Name**: Viz-Jaq'taar's Invention 符文之爪 (Runic Talons) (7tw) Gamble Item: 刃爪 (Blade Talons) (btl)
+- **Stats**: Item Level: 77 Required Level: 70
+- **Properties**: Halves the number of active traps, but doubles their damage This effect does not stack +(1 to 2) to Trap Limit +(1 to 2) to All Skills +(30 to 40)% Increased Attack Speed -(10 to 20)% to Enemy Fire Resistance -(10 to 20)% to Enemy Lightning Resistance +(15 to 25)% to Fire Spell Damage +(15 to 25)% to Lightning Spell Damage Regenerate Mana +(100 to 200)%
+
+### Sleight of Hand 击剪刃 (Scissors Suwayyah) (7qr) Gamble Item: 剪刃 (Scissors Katar) (skr)
+- **Name**: Sleight of Hand 击剪刃 (Scissors Suwayyah) (7qr) Gamble Item: 剪刃 (Scissors Katar) (skr)
+- **Stats**: Item Level: 82 Required Level: 68
+- **Properties**: 6% Chance to Cast Level 60 Fists of Fire Discharge on Melee Attack 6% Chance to Cast Level 60 Claws of Thunder Discharge on Melee Attack 6% Chance to Cast Level 60 Blades of Ice Discharge on Melee Attack 3% Chance to Cast Level 60 Phoenix Strike on Melee Attack +100 to Minimum Damage to Attacks +125 to Maximum Damage to Attacks +(20 to 30)% to Fire Spell Damage +(20 to 30)% to Lightning Spell Damage +(20 to 30)% to Cold Spell Damage +1 To Whirlwind +(1 to 2) Life on Striking Physical Resist: +(10 to 20)%
+
+### Bartuc's Cut-Throat 巨鹰爪 (Greater Talons) (q73) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Bartuc's Cut-Throat 巨鹰爪 (Greater Talons) (q73) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: Every kill grants you 1% life steal, base movement and attack speed and 5% enhanced damage for 4 seconds Maximum stacks: 100 +(200 to 300)% Enhanced Damage +(1 to 2) to Assassin Skill Levels +(20 to 30)% Faster Run/Walk +(20 to 30)% Increased Attack Speed +(200 to 400)% Damage to Demons +(200 to 400)% Damage to Undead +(15 to 20)% Physical Damage Leeched as Life
+
+### Jade Talon 腕剑 (Wrist Sword) (q74) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Jade Talon 腕剑 (Wrist Sword) (q74) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 74 Required Level: 52
+- **Properties**: Reduce all trap limit to 1. Poison Sentry trap limit equals half their combined limit +50% Increased Attack Speed -(10 to 20)% to Enemy Poison Resistance +(20 to 30)% to Poison Spell Damage +(10 to 30) To Poison Sentry +(10 to 20)% Bonus to Energy All Resistances +(40 to 50) Damage Reduced by (25 to 50) Magic Damage Reduced by (25 to 50) Poison Length Reduced by +75%
+
+### Shadow Killer 战斗刃拳 (Battle Cestus) (q75) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Shadow Killer 战斗刃拳 (Battle Cestus) (q75) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 85 Required Level: 62
+- **Properties**: You gain 20% total physical attack damage per second while moving, up to 100% Stacks decay slowly while not moving and they reset on getting damaged Ethereal (Cannot be Repaired) 15% Chance to Cast Level 40 Cold Enhanced Axe on Striking +(40 to 50)% Faster Run/Walk +(40 to 50)% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +(1 to 150) to Maximum Damage to Attacks -(20 to 30)% to Enemy Cold Resistance +(25 to 50)% Deadly Strike
+
+### Firelizard's Talons 蛮兽爪 (Feral Claws) (q76) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Firelizard's Talons 蛮兽爪 (Feral Claws) (q76) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 75 Required Level: 53
+- **Properties**: Dragon Tail gains 1% total fire damage bonus for every 10 strength, but gains an unmodifiable 4 second cooldown +(2 to 3) to Assassin Skill Levels +40% Increased Attack Speed -(10 to 30)% to Enemy Fire Resistance +(10 to 20)% Physical Damage Leeched as Life +(75 to 125) to Strength +(75 to 125) to Dexterity +(20 to 30)% Bonus to Strength +(20 to 30)% Bonus to Dexterity
+
+## 分类：法珠 (Orb)
+
+### Xiao Ji Ji 鹰之法珠 (Eagle Orb) (ob1) Gamble Item: 鹰之法珠 (Eagle Orb) (ob1)
+- **Name**: Xiao Ji Ji 鹰之法珠 (Eagle Orb) (ob1) Gamble Item: 鹰之法珠 (Eagle Orb) (ob1)
+- **Stats**: Item Level: 3 Required Level: 7
+- **Properties**: +1 to All Skills +(10 to 20)% Faster Cast Rate +50 to Life Replenish Life +(160 to 200) +50 to Mana Regenerate Mana +(80 to 100)%
+
+### Cruel Heart 神圣天球 (Sacred Globe) (ob2) Gamble Item: 神圣天球 (Sacred Globe) (ob2)
+- **Name**: Cruel Heart 神圣天球 (Sacred Globe) (ob2) Gamble Item: 神圣天球 (Sacred Globe) (ob2)
+- **Stats**: Item Level: 8 Required Level: 10
+- **Properties**: +(1 to 3) to Fire Skills (Sorceress Only) +(1 to 3) to Lightning Skills (Sorceress Only) +(1 to 3) to Cold Skills (Sorceress Only) +20% Faster Cast Rate +(3 to 6) To Soul Shiver (Sorceress Only) +2 Defense (Based on Character Level) +15 to Dexterity +15 to Vitality +(3 to 5) to Mana after each Kill Socketed (1)
+
+### Hell's Torment 拢烟之球 (Smoked Sphere) (ob3) Gamble Item: 拢烟之球 (Smoked Sphere) (ob3)
+- **Name**: Hell's Torment 拢烟之球 (Smoked Sphere) (ob3) Gamble Item: 拢烟之球 (Smoked Sphere) (ob3)
+- **Stats**: Item Level: 16 Required Level: 16
+- **Properties**: 100% Chance to Cast Level 3 Cold Surge when you Kill an Enemy +20% Faster Run/Walk +30% Faster Cast Rate +(3 to 6) To Glacial Spike (Sorceress Only) +(3 to 6) To Ice Bolt (Sorceress Only) +(10 to 20) to Mana after each Kill Socketed (1)
+
+### Drannor's Claw 握扣法珠 (Clasped Orb) (ob4) Gamble Item: 握扣法珠 (Clasped Orb) (ob4)
+- **Name**: Drannor's Claw 握扣法珠 (Clasped Orb) (ob4) Gamble Item: 握扣法珠 (Clasped Orb) (ob4)
+- **Stats**: Item Level: 20 Required Level: 19
+- **Properties**: +(300 to 500)% Enhanced Damage Indestructible +1 to Fire Skills +(40 to 80)% Increased Attack Speed +30 Minimum Magic Damage to Attacks +50 Maximum Magic Damage to Attacks +33% Physical Damage Leeched as Mana +(4 to 8)% Physical Damage Leeched as Life +4 To Enchant (Sorceress Only) +(4 to 8) to Mana after each Kill
+
+### Orb of the Red Dragon 杰瑞德的石 (Jared's Stone) (ob5) Gamble Item: 杰瑞德的石 (Jared's Stone) (ob5)
+- **Name**: Orb of the Red Dragon 杰瑞德的石 (Jared's Stone) (ob5) Gamble Item: 杰瑞德的石 (Jared's Stone) (ob5)
+- **Stats**: Item Level: 24 Required Level: 22
+- **Properties**: 17% Chance to Cast Level 10 Rain of Fire when you Kill an Enemy +2 to Fire Skills +(10 to 15)% to Fire Spell Damage +(3 to 5) To Elemental Nova (Sorceress Only) +(80 to 100) to Life Replenish Life +(400 to 500) +10 to Mana after each Kill Requirements +100%
+
+### Azimuth's Regard 灵光法珠 (Glowing Orb) (ob6) Gamble Item: 鹰之法珠 (Eagle Orb) (ob1)
+- **Name**: Azimuth's Regard 灵光法珠 (Glowing Orb) (ob6) Gamble Item: 鹰之法珠 (Eagle Orb) (ob1)
+- **Stats**: Item Level: 28 Required Level: 30
+- **Properties**: +2 to Sorceress Skill Levels +(10 to 20) To Bone Armor Replenish Life +(200 to 300) +1.5 to Mana (Based on Character Level) Regenerate Mana +(80 to 100)% All Resistances +(20 to 30) Physical Resist: +10% Magic Damage Reduced by (10 to 15) Socketed (2)
+
+### Apocalypse Stone 水晶球 (Crystalline Globe) (ob7) Gamble Item: 神圣天球 (Sacred Globe) (ob2)
+- **Name**: Apocalypse Stone 水晶球 (Crystalline Globe) (ob7) Gamble Item: 神圣天球 (Sacred Globe) (ob2)
+- **Stats**: Item Level: 36 Required Level: 34
+- **Properties**: 100% Chance to Cast Level 10 Fire Surge when you Kill an Enemy +(2 to 3) to Fire Skills (Sorceress Only) -(10 to 15)% to Enemy Fire Resistance +(5 to 10) To Blaze (Sorceress Only) Damage Reduced by (10 to 20) Magic Damage Reduced by (10 to 20) +(20 to 30) Life after each Kill +(20 to 30) to Mana after each Kill
+
+### Magica Strife 云雾之球 (Cloudy Sphere) (ob8) Gamble Item: 拢烟之球 (Smoked Sphere) (ob3)
+- **Name**: Magica Strife 云雾之球 (Cloudy Sphere) (ob8) Gamble Item: 拢烟之球 (Smoked Sphere) (ob3)
+- **Stats**: Item Level: 45 Required Level: 33
+- **Properties**: 17% Chance to Cast Level 25 Fist of the Heavens when you Kill an Enemy 5% Chance to Cast Level 60 Magic Surge when you Kill an Enemy +(10 to 30)% Faster Cast Rate +(5 to 10) To Telekinesis (Sorceress Only) +(5 to 10) To Static Field (Sorceress Only) +1 To Magic Mastery Replenish Life +(250 to 500) +(100 to 200) to Mana
+
+### Auraura's Jewel 闪耀之球 (Sparkling Ball) (ob9) Gamble Item: 握扣法珠 (Clasped Orb) (ob4)
+- **Name**: Auraura's Jewel 闪耀之球 (Sparkling Ball) (ob9) Gamble Item: 握扣法珠 (Clasped Orb) (ob4)
+- **Stats**: Item Level: 50 Required Level: 40
+- **Properties**: 25% Chance to Cast Level 30 Zap when you Kill an Enemy 25% Chance to Cast Level 40 Time Stop when Struck +(2 to 4) to Lightning Skills (Sorceress Only) +1 to Sorceress Skill Levels +20% Faster Cast Rate -(10 to 20)% to Enemy Lightning Resistance +(30 to 90) to Mana All Resistances +(25 to 50) +(10 to 20) to Mana after each Kill
+
+### The Oculus 旋晶 (Swirling Crystal) (oba) Gamble Item: 杰瑞德的石 (Jared's Stone) (ob5)
+- **Name**: The Oculus 旋晶 (Swirling Crystal) (oba) Gamble Item: 杰瑞德的石 (Jared's Stone) (ob5)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: +(1 to 5) to All Skills +40% Faster Cast Rate +50 To Teleport (Sorceress Only) +30% Enhanced Defense +(10 to 30) to Vitality +(10 to 30) to Energy All Resistances +20 +(10 to 20) to Mana after each Kill +(100 to 200)% Better Chance of Getting Magic Items
+
+### Orb of the Horadrim 天界石 (Heavenly Stone) (obb) Gamble Item: 鹰之法珠 (Eagle Orb) (ob1)
+- **Name**: Orb of the Horadrim 天界石 (Heavenly Stone) (obb) Gamble Item: 鹰之法珠 (Eagle Orb) (ob1)
+- **Stats**: Item Level: 53 Required Level: 55
+- **Properties**: Lower nearby enemies' elemental resists by 3%, movement speed by 5% and physical damage by 5% for every point in the elemental tab with the fewest points +3 to All Skills +1 To Fire Mastery +1 To Cold Mastery +1 To Lightning Mastery +(5 to 15) To Molten Focus (Sorceress Only) +(5 to 15) To Glacial Focus (Sorceress Only) +(5 to 15) To Static Focus (Sorceress Only) +(1 to 100) to Energy +(1 to 200) to Life
+
+### Wrath of Asmodeus 异能法珠 (Eldritch Orb) (obc) Gamble Item: 神圣天球 (Sacred Globe) (ob2)
+- **Name**: Wrath of Asmodeus 异能法珠 (Eldritch Orb) (obc) Gamble Item: 神圣天球 (Sacred Globe) (ob2)
+- **Stats**: Item Level: 61 Required Level: 57
+- **Properties**: Every kill grants you 1% fire spell damage. On reaching 50 stacks, you release a level 60 fully charged Conflagrate and the stacks reset. 100% Chance to Cast Level 30 Fire Surge when you Kill an Enemy +(2 to 3) to All Skills -(20 to 30)% to Enemy Fire Resistance +5% to Maximum Fire Resist Damage Reduced by (25 to 50) Magic Damage Reduced by (25 to 50) +(40 to 60) Life after each Kill +(20 to 30) to Mana after each Kill
+
+### Heart of the Succubi 恶魔之心 (Demon Heart) (obd) Gamble Item: 拢烟之球 (Smoked Sphere) (ob3)
+- **Name**: Heart of the Succubi 恶魔之心 (Demon Heart) (obd) Gamble Item: 拢烟之球 (Smoked Sphere) (ob3)
+- **Stats**: Item Level: 70 Required Level: 61
+- **Properties**: On kill, gain a hunger stack for 3 seconds. Drains 10% of max life per second above 20% life restores 10% of max life per second below 20% life. Gain elemental spell damage based on stacks and missing life, up to 200%. Max stacks: 20 +(1 to 3) to All Skills +(20 to 30)% Bonus to Energy Increase Maximum Mana +(20 to 40)% Regenerate Mana +(150 to 200)% +(3 to 5)% to Maximum Magic Resist +(3 to 5)% to All Maximum Resistances All Resistances +(40 to 60) Poison Length Reduced by +(50 to 75)%
+
+### Baal's Eye 漩涡法珠 (Vortex Orb) (obe) Gamble Item: 握扣法珠 (Clasped Orb) (ob4)
+- **Name**: Baal's Eye 漩涡法珠 (Vortex Orb) (obe) Gamble Item: 握扣法珠 (Clasped Orb) (ob4)
+- **Stats**: Item Level: 79 Required Level: 66
+- **Properties**: 5% Chance to Cast Level 45 Orb of Winter when Struck +(1 to 3) to All Skills -(15 to 25)% to Enemy Cold Resistance +(10 to 20) To Hell's Pendulum +(5 to 10) To Lower Resist +(5 to 13) To Glacial Focus (Sorceress Only) +(20 to 40) to All Attributes Regenerate Mana +(100 to 150)% +(50 to 75) Life after each Kill
+
+### Spatial Distortion 次元法珠 (Dimensional Shard) (obf) Gamble Item: 杰瑞德的石 (Jared's Stone) (ob5)
+- **Name**: Spatial Distortion 次元法珠 (Dimensional Shard) (obf) Gamble Item: 杰瑞德的石 (Jared's Stone) (ob5)
+- **Stats**: Item Level: 84 Required Level: 70
+- **Properties**: +1 to All Skills +(2 to 4) to Sorceress Skill Levels +50% Faster Cast Rate +(80 to 100)% to Summon Life -(15 to 30)% to Enemy Lightning Resistance +(15 to 30)% to Lightning Spell Damage +(80 to 100)% to Summon Damage +(15 to 30) To Shadow Master +(15 to 30) To Command Mastery Increase Maximum Mana +50%
+
+### The Oculus 旋晶 (Swirling Crystal) (q83) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: The Oculus 旋晶 (Swirling Crystal) (q83) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: 5% Chance to Cast Level 10 Time Lapse when Struck 100% Chance to Cast Level 40 Time Stop when you Kill an Enemy +(1 to 3) to All Skills -(10 to 20)% to Enemy Lightning Resistance Replenish Life +(200 to 400) Increase Maximum Mana +(50 to 100)% +(3 to 5)% to Maximum Magic Resist +(3 to 5)% to All Maximum Resistances
+
+### Death's Fathom 次元法珠 (Dimensional Shard) (q85) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Death's Fathom 次元法珠 (Dimensional Shard) (q85) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 81 Required Level: 65
+- **Properties**: Gain 1% to All Maximum Resistances per 100% Cold Resist -(40 to 20)% Total Fire Resist -(40 to 20)% Total Cold Resist -(40 to 20)% Total Lightning Resist -(40 to 20)% Total Poison Resist 5% Chance to Cast Level 60 Permafrost when you Kill an Enemy +(3 to 5) to Cold Skills -(30 to 50)% to Enemy Cold Resistance +(5 to 10) To Cold Mastery +(10 to 20) To Vengeful Spirit +(10 to 20)% Bonus to All Attributes Regenerate Mana +(200 to 300)% Cold Resist +(1 to 200)%
+
+### Eschuta's Temper 异能法珠 (Eldritch Orb) (q84) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Eschuta's Temper 异能法珠 (Eldritch Orb) (q84) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 80 Required Level: 57
+- **Properties**: Zap skill tree now gains synergy bonuses from fire bolt skill tree and fire bolt skill tree gains synergy bonuses from zap skill tree Rain of Fire now enables zap lightning novas 100% Chance to Cast Level 60 Fire Bolt on Casting a Skill +(1 to 3) to Sorceress Skill Levels -(10 to 30)% to Enemy Fire Resistance -(10 to 30)% to Enemy Lightning Resistance +(10 to 20)% Skill Cooldown Reduction +(10 to 20) To Zap (Sorceress Only) +(1 to 5) To Fire Mastery +(1 to 5) To Lightning Mastery Regenerate Mana +(100 to 500)%
+
+## 分类：亚马逊弓 (Amazon Bow)
+
+### Fuego 猎鹿弓 (Stag Bow) (am1) Gamble Item: 猎鹿弓 (Stag Bow) (am1)
+- **Name**: Fuego 猎鹿弓 (Stag Bow) (am1) Gamble Item: 猎鹿弓 (Stag Bow) (am1)
+- **Stats**: Item Level: 18 Required Level: 14
+- **Properties**: Adds 100-200 Fire Damage to Attacks 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy +(10 to 20)% Faster Run/Walk +(20 to 40)% Increased Attack Speed +4 to Maximum Fire Damage to Attacks (Based on Character Level) +(10 to 20) to All Attributes
+
+### Scilla's Nimbleness 反射弓 (Reflex Bow) (am2) Gamble Item: 反射弓 (Reflex Bow) (am2)
+- **Name**: Scilla's Nimbleness 反射弓 (Reflex Bow) (am2) Gamble Item: 反射弓 (Reflex Bow) (am2)
+- **Stats**: Item Level: 27 Required Level: 22
+- **Properties**: +(150 to 250)% Enhanced Damage +(20 to 30)% Faster Run/Walk +40% Increased Attack Speed +25% Bonus to Attack Rating +(2 to 4) To Dodge (Amazon Only) +(2 to 4) To Sway (Amazon Only) Slows Target by +(15 to 30)% +(10 to 20)% Bonus to Dexterity
+
+### Oxhorn 灰木之弓 (Ashwood Bow) (am6) Gamble Item: 猎鹿弓 (Stag Bow) (am1)
+- **Name**: Oxhorn 灰木之弓 (Ashwood Bow) (am6) Gamble Item: 猎鹿弓 (Stag Bow) (am1)
+- **Stats**: Item Level: 39 Required Level: 29
+- **Properties**: +(150 to 200)% Enhanced Damage 5% Chance to Cast Level 30 Amplify Damage on Striking +100% Piercing Attack +1 to Maximum Damage to Attacks (Based on Character Level) +(5 to 10) To Critical Strike (Amazon Only) +(25 to 50) to Strength +(25 to 50) to Dexterity
+
+### Lycander's Aim 仪礼弓 (Ceremonial Bow) (am7) Gamble Item: 反射弓 (Reflex Bow) (am2)
+- **Name**: Lycander's Aim 仪礼弓 (Ceremonial Bow) (am7) Gamble Item: 反射弓 (Reflex Bow) (am2)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: +(150 to 200)% Enhanced Damage 15% Chance to Cast Level 30 Arrow on Striking +(40 to 50) to Minimum Damage to Attacks +(300 to 400) to Attack Rating +(5 to 10)% Physical Damage Leeched as Mana +(25 to 50)% Deadly Strike +(50 to 100) to Dexterity +(20 to 40) Life after each Kill
+
+### Goldfinger 女杰之弓 (Matriarchal Bow) (amb) Gamble Item: 猎鹿弓 (Stag Bow) (am1)
+- **Name**: Goldfinger 女杰之弓 (Matriarchal Bow) (amb) Gamble Item: 猎鹿弓 (Stag Bow) (am1)
+- **Stats**: Item Level: 53 Required Level: 56
+- **Properties**: Gain 4% gold find and 1% lightning spell damage per 10000 carried gold Maximum stacks: 250 5% Chance to Cast Level 60 Lightning Arrow when you Kill an Enemy Level (5 to 10) Vigor Aura When Equipped +(1 to 2) to All Skills +(30 to 50)% Faster Run/Walk -(10 to 30)% to Enemy Lightning Resistance +(10 to 20) To Lightning Arrow (Amazon Only) +(100 to 200)% Extra Gold from Monsters
+
+### Artemis' Wrath 主母之弓 (Grand Matron Bow) (amc) Gamble Item: 反射弓 (Reflex Bow) (am2)
+- **Name**: Artemis' Wrath 主母之弓 (Grand Matron Bow) (amc) Gamble Item: 反射弓 (Reflex Bow) (am2)
+- **Stats**: Item Level: 78 Required Level: 62
+- **Properties**: Gain 75% total physical attack damage while running, but lose 50% not running +(200 to 300)% Enhanced Damage 5% Chance to Cast Level 60 Tornado Shot when you Kill an Enemy +50% Faster Run/Walk +(20 to 30)% Increased Attack Speed +75 to Minimum Damage to Attacks +100 to Maximum Damage to Attacks +(300 to 400) to Attack Rating +(10 to 20)% Physical Damage Leeched as Life +(25 to 35)% Chance of Crushing Blow
+
+### Lycander's Aim 仪礼弓 (Ceremonial Bow) (q77) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Lycander's Aim 仪礼弓 (Ceremonial Bow) (q77) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: +100% Enhanced Damage -30% Increased Attack Speed -200% Target Defense +100% Deadly Strike +(10 to 20) To Pierce (Amazon Only) +(1 to 5) To Broadhead +(2 to 4) Life on Striking
+
+### Blood Raven's Charge 女杰之弓 (Matriarchal Bow) (q80) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Blood Raven's Charge 女杰之弓 (Matriarchal Bow) (q80) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 79 Required Level: 56
+- **Properties**: You have a 5% chance to summon a vicious raven that can attack enemies up to 5 times before disappearing Ravens' damage scales with summon damage +(1 to 2) to Non-Unique Summons Limit +(250 to 300)% Enhanced Damage Level (10 to 20) Blessed Aim Aura When Equipped +(2 to 3) to All Skills +(40 to 50)% Increased Attack Speed -(50 to 100)% Target Defense +(30 to 50)% to Summon Damage +(30 to 60) To Raven Damage +(3 to 5) Life on Striking
+
+## 分类：亚马逊长矛 (Amazon Spear)
+
+### Rod of Zerae 女战长矛 (Maiden Spear) (am3) Gamble Item: 女战长矛 (Maiden Spear) (am3)
+- **Name**: Rod of Zerae 女战长矛 (Maiden Spear) (am3) Gamble Item: 女战长矛 (Maiden Spear) (am3)
+- **Stats**: Item Level: 18 Required Level: 14
+- **Properties**: +(75 to 125)% Enhanced Damage 3% Chance to Cast Level 20 Maelstrom Cascade on Striking 20% Chance to Cast Level 15 Static Field when Struck +1 to Amazon Skill Levels +30% Increased Attack Speed +20 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks Lightning Absorb +(1 to 3)%
+
+### Lance of Celestia 女战长枪 (Maiden Pike) (am4) Gamble Item: 女战长枪 (Maiden Pike) (am4)
+- **Name**: Lance of Celestia 女战长枪 (Maiden Pike) (am4) Gamble Item: 女战长枪 (Maiden Pike) (am4)
+- **Stats**: Item Level: 27 Required Level: 22
+- **Properties**: +(160 to 190)% Enhanced Damage +2 to Amazon Skill Levels +40% Increased Attack Speed +20% Chance of Crushing Blow +20% Deadly Strike +(5 to 10) To Athulua's Power (Amazon Only) +(20 to 30) to Strength +(20 to 30) to Dexterity All Resistances +(10 to 30)
+
+### The Dragoon Shaft 仪礼长矛 (Ceremonial Spear) (am8) Gamble Item: 女战长矛 (Maiden Spear) (am3)
+- **Name**: The Dragoon Shaft 仪礼长矛 (Ceremonial Spear) (am8) Gamble Item: 女战长矛 (Maiden Spear) (am3)
+- **Stats**: Item Level: 43 Required Level: 32
+- **Properties**: +(200 to 250)% Enhanced Damage 20% Chance to Cast Level 40 Fire Enhanced Spike Nova when you Kill an Enemy +(1 to 2) to All Skills +(20 to 40)% Faster Run/Walk +(20 to 40)% Increased Attack Speed +2 to Maximum Damage to Attacks (Based on Character Level) -(10 to 20)% to Enemy Fire Resistance +(10 to 20)% Physical Damage Leeched as Life +(2 to 3)% to Maximum Magic Resist +(2 to 3)% to All Maximum Resistances
+
+### Lycander's Flank 仪礼长枪 (Ceremonial Pike) (am9) Gamble Item: 女战长枪 (Maiden Pike) (am4)
+- **Name**: Lycander's Flank 仪礼长枪 (Ceremonial Pike) (am9) Gamble Item: 女战长枪 (Maiden Pike) (am4)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: +(170 to 220)% Enhanced Damage 10% Chance to Cast Level 20 Arrow on Striking +1 to Javelin and Spear Skills (Amazon Only) +2 to Amazon Skill Levels +30% Increased Attack Speed +25 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks +(5 to 10)% Physical Damage Leeched as Life +200% Enhanced Defense +(50 to 100) to Strength Physical Resist: +10%
+
+### Lightfoot 女杰长矛 (Matriarchal Spear) (amd) Gamble Item: 女战长矛 (Maiden Spear) (am3)
+- **Name**: Lightfoot 女杰长矛 (Matriarchal Spear) (amd) Gamble Item: 女战长矛 (Maiden Spear) (am3)
+- **Stats**: Item Level: 61 Required Level: 60
+- **Properties**: While moving, gain 10% to all maximum resistances, but total defense is reduced by 100% Weapon Mastery Applied +(200 to 300)% Enhanced Damage 33% Chance to Cast Level 45 Fend when Struck +60% Increased Attack Speed +(100 to 150) to Minimum Damage to Attacks +(40 to 50)% Physical Damage Leeched as Life Physical Resist: +(10 to 20)% Damage Reduced by (50 to 100) Requirements -100%
+- **Notes**: Maiden Pike Variant
+
+### Raiden's Staff 女杰长枪 (Matriarchal Pike) (ame) Gamble Item: 女战长枪 (Maiden Pike) (am4)
+- **Name**: Raiden's Staff 女杰长枪 (Matriarchal Pike) (ame) Gamble Item: 女战长枪 (Maiden Pike) (am4)
+- **Stats**: Item Level: 81 Required Level: 70
+- **Properties**: +4% Enhanced Maximum Damage (Based on Character Level) +(1 to 100) to Maximum Damage to Attacks +4 to Maximum Damage to Attacks (Based on Character Level) +(400 to 500) to Attack Rating +(40 to 50)% Deadly Strike +1 To Reap Thunder Slows Target by +(10 to 25)% +5% to Maximum Lightning Resist +(80 to 100) Life after each Kill
+
+### Lycander's Flank 仪礼长枪 (Ceremonial Pike) (q78) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Lycander's Flank 仪礼长枪 (Ceremonial Pike) (q78) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: 50% Chance to Cast Level 30 Fend when Struck +(20 to 40)% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +(100 to 150) to Maximum Damage to Attacks +(10 to 30)% Physical Damage Leeched as Life +(10 to 30) To Fend (Amazon Only) +(1 to 10) To Blade Nova
+
+### Stoneraven 女杰长矛 (Matriarchal Spear) (q81) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Stoneraven 女杰长矛 (Matriarchal Spear) (q81) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 72 Required Level: 51
+- **Properties**: While stationary, gain 5% dodge and 5% total damage every second, up to 25% Stacks decay over time while moving +(400 to 500)% Enhanced Damage 33% Chance to Cast Level 60 Spearstorm on Melee Attack +50% to Minimum Bleed Damage to Attacks +75% to Maximum Bleed Damage to Attacks +(15 to 30) To Shout +(10 to 20) To Sway (Amazon Only) +500% Enhanced Defense Elemental Absorb (5 to 10)%
+
+## 分类：亚马逊标枪 (Amazon Javelin)
+
+### Fluffy Rabbit's Hare-y Javelin 女战标枪 (Maiden Javelin) (am5) Gamble Item: 女战标枪 (Maiden Javelin) (am5)
+- **Name**: Fluffy Rabbit's Hare-y Javelin 女战标枪 (Maiden Javelin) (am5) Gamble Item: 女战标枪 (Maiden Javelin) (am5)
+- **Stats**: Item Level: 23 Required Level: 17
+- **Properties**: +(110 to 150)% Enhanced Damage Adds 100-300 Cold Damage to Attacks over 6 Seconds +(1 to 3) to Passive and Magic Skills (Amazon Only) +20% Increased Attack Speed +2.5 to Maximum Cold Damage to Attacks (Based on Character Level) +(5 to 7)% Physical Damage Leeched as Mana -(10 to 15)% to Enemy Lightning Resistance -(10 to 15)% to Enemy Fire Resistance +15% Deadly Strike
+
+### Titan's Revenge 仪礼标枪 (Ceremonial Javelin) (ama) Gamble Item: 女战标枪 (Maiden Javelin) (am5)
+- **Name**: Titan's Revenge 仪礼标枪 (Ceremonial Javelin) (ama) Gamble Item: 女战标枪 (Maiden Javelin) (am5)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: +(200 to 300)% Enhanced Damage 2% Chance to Cast Level 30 Splintering Javelin on Striking 3% Chance to Cast Level 40 Inner Sight on Striking +(80 to 100) to Maximum Damage to Attacks +(100 to 200)% Bonus to Attack Rating +(100 to 200) to Strength +(100 to 200) to Life All Resistances +(30 to 50) Damage Reduced by (40 to 50) Requirements +200%
+
+### Zeus' Bolts 女杰标枪 (Matriarchal Javelin) (amf) Gamble Item: 女战标枪 (Maiden Javelin) (am5)
+- **Name**: Zeus' Bolts 女杰标枪 (Matriarchal Javelin) (amf) Gamble Item: 女战标枪 (Maiden Javelin) (am5)
+- **Stats**: Item Level: 65 Required Level: 62
+- **Properties**: Randomly strikes nearby enemies with lightning bolts that deal weapon damage as lightning damage. Touching the electric nova grants you 50% lightning pierce and 100% base run/walk speed +(100 to 200)% Enhanced Damage +100% Piercing Attack +2% Enhanced Maximum Damage (Based on Character Level) +(1 to 200) to Maximum Damage to Attacks -(40 to 50)% Target Defense +(20 to 30)% Bonus to Strength Lightning Absorb +5%
+
+### Titan's Revenge 仪礼标枪 (Ceremonial Javelin) (q79) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Titan's Revenge 仪礼标枪 (Ceremonial Javelin) (q79) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 50 Required Level: 42
+- **Properties**: Adds 200-400 Cold Damage to Attacks Adds 200-400 Fire Damage to Attacks Adds 1-600 Lightning Damage to Attacks 33% Chance to Cast Level 35 Pyre Javelin on Melee Attack 33% Chance to Cast Level 35 Frost Javelin on Melee Attack 33% Chance to Cast Level 35 Lightning Fury on Melee Attack +40% Faster Run/Walk +40% Increased Attack Speed -(20 to 30)% to Enemy Fire Resistance -(20 to 30)% to Enemy Cold Resistance -(20 to 30)% to Enemy Lightning Resistance +1 To Charge
+
+### Thunderstroke 女杰标枪 (Matriarchal Javelin) (q82) Ancient Coupon Unique (Cannot be Gambled)
+- **Name**: Thunderstroke 女杰标枪 (Matriarchal Javelin) (q82) Ancient Coupon Unique (Cannot be Gambled)
+- **Stats**: Item Level: 77 Required Level: 55
+- **Properties**: Spell damage can now crit for 1% more total bonus damage per 100 strength All elemental javelins now deal lightning damage and gain 30% total bonus damage per different javelin thrown in the last 2 seconds Adds 1-1500 Lightning Damage to Attacks +(1 to 2) to All Skills +30% Increased Attack Speed -(10 to 40)% to Enemy Lightning Resistance +(20 to 40)% Deadly Strike +(1 to 50)% Bonus to Strength +(50 to 75) Life after each Kill
+
+## 分类：弓矢箭袋 (Bow Quiver)
+
+### Kenji's Winged Arrows 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Kenji's Winged Arrows 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 25 Required Level: 18
+- **Properties**: +(50 to 100)% Enhanced Damage +(40 to 50)% Faster Run/Walk +(20 to 30)% Increased Attack Speed +(25 to 50) to Dexterity Replenish Life +(100 to 200)
+
+### Sting of the Scorpion King 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Sting of the Scorpion King 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 35 Required Level: 28
+- **Properties**: 1% Chance to Cast Level 30 Pierce Flesh & Bone on Striking +1 to All Skills +50% Increased Attack Speed +50% Piercing Attack +(300 to 500) to Attack Rating -(10 to 15)% to Enemy Poison Resistance +(10 to 20) To Venom +(10 to 15)% Bonus to Energy
+
+### Quiver of Prince Ashitaka 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Quiver of Prince Ashitaka 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 40 Required Level: 36
+- **Properties**: +1 to All Skills +(1 to 2) to Bow and Crossbow Skills (Amazon Only) -(10 to 15)% to Enemy Elemental And Poison Resistances +(25 to 50)% Deadly Strike +(1 to 2) Mana on Striking
+
+### Arrows of the Ice Queen 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Arrows of the Ice Queen 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 50 Required Level: 45
+- **Properties**: Adds 300-400 Cold Damage to Attacks over 10 Seconds +(1 to 2) to All Skills +6 to Maximum Cold Damage to Attacks (Based on Character Level) -(10 to 20)% to Enemy Cold Resistance +(5 to 10) To Cold Arrow +1 To Cold Mastery +(25 to 50) to Dexterity +(10 to 30) to Mana after each Kill
+
+### Legolas' Quiver 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Legolas' Quiver 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 60 Required Level: 54
+- **Properties**: 12% Chance to Cast Level 60 Magic Enhanced Arrow on Striking +(40 to 80)% Piercing Attack +(25 to 50) to Minimum Damage to Attacks +(200 to 400) to Attack Rating +(300 to 400)% Damage to Demons +(300 to 400)% Damage to Undead +(10 to 30)% Bonus to Dexterity
+
+### Tanaris' Judgement 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Tanaris' Judgement 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 92 Required Level: 70
+- **Properties**: 10% Chance to Cast Level 50 Lightning Enhanced Arrow on Striking 5% Chance to Cast Level 40 Judgement when you Kill an Enemy +100% Piercing Attack +(1 to 200) to Maximum Damage to Attacks -(20 to 30)% to Enemy Lightning Resistance +(1 to 30) To Lightning Strafe +(1 to 2) Life on Striking
+
+### Iris of End Times 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Name**: Iris of End Times 箭矢 (Arrows) (aq2) Gamble Item: 箭矢 (Arrows) (aq2)
+- **Stats**: Item Level: 92 Required Level: 80
+- **Properties**: Your bows now reload and you gain 150% more total damage 5% Chance to Cast Level 60 Apocalypse when you Kill an Enemy 12% Chance to Cast Level 60 Cold Brand on Striking 12% Chance to Cast Level 60 Lightning Brand on Striking 12% Chance to Cast Level 60 Fire Brand on Striking -(20 to 30)% to Enemy Fire Resistance -(20 to 30)% to Enemy Cold Resistance -(20 to 30)% to Enemy Lightning Resistance Elemental Absorb (3 to 5)% +(150 to 200) Life after each Kill
+
+## 分类：弩箭箭袋 (Crossbow Quiver)
+
+### Delthanes' Enchanted Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Delthanes' Enchanted Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 25 Required Level: 18
+- **Properties**: 25% Chance to Cast Level 5 Fire Surge on Striking 25% Chance to Cast Level 5 Cold Surge on Striking 25% Chance to Cast Level 5 Lightning Surge on Striking +1 to All Skills +(40 to 60)% Increased Attack Speed +(50 to 100)% Better Chance of Getting Magic Items
+
+### Pandora's Quiver 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Pandora's Quiver 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 35 Required Level: 28
+- **Properties**: 10% Chance to Cast Level 30 Freezing Arrow when you Kill an Enemy 10% Chance to Cast Level 30 Lightning Arrow when you Kill an Enemy 10% Chance to Cast Level 30 Immolation Arrow when you Kill an Enemy 10% Chance to Cast Level 30 Poison Arrow when you Kill an Enemy 20% Chance to Cast Level 30 Lower Resist on Striking +1 to All Skills -30 to Energy +(50 to 100)% Extra Gold from Monsters +(50 to 100)% Better Chance of Getting Magic Items
+
+### Casca's Deadly Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Casca's Deadly Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 40 Required Level: 36
+- **Properties**: 5% Chance to Cast Level 30 Amplify Damage on Striking +1 to All Skills +1 to Bow and Crossbow Skills (Amazon Only) +(20 to 30)% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +(50 to 200) to Attack Rating -10 to Monster Defense Per Hit +(50 to 100) to Strength
+
+### Infernal Apocalypse 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Infernal Apocalypse 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 50 Required Level: 45
+- **Properties**: Adds 400-500 Fire Damage to Attacks 17% Chance to Cast Level 40 Fire Surge when you Kill an Enemy +2 to All Skills +40% Increased Attack Speed +6 to Maximum Fire Damage to Attacks (Based on Character Level) -(15 to 30)% to Enemy Fire Resistance +(25 to 50) to Strength +(25 to 50) to Dexterity
+
+### Borgoff's Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Borgoff's Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 60 Required Level: 54
+- **Properties**: 10% Chance to Cast Level 50 Lightning Surge on Striking +(1 to 3) to Lightning Skills +(1 to 2) to Minimum Lightning Damage to Attacks +(500 to 1000) to Maximum Lightning Damage to Attacks -(10 to 30)% to Enemy Lightning Resistance +(10 to 30)% Bonus to Vitality +(100 to 200) to Life
+
+### Daedalus' Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Daedalus' Bolts 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 92 Required Level: 70
+- **Properties**: 1% Chance to Cast Level 1 Trophy of Physical Damage on Striking -(25 to 50)% Target Defense +(100 to 200) to Attack Rating +(50 to 100)% Deadly Strike +(20 to 40)% Bonus to Strength Increase Maximum Life +(10 to 20)% +(50 to 100) Life after each Kill
+
+### Rain of Pain 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Name**: Rain of Pain 弩箭 (Bolts) (cq2) Gamble Item: 弩箭 (Bolts) (cq2)
+- **Stats**: Item Level: 92 Required Level: 80
+- **Properties**: Cancels your crossbow bonus damage and allows you to attack without reloading 3% Chance to Cast Level 20 Arrow on Striking 3% Chance to Cast Level 20 Fire Enhanced Arrow on Striking 3% Chance to Cast Level 20 Cold Enhanced Arrow on Striking 3% Chance to Cast Level 20 Lightning Enhanced Arrow on Striking 3% Chance to Cast Level 20 Magic Enhanced Arrow on Striking 10% Chance to Cast Level 45 Stun when you Kill an Enemy +(75 to 100) to Minimum Damage to Attacks Knockback
+
+## 分类：亚马逊弓 (Amazon Bow)
+
+### Kashya's Issue 精准弓 (Precision Bow) (apb) Gamble Item: 精准弓 (Precision Bow) (apb)
+- **Name**: Kashya's Issue 精准弓 (Precision Bow) (apb) Gamble Item: 精准弓 (Precision Bow) (apb)
+- **Stats**: Item Level: 37 Required Level: 30
+- **Properties**: +(1 to 2) to All Skills +(1 to 2) to Bow and Crossbow Skills (Amazon Only) +30% Faster Run/Walk +(20 to 30)% Increased Attack Speed +(10 to 15)% to Fire Spell Damage +(10 to 15)% to Cold Spell Damage +(10 to 15)% to Lightning Spell Damage +(10 to 15)% to Poison Spell Damage +50 to Life +50 to Mana
+
+### Robin Hood's Precision 图干弓 (Tuigan Bow) (9pb) Gamble Item: 精准弓 (Precision Bow) (apb)
+- **Name**: Robin Hood's Precision 图干弓 (Tuigan Bow) (9pb) Gamble Item: 精准弓 (Precision Bow) (apb)
+- **Stats**: Item Level: 59 Required Level: 52
+- **Properties**: Every attack grants you 3% fire, cold or lightning spell damage per level. Element attunement cycles with every attack Increased attack speed no longer applies Weapon Mastery Applied +(1 to 3) to Bow and Crossbow Skills (Amazon Only) +100% Piercing Attack -(1 to 20)% to Enemy Fire Resistance -(1 to 20)% to Enemy Cold Resistance -(1 to 20)% to Enemy Lightning Resistance +200% Extra Gold from Monsters
+- **Notes**: Stag Bow Variant
+
+### Maija's Menace 精灵弓 (Elven Bow) (0pb) Gamble Item: 精准弓 (Precision Bow) (apb)
+- **Name**: Maija's Menace 精灵弓 (Elven Bow) (0pb) Gamble Item: 精准弓 (Precision Bow) (apb)
+- **Stats**: Item Level: 84 Required Level: 71
+- **Properties**: Your hits reduce enemy either fire, cold or lightning resist by 75%, but increases their other two elemental resistances by 35% Effect lasts 2 seconds and elemental attunement changes every 3 attacks +(2 to 4) to Amazon Skill Levels +(30 to 40)% Faster Hit Recovery +3% Enhanced Maximum Damage (Based on Character Level) +3 to Maximum Damage to Attacks (Based on Character Level) +(30 to 40)% Deadly Strike +(50 to 100) to Dexterity Cold Resist +(40 to 50)% Lightning Resist +(40 to 50)% Fire Resist +(40 to 50)%
+
+## 分类：武士刀 (Assassin 2H Katana)
+
+### Phalzyr's Frenzy 忍者刀 (Ninja To) (njt) Gamble Item: 忍者刀 (Ninja To) (njt)
+- **Name**: Phalzyr's Frenzy 忍者刀 (Ninja To) (njt) Gamble Item: 忍者刀 (Ninja To) (njt)
+- **Stats**: Item Level: 37 Required Level: 29
+- **Properties**: Weapon Mastery Applied +(75 to 125)% Enhanced Damage +(40 to 80)% Increased Attack Speed +1.5 to Maximum Damage to Attacks (Based on Character Level) +(50 to 200) to Attack Rating +1 to Attack Rating (Based on Character Level) +(50 to 100) to Dexterity +1 to Dexterity (Based on Character Level)
+- **Notes**: Ninja To Variant
+
+### Solistus' Masamune Edge 胁差 (Wakizashi) (9nj) Gamble Item: 忍者刀 (Ninja To) (njt)
+- **Name**: Solistus' Masamune Edge 胁差 (Wakizashi) (9nj) Gamble Item: 忍者刀 (Ninja To) (njt)
+- **Stats**: Item Level: 62 Required Level: 58
+- **Properties**: 100% Chance to Cast Level 40 Cold Wave on Melee Attack 33% Chance to Cast Level 40 Cold Surge when you Kill an Enemy 10% Chance to Cast Level 40 Time Stop when Struck Level (10 to 30) Cold Pierce Aura When Equipped +(10 to 20)% Increased Attack Speed +(80 to 100)% Faster Cast Rate +(33 to 55) to All Attributes Magic Damage Reduced by (20 to 40)
+
+### Muramasa Sword 武士刀 (Katana) (0nn) Gamble Item: 忍者刀 (Ninja To) (njt)
+- **Name**: Muramasa Sword 武士刀 (Katana) (0nn) Gamble Item: 忍者刀 (Ninja To) (njt)
+- **Stats**: Item Level: 84 Required Level: 80
+- **Properties**: +(200 to 300)% Enhanced Damage 2% Chance to Cast Level 40 Dragon Blade on Striking 15% Chance to Cast Level 40 Thrown Axe on Striking +1 to All Skills +50% Increased Attack Speed +2% Enhanced Maximum Damage (Based on Character Level) Ignore Target's Defense +(10 to 20) To Dragon Blade (Assassin Only) +(30 to 50) to Dexterity +(10 to 20)% Bonus to Dexterity Socketed (2 to 3)
+
+## 分类：野蛮人标枪 (Barbarian Javs)
+
+### Larzuk's Aim 部落战斧 (Tribal Hatchet) (bts) Gamble Item: 部落战斧 (Tribal Hatchet) (bts)
+- **Name**: Larzuk's Aim 部落战斧 (Tribal Hatchet) (bts) Gamble Item: 部落战斧 (Tribal Hatchet) (bts)
+- **Stats**: Item Level: 24 Required Level: 20
+- **Properties**: +80% Increased Attack Speed +(200 to 300) to Attack Rating +50% Chance of Crushing Blow +(10 to 15) To Hatchet Flurry (Barbarian Only) +(1 to 2) Mana on Striking
+
+### Malah's Aid 高地战斧 (Highland Hatchet) (9xb) Gamble Item: 部落战斧 (Tribal Hatchet) (bts)
+- **Name**: Malah's Aid 高地战斧 (Highland Hatchet) (9xb) Gamble Item: 部落战斧 (Tribal Hatchet) (bts)
+- **Stats**: Item Level: 48 Required Level: 40
+- **Properties**: +(200 to 300)% Enhanced Damage 15% Chance to Cast Level 2 Time Lapse when Struck +(2 to 4) to Masteries (Barbarian Only) +(30 to 40)% Increased Attack Speed +66% Piercing Attack +30 to Minimum Damage to Attacks +40 to Maximum Damage to Attacks +(200 to 300) Defense Replenish Life +(400 to 600) +(40 to 60) Life after each Kill
+
+### Rising Sun 亚瑞特战斧 (Arreat's Hatchet) (0xb) Gamble Item: 部落战斧 (Tribal Hatchet) (bts)
+- **Name**: Rising Sun 亚瑞特战斧 (Arreat's Hatchet) (0xb) Gamble Item: 部落战斧 (Tribal Hatchet) (bts)
+- **Stats**: Item Level: 72 Required Level: 64
+- **Properties**: Every hit increases your fire damage, peaking at 5000 maximum fire damage at 50 stacks and decaying to 0 at 100 stacks. Cycle can repeat and lasts 2 seconds +(100 to 200)% Enhanced Damage 15% Chance to Cast Level 40 Fire Enhanced Axe on Striking 8% Chance to Cast Level 40 Fire Enhanced Spike Nova when you Kill an Enemy +100% Piercing Attack +(100 to 200)% Bonus to Attack Rating -(20 to 30)% to Enemy Fire Resistance +(5 to 10) To Molten Focus
+
+## 分类：德鲁伊短棒 (Druid Club)
+
+### Woodfist's Arm 橡木枝杖 (Oak Branch) (shc) Gamble Item: 橡木枝杖 (Oak Branch) (shc)
+- **Name**: Woodfist's Arm 橡木枝杖 (Oak Branch) (shc) Gamble Item: 橡木枝杖 (Oak Branch) (shc)
+- **Stats**: Item Level: 5 Required Level: 10
+- **Properties**: +(1 to 2) to Elemental Skills (Druid Only) +25% Faster Run/Walk +15 to Minimum Damage to Attacks +30 to Maximum Damage to Attacks +25% Chance of Crushing Blow +25% Deadly Strike +(2 to 4) To Elemental Form (Druid Only) +(20 to 30) to Vitality +(10 to 20)% Bonus to Energy +(50 to 75) to Mana
+
+### Rakanishu's Staff 萨满魔杖 (Shaman Wand) (9sh) Gamble Item: 橡木枝杖 (Oak Branch) (shc)
+- **Name**: Rakanishu's Staff 萨满魔杖 (Shaman Wand) (9sh) Gamble Item: 橡木枝杖 (Oak Branch) (shc)
+- **Stats**: Item Level: 30 Required Level: 25
+- **Properties**: 17% Chance to Cast Level 30 Firestorm when you Kill an Enemy 17% Chance to Cast Level 30 Flameburst when you Kill an Enemy +(1 to 2) to All Skills +(20 to 40)% Faster Cast Rate -(10 to 20)% to Enemy Fire Resistance Replenish Life +(600 to 800) Regenerate Mana +(150 to 250)% All Resistances +(30 to 50)
+
+### Spirit of the Forest 橡木棍 (Shillelagh) (0sh) Gamble Item: 橡木枝杖 (Oak Branch) (shc)
+- **Name**: Spirit of the Forest 橡木棍 (Shillelagh) (0sh) Gamble Item: 橡木枝杖 (Oak Branch) (shc)
+- **Stats**: Item Level: 55 Required Level: 55
+- **Properties**: Level (4 to 7) Prayer Aura When Equipped +(1 to 4) to All Skills +50% Faster Cast Rate +(20 to 40)% to Summon Life +(10 to 20)% to Summon Damage +(10 to 20) To Summon Skeleton King +(10 to 20) To Skeleton Mastery +(10 to 20) To Valkyrie +(10 to 20) To Valkyrie Mastery All Resistances +(20 to 40) Physical Resist: +10%
+
+## 分类：死灵法师匕首 (Necromancer Dagger)
+
+### Jugalator 仪式匕首 (Ritualistic Dagger) (nrd) Gamble Item: 仪式匕首 (Ritualistic Dagger) (nrd)
+- **Name**: Jugalator 仪式匕首 (Ritualistic Dagger) (nrd) Gamble Item: 仪式匕首 (Ritualistic Dagger) (nrd)
+- **Stats**: Item Level: 33 Required Level: 26
+- **Properties**: +(80 to 150)% Enhanced Damage +(1 to 2) to Necromancer Skill Levels +50% Faster Hit Recovery +1 to Maximum Damage to Attacks (Based on Character Level) -(5 to 15)% to Enemy Poison Resistance +(15 to 35)% Chance of Crushing Blow +(10 to 15) To Poison Weapon (Necromancer Only) +(30 to 40) Life after each Kill
+
+### Jr Eyes 祭祀匕首 (Sacrificial Dagger) (9rd) Gamble Item: 仪式匕首 (Ritualistic Dagger) (nrd)
+- **Name**: Jr Eyes 祭祀匕首 (Sacrificial Dagger) (9rd) Gamble Item: 仪式匕首 (Ritualistic Dagger) (nrd)
+- **Stats**: Item Level: 60 Required Level: 50
+- **Properties**: +(300 to 400)% Enhanced Damage 5% Chance to Cast Level 30 Stun on Striking +(1 to 125) to Maximum Damage to Attacks +200% Bonus to Attack Rating +(10 to 20)% Physical Damage Leeched as Life Replenish Life +(400 to 500) Physical Resist: +(10 to 20)%
+
+### The Last Rites 典礼匕首 (Ceremonial Dagger) (0rd) Gamble Item: 仪式匕首 (Ritualistic Dagger) (nrd)
+- **Name**: The Last Rites 典礼匕首 (Ceremonial Dagger) (0rd) Gamble Item: 仪式匕首 (Ritualistic Dagger) (nrd)
+- **Stats**: Item Level: 78 Required Level: 74
+- **Properties**: Every kill increases your and your nearby allies physical damage by 20% and elemental damage by 5% for 5 seconds. Maximum stacks: 10 +333% Enhanced Damage 17% Chance to Cast Level 40 Spike Nova when you Kill an Enemy +3 to Necromancer Skill Levels +(33 to 333) to Maximum Damage to Attacks +33% Physical Damage Leeched as Life +33% Chance of Crushing Blow +33% Deadly Strike Physical Resist: +(20 to 30)%
+
+## 分类：死灵法师长柄武器 (Necromancer Polearm)
+
+### Master of Puppets 殒地镰刀 (Wretched Scythe) (nsy) Gamble Item: 殒地镰刀 (Wretched Scythe) (nsy)
+- **Name**: Master of Puppets 殒地镰刀 (Wretched Scythe) (nsy) Gamble Item: 殒地镰刀 (Wretched Scythe) (nsy)
+- **Stats**: Item Level: 10 Required Level: 19
+- **Properties**: +(150 to 180)% Enhanced Damage +(2 to 4) to Summoning Skills (Necromancer Only) +2 to Necromancer Skill Levels +3.5% Damage to Undead (Based on Character Level) +(2 to 4) To Raise Skeleton (Necromancer Only) +(2 to 4) To Summon Skeleton King (Necromancer Only) +(2 to 4) To Raise Skeletal Mage (Necromancer Only) +150 Defense +(40 to 80) to Mana +2 to Mana (Based on Character Level)
+
+### The Touch of Death 猎魂者之镰 (Soul Hunter) (syn) Gamble Item: 猎魂者之镰 (Soul Hunter) (syn)
+- **Name**: The Touch of Death 猎魂者之镰 (Soul Hunter) (syn) Gamble Item: 猎魂者之镰 (Soul Hunter) (syn)
+- **Stats**: Item Level: 37 Required Level: 29
+- **Properties**: +(80 to 120)% Enhanced Damage 2% Chance to Cast Level 17 Poison Weapon on Striking +(4 to 7) to Curses (Necromancer Only) +2 to Necromancer Skill Levels +30% Increased Attack Speed +30% Faster Cast Rate +1 to Maximum Damage to Attacks (Based on Character Level) +33% Chance of Crushing Blow Increase Maximum Mana +25%
+
+### Blade of the Reaper 恐怖镰刀 (Dire Scythe) (9ns) Gamble Item: 殒地镰刀 (Wretched Scythe) (nsy)
+- **Name**: Blade of the Reaper 恐怖镰刀 (Dire Scythe) (9ns) Gamble Item: 殒地镰刀 (Wretched Scythe) (nsy)
+- **Stats**: Item Level: 35 Required Level: 42
+- **Properties**: +(150 to 250)% Enhanced Damage 25% Chance to Cast Level 40 Poison Weapon when you Kill an Enemy +(3 to 4) to Necromancer Skill Levels +(100 to 200) to Maximum Damage to Attacks -(50 to 100)% Target Defense -(10 to 20)% to Enemy Poison Resistance +100% Deadly Strike +(10 to 20) To Bone Armor (Necromancer Only) Damage Reduced by (15 to 30) Magic Damage Reduced by (15 to 30)
+
+### Death's Scythe 燃魂者之镰 (Soul Burner) (9sy) Gamble Item: 猎魂者之镰 (Soul Hunter) (syn)
+- **Name**: Death's Scythe 燃魂者之镰 (Soul Burner) (9sy) Gamble Item: 猎魂者之镰 (Soul Hunter) (syn)
+- **Stats**: Item Level: 52 Required Level: 45
+- **Properties**: Weapon Mastery Applied +400% Enhanced Damage 33% Chance to Cast Level 40 Amplify Damage when you Kill an Enemy 33% Chance to Cast Level 40 Decrepify when you Kill an Enemy 33% Chance to Cast Level 40 Iron Maiden when you Kill an Enemy +400 to Life All Resistances -30 Physical Resist: +50% +100 Life after each Kill
+- **Notes**: Ritualistic Dagger Variant
+
+### Bone Reaver 恶魔镰刀 (Demonic Scythe) (0ns) Gamble Item: 殒地镰刀 (Wretched Scythe) (nsy)
+- **Name**: Bone Reaver 恶魔镰刀 (Demonic Scythe) (0ns) Gamble Item: 殒地镰刀 (Wretched Scythe) (nsy)
+- **Stats**: Item Level: 60 Required Level: 61
+- **Properties**: 33% Chance to Cast Level 30 Bone Wall on Melee Attack 50% Chance to Cast Level 60 Bone Wave on Melee Attack 5% Chance to Cast Level 60 Bone Armor on Striking +(3 to 6) to Poison and Bone Skills (Necromancer Only) +4 to Necromancer Skill Levels +50% Increased Attack Speed +8% Damage to Undead (Based on Character Level) +2000 Minimum Magic Damage to Attacks +3000 Maximum Magic Damage to Attacks +(10 to 20) To Bone Mastery (Necromancer Only) +1 To Whirlwind
+
+### Blade of Corruption 灭魂者之镰 (Soul Destroyer) (0sy) Gamble Item: 猎魂者之镰 (Soul Hunter) (syn)
+- **Name**: Blade of Corruption 灭魂者之镰 (Soul Destroyer) (0sy) Gamble Item: 猎魂者之镰 (Soul Hunter) (syn)
+- **Stats**: Item Level: 75 Required Level: 71
+- **Properties**: +4 to Necromancer Skill Levels +50% Increased Attack Speed +3% Enhanced Maximum Damage (Based on Character Level) +150 to Minimum Damage to Attacks +200 to Maximum Damage to Attacks +75% Deadly Strike +15 To Dodge Slows Target by +75% Increase Maximum Life +50% +5% to Maximum Magic Resist +5% to All Maximum Resistances
+
+## 分类：圣骑士剑 (Paladin Sword)
+
+### Sunblade 祝福骑士剑 (Blessed Edge) (pbe) Gamble Item: 祝福骑士剑 (Blessed Edge) (pbe)
+- **Name**: Sunblade 祝福骑士剑 (Blessed Edge) (pbe) Gamble Item: 祝福骑士剑 (Blessed Edge) (pbe)
+- **Stats**: Item Level: 36 Required Level: 27
+- **Properties**: Adds 100-200 Fire Damage to Attacks 3% Chance to Cast Level 15 Fire Bolt on Striking 5% Chance to Cast Level 20 Conflagrate on Melee Attack Level (10 to 15) Holy Fire Aura When Equipped +(20 to 30)% Increased Attack Speed +4 to Maximum Fire Damage to Attacks (Based on Character Level) -(10 to 15)% to Enemy Fire Resistance Replenish Life +(200 to 300)
+
+### Excalibur 神圣骑士剑 (Divine Blade) (9be) Gamble Item: 祝福骑士剑 (Blessed Edge) (pbe)
+- **Name**: Excalibur 神圣骑士剑 (Divine Blade) (9be) Gamble Item: 祝福骑士剑 (Blessed Edge) (pbe)
+- **Stats**: Item Level: 62 Required Level: 55
+- **Properties**: +(200 to 250)% Enhanced Damage 1% Chance to Cast Level 30 Devastating Shock Wave on Striking +2 to All Skills +1 to Paladin Skill Levels +40 to Minimum Damage to Attacks +50 to Maximum Damage to Attacks Ignore Target's Defense +50% Chance of Crushing Blow +50% Deadly Strike +(30 to 40) to Strength +(30 to 40)% Bonus to Strength Requirements +300%
+
+### Holy Avenger 星辰骑士剑 (Celestial Blade) (0be) Gamble Item: 祝福骑士剑 (Blessed Edge) (pbe)
+- **Name**: Holy Avenger 星辰骑士剑 (Celestial Blade) (0be) Gamble Item: 祝福骑士剑 (Blessed Edge) (pbe)
+- **Stats**: Item Level: 84 Required Level: 76
+- **Properties**: 66% Chance to Cast Level 60 Blessed Hammer on Melee Attack 5% Chance to Cast Level 60 Fist of the Heavens on Melee Attack +(400 to 500)% Damage to Demons +(400 to 500)% Damage to Undead +1000 Minimum Magic Damage to Attacks +2000 Maximum Magic Damage to Attacks +1 To Whirlwind +500% Enhanced Defense +(2 to 3) Life on Striking Poison Length Reduced by +(50 to 75)%
+
+## 分类：魔法之刃 (Sorceress Mana Blade)
+
+### Infinite Thought 魔法之刃 (Mana Blade) (mnb) Gamble Item: 魔法之刃 (Mana Blade) (mnb)
+- **Name**: Infinite Thought 魔法之刃 (Mana Blade) (mnb) Gamble Item: 魔法之刃 (Mana Blade) (mnb)
+- **Stats**: Item Level: 37 Required Level: 31
+- **Properties**: +(100 to 500)% Enhanced Damage 1% Chance to Cast Level 20 Time Stop on Striking 17% Chance to Cast Level 25 Zap when you Kill an Enemy 17% Chance to Cast Level 25 Scorch when you Kill an Enemy 17% Chance to Cast Level 25 Ice Bolt when you Kill an Enemy +1 to Sorceress Skill Levels +25% Physical Damage Leeched as Mana +(10 to 20)% Bonus to Energy +(50 to 100) to Mana Regenerate Mana +80% +(6 to 12) to Mana after each Kill
+
+### The Secret of Mana 能量之刃 (Energy Blade) (9mn) Gamble Item: 魔法之刃 (Mana Blade) (mnb)
+- **Name**: The Secret of Mana 能量之刃 (Energy Blade) (9mn) Gamble Item: 魔法之刃 (Mana Blade) (mnb)
+- **Stats**: Item Level: 62 Required Level: 52
+- **Properties**: 10% Chance to Cast Level 50 Telekinesis on Striking +(1 to 2) to Sorceress Skill Levels +(40 to 50)% Increased Attack Speed -(10 to 20)% to Enemy Lightning Resistance +(10 to 20) To Static Field (Sorceress Only) Increase Maximum Mana +(80 to 100)% +(1 to 2) Mana on Striking Regenerate Mana +(300 to 500)%
+
+### Blade of the Fallen Angel 魔力之刃 (Magic Blade) (0mn) Gamble Item: 魔法之刃 (Mana Blade) (mnb)
+- **Name**: Blade of the Fallen Angel 魔力之刃 (Magic Blade) (0mn) Gamble Item: 魔法之刃 (Mana Blade) (mnb)
+- **Stats**: Item Level: 84 Required Level: 71
+- **Properties**: 5% Chance to Cast Level 60 Ice Bolt on Striking 5% Chance to Cast Level 60 Fire Bolt on Striking 5% Chance to Cast Level 60 Zap on Striking 15% Chance to Cast Level 60 Fire Surge when you Kill an Enemy 15% Chance to Cast Level 60 Cold Surge when you Kill an Enemy 15% Chance to Cast Level 60 Lightning Surge when you Kill an Enemy +50% Increased Attack Speed -(10 to 30)% to Enemy Fire Resistance -(10 to 30)% to Enemy Cold Resistance -(10 to 30)% to Enemy Lightning Resistance +(3 to 5) Mana on Striking
+
+## 分类：指虎 (Knuckle)
+
+### Manifer of Slugger 黄铜指虎 (Brass Knuckle) (kkl) Gamble Item: 黄铜指虎 (Brass Knuckle) (kkl)
+- **Name**: Manifer of Slugger 黄铜指虎 (Brass Knuckle) (kkl) Gamble Item: 黄铜指虎 (Brass Knuckle) (kkl)
+- **Stats**: Item Level: 22 Required Level: 20
+- **Properties**: +(25 to 200)% Enhanced Damage +1 to Masteries (Barbarian Only) +1 to Martial Arts (Assassin Only) +15% Increased Attack Speed +1 to Maximum Damage to Attacks (Based on Character Level) +(100 to 200) to Attack Rating +(6 to 9)% Physical Damage Leeched as Life +20% Deadly Strike +1 To Combat Mastery Regenerate Mana +(25 to 50)%
+
+### Tattooed Palm 手甲 (Tekko) (9kl) Gamble Item: 黄铜指虎 (Brass Knuckle) (kkl)
+- **Name**: Tattooed Palm 手甲 (Tekko) (9kl) Gamble Item: 黄铜指虎 (Brass Knuckle) (kkl)
+- **Stats**: Item Level: 45 Required Level: 42
+- **Properties**: +(50 to 100)% Enhanced Damage 20% Chance to Cast Level 1 Magic Brand on Striking 3% Chance to Cast Level 30 Petrify on Striking +(40 to 80)% Increased Attack Speed +(20 to 40) to Minimum Damage to Attacks +1 To Burst of Speed +(5 to 10) To Natural Resistance +1 Life on Striking
+
+### Thundergod's Anger 狂怒指虎 (Raging Knuckle) (0kl) Gamble Item: 黄铜指虎 (Brass Knuckle) (kkl)
+- **Name**: Thundergod's Anger 狂怒指虎 (Raging Knuckle) (0kl) Gamble Item: 黄铜指虎 (Brass Knuckle) (kkl)
+- **Stats**: Item Level: 70 Required Level: 67
+- **Properties**: Adds 1-2000 Lightning Damage to Attacks +(1 to 300)% Enhanced Damage 2% Chance to Cast Level 60 Supernova when you Kill an Enemy 5% Chance to Cast Level 60 Lightning Enhanced Spike Nova when Struck +(1 to 200) to Maximum Damage to Attacks -(1 to 50)% Target Defense -(1 to 25)% to Enemy Lightning Resistance +(20 to 30) to Storm of the Old Gods (All Classes) Lightning Absorb +(1 to 5)%
+
+### Burning Sleeve 冲撞之臂 (Battering Arm) (arm) Gamble Item: 冲撞之臂 (Battering Arm) (arm)
+- **Name**: Burning Sleeve 冲撞之臂 (Battering Arm) (arm) Gamble Item: 冲撞之臂 (Battering Arm) (arm)
+- **Stats**: Item Level: 29 Required Level: 27
+- **Properties**: +(110 to 150)% Enhanced Damage Adds 100-200 Fire Damage to Attacks 5% Chance to Cast Level 25 Scorch on Striking 3% Chance to Cast Level 20 Conflagrate when Struck +2 to Maximum Fire Damage to Attacks (Based on Character Level) -10% to Enemy Fire Resistance +25% Chance of Crushing Blow +1 to Strength (Based on Character Level) +1 to Dexterity (Based on Character Level) Physical Resist: +(10 to 15)% Socketed (1)
+
+### Black Gypsum 碎岩之臂 (Rock Buster) (9rm) Gamble Item: 冲撞之臂 (Battering Arm) (arm)
+- **Name**: Black Gypsum 碎岩之臂 (Rock Buster) (9rm) Gamble Item: 冲撞之臂 (Battering Arm) (arm)
+- **Stats**: Item Level: 49 Required Level: 46
+- **Properties**: +(100 to 200)% Enhanced Damage 17% Chance to Cast Level 30 Stun on Melee Attack -30% Faster Run/Walk -50% Increased Attack Speed +100 to Minimum Damage to Attacks +150 to Maximum Damage to Attacks +100% Chance of Crushing Blow Physical Resist: +(20 to 30)% Damage Reduced by (20 to 40) Magic Damage Reduced by (30 to 50) Requirements +(100 to 200)%
+
+### Protection Circuit 破坏之臂 (Wrecking Arm) (0rm) Gamble Item: 冲撞之臂 (Battering Arm) (arm)
+- **Name**: Protection Circuit 破坏之臂 (Wrecking Arm) (0rm) Gamble Item: 冲撞之臂 (Battering Arm) (arm)
+- **Stats**: Item Level: 73 Required Level: 70
+- **Properties**: 25% Chance to Cast Level 60 Zap when Struck 5% Chance to Cast Level 60 Zap on Striking +(30 to 50)% Increased Attack Speed +(1500 to 3000) to Maximum Lightning Damage to Attacks -(10 to 20)% to Enemy Lightning Resistance +(10 to 20) to Energy Shield (All Classes) +(5 to 10) To Static Focus +(1 to 2) Mana on Striking Lightning Resist +(50 to 100)% Physical Resist: +15%
+
+## 分类：手里剑 (Shuriken)
+
+### Quick Death 手里剑 (Shuriken) (srk) Gamble Item: 手里剑 (Shuriken) (srk)
+- **Name**: Quick Death 手里剑 (Shuriken) (srk) Gamble Item: 手里剑 (Shuriken) (srk)
+- **Stats**: Item Level: 9 Required Level: 7
+- **Properties**: 17% Chance to Cast Level 10 Warm Up when you Kill an Enemy 15% Chance to Cast Level 1 Wind Brand on Striking +(30 to 40)% Faster Run/Walk +(30 to 40)% Increased Attack Speed +(15 to 25) to Minimum Damage to Attacks +100% Deadly Strike
+
+### Sunset of the Eastern Sun 风魔手里剑 (Fūma Shuriken) (fsk) Gamble Item: 手里剑 (Shuriken) (srk)
+- **Name**: Sunset of the Eastern Sun 风魔手里剑 (Fūma Shuriken) (fsk) Gamble Item: 手里剑 (Shuriken) (srk)
+- **Stats**: Item Level: 40 Required Level: 49
+- **Properties**: Adds 500-600 Cold Damage to Attacks over 6 Seconds +(100 to 150)% Enhanced Damage 1% Chance to Cast Level 30 Cold Blast on Striking 17% Chance to Cast Level 35 Cold Surge when you Kill an Enemy -(10 to 20)% to Enemy Cold Resistance +(5 to 10) To Ice Blink +(50 to 75) to Dexterity +(50 to 75) to Energy
+
+### Death's Game 影切 (Kagekiri) (kgk) Gamble Item: 手里剑 (Shuriken) (srk)
+- **Name**: Death's Game 影切 (Kagekiri) (kgk) Gamble Item: 手里剑 (Shuriken) (srk)
+- **Stats**: Item Level: 60 Required Level: 73
+- **Properties**: While you throw, shurikens spawn around you Performing any other action sends the shurikens towards you, dealing 25% weapon damage to any enemy in their path +(200 to 300)% Enhanced Damage +(20 to 40)% Increased Attack Speed +(20 to 40)% Faster Cast Rate +(75 to 150) to Minimum Damage to Attacks +(250 to 500) to Attack Rating +(30 to 50)% Chance of Crushing Blow Physical Resist: +(10 to 20)%
