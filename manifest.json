@@ -5,7 +5,7 @@
   "language": "zh-CN",
   "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
   "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
-  "file_count": 19,
+  "file_count": 20,
   "files": [
     {
       "file": "knowledge/anointments.md",
@@ -19,10 +19,10 @@
     {
       "file": "knowledge/ascendancies.md",
       "name_zh": "升华职业",
-      "category": "升华职业",
-      "description": "升华流程 + 15 职业 75 阶级加成中英对照",
-      "lines": 598,
-      "bytes": 34976,
+      "category": "升华职业/专精",
+      "description": "升华流程 + 15 职业 75 阶级加成中英对照；含官网 3.6 巫妖王加成与第4/5阶自动解锁更新",
+      "lines": 629,
+      "bytes": 36396,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancies.md"
     },
     {
@@ -132,6 +132,15 @@
       "lines": 203,
       "bytes": 17629,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/skill_information.md"
+    },
+    {
+      "file": "knowledge/specializations.md",
+      "name_zh": "专精",
+      "category": "升华职业/专精",
+      "description": "4 种专精×15 天赋中英对照，含神秘超立方体解锁与点数规则",
+      "lines": 95,
+      "bytes": 13193,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/specializations.md"
     },
     {
       "file": "knowledge/unique_armors.md",
