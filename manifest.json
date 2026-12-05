@@ -5,7 +5,7 @@
   "language": "zh-CN",
   "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
   "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
-  "file_count": 21,
+  "file_count": 24,
   "files": [
     {
       "file": "knowledge/anointments.md",
@@ -40,7 +40,7 @@
       "category": "装备强化",
       "description": "世界石碎片腐化 272 条腐化配方",
       "lines": 826,
-      "bytes": 90494,
+      "bytes": 89981,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/corruptions.md"
     },
     {
@@ -76,7 +76,7 @@
       "category": "符文之语与宝石",
       "description": "178 颗宝石 + 15 处汉符概念符文说明",
       "lines": 902,
-      "bytes": 46267,
+      "bytes": 45101,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/gems.md"
     },
     {
@@ -111,8 +111,8 @@
       "name_zh": "符文之语",
       "category": "符文之语与宝石",
       "description": "383 条符文之语配方",
-      "lines": 2823,
-      "bytes": 239519,
+      "lines": 2461,
+      "bytes": 227530,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/runewords.md"
     },
     {
@@ -120,8 +120,8 @@
       "name_zh": "套装",
       "category": "通关地图/套装",
       "description": "69 套装×241 成员属性 + 部分/完整加成",
-      "lines": 831,
-      "bytes": 202389,
+      "lines": 498,
+      "bytes": 102054,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sets.md"
     },
     {
@@ -147,8 +147,8 @@
       "name_zh": "独特护甲",
       "category": "独特装备",
       "description": "371 件独特护甲属性",
-      "lines": 1887,
-      "bytes": 204756,
+      "lines": 1999,
+      "bytes": 229527,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_armors.md"
     },
     {
@@ -156,8 +156,8 @@
       "name_zh": "神话装备",
       "category": "神话装备",
       "description": "40 件神话装备，含 Vessel of Souls 吞噬器官加成",
-      "lines": 240,
-      "bytes": 32999,
+      "lines": 245,
+      "bytes": 33623,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_mythicals.md"
     },
     {
@@ -165,8 +165,8 @@
       "name_zh": "其它独特",
       "category": "独特装备",
       "description": "戒指/护符/珠宝/护身符等 106 件",
-      "lines": 583,
-      "bytes": 59364,
+      "lines": 620,
+      "bytes": 63437,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_others.md"
     },
     {
@@ -174,8 +174,8 @@
       "name_zh": "独特武器",
       "category": "独特装备",
       "description": "554 件独特武器属性",
-      "lines": 2857,
-      "bytes": 320575,
+      "lines": 2867,
+      "bytes": 340194,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_weapons.md"
     },
     {
@@ -195,6 +195,33 @@
       "lines": 155,
       "bytes": 13417,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md"
+    },
+    {
+      "file": "knowledge/sanctifications.md",
+      "name_zh": "圣化配方",
+      "category": "装备强化",
+      "description": "用路西恩的圣化遗物与护身符/珠宝/装备转化获得独特加成，651 条中英对照",
+      "lines": 1961,
+      "bytes": 231859,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sanctifications.md"
+    },
+    {
+      "file": "knowledge/hero_banners.md",
+      "name_zh": "英雄旗帜升级",
+      "category": "装备强化",
+      "description": "用英雄旗帜与特定暗金护身符转化一次性升级加成，12 条中英对照",
+      "lines": 44,
+      "bytes": 3571,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/hero_banners.md"
+    },
+    {
+      "file": "knowledge/gemwords.md",
+      "name_zh": "宝石之语",
+      "category": "符文之语与宝石",
+      "description": "官网 gemwords 页 737 条宝石之语（5列结构），宝石名中文映射，中英对照",
+      "lines": 4429,
+      "bytes": 783453,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/gemwords.md"
     }
   ]
 }
