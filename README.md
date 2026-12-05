@@ -18,17 +18,17 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube
 curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 ```
 
-## 文件清单（21 个）
+## 文件清单（24 个）
 
 | 类别 | 文件 |
 |---|---|
 | 独特装备 | `unique_weapons.md`、`unique_armors.md`、`unique_others.md`、`unique_mythicals.md` |
-| 符文之语与宝石 | `runewords.md`、`gems.md` |
+| 符文之语与宝石 | `runewords.md`、`gems.md`、`gemwords.md`（宝石之语 737 条） |
 | 盒子公式与道具 | `cube_recipes.md`（美化版）、`cube_recipes_official.md`（官方 3.6 版）、`materials.md` |
 | 技能系统 | `skill_information.md` |
 | 终局内容 | `endgame_maps.md`、`ascendancy_challenges.md` |
 | 升华职业 / 专精 | `ascendancies.md`、`specializations.md` |
-| 装备强化 | `anointments.md`、`corruptions.md` |
+| 装备强化 | `anointments.md`、`corruptions.md`、`sanctifications.md`（圣化 651 条）、`hero_banners.md`（英雄旗帜升级 12 条） |
 | 击杀记录 / 武器精通 | `kill_ledger.md`、`weapon_mastery.md` |
 | 通关地图 / 套装 | `maps.md`、`sets.md` |
 | 运维 / 插件工具链 | `ESR-D2RLoader-全局插件知识库-2026-12-05.md`（本机插件快照，路径已全部相对化，非游戏属性问答内容） |
