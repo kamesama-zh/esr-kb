@@ -16,22 +16,22 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(400-500) 准确率(AR)（Same Item Corrupted +(400 to 500) to Attack Rating）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-20)% 全属性加成（Same Item Corrupted +(10 to 20)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(6-13)% 全属性加成（Same Item Corrupted +(6 to 13)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(200-300)% 对恶魔伤害 +400 对恶魔的准确率(DAR)（Same Item Corrupted +(200 to 300)% Damage to Demons +400 to Attack Rating against Demons）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-25)% 全属性加成 需求(REQ) +100%（Same Item Corrupted +(15 to 25)% Bonus to All Attributes Requirements +100%）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-16)% 全属性加成 需求(REQ) +100%（Same Item Corrupted +(10 to 16)% Bonus to All Attributes Requirements +100%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50)% 魔法法术伤害（Same Item Corrupted +(40 to 50)% to Magic Spell Damage）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(20-30)% 全属性加成 需求(REQ) +200%（Same Item Corrupted +(20 to 30)% Bonus to All Attributes Requirements +200%）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(13-20)% 全属性加成 需求(REQ) +200%（Same Item Corrupted +(13 to 20)% Bonus to All Attributes Requirements +200%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(25-35)% 全属性加成 需求(REQ) +300%（Same Item Corrupted +(25 to 35)% Bonus to All Attributes Requirements +300%）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(16-23)% 全属性加成 需求(REQ) +300%（Same Item Corrupted +(16 to 23)% Bonus to All Attributes Requirements +300%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通武器 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Weapon Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50)% 施法速度(FCR)（Same Item Corrupted +(40 to 50)% Faster Cast Rate）
@@ -133,7 +133,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +20% 格挡速度(FBR) (3 至 5)% 格挡几率提升（Same Item Corrupted +20% Faster Block Rate (3 to 5)% Increased Chance of Blocking）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通盾牌 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Shield Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 永不毁损 +200% 防御强化(EDef)（Same Item Corrupted Indestructible +200% Enhanced Defense）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 永不毁损 +(150~200)% 提升防御（Same Item Corrupted Indestructible +(150 to 200)% Enhanced Defense）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通盾牌 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Shield Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 无法冻结(CBF)（Same Item Corrupted Cannot Be Frozen）
@@ -214,10 +214,10 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 受到的物理伤害 +(15-20)%（Same Item Corrupted Physical Resist: +(15 to 20)%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通身体护甲 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Body Armor Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 魔法抗性: +(15 至 20)%（Same Item Corrupted Magic Resist: +(15 to 20)%）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 魔法抗性：+(15~20)% （低品质/普通/精良物品为 +(25~35)%）（Same Item Corrupted Magic Resist: +(15 to 20)% (+(25 to 35)% on Low Quality/Normal/Superior items)）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通身体护甲 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Body Armor Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 永不毁损 +200% 防御强化(EDef)（Same Item Corrupted Indestructible +200% Enhanced Defense）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 永不毁损 +(150~200)% 提升防御（Same Item Corrupted Indestructible +(150 to 200)% Enhanced Defense）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通身体护甲 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Body Armor Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 诅咒持续时间缩短 30-40%（Same Item Corrupted Curse Duration Reduced by (30 to 40)%）
@@ -244,7 +244,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 毒素抗性上限(Max PR) +(2-3)% 毒素抗性 +(30-35)%（Same Item Corrupted +(2 to 3)% to Maximum Poison Resist Poison Resist +(30 to 35)%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通靴子 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Boots Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +250% 防御强化(EDef)（Same Item Corrupted +250% Enhanced Defense）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(150~250)% 提升防御（Same Item Corrupted +(150 to 250)% Enhanced Defense）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通靴子 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Boots Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 (75 至 100)% 获得魔法物品几率提升（Same Item Corrupted (75 to 100)% Better Chance of Getting Magic Items）
@@ -274,7 +274,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(80-120) 生命（Same Item Corrupted +(80 to 120) to Life）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通靴子 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Boots Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 永不毁损 +200% 防御强化(EDef)（Same Item Corrupted Indestructible +200% Enhanced Defense）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 永不毁损 +(150~200)% 提升防御（Same Item Corrupted Indestructible +(150 to 200)% Enhanced Defense）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通靴子 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Boots Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 所有抗性 +(20-30)（Same Item Corrupted All Resistances +(20 to 30)）
@@ -292,7 +292,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(50-60)% 跑步 / 行走速度(FRW) 需求(REQ) +100%（Same Item Corrupted +(50 to 60)% Faster Run/Walk Requirements +100%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通靴子 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Boots Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 体力加成（Same Item Corrupted +(15 to 20)% Bonus to Vitality）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 体力加成（Same Item Corrupted +(10 to 13)% Bonus to Vitality）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通靴子 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Boots Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50) 体力(VIT)（Same Item Corrupted +(40 to 50) to Vitality）
@@ -349,7 +349,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50)% 穿透攻击（Same Item Corrupted +(40 to 50)% Piercing Attack）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通手套 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Gloves Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 敏捷加成（Same Item Corrupted +(15 to 20)% Bonus to Dexterity）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 敏捷加成（Same Item Corrupted +(10 to 13)% Bonus to Dexterity）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通手套 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Gloves Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50) 敏捷(DEX)（Same Item Corrupted +(40 to 50) to Dexterity）
@@ -358,7 +358,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 (8 至 10)% 物理伤害转化为法力 (8 至 10)% 物理伤害转化为生命（Same Item Corrupted (8 to 10)% Physical Damage Leeched as Mana (8 to 10)% Physical Damage Leeched as Life）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通手套 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Gloves Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-15)% 全属性加成（Same Item Corrupted +(10 to 15)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(6-10)% 全属性加成（Same Item Corrupted +(6 to 10)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通手套 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Gloves Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(30-40) 至 全属性（Same Item Corrupted +(30 to 40) to all Attributes）
@@ -388,7 +388,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 +(100-150)% 伤害强化(EDmg) 腐化（Same Item +(100 to 150)% Enhanced Damage Corrupted）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通腰带 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Belt Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 力量加成（Same Item Corrupted +(15 to 20)% Bonus to Strength）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 力量加成（Same Item Corrupted +(10 to 13)% Bonus to Strength）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通腰带 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Belt Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50) 力量(STR)（Same Item Corrupted +(40 to 50) to Strength）
@@ -439,7 +439,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-60)% 打击恢复(FHR) 需求(REQ) +100%（Same Item Corrupted +(40 to 60)% Faster Hit Recovery Requirements +100%）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通腰带 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Belt Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(2-3)% 所有最大抗性（Same Item Corrupted +(2 to 3)% to All Maximum Resistances）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(2~3)% 所有最大抗性 （低品质/普通/精良物品为 +(2~4)%）（Same Item Corrupted +(2 to 3)% to All Maximum Resistances (+(2 to 4)% on Low Quality/Normal/Superior items)）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通腰带 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Belt Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 诅咒持续时间缩短 20-30%（Same Item Corrupted Curse Duration Reduced by (20 to 30)%）
@@ -451,7 +451,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 (3 至 5)% 格挡几率提升（Same Item Corrupted (3 to 5)% Increased Chance of Blocking）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通腰带 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Belt Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-15)% 全属性加成（Same Item Corrupted +(10 to 15)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(6-10)% 全属性加成（Same Item Corrupted +(6 to 10)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通腰带 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Belt Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 冰寒吸收 +(10-15) 电击吸收 +(10-15) 火焰吸收 +(10-15)（Same Item Corrupted +(10 to 15) Cold Absorb +(10 to 15) Lightning Absorb +(10 to 15) Fire Absorb）
@@ -472,16 +472,16 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50) 能量（Same Item Corrupted +(40 to 50) to Energy）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通戒指 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Ring Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 力量加成（Same Item Corrupted +(15 to 20)% Bonus to Strength）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 力量加成（Same Item Corrupted +(10 to 13)% Bonus to Strength）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通戒指 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Ring Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 敏捷加成（Same Item Corrupted +(15 to 20)% Bonus to Dexterity）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 敏捷加成（Same Item Corrupted +(10 to 13)% Bonus to Dexterity）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通戒指 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Ring Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 体力加成（Same Item Corrupted +(15 to 20)% Bonus to Vitality）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 体力加成（Same Item Corrupted +(10 to 13)% Bonus to Vitality）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通戒指 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Ring Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 能量加成（Same Item Corrupted +(15 to 20)% Bonus to Energy）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 能量加成（Same Item Corrupted +(10 to 13)% Bonus to Energy）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通戒指 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Ring Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(75-100) 生命（Same Item Corrupted +(75 to 100) to Life）
@@ -529,7 +529,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 所有抗性 +(25-30)（Same Item Corrupted All Resistances +(25 to 30)）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通戒指 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Ring Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-15)% 全属性加成（Same Item Corrupted +(10 to 15)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(6-10)% 全属性加成（Same Item Corrupted +(6 to 10)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(80-100) 力量(STR)（Same Item Corrupted +(80 to 100) to Strength）
@@ -544,16 +544,16 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(80-100) 能量（Same Item Corrupted +(80 to 100) to Energy）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-25)% 力量加成（Same Item Corrupted +(15 to 25)% Bonus to Strength）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-16)% 力量加成（Same Item Corrupted +(10 to 16)% Bonus to Strength）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-25)% 敏捷加成（Same Item Corrupted +(15 to 25)% Bonus to Dexterity）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-16)% 敏捷加成（Same Item Corrupted +(10 to 16)% Bonus to Dexterity）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-25)% 体力加成（Same Item Corrupted +(15 to 25)% Bonus to Vitality）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-16)% 体力加成（Same Item Corrupted +(10 to 16)% Bonus to Vitality）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-25)% 能量加成（Same Item Corrupted +(15 to 25)% Bonus to Energy）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-16)% 能量加成（Same Item Corrupted +(10 to 16)% Bonus to Energy）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50) 至 全属性（Same Item Corrupted +(40 to 50) to all Attributes）
@@ -586,7 +586,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 (30 至 40)% 粉碎打击几率（Same Item Corrupted (30 to 40)% Chance of Crushing Blow）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(20-25)% 全属性加成（Same Item Corrupted +(20 to 25)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(13-16)% 全属性加成（Same Item Corrupted +(13 to 16)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通护身符 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Amulet Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 +(100-150)% 伤害强化(EDmg) 腐化（Same Item +(100 to 150)% Enhanced Damage Corrupted）
@@ -604,10 +604,10 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 (10 至 15)% 物理伤害转化为法力 (10 至 15)% 物理伤害转化为生命（Same Item Corrupted (10 to 15)% Physical Damage Leeched as Mana (10 to 15)% Physical Damage Leeched as Life）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通头盔 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Helm Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +250% 防御强化(EDef)（Same Item Corrupted +250% Enhanced Defense）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(200~250)% 提升防御（Same Item Corrupted +(200 to 250)% Enhanced Defense）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通头盔 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Helm Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 能量加成（Same Item Corrupted +(15 to 20)% Bonus to Energy）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 能量加成（Same Item Corrupted +(10 to 13)% Bonus to Energy）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通头盔 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Helm Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(40-50) 能量（Same Item Corrupted +(40 to 50) to Energy）
@@ -628,10 +628,10 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 (75 至 100)% 获得魔法物品几率提升（Same Item Corrupted (75 to 100)% Better Chance of Getting Magic Items）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通头盔 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Helm Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化（Same Item Corrupted）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(100~150)% 从怪物身上获得额外金币（Same Item Corrupted (100 to 150)% Extra Gold from Monsters）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通头盔 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Helm Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(15-20)% 全属性加成（Same Item Corrupted +(15 to 20)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-13)% 全属性加成（Same Item Corrupted +(10 to 13)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 套装 / 手工 / 稀有 / 魔法 /普通头盔 世界石碎片（Unique / Set / Crafted / Rare / Magic /Normal Helm Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(100-150) 生命（Same Item Corrupted +(100 to 150) to Life）
@@ -679,7 +679,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 +(80-100)% 伤害强化(EDmg) 腐化（Same Item +(80 to 100)% Enhanced Damage Corrupted）
 
 - **材料 (Input)**: 独特 莉莉丝的契约 世界石碎片（Unique Charm Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(5-10)% 全属性加成（Same Item Corrupted +(5 to 10)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(3-6)% 全属性加成（Same Item Corrupted +(3 to 6)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 莉莉丝的契约 世界石碎片（Unique Charm Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(20-30)% 魔法法术伤害（Same Item Corrupted +(20 to 30)% to Magic Spell Damage）
@@ -742,7 +742,7 @@ _Corruptions are unique bonuses obtained through transmuting a Worldstone Shard 
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(200-300) 准确率(AR)（Same Item Corrupted +(200 to 300) to Attack Rating）
 
 - **材料 (Input)**: 独特 / 稀有 / 魔法 /普通箭袋 世界石碎片（Unique / Rare / Magic /Normal Quiver Worldstone Shard）
-  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(10-15)% 全属性加成（Same Item Corrupted +(10 to 15)% Bonus to All Attributes）
+  **可能产出 (Possible Outcome)**: 相同物品 腐化 +(6-10)% 全属性加成（Same Item Corrupted +(6 to 10)% Bonus to All Attributes）
 
 - **材料 (Input)**: 独特 / 稀有 / 魔法 /普通箭袋 世界石碎片（Unique / Rare / Magic /Normal Quiver Worldstone Shard）
   **可能产出 (Possible Outcome)**: 相同物品 腐化 +(100-150)% 对恶魔伤害 +200 对恶魔的准确率(DAR)（Same Item Corrupted +(100 to 150)% Damage to Demons +200 to Attack Rating against Demons）
