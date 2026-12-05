@@ -19,27 +19,27 @@
 ### 残缺的紫宝石 (Flawed Amethyst) Req Lvl: 7
 - **Weapons / Gloves**: +10% Increased Attack Speed +60 to Attack Rating Attacker Takes Damage of 10
 - **Helms / Boots**: +10 to Strength Damage Reduced by 4 Magic Damage Reduced by 4
-- **Armor / Shields / Belts**: +8% Faster Block Rate +40 Defense
+- **Armor / Shields / Belts**: +10% Faster Block Rate +40 Defense
 
 ### 紫宝石 (Amethyst) Req Lvl: 14
 - **Weapons / Gloves**: +15% Increased Attack Speed +90 to Attack Rating Attacker Takes Damage of 20
 - **Helms / Boots**: +15 to Strength Damage Reduced by 6 Magic Damage Reduced by 6
-- **Armor / Shields / Belts**: +11% Faster Block Rate +1% Increased Chance of Blocking +60 Defense
+- **Armor / Shields / Belts**: +15% Faster Block Rate +1% Increased Chance of Blocking +60 Defense
 
 ### 无瑕疵的紫宝石 (Flawless Amethyst) Req Lvl: 21
 - **Weapons / Gloves**: +20% Increased Attack Speed +120 to Attack Rating Attacker Takes Damage of 50
 - **Helms / Boots**: +20 to Strength Damage Reduced by 8 Magic Damage Reduced by 8
-- **Armor / Shields / Belts**: +14% Faster Block Rate +1% Increased Chance of Blocking +80 Defense
+- **Armor / Shields / Belts**: +20% Faster Block Rate +1% Increased Chance of Blocking +80 Defense
 
 ### 瑕疵的紫宝石 (Blemished Amethyst) Req Lvl: 28
 - **Weapons / Gloves**: +25% Increased Attack Speed +150 to Attack Rating Attacker Takes Damage of 100
 - **Helms / Boots**: +25 to Strength Damage Reduced by 10 Magic Damage Reduced by 10
-- **Armor / Shields / Belts**: +17% Faster Block Rate +2% Increased Chance of Blocking +100 Defense
+- **Armor / Shields / Belts**: +25% Faster Block Rate +2% Increased Chance of Blocking +100 Defense
 
 ### 完美的紫宝石 (Perfect Amethyst) Req Lvl: 35
 - **Weapons / Gloves**: +30% Increased Attack Speed +180 to Attack Rating Attacker Takes Damage of 200
 - **Helms / Boots**: +30 to Strength Damage Reduced by 12 Magic Damage Reduced by 12
-- **Armor / Shields / Belts**: +20% Faster Block Rate +2% Increased Chance of Blocking +120 Defense
+- **Armor / Shields / Belts**: +30% Faster Block Rate +2% Increased Chance of Blocking +120 Defense
 
 ### 碎裂的蓝宝石 (Chipped Sapphire) Req Lvl: 1
 - **Weapons / Gloves**: Adds 5-10 Cold Damage to Attacks over 0.8 Seconds +5% Deadly Strike +2 to Mana after each Kill
@@ -52,52 +52,52 @@
 - **Armor / Shields / Belts**: +1% to Maximum Cold Resist Cold Resist +20% +4 Cold Absorb
 
 ### 蓝宝石 (Sapphire) Req Lvl: 14
-- **Weapons / Gloves**: Adds 15-30 Cold Damage to Attacks over 2.4 Seconds +11% Deadly Strike +6 to Mana after each Kill
+- **Weapons / Gloves**: Adds 15-30 Cold Damage to Attacks over 2.4 Seconds +11% Deadly Strike +7 to Mana after each Kill
 - **Helms / Boots**: +8% Faster Cast Rate +30 to Mana Increase Maximum Mana +3%
 - **Armor / Shields / Belts**: +1% to Maximum Cold Resist Cold Resist +30% +5 Cold Absorb
 
 ### 无瑕疵的蓝宝石 (Flawless Sapphire) Req Lvl: 21
-- **Weapons / Gloves**: Adds 25-50 Cold Damage to Attacks over 3.2 Seconds +14% Deadly Strike +8 to Mana after each Kill
+- **Weapons / Gloves**: Adds 25-50 Cold Damage to Attacks over 3.2 Seconds +14% Deadly Strike +10 to Mana after each Kill
 - **Helms / Boots**: +10% Faster Cast Rate +40 to Mana Increase Maximum Mana +4%
 - **Armor / Shields / Belts**: +2% to Maximum Cold Resist Cold Resist +40% +6 Cold Absorb
 
 ### 瑕疵的蓝宝石 (Blemished Sapphire) Req Lvl: 28
-- **Weapons / Gloves**: Adds 50-100 Cold Damage to Attacks over 4 Seconds +17% Deadly Strike +10 to Mana after each Kill
+- **Weapons / Gloves**: Adds 50-100 Cold Damage to Attacks over 4 Seconds +17% Deadly Strike +15 to Mana after each Kill
 - **Helms / Boots**: +12% Faster Cast Rate +50 to Mana Increase Maximum Mana +5%
 - **Armor / Shields / Belts**: +2% to Maximum Cold Resist Cold Resist +50% +8 Cold Absorb
 
 ### 完美的蓝宝石 (Perfect Sapphire) Req Lvl: 35
-- **Weapons / Gloves**: Adds 100-200 Cold Damage to Attacks over 4.8 Seconds +20% Deadly Strike +12 to Mana after each Kill
+- **Weapons / Gloves**: Adds 100-200 Cold Damage to Attacks over 4.8 Seconds +20% Deadly Strike +20 to Mana after each Kill
 - **Helms / Boots**: +15% Faster Cast Rate +60 to Mana Increase Maximum Mana +6%
 - **Armor / Shields / Belts**: +3% to Maximum Cold Resist Cold Resist +60% +10 Cold Absorb
 
 ### 碎裂的绿宝石 (Chipped Emerald) Req Lvl: 1
-- **Weapons / Gloves**: Adds 15-20 Poison Damage to Attacks over 2 Seconds +5% Chance of Crushing Blow Replenish Life +10
+- **Weapons / Gloves**: Adds 15-20 Poison Damage to Attacks over 2 Seconds +5% Chance of Crushing Blow Replenish Life +20
 - **Helms / Boots**: +4% Faster Run/Walk +5% Bonus to Attack Rating +5 to Dexterity
 - **Armor / Shields / Belts**: Poison Resist +10% Poison Length Reduced by +15%
 
 ### 残缺的绿宝石 (Flawed Emerald) Req Lvl: 7
-- **Weapons / Gloves**: Adds 20-40 Poison Damage to Attacks over 2 Seconds +8% Chance of Crushing Blow Replenish Life +20
+- **Weapons / Gloves**: Adds 20-40 Poison Damage to Attacks over 2 Seconds +8% Chance of Crushing Blow Replenish Life +40
 - **Helms / Boots**: +6% Faster Run/Walk +8% Bonus to Attack Rating +10 to Dexterity
 - **Armor / Shields / Belts**: +1% to Maximum Poison Resist Poison Resist +20% Poison Length Reduced by +20%
 
 ### 绿宝石 (Emerald) Req Lvl: 14
-- **Weapons / Gloves**: Adds 40-50 Poison Damage to Attacks over 2 Seconds +11% Chance of Crushing Blow Replenish Life +40
+- **Weapons / Gloves**: Adds 40-50 Poison Damage to Attacks over 2 Seconds +11% Chance of Crushing Blow Replenish Life +60
 - **Helms / Boots**: +8% Faster Run/Walk +11% Bonus to Attack Rating +15 to Dexterity
 - **Armor / Shields / Belts**: +1% to Maximum Poison Resist Poison Resist +30% Poison Length Reduced by +25%
 
 ### 无瑕疵的绿宝石 (Flawless Emerald) Req Lvl: 21
-- **Weapons / Gloves**: Adds 50-100 Poison Damage to Attacks over 2 Seconds +14% Chance of Crushing Blow Replenish Life +60
+- **Weapons / Gloves**: Adds 50-100 Poison Damage to Attacks over 2 Seconds +14% Chance of Crushing Blow Replenish Life +90
 - **Helms / Boots**: +10% Faster Run/Walk +14% Bonus to Attack Rating +20 to Dexterity
 - **Armor / Shields / Belts**: +2% to Maximum Poison Resist Poison Resist +40% Poison Length Reduced by +30%
 
 ### 瑕疵的绿宝石 (Blemished Emerald) Req Lvl: 28
-- **Weapons / Gloves**: Adds 100-200 Poison Damage to Attacks over 2 Seconds +17% Chance of Crushing Blow Replenish Life +80
+- **Weapons / Gloves**: Adds 100-200 Poison Damage to Attacks over 2 Seconds +17% Chance of Crushing Blow Replenish Life +150
 - **Helms / Boots**: +12% Faster Run/Walk +17% Bonus to Attack Rating +25 to Dexterity
 - **Armor / Shields / Belts**: +2% to Maximum Poison Resist Poison Resist +50% Poison Length Reduced by +40%
 
 ### 完美的绿宝石 (Perfect Emerald) Req Lvl: 35
-- **Weapons / Gloves**: Adds 200-400 Poison Damage to Attacks over 2 Seconds +20% Chance of Crushing Blow Replenish Life +100
+- **Weapons / Gloves**: Adds 200-400 Poison Damage to Attacks over 2 Seconds +20% Chance of Crushing Blow Replenish Life +200
 - **Helms / Boots**: +15% Faster Run/Walk +20% Bonus to Attack Rating +30 to Dexterity
 - **Armor / Shields / Belts**: +3% to Maximum Poison Resist Poison Resist +60% Poison Length Reduced by +50%
 
@@ -112,143 +112,143 @@
 - **Armor / Shields / Belts**: +1% to Maximum Fire Resist Fire Resist +20% +4 Fire Absorb
 
 ### 红宝石 (Ruby) Req Lvl: 14
-- **Weapons / Gloves**: Adds 20-40 Fire Damage to Attacks +45% Damage to Demons +6 Life after each Kill
+- **Weapons / Gloves**: Adds 20-40 Fire Damage to Attacks +45% Damage to Demons +7 Life after each Kill
 - **Helms / Boots**: +8% Faster Hit Recovery +8% Deadly Strike +30 to Life
 - **Armor / Shields / Belts**: +1% to Maximum Fire Resist Fire Resist +30% +5 Fire Absorb
 
 ### 无瑕疵的红宝石 (Flawless Ruby) Req Lvl: 21
-- **Weapons / Gloves**: Adds 30-60 Fire Damage to Attacks +60% Damage to Demons +8 Life after each Kill
+- **Weapons / Gloves**: Adds 30-60 Fire Damage to Attacks +60% Damage to Demons +10 Life after each Kill
 - **Helms / Boots**: +10% Faster Hit Recovery +10% Deadly Strike +40 to Life
 - **Armor / Shields / Belts**: +2% to Maximum Fire Resist Fire Resist +40% +6 Fire Absorb
 
 ### 瑕疵的红宝石 (Blemished Ruby) Req Lvl: 28
-- **Weapons / Gloves**: Adds 60-120 Fire Damage to Attacks +80% Damage to Demons +10 Life after each Kill
+- **Weapons / Gloves**: Adds 60-120 Fire Damage to Attacks +80% Damage to Demons +15 Life after each Kill
 - **Helms / Boots**: +12% Faster Hit Recovery +12% Deadly Strike +50 to Life
 - **Armor / Shields / Belts**: +2% to Maximum Fire Resist Fire Resist +50% +8 Fire Absorb
 
 ### 完美的红宝石 (Perfect Ruby) Req Lvl: 35
-- **Weapons / Gloves**: Adds 120-225 Fire Damage to Attacks +100% Damage to Demons +12 Life after each Kill
+- **Weapons / Gloves**: Adds 120-225 Fire Damage to Attacks +100% Damage to Demons +20 Life after each Kill
 - **Helms / Boots**: +15% Faster Hit Recovery +15% Deadly Strike +60 to Life
 - **Armor / Shields / Belts**: +3% to Maximum Fire Resist Fire Resist +60% +10 Fire Absorb
 
 ### 碎裂的钻石 (Chipped Diamond) Req Lvl: 1
 - **Weapons / Gloves**: +1 to Minimum Damage to Attacks +2 to Maximum Damage to Attacks +15% Damage to Undead +4 Minimum Magic Damage to Attacks +8 Maximum Magic Damage to Attacks
 - **Helms / Boots**: -5% Target Defense +4% Chance of Crushing Blow +20 Defense
-- **Armor / Shields / Belts**: All Resistances +5 Damage Reduced by 2 +15% Damage Taken Goes To Mana
+- **Armor / Shields / Belts**: Magic Resist +2% All Resists +5 Damage Reduced by 2
 
 ### 残缺的钻石 (Flawed Diamond) Req Lvl: 7
 - **Weapons / Gloves**: +2 to Minimum Damage to Attacks +4 to Maximum Damage to Attacks +30% Damage to Undead +6 Minimum Magic Damage to Attacks +12 Maximum Magic Damage to Attacks
 - **Helms / Boots**: -8% Target Defense +6% Chance of Crushing Blow +40 Defense
-- **Armor / Shields / Belts**: All Resistances +8 Damage Reduced by 4 +20% Damage Taken Goes To Mana
+- **Armor / Shields / Belts**: Magic Resist +3% All Resists +8 Damage Reduced by 4
 
 ### 钻石 (Diamond) Req Lvl: 14
 - **Weapons / Gloves**: +4 to Minimum Damage to Attacks +8 to Maximum Damage to Attacks +45% Damage to Undead +10 Minimum Magic Damage to Attacks +20 Maximum Magic Damage to Attacks
 - **Helms / Boots**: -11% Target Defense +8% Chance of Crushing Blow +60 Defense
-- **Armor / Shields / Belts**: All Resistances +11 Damage Reduced by 6 +25% Damage Taken Goes To Mana
+- **Armor / Shields / Belts**: Magic Resist +4% All Resists +11 Damage Reduced by 6
 
 ### 无瑕疵的钻石 (Flawless Diamond) Req Lvl: 21
 - **Weapons / Gloves**: +6 to Minimum Damage to Attacks +12 to Maximum Damage to Attacks +60% Damage to Undead +20 Minimum Magic Damage to Attacks +40 Maximum Magic Damage to Attacks
 - **Helms / Boots**: -14% Target Defense +10% Chance of Crushing Blow +80 Defense
-- **Armor / Shields / Belts**: All Resistances +14 Damage Reduced by 8 +30% Damage Taken Goes To Mana
+- **Armor / Shields / Belts**: Magic Resist +6% All Resists +14 Damage Reduced by 8
 
 ### 瑕疵的钻石 (Blemished Diamond) Req Lvl: 28
 - **Weapons / Gloves**: +8 to Minimum Damage to Attacks +15 to Maximum Damage to Attacks +80% Damage to Undead +30 Minimum Magic Damage to Attacks +60 Maximum Magic Damage to Attacks
 - **Helms / Boots**: -17% Target Defense +12% Chance of Crushing Blow +100 Defense
-- **Armor / Shields / Belts**: All Resistances +17 Damage Reduced by 10 +40% Damage Taken Goes To Mana
+- **Armor / Shields / Belts**: Magic Resist +8% All Resists +17 Damage Reduced by 10
 
 ### 完美的钻石 (Perfect Diamond) Req Lvl: 35
 - **Weapons / Gloves**: +10 to Minimum Damage to Attacks +20 to Maximum Damage to Attacks +100% Damage to Undead +50 Minimum Magic Damage to Attacks +100 Maximum Magic Damage to Attacks
 - **Helms / Boots**: -20% Target Defense +15% Chance of Crushing Blow +120 Defense
-- **Armor / Shields / Belts**: All Resistances +20 Damage Reduced by 12 +50% Damage Taken Goes To Mana
+- **Armor / Shields / Belts**: Magic Resist +10% All Resists +20 Damage Reduced by 12
 
 ### 碎裂的黄玉 (Chipped Topaz) Req Lvl: 1
-- **Weapons / Gloves**: Adds 1-25 Lightning Damage to Attacks Slows Target by +2% Attacker Takes Lightning Damage of 5
-- **Helms / Boots**: +5% Extra Gold from Monsters +5% Better Chance of Getting Magic Items
+- **Weapons / Gloves**: Adds 1-25 Lightning Damage to Attacks +2% Deadly Strike Slows Target by +2%
+- **Helms / Boots**: +10% Extra Gold from Monsters +10% Better Chance of Getting Magic Items
 - **Armor / Shields / Belts**: Lightning Resist +10% +3 Lightning Absorb
 
 ### 残缺的黄玉 (Flawed Topaz) Req Lvl: 7
-- **Weapons / Gloves**: Adds 1-40 Lightning Damage to Attacks Slows Target by +4% Attacker Takes Lightning Damage of 10
-- **Helms / Boots**: +10% Extra Gold from Monsters +10% Better Chance of Getting Magic Items
+- **Weapons / Gloves**: Adds 1-40 Lightning Damage to Attacks +3% Deadly Strike Slows Target by +4%
+- **Helms / Boots**: +20% Extra Gold from Monsters +20% Better Chance of Getting Magic Items
 - **Armor / Shields / Belts**: +1% to Maximum Lightning Resist Lightning Resist +20% +4 Lightning Absorb
 
 ### 黄玉 (Topaz) Req Lvl: 14
-- **Weapons / Gloves**: Adds 1-60 Lightning Damage to Attacks Slows Target by +6% Attacker Takes Lightning Damage of 20
-- **Helms / Boots**: +15% Extra Gold from Monsters +15% Better Chance of Getting Magic Items
+- **Weapons / Gloves**: Adds 1-60 Lightning Damage to Attacks +4% Deadly Strike Slows Target by +6%
+- **Helms / Boots**: +30% Extra Gold from Monsters +30% Better Chance of Getting Magic Items
 - **Armor / Shields / Belts**: +1% to Maximum Lightning Resist Lightning Resist +30% +5 Lightning Absorb
 
 ### 无瑕疵的黄玉 (Flawless Topaz) Req Lvl: 21
-- **Weapons / Gloves**: Adds 1-100 Lightning Damage to Attacks Slows Target by +8% Attacker Takes Lightning Damage of 50
-- **Helms / Boots**: +20% Extra Gold from Monsters +20% Better Chance of Getting Magic Items
+- **Weapons / Gloves**: Adds 1-100 Lightning Damage to Attacks +6% Deadly Strike Slows Target by +8%
+- **Helms / Boots**: +40% Extra Gold from Monsters +40% Better Chance of Getting Magic Items
 - **Armor / Shields / Belts**: +2% to Maximum Lightning Resist Lightning Resist +40% +6 Lightning Absorb
 
 ### 瑕疵的黄玉 (Blemished Topaz) Req Lvl: 28
-- **Weapons / Gloves**: Adds 1-200 Lightning Damage to Attacks Slows Target by +10% Attacker Takes Lightning Damage of 100
-- **Helms / Boots**: +25% Extra Gold from Monsters +25% Better Chance of Getting Magic Items
+- **Weapons / Gloves**: Adds 1-200 Lightning Damage to Attacks +8% Deadly Strike Slows Target by +10%
+- **Helms / Boots**: +50% Extra Gold from Monsters +50% Better Chance of Getting Magic Items
 - **Armor / Shields / Belts**: +2% to Maximum Lightning Resist Lightning Resist +50% +8 Lightning Absorb
 
 ### 完美的黄玉 (Perfect Topaz) Req Lvl: 35
-- **Weapons / Gloves**: Adds 1-350 Lightning Damage to Attacks Slows Target by +12% Attacker Takes Lightning Damage of 200
-- **Helms / Boots**: +30% Extra Gold from Monsters +30% Better Chance of Getting Magic Items
+- **Weapons / Gloves**: Adds 1-350 Lightning Damage to Attacks +10% Deadly Strike Slows Target by +12%
+- **Helms / Boots**: +60% Extra Gold from Monsters +60% Better Chance of Getting Magic Items
 - **Armor / Shields / Belts**: +3% to Maximum Lightning Resist Lightning Resist +60% +10 Lightning Absorb
 
 ### 碎裂的骷髅 (Chipped Skull) Req Lvl: 1
 - **Weapons / Gloves**: +2 to Minimum Damage to Attacks +1% Physical Damage Leeched as Mana +1% Physical Damage Leeched as Life
-- **Helms / Boots**: +4% Faster Run/Walk Replenish Life +5 Regenerate Mana +5%
+- **Helms / Boots**: +4% Faster Run/Walk Replenish Life +10 Regenerate Mana +5%
 - **Armor / Shields / Belts**: +20 Defense Physical Resist: +2% Magic Damage Reduced by 2
 
 ### 残缺的骷髅 (Flawed Skull) Req Lvl: 7
 - **Weapons / Gloves**: +3 to Minimum Damage to Attacks +2% Physical Damage Leeched as Mana +2% Physical Damage Leeched as Life
-- **Helms / Boots**: +6% Faster Run/Walk Replenish Life +10 Regenerate Mana +10%
+- **Helms / Boots**: +6% Faster Run/Walk Replenish Life +20 Regenerate Mana +10%
 - **Armor / Shields / Belts**: +40 Defense Physical Resist: +3% Magic Damage Reduced by 4
 
 ### 骷髅 (Skull) Req Lvl: 14
 - **Weapons / Gloves**: +6 to Minimum Damage to Attacks +3% Physical Damage Leeched as Mana +3% Physical Damage Leeched as Life
-- **Helms / Boots**: +8% Faster Run/Walk Replenish Life +20 Regenerate Mana +15%
+- **Helms / Boots**: +8% Faster Run/Walk Replenish Life +30 Regenerate Mana +15%
 - **Armor / Shields / Belts**: +60 Defense Physical Resist: +4% Magic Damage Reduced by 6
 
 ### 无瑕疵的骷髅 (Flawless Skull) Req Lvl: 21
 - **Weapons / Gloves**: +9 to Minimum Damage to Attacks +4% Physical Damage Leeched as Mana +4% Physical Damage Leeched as Life
-- **Helms / Boots**: +10% Faster Run/Walk Replenish Life +30 Regenerate Mana +20%
+- **Helms / Boots**: +10% Faster Run/Walk Replenish Life +50 Regenerate Mana +20%
 - **Armor / Shields / Belts**: +80 Defense Physical Resist: +6% Magic Damage Reduced by 8
 
 ### 瑕疵的骷髅 (Blemished Skull) Req Lvl: 28
 - **Weapons / Gloves**: +12 to Minimum Damage to Attacks +5% Physical Damage Leeched as Mana +5% Physical Damage Leeched as Life
-- **Helms / Boots**: +12% Faster Run/Walk Replenish Life +40 Regenerate Mana +25%
+- **Helms / Boots**: +12% Faster Run/Walk Replenish Life +75 Regenerate Mana +25%
 - **Armor / Shields / Belts**: +100 Defense Physical Resist: +8% Magic Damage Reduced by 10
 
 ### 完美的骷髅 (Perfect Skull) Req Lvl: 35
 - **Weapons / Gloves**: +15 to Minimum Damage to Attacks +6% Physical Damage Leeched as Mana +6% Physical Damage Leeched as Life
-- **Helms / Boots**: +15% Faster Run/Walk Replenish Life +50 Regenerate Mana +30%
+- **Helms / Boots**: +15% Faster Run/Walk Replenish Life +100 Regenerate Mana +30%
 - **Armor / Shields / Belts**: +120 Defense Physical Resist: +10% Magic Damage Reduced by 12
 
 ### 碎裂的黑曜石 (Chipped Obsidian) Req Lvl: 1
 - **Weapons / Gloves**: +9% Enhanced Damage +1% Deadly Strike
-- **Helms / Boots**: +4% Increased Attack Speed All Resistances +2
+- **Helms / Boots**: +4% Increased Attack Speed All Resists +2
 - **Armor / Shields / Belts**: +10% Enhanced Defense Damage Reduced by 2
 
 ### 残缺的黑曜石 (Flawed Obsidian) Req Lvl: 7
 - **Weapons / Gloves**: +18% Enhanced Damage +2% Deadly Strike
-- **Helms / Boots**: +8% Increased Attack Speed All Resistances +4
+- **Helms / Boots**: +8% Increased Attack Speed All Resists +4
 - **Armor / Shields / Belts**: +20% Enhanced Defense Damage Reduced by 4
 
 ### 黑曜石 (Obsidian) Req Lvl: 14
 - **Weapons / Gloves**: +27% Enhanced Damage +3% Deadly Strike
-- **Helms / Boots**: +12% Increased Attack Speed All Resistances +6
+- **Helms / Boots**: +12% Increased Attack Speed All Resists +6
 - **Armor / Shields / Belts**: +30% Enhanced Defense Damage Reduced by 6
 
 ### 无瑕疵的黑曜石 (Flawless Obsidian) Req Lvl: 21
 - **Weapons / Gloves**: +36% Enhanced Damage +4% Deadly Strike
-- **Helms / Boots**: +16% Increased Attack Speed All Resistances +8
+- **Helms / Boots**: +16% Increased Attack Speed All Resists +8
 - **Armor / Shields / Belts**: +40% Enhanced Defense Damage Reduced by 8
 
 ### 瑕疵的黑曜石 (Blemished Obsidian) Req Lvl: 28
 - **Weapons / Gloves**: +45% Enhanced Damage +5% Deadly Strike
-- **Helms / Boots**: +20% Increased Attack Speed All Resistances +10
+- **Helms / Boots**: +20% Increased Attack Speed All Resists +10
 - **Armor / Shields / Belts**: +50% Enhanced Defense Damage Reduced by 10
 
 ### 完美的黑曜石 (Perfect Obsidian) Req Lvl: 35
 - **Weapons / Gloves**: +54% Enhanced Damage +6% Deadly Strike
-- **Helms / Boots**: +24% Increased Attack Speed All Resistances +12
+- **Helms / Boots**: +24% Increased Attack Speed All Resists +12
 - **Armor / Shields / Belts**: +60% Enhanced Defense Damage Reduced by 12
 
 ### 新符01(I)符文 (I Rune) Req Lvl: 2
@@ -357,9 +357,9 @@
 - **Armor / Shields / Belts**: +35% Enhanced Defense
 
 ### 新符22(Ho)符文 (Ho Rune) Req Lvl: 31
-- **Weapons / Gloves**: All Resistances +30
-- **Helms / Boots**: All Resistances +20
-- **Armor / Shields / Belts**: All Resistances +25
+- **Weapons / Gloves**: All Resists +30
+- **Helms / Boots**: All Resists +20
+- **Armor / Shields / Belts**: All Resists +25
 
 ### 新符23(Me)符文 (Me Rune) Req Lvl: 32
 - **Weapons / Gloves**: +20% Faster Cast Rate
@@ -422,24 +422,24 @@
 - **Armor / Shields / Belts**: +1 to Mana (Based on Character Level)
 
 ### 新符35(Mo)符文 (Mo Rune) Req Lvl: 47
-- **Weapons / Gloves**: +0.75 to Strength (Based on Character Level)
-- **Helms / Boots**: +0.75 to Strength (Based on Character Level)
-- **Armor / Shields / Belts**: +0.75 to Strength (Based on Character Level)
+- **Weapons / Gloves**: +0.625 to Strength (Based on Character Level)
+- **Helms / Boots**: +0.625 to Strength (Based on Character Level)
+- **Armor / Shields / Belts**: +0.625 to Strength (Based on Character Level)
 
 ### 新符36(No)符文 (No Rune) Req Lvl: 48
-- **Weapons / Gloves**: +0.75 to Dexterity (Based on Character Level)
-- **Helms / Boots**: +0.75 to Dexterity (Based on Character Level)
-- **Armor / Shields / Belts**: +0.75 to Dexterity (Based on Character Level)
+- **Weapons / Gloves**: +0.625 to Dexterity (Based on Character Level)
+- **Helms / Boots**: +0.625 to Dexterity (Based on Character Level)
+- **Armor / Shields / Belts**: +0.625 to Dexterity (Based on Character Level)
 
 ### 新符37(Te)符文 (Te Rune) Req Lvl: 50
-- **Weapons / Gloves**: +0.75 to Vitality (Based on Character Level)
-- **Helms / Boots**: +0.75 to Vitality (Based on Character Level)
-- **Armor / Shields / Belts**: +0.75 to Vitality (Based on Character Level)
+- **Weapons / Gloves**: +0.625 to Vitality (Based on Character Level)
+- **Helms / Boots**: +0.625 to Vitality (Based on Character Level)
+- **Armor / Shields / Belts**: +0.625 to Vitality (Based on Character Level)
 
 ### 新符38(Ro)符文 (Ro Rune) Req Lvl: 51
-- **Weapons / Gloves**: +0.75 to Energy (Based on Character Level)
-- **Helms / Boots**: +0.75 to Energy (Based on Character Level)
-- **Armor / Shields / Belts**: +0.75 to Energy (Based on Character Level)
+- **Weapons / Gloves**: +0.625 to Energy (Based on Character Level)
+- **Helms / Boots**: +0.625 to Energy (Based on Character Level)
+- **Armor / Shields / Belts**: +0.625 to Energy (Based on Character Level)
 
 ### 新符39(So)符文 (So Rune) Req Lvl: 52
 - **Weapons / Gloves**: +8 to Maximum Fire Damage to Attacks (Based on Character Level)
@@ -472,9 +472,9 @@
 - **Armor / Shields / Belts**: Attacker Takes Damage of 10 (Based on Character Level)
 
 ### 新符45(Nu)符文 (Nu Rune) Req Lvl: 60
-- **Weapons / Gloves**: +35 to All Attributes
-- **Helms / Boots**: +35 to All Attributes
-- **Armor / Shields / Belts**: +35 to All Attributes
+- **Weapons / Gloves**: +30 to All Attributes
+- **Helms / Boots**: +30 to All Attributes
+- **Armor / Shields / Belts**: +30 to All Attributes
 
 ### 新符46(Wo)符文 (Wo Rune) Req Lvl: 60
 - **Weapons / Gloves**: Indestructible
@@ -482,9 +482,9 @@
 - **Armor / Shields / Belts**: Indestructible
 
 ### 空白符文(Null)符文 (Null Rune) Req Lvl: 60
-- **Weapons / Gloves**: 无
-- **Helms / Boots**: 无
-- **Armor / Shields / Belts**: 无
+- **Weapons / Gloves**: 
+- **Helms / Boots**: 
+- **Armor / Shields / Belts**: 
 
 ### 原符01(El)符文 (El Rune) Req Lvl: 11
 - **Weapons / Gloves**: +30% Enhanced Damage
@@ -592,9 +592,9 @@
 - **Armor / Shields / Belts**: +40% Enhanced Defense
 
 ### 原符22(Um)符文 (Um Rune) Req Lvl: 47
-- **Weapons / Gloves**: All Resistances +35
-- **Helms / Boots**: All Resistances +25
-- **Armor / Shields / Belts**: All Resistances +25
+- **Weapons / Gloves**: All Resists +35
+- **Helms / Boots**: All Resists +25
+- **Armor / Shields / Belts**: All Resists +25
 
 ### 原符23(Mal)符文 (Mal Rune) Req Lvl: 49
 - **Weapons / Gloves**: Magic Damage Reduced by 20
