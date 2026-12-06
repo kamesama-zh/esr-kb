@@ -5,7 +5,7 @@
   "language": "zh-CN",
   "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
   "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
-  "file_count": 40,
+  "file_count": 41,
   "files": [
     {
       "file": "knowledge/kill_ledger.md",
@@ -69,6 +69,15 @@
       "lines": 72,
       "bytes": 7874,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/merc_and_oskills.md"
+    },
+    {
+      "file": "knowledge/version_policy.md",
+      "name_zh": "版本口径与知识记录",
+      "category": "运维/插件工具链",
+      "description": "群内 AI 机器人应答版本类问题的唯一口径。三条版本线：mod 本体 3.3.04（Celestialray，GitHub Releases）／群内实际游玩版（kahaik 基于 3.3.04 小修小改，QQ 1003203029）／群文件分发包 v8.2 + v8.2 补充更新（命名=mod版本+发包迭代号）。适配游戏本体以 3.3.93847 为主、3.2.92777 也可。含旧说法「老版本美化版口径」标注规则、AI 应答纪律、对群管理 Kuangtu91 发言的处理原则",
+      "lines": 131,
+      "bytes": 5775,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/version_policy.md"
     },
     {
       "file": "knowledge/skill_information.md",

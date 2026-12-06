@@ -4,6 +4,10 @@
 更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
 
+> **版本口径标注：本文件为「老版本美化版口径」**（d2r 美化版盒子公式）。
+> 与 `cube_recipes_official.md`（官方 3.6 版）并存，两处配方不一致时须并列标注来源、不要混搭。
+> 版本相关口径以 `version_policy.md` 为准。
+
 大多数需要重新投入的配方，若输入物品带有锻造效果，则无法使用。 若发现配方无法使用，请检查输入物品是否带有锻造效果。
 
 _Most, but not all, recipes that reroll the input don't work if the input has a Forging. If you find a recipe doesn't work, please check if the input has a Forging or not._

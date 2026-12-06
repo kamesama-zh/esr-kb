@@ -22,7 +22,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube
 curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 ```
 
-## 文件清单（40 个）
+## 文件清单（41 个）
 
 ### 图文合一表（图 + 属性，查装备首选）
 
@@ -48,6 +48,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 | `endgame_special_craft.md` | 腐化 / 祝福 / 圣化 / 英雄之旗全结果，**按装备部位分表** |
 | `class_crafting.md` | 9 职业 × 10 部位的职业手工装备配方与属性（含 80 张图） |
 | `merc_and_oskills.md` | 16 种雇佣兵技能组合 + O-Skill 说明 |
+| `version_policy.md` | **版本口径与知识记录**：三条版本线（mod 本体 3.3.04 / kahaik 改版 / 群文件 v8.2）、下载地址、适配游戏本体、旧说法标注规则、AI 应答纪律。**回答版本/下载类问题的唯一依据** |
 | `skill_information.md` | 技能系统 |
 
 ### 官方站中文对照（旧有，与上面互为交叉验证）
@@ -98,7 +99,14 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/imag
 > 官方站首页标示 **3.11**，`modinfo.json` 另写 3.2.09 —— 三方不一致。
 > 涉及数值的条目一律**以本机 3.3.04 数据表为准**，官方站仅作名词/结构参考。
 
-> 盒子公式有两个来源并存。`cube_recipes.md` 为 d2r 美化版，`cube_recipes_official.md` 为官方 3.6 版，
+> **三条版本线（务必分清，详见 `version_policy.md`）**：
+> ①**mod 本体（原版）3.3.04** —— Celestialray 维护，下载地址
+> https://github.com/CelestialRayOne/Eastern_Sun_Resurrected/releases ；
+> ②**群内实际游玩版** —— kahaik（群管理，QQ 1003203029）在 mod 原版基础上小修小改的优化版，对应 mod 3.3.04；
+> ③**群文件分发包** —— 命名规则为「mod 版本号 + 发包迭代号」，当前最新 **v8.2 本体 + v8.2 补充更新**（两个包都要下），存放于群文件。
+> 适配游戏本体：以 **3.3.93847** 为主，**3.2.92777** 也可使用。
+
+> 盒子公式有两个来源并存。`cube_recipes.md` 为 d2r 美化版（**老版本美化版口径**），`cube_recipes_official.md` 为官方 3.6 版，
 > 后者含「龙之石强化 / 改造 / 底材升级变更」三个新增章节。两处不一致时应并列标注来源，不要混搭。
 
 ## 更新
