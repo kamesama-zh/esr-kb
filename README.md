@@ -48,6 +48,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 | `endgame_special_craft.md` | 腐化 / 祝福 / 圣化 / 英雄之旗全结果，**按装备部位分表** |
 | `class_crafting.md` | 9 职业 × 10 部位的职业手工装备配方与属性（含 80 张图） |
 | `merc_and_oskills.md` | 16 种雇佣兵技能组合 + O-Skill 说明 |
+| `monster_affixes.md` | **怪物词缀（按代码实质表现）**：精英 13 条 + 冠军 5 条；「击中时施放」通道、各词缀实际数值、仆从生效差异、与经典 D2 的 9 条经验冲突。不采信 `monumod.txt` 错位的注释列 |
 | `version_policy.md` | **版本口径与知识记录**：三条版本线（mod 本体 3.3.04 / kahaik 改版 / 群文件 v8.2）、下载地址、适配游戏本体、旧说法标注规则、AI 应答纪律。**回答版本/下载类问题的唯一依据** |
 | `skill_information.md` | 技能系统 |
 

@@ -5,7 +5,7 @@
   "language": "zh-CN",
   "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
   "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
-  "file_count": 41,
+  "file_count": 42,
   "files": [
     {
       "file": "knowledge/kill_ledger.md",
@@ -69,6 +69,15 @@
       "lines": 72,
       "bytes": 7874,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/merc_and_oskills.md"
+    },
+    {
+      "file": "knowledge/monster_affixes.md",
+      "name_zh": "怪物词缀（按代码实质表现）",
+      "category": "机制与流程",
+      "description": "ESR 怪物词缀重做说明，不采信 monumod.txt 错位的注释列，结论来自插件配置 + DLL 内嵌文档 + 技能表三重印证。精英 13 条 + 冠军 5 条；核心机制为「击中时施放」（不耗蓝/不播动画/技能等级=怪物等级/致命一击不触发/仆从 xfer=1 不触发）；各词缀实际数值（特别强壮物理与六系法术各 +100%、硬化外皮改为骨甲=最大生命一半持续 5 秒、法力燃烧按最大法力 20% 烧 50 帧冷却、传送 100% 触发、灵气强化 divisor=1 即光环等级=怪物等级）；仆从生成时加成的生效差异；与经典 D2 的 9 条经验冲突清单",
+      "lines": 354,
+      "bytes": 15872,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/monster_affixes.md"
     },
     {
       "file": "knowledge/version_policy.md",
