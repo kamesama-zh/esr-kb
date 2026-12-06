@@ -272,9 +272,9 @@
       "file": "knowledge/damage_scaling.md",
       "name_zh": "伤害加成归属机制",
       "category": "机制与流程",
-      "description": "哪些技能吃哪种伤害加成。三层判据：①skills.txt 的 EType ②missiles.txt 的 EType+ApplyMastery=1 ③SrcDam 武器伤害百分比。实测 65 个技能技能层 EType 为空、伤害类型在 missile 层。含月爆 Moonstorm 判定案例（100% 物理转魔法，吃魔法加成）与 6 条常见误区",
-      "lines": 356,
-      "bytes": 22035,
+      "description": "哪些技能吃哪种伤害加成。四层判据：①skills.txt 的 EType ②missiles.txt 的 EType+ApplyMastery=1 ③EMin/EMax 伤害池是否非空（最关键，开了 ApplyMastery 的 367 个 missile 里只有 10 个真有池）④SrcDam 武器伤害百分比。魔法类型是特例：passive_mag2_mastery 走 op=11 只加 magicmindam/magicmaxdam，而这两个 stat 无任何技能当伤害列用，故物理转魔法的转换伤害吃不到魔法加成。含月爆 Moonstorm 判定案例（结论：不吃）与 8 条常见误区",
+      "lines": 492,
+      "bytes": 23505,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/damage_scaling.md"
     },
     {
