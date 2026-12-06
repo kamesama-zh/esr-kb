@@ -5,7 +5,7 @@
   "language": "zh-CN",
   "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
   "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
-  "file_count": 26,
+  "file_count": 27,
   "files": [
     {
       "file": "knowledge/anointments.md",
@@ -240,6 +240,23 @@
       "lines": 911,
       "bytes": 44261,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/mod_gameplay_guide.md"
+    },
+    {
+      "file": "knowledge/item_image_index.md",
+      "name_zh": "物品图片索引",
+      "category": "导航/链接",
+      "description": "物品代码 → 图片映射（1104 个装备代码 + 48 宝石 + 94 符文）；含独特装备名反查表、两表冲突清单 574 条；图片 600 张 WebP 存于 knowledge/images/",
+      "lines": 3324,
+      "bytes": 260213,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/item_image_index.md"
     }
-  ]
+  ],
+  "images": {
+    "dir": "knowledge/images",
+    "count": 600,
+    "total_bytes": 5300388,
+    "format": "WebP q90",
+    "raw_url_pattern": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<name>.webp",
+    "note": "图片文件名不带扩展名即索引中的「图片」列；仓库内为 .webp，本机插件原图为 .png"
+  }
 }
