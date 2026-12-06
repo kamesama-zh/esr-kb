@@ -2,8 +2,9 @@
 
 采集时间：2026-12-05 07:35 ｜ 采集方式：`plugin_info.py` 直读 DLL 的 `PluginInfo` + 加载器启动日志的 `[PLUGIN]` 清单 + 各插件 `config/*.toml`
 
-> **路径基准说明**：本文档所有路径均为相对路径，按前缀分两个基准：
+> **路径基准说明**：本文档所有路径均为相对路径，按前缀分三个基准：
 > - 游戏内路径（`d2rloader\…`、`Mods\…`、`logs\…`）→ 基准为**游戏安装目录**（即 D2RLoader 所在的游戏根目录）；例：`d2rloader\plugins` 为全局插件目录。
+> - 玩家存档路径（`Saved Games\Diablo II Resurrected\…`）→ 基准为**用户主目录**（`C:\Users\<用户名>`）；例：`Saved Games\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\LootFilters\` 为玩家自己的过滤器规则目录。
 > - 工程/工作区路径（`插件\…`）→ 基准为**模组工程根目录**（即含 `插件/` 与 `Mods/` 的项目根）；例：`插件\_工作区\ruffneckk-suite\src` 为其下源码目录。
 > - 构建用的 ASCII 门牌（junction）只写作用与所指相对路径，不写盘符。
 
@@ -19,7 +20,7 @@
 | 启用规则 | 看扩展名：`*.dll` 才加载；去掉 `.dll` = 停用（本机惯用，不留 `.bak`） |
 | 配置 | global → `d2rloader\config\<id>.toml`；mod → 同名机制 |
 
-> 本文档重点：**22 个全局插件** + 你点名的两个 mod 级插件（**ESR Wiki Overlay**、**护身符背包**）。
+> 本文档重点：**22 个全局插件** + 三个 mod 级插件（**ESR Wiki Overlay**、**护身符背包**、**Loot Filter 掉落过滤器**）。
 
 ---
 
@@ -69,9 +70,9 @@
 
 ---
 
-## 2. 你点名的两个模组级插件（详解）
+## 2. 模组级插件详解（3 项）
 
-这两者不在 `d2rloader\plugins`，而在 **模组自己的插件目录**（相对游戏安装目录）：
+这三者不在 `d2rloader\plugins`，而在 **模组自己的插件目录**（相对游戏安装目录）：
 `Mods\Eastern_Sun_Resurrected\d2rloader\plugins\`
 
 ### 2.1 ESR Wiki Overlay 1.7.0（作者 Sully）
@@ -94,6 +95,49 @@
 | 怎么用 | 打开背包面板 → 使用新增的护符区放/取护符；护符栏的可用类型由 `charminvtypes` 表定义（加载日志可见 `Custom table ready: d2rloader/charm-inv/charminv (RotW, 1 rows x 66 bytes)`） |
 | 关联插件 | `d2rl-celestialrayone-charm-dedup.dll`（CelestialRayOne）负责护符去重/叠加规则，两者常一起用 |
 | 注意 | 它是 mod 级插件 + 自定义数据表，**换 ESR 版本后要同步更新 mpq**，否则表结构不匹配会不生效或报错 |
+
+### 2.3 Loot Filter 掉落过滤器（CelestialRayOne）
+
+> 2026-12-06 补充。它不是"一个 DLL + 一份 toml"那么简单，而是**加载器插件 + JSON 规则包 + 官方指南**三件套；发布包 `插件过滤器规则.zip` 只含规则包，不含 DLL。
+
+| 项 | 内容 |
+|---|---|
+| 文件 | 插件：`Mods\Eastern_Sun_Resurrected\d2rloader\plugins\d2rl-celestialrayone-loot-filter.dll`（**mod 级**，`d2rloader\plugins` 下那是全局级）<br>配置：`Mods\Eastern_Sun_Resurrected\d2rloader\config\celestialrayone.loot-filter.toml`<br>日志：`Mods\Eastern_Sun_Resurrected\d2rloader\logs\celestialrayone.loot-filter.log` |
+| 有什么用 | D2RLAN 风格 JSON 掉落过滤器：按物品代码、类型、词缀、孔数、品质等条件，给地面物品改名、改标签底色/边框、发聊天提示、播音效、画小地图图标和掉落光柱，或整条隐藏。**一条规则出错只关掉该条，其余照常工作** |
+| 规则放哪 | 模组自带（基准=游戏安装目录）：`Mods\Eastern_Sun_Resurrected\LootFilters\`（`esr-default-filter.json` 302 条 / 4 级 / 默认 3 级，另有官方指南 `ESR Loot Filter Guide.pdf`）<br>玩家自己的（基准=用户主目录）：`Saved Games\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\LootFilters\`（本机的 `sully.json` 在这里） |
+| 怎么装 | 把发布包里的 `LootFilters` **整个文件夹**解压到上述玩家存档 mod 目录（与 `Settings.json` 同级）。`selection.json` 决定启用哪份规则；**游戏运行中改动规则或选择会立即生效** |
+| 怎么激活 | ① ESR 启动器的 **Loot Filter** 页选规则和等级（它负责写 `selection.json`）；② 没有启动器时，在 toml 设 `default_filter = "esr-default-filter.json"`（**文件名带扩展名**），玩家未选定前一直用它；③ 手改 `selection.json` 的 `activeFilter`：`shipped:<文件>` = 模组目录、`user:<文件>` = 玩家目录、`none` = 关闭 |
+| 游戏内切换 | **选项 → 控制 → Loot Filter** 绑键（**默认无键**）：`Next Filter Level` 逐级切换并播报；`Show Hidden Items` 临时显示被隐藏标签，再按一次还原。游戏自带掉落过滤器关闭时也会显示全部标签并使隐藏物可拾取 |
+| 控制台 | **`lootfilter`** 显示当前规则、等级、各功能钩子状态、规则数与问题数；**`lootfilter reload`** 重新读取 `selection.json` 和规则文件 |
+| 隐藏规则 | 被隐藏的地面物品没有标签，且鼠标/手柄都无法悬停、指向、拾取；**金币例外**（自动拾取）。只有地面物品会被隐藏。`Show Hidden Items` 或关掉游戏自带过滤器可恢复 |
+
+**本机当前状态（2026-12-06 复核）**
+
+| 项 | 值 |
+|---|---|
+| 启用规则 | `user:sully.json` = "Sully 东日掉落过滤器（简中）带属性百分比过滤" · 作者 kahaik |
+| 等级 | **4 = 极严格－终局地图**（其余：1 开荒 / 2 严格－噩梦 / 3 很严格－地狱（进图前）） |
+| 规则规模 | 354 条；其中聊天提示 111、改名 106、标签边框 124、标签底色 94、隐藏 45、图标 2、掉落光 2 |
+| 声音 | `selection.json` 里 `playSounds: true`、`chatNotifications: true`；规则引用 8 个 mp3（gong / map / mid / mythical / other / t5_map / tink / unique） |
+| 发布包原话 | **"这玩意有提示音，容易被吓到"**。关声音：把 `playSounds` 改 `false`（或启动器 Play sounds 开关）；音量由 toml 的 `file_sound_volume`（默认 80）与规则 `soundVolume` 叠加 |
+
+**规则语法速查**（摘自官方 14 页指南；完整版见 `Mods\Eastern_Sun_Resurrected\LootFilters\ESR Loot Filter Guide.pdf`）
+
+- **文件骨架**：`formatVersion: 1` + `title/author/version/description` + `filterLevels[{id,name}]` + `defaultLevel` + 可选 `soundVolume` / `notifications` / `qualityColors` / `styles` / `rules`；允许 `//` 注释。
+- **匹配顺序**：一条规则内所有条件 **AND**，一个列表内是 **OR**；自上而下逐条执行，后条覆盖前条的改名/底色/边框/图标/掉落光，聊天提示与音效**累加**；`hide: true` 立即终止后续规则；`hideIfOtherConditionsFail` 用于"只显示带孔的这种底材"这类需求。
+- **常用条件**：`itemCodes` / `excludeItemCodes`、`itemTypes` / `excludeItemTypes`（含父类型）、`quality`、`baseTier`、`itemLevel`、`sockets` / `maxSockets`、`isFullySocketed` / `isEthereal` / `isIdentified` / `isRuneword`、`uniqueOrSetIds`、`itemStats` / `itemStatsAnyOf`、`playerStats` / `playerStatsAnyOf`、`location`（默认 `onGround`）、`difficulty`、`areas`、`activeInLevels`。
+- **数值写法**：单值 `5`、数组 `[1,2]`、范围 `{"min":3,"max":5}`；属性检查 `{"stat":"item_numsockets","param":0,"op":">=","value":2}`，`op` 支持 `== != > >= < <= between`（默认 `>=`）。
+- **常用动作**：`hide`、`hideIfOtherConditionsFail`、`replaceName` / `namePrefix` / `nameSuffix`（`{name}` = 游戏原名）、`labelBackground [r,g,b,a]`、`labelBorder {color,width}`、`chatMessage` / `chatMessageWhenHidden`、`notify`、`sound`、`soundVolume`、`icon {iconName,iconSize,color}`、`droplight {color}`（或 `{}` 用白光）、`useStyle`。
+- **文本**：`{name}`、`{string:KEY}`（游戏内翻译串，如 `{string:r01}`）、`ÿc0`~`ÿcV` 颜色码；多语言可写成 `{"zhCN":"…","enUS":"…"}`，缺语言回退 enUS。**D2RLAN 的 `{red}` 一类标签不支持**。
+- **styles** 只放动作，由规则的 `useStyle` 引用；规则自身动作优先于 style。
+
+**已知坑（本机相关）**
+
+1. 本机玩家规则目录里的音效文件夹叫 **`soundssss`**，而插件按指南找 **`sounds`**；模组自带目录里是正确拼写。若提示音不响，先核对目录名——插件日志会记录找不到的声音/图标文件（缺文件的那条规则仍生效）。
+2. **MapSense 占用了小地图单位绘制钩子**，按官方指南，此时过滤器图标（`.sprite`）不会显示，日志会写明；标签/聊天/音效/品质颜色不受影响。本机的 `d2rl-ruffneckk-mapsense.dll` 正是这个情况。
+3. 小地图图标与掉落光柱**仅 HD 图形模式有效**，旧图形模式没有。掉落光柱还依赖 mod 的 `overlay.txt` 中有名为 `droplight` 的循环行，以及 mod 数据目录里的 `fx_horadric_light.particles`；缺任一项都会在日志中说明原因。
+4. 颜色码 `ÿcN`~`ÿcV` 在 ESR 的 color-codes-2x-letters 补丁下与原生 3.3 的字母映射不同；跨 mod 写规则要按目标 mod 对照。
+5. D2RLoader 版本不匹配时，插件会逐功能检查代码并关掉不匹配项，其余继续工作，具体关了什么看日志。排查可先把 toml 的 `debug_log` 改 `true`，逐条记录物品判定结果与规则命中原因。
 
 ---
 
@@ -137,7 +181,8 @@
 ## 5. 更新插件时的检查清单
 
 - [ ] 是否覆盖了本机自建/改过的两个文件（`stash-page-grid.dll`、`d2rl-ruffneckk-mapsense.dll`）？覆盖前先导出到工作区
-- [ ] mod 级插件（Wiki / 护身符背包）是否 **dll 与数据目录/mpq 同步更新**
+- [ ] mod 级插件（Wiki / 护身符背包 / Loot Filter）是否 **dll 与数据目录/mpq 同步更新**
+- [ ] Loot Filter 升级后：`selection.json` 的 `activeFilter` 与等级是否仍指向预期规则；玩家规则目录的音效文件夹名是否为 `sounds`；新规则引用的图标/音效是否都在包里
 - [ ] 是否需要同步 `.mpq` 数据目录（sizes/names/layout）
 - [ ] 启动后看 `logs\d2rloader.log`：有无 `could not be loaded`；`[PLUGIN]` 清单里目标插件版本是否变化
 - [ ] 每个插件自述日志在 `logs\<plugin-id>.log`（"插件自己 return false" 的真话只写在这里）
@@ -153,3 +198,5 @@
 | 词条搜索逆向资料 | `插件\分析-stash-search\` |
 | 通用工具链 | `插件\_工具链\{toolchain,scripts,dist,patches,backup}` |
 | Wiki 插件本体与说明 | 相对**游戏安装目录**：`Mods\Eastern_Sun_Resurrected\d2rloader\plugins\esr-wiki-overlay\README.md`（此项基准为游戏根，表内其余项基准为工程根） |
+| Loot Filter 官方指南（14 页） | 相对**游戏安装目录**：`Mods\Eastern_Sun_Resurrected\LootFilters\ESR Loot Filter Guide.pdf`；规则样例 `esr-default-filter.json` 同目录 |
+| Loot Filter 玩家规则 | 相对**用户主目录**：`Saved Games\Diablo II Resurrected\mods\Eastern_Sun_Resurrected\LootFilters\` |

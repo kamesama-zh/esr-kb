@@ -191,9 +191,9 @@
       "file": "knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md",
       "name_zh": "ESR/D2RLoader 插件知识库（本机快照）",
       "category": "运维/插件工具链",
-      "description": "本机 22 个全局插件 + 2 个 mod 级插件（ESR Wiki Overlay/护身符背包）用途与用法、维护踩坑、更新检查清单、工程索引；路径已全部相对化",
-      "lines": 155,
-      "bytes": 13417,
+      "description": "本机 22 个全局插件 + 3 个 mod 级插件（ESR Wiki Overlay/护身符背包/Loot Filter）用途与用法、过滤器规则语法速查、维护踩坑、更新检查清单、工程索引；路径已全部相对化",
+      "lines": 202,
+      "bytes": 21077,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md"
     },
     {
