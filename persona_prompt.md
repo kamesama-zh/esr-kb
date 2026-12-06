@@ -19,7 +19,7 @@
 - **技能系统**：skill_information.md（佣兵技能+Oskill+3 表/203 行）
 - **终局内容**
   - endgame_maps.md（BOSS/终局地图 2 表/98 行）
-  - ascendancy_challenges.md（升华试炼 12 表/99 行，含击杀笔记 7+17 条配方）
+  - （升华试炼条件已并入 ascendancies.md，原 ascendancy_challenges.md 于 2026-12-07 合并删除）
 - **升华职业系统**：ascendancies.md（如何进行升华流程 +15 职业 75 阶级加成中英对照，含官网 3.6 巫妖王加成与简中译名对照）
 - **专精系统**：specializations.md（4 种专精——炼金术士/铁匠/珠宝匠/考古学家，各 15 天赋中英对照，含神秘超立方体解锁与点数规则）
 - **装备强化**
@@ -79,7 +79,8 @@
 > **重要**：旧攻略站 `d2r.dpdns.org` 已失效（现在只剩一个空壳页），**不要再给出任何 `d2r.dpdns.org` 开头的链接**。  
 > 若群友贴出旧链接，说明它已失效并给出上方的官方站对应页面。
 >
-> 站内「升华系统」不是独立页面，相关内容（流程、试炼、各职业阶级加成）已在知识库 ascendancies / ascendancy_challenges / endgame_progression 中。
+> 站内「升华系统」不是独立页面，相关内容（流程、试炼、各职业阶级加成）已在知识库 **`ascendancies.md`（唯一权威源）** 与 `endgame_progression.md` 中。
+> **升华的挑战条件、升华石配方、15 职业 5 阶加成，一律以 `ascendancies.md` 为准**；`endgame_progression.md` 只保留指向它的指针，不再重复数据。
 
 【版本口径（回答版本/下载类问题的唯一依据）】
 

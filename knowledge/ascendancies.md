@@ -1,9 +1,23 @@
 # ESR 升华职业（Ascendancy Classes）中英对照
 
+> **本文件是升华系统的唯一权威源。**
+> 升华相关的任何问题——**挑战条件（Tier 1-5）、升华石配方、15 职业各阶加成、巫妖王加成**——
+> 一律以本文件为准。其他文件涉及升华时只作指引，不重复数据。
+>
+> 相关但不重复的文件：
+> - `endgame_progression.md` — 终局地图 BOSS、灵魂容器、武器精通、击杀记录、专精（升华部分只留指针）
+> - `kill_ledger.md` — 击杀数解锁的永久奖励（与升华的「击杀挑战」是两套系统，别混）
+> - `specializations.md` — 4 条专精天赋树（**不是**升华职业，两者互相独立）
+>
+> 数据口径：**官网 3.6**（2026-12-07 用户定调「以官网为主」）。
+> 本机 mod 3.3.04 的 wiki 数据仍写旧配方（需枫叶合成），已过期，勿采信。
+> 版本差异速查表见 `endgame_progression.md` 的「升华」章节。
+
 来源: https://easternsunresurrected.com/zhCN/ascendancies.htm
 中文阶级加成来源: 官方简中页（pages_raw/ascendancies_zhcn_official.html）
 「如何进行升华」部分来源: 升华挑战条件已并入官方进阶职业页 https://easternsunresurrected.com/zhCN/ascendancies.htm
 更新（2026-12-06）: 原来源 d2r.dpdns.org 已失效（仅剩 494 字节空壳），全部链接改指官方站 easternsunresurrected.com/zhCN
+更新（2026-12-07）: Tier 2-5 按官网 3.6 改为「达成即自动解锁」；修复 15 个职业立绘死链；合并原 ascendancy_challenges.md
 格式: 中文为主, 英文原文附于括号内, 便于中英文检索。
 
 ## 如何进行升华（How to Unlock and Upgrade Ascendancies）
@@ -147,7 +161,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 战斗法师（Battlemage）
 
-_图标: ./images/ascendancies/battlemage.png_
+![battlemage](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_battlemage.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -178,7 +192,7 @@ _图标: ./images/ascendancies/battlemage.png_
 
 ## 剑圣（Blademaster）
 
-_图标: ./images/ascendancies/blademaster.png_
+![blademaster](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_blademaster.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -205,7 +219,7 @@ _图标: ./images/ascendancies/blademaster.png_
 
 ## 秘术师（Arcanist）
 
-_图标: ./images/ascendancies/arcanist.png_
+![arcanist](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_arcanist.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -237,7 +251,7 @@ _图标: ./images/ascendancies/arcanist.png_
 
 ## 血法师（Bloodmage）
 
-_图标: ./images/ascendancies/bloodmage.png_
+![bloodmage](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_bloodmage.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -272,7 +286,7 @@ _图标: ./images/ascendancies/bloodmage.png_
 
 ## 觉醒（Awakened）
 
-_图标: ./images/ascendancies/awakened.png_
+![awakened](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_awakened.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -304,7 +318,7 @@ _图标: ./images/ascendancies/awakened.png_
 
 ## 铁弩（Ironbolt）
 
-_图标: ./images/ascendancies/ironbolt.png_
+![ironbolt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_ironbolt.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -337,7 +351,7 @@ _图标: ./images/ascendancies/ironbolt.png_
 
 ## 星裔（Starborn）
 
-_图标: ./images/ascendancies/starborn.png_
+![starborn](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_starborn.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -363,7 +377,7 @@ _图标: ./images/ascendancies/starborn.png_
 
 ## 生命破坏者（Lifebreaker）
 
-_图标: ./images/ascendancies/lifebreaker.png_
+![lifebreaker](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_lifebreaker.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -394,7 +408,7 @@ _图标: ./images/ascendancies/lifebreaker.png_
 
 ## 世界塑形者（Worldshaper）
 
-_图标: ./images/ascendancies/worldshaper.png_
+![worldshaper](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_worldshaper.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -430,7 +444,7 @@ _图标: ./images/ascendancies/worldshaper.png_
 
 ## 灵魂守卫（Soul Warden）
 
-_图标: ./images/ascendancies/soulwarden.png_
+![soulwarden](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_soulwarden.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -459,7 +473,7 @@ _图标: ./images/ascendancies/soulwarden.png_
 
 ## 姿态舞者（Stance Dancer）
 
-_图标: ./images/ascendancies/stancedancer.png_
+![stancedancer](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_stancedancer.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -504,7 +518,7 @@ _图标: ./images/ascendancies/stancedancer.png_
 
 ## 游牧（Nomad）
 
-_图标: ./images/ascendancies/nomad.png_
+![nomad](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_nomad.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -534,7 +548,7 @@ _图标: ./images/ascendancies/nomad.png_
 
 ## 神射手（Sharpshooter）
 
-_图标: ./images/ascendancies/sharpshooter.png_
+![sharpshooter](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_sharpshooter.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -561,7 +575,7 @@ _图标: ./images/ascendancies/sharpshooter.png_
 
 ## 魔力守卫（Mana Warden）
 
-_图标: ./images/ascendancies/manawarden.png_
+![manawarden](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_manawarden.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -594,7 +608,7 @@ _图标: ./images/ascendancies/manawarden.png_
 
 ## 狂战士（Berserker）
 
-_图标: ./images/ascendancies/berserker.png_
+![berserker](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_berserker.webp)
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）

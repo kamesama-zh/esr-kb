@@ -836,9 +836,8 @@ Moon（月）、Fire（火）、Water（水）、Wood（木）、Metal（金）�
 
 升华职业（Ascendancy）与专精（Specialization）**不在 excel 数据表中**，属于插件/脚本层实现，已有专门 KB：
 
-- `ascendancies.md`：15 种升华职业
+- `ascendancies.md`：15 种升华职业 + 升华挑战条件（Tier 1-5，原 `ascendancy_challenges.md` 已于 2026-12-07 合并至此）
 - `specializations.md`：4 专精 × 15 天赋 = 60 条
-- `ascendancy_challenges.md`：升华挑战条件
 
 ---
 

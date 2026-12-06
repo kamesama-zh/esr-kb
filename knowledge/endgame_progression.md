@@ -10,18 +10,25 @@
 
 | 章节 | 内容 | 什么时候看 |
 |---|---|---|
-| 升华职业 | 15 个升华的 5 阶加成 + 升华石获取 | 想确定流派方向时 |
+| 升华职业 | 挑战条件 Tier 1-5 + 版本差异（配方与加成见 `ascendancies.md`） | 想确定流派方向时 |
 | 终局地图 | 18 张地图的 BOSS 技能与掉落 | 准备刷图前 |
 | 灵魂容器 | 首领器官换永久加成 | 有富余器官时 |
 | 武器精通 | 改变职业武器技能机制 | 想换玩法时 |
 | 击杀记录 | 击杀数解锁的奖励 | 长期目标 |
 | 专精 | 4 条专精线的天赋树 | 中期 |
 
+> **升华内容请优先读 `ascendancies.md`（唯一权威源）。**
+> 本文件的升华章节只保留**挑战条件**与**版本差异速查表**；
+> **升华石配方、15 职业各阶加成、职业立绘**已统一迁至 `ascendancies.md`，此处只留指针。
+> 原因：同一份数据存两处必然不同步（2026-12-07 实际发生过——升华 Tier 2-5 改了
+> `ascendancies.md` 却没改本文件，导致知识库自相矛盾）。
+
 ---
 
 ## 升华职业 Ascendancy
 
-> 15 个升华职业的 5 阶加成，以及升华石的获取与升级条件。
+> 升华的**挑战条件（Tier 1-5）**与**版本差异速查**。
+> **升华石配方、15 职业各阶加成、职业立绘 → 见 `ascendancies.md`（唯一权威源）。**
 
 ### Ascendancies
 
@@ -82,127 +89,20 @@ Kill any tier 5 map boss. Unlocks automatically.
 
 > 群友若在 3.3.04 上按旧配方操作仍有效，但**回答时以官网 3.6 为准**，遇到版本不符再解释差异。
 
-### Arcanist
+### 升华石配方与 5 阶加成 → 见 `ascendancies.md`
 
-![Arcanist](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_arcanist.webp)
+15 个升华职业的**升华石配方**（Orb of Creation + 特定瑕疵宝石）与**各阶加成**，
+以及**职业立绘**，统一维护在 `ascendancies.md`，此处不再重复。
 
-| Input | Output |
-|---|---|
-| Orb of Creation<br>2 Blemished Emerald<br>2 Blemished Sapphire | Arcanist Ascendancy Stone |
-
-### Awakened
-
-![Awakened](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_awakened.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>1 Blemished Obsidian<br>1 Blemished Sapphire<br>1 Blemished Emerald<br>1 Blemished Ruby | Awakened Ascendancy Stone |
-
-### Battlemage
-
-![Battlemage](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_battlemage.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>2 Blemished Sapphire<br>2 Blemished Obsidian | Battlemage Ascendancy Stone |
-
-### Berserker
-
-![Berserker](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_berserker.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>4 Blemished Obsidian | Berserker Ascendancy Stone |
-
-### Blademaster
-
-![Blademaster](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_blademaster.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>2 Blemished Obsidian<br>2 Blemished Emerald | Blademaster Ascendancy Stone |
-
-### Bloodmage
-
-![Bloodmage](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_bloodmage.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>1 Blemished Ruby<br>1 Blemished Obsidian<br>1 Blemished Sapphire | Bloodmage Ascendancy Stone |
-
-### Ironbolt
-
-![Ironbolt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_ironbolt.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>2 Blemished Obsidian<br>2 Blemished Ruby | Ironbolt Ascendancy Stone |
-
-### Lifebreaker
-
-![Lifebreaker](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_lifebreaker.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>4 Blemished Ruby | Lifebreaker Ascendancy Stone |
-
-### Mana Warden
-
-![Mana Warden](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_manawarden.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>1 Blemished Emerald<br>1 Blemished Ruby<br>1 Blemished Sapphire | Mana Warden Ascendancy Stone |
-
-### Nomad
-
-![Nomad](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_nomad.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>2 Blemished Emerald<br>2 Blemished Ruby | Nomad Ascendancy Stone |
-
-### Sharpshooter
-
-![Sharpshooter](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_sharpshooter.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>4 Blemished Emerald | Sharpshooter Ascendancy Stone |
-
-### Soul Warden
-
-![Soul Warden](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_soulwarden.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>2 Blemished Ruby<br>2 Blemished Sapphire | Soul Warden Ascendancy Stone |
-
-### Stance Dancer
-
-![Stance Dancer](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_stancedancer.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>1 Blemished Obsidian<br>1 Blemished Emerald<br>1 Blemished Sapphire | Stance Dancer Ascendancy Stone |
-
-### Starborn
-
-![Starborn](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_starborn.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>4 Blemished Sapphire | Starborn Ascendancy Stone |
-
-### Worldshaper
-
-![Worldshaper](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_worldshaper.webp)
-
-| Input | Output |
-|---|---|
-| Orb of Creation<br>1 Blemished Ruby<br>1 Blemished Obsidian<br>1 Blemished Emerald | Worldshaper Ascendancy Stone |
-
----
+> **为什么不在这里重复**：同一份数据存两处必然不同步（2026-12-07 实际踩过：
+> 升华 Tier 2-5 改了 `ascendancies.md` 却没改本文件，导致知识库自相矛盾）。
+> 需要查配方或加成时，请直接读 `ascendancies.md`。
+>
+> 职业对照（15 个）：Arcanist 秘术师 / Awakened 觉醒 / Battlemage 战斗法师 /
+> Berserker 狂战士 / Blademaster 剑圣 / Bloodmage 血法师 / Ironbolt 铁弹 /
+> Lifebreaker 生命破坏者 / Mana Warden 魔力守卫 / Nomad 游牧者 /
+> Sharpshooter 神射手 / Soul Warden 灵魂守卫 / Stance Dancer 姿态舞者 /
+> Starborn 星裔 / Worldshaper 世界塑形者
 
 ## 终局地图 Endgame Maps
 

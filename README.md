@@ -60,8 +60,8 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 | 独特装备（纯文本） | `unique_weapons.md`、`unique_armors.md`、`unique_others.md`、`unique_mythicals.md` |
 | 符文之语与宝石 | `runewords.md`、`gems.md`、`gemwords.md` |
 | 盒子公式与道具 | `cube_recipes.md`、`cube_recipes_official.md`（官方 3.6 版）、`materials.md` |
-| 终局内容 | `endgame_maps.md`、`ascendancy_challenges.md` |
-| 升华职业 / 专精 | `ascendancies.md`、`specializations.md` |
+| 终局内容 | `endgame_maps.md` |
+| 升华职业 / 专精 | `ascendancies.md`（升华唯一权威源，含 Tier 1-5 挑战与 15 职业配方）、`specializations.md` |
 | 装备强化 | `anointments.md`、`corruptions.md`、`sanctifications.md`、`hero_banners.md` |
 | 击杀记录 / 武器精通 | `kill_ledger.md`、`weapon_mastery.md` |
 | 通关地图 / 套装 | `maps.md`、`sets.md` |
