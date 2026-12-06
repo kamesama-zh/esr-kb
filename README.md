@@ -71,20 +71,28 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 
 ## 物品图片怎么用
 
-`knowledge/images/` 下有 **661 张 WebP 图片**（共 7.47 MB），覆盖 `wiki-data.txt` 引用的全部 659 个图名。
+> **架构（2026-12-07 调整）**：AstrBot 知识库是**向量化**的，**读不了图片**。
+> 因此知识库文件里**不再放 `![]()` 图片**，只写纯文本图片名
+> （`- **图片**: items_weapon_sword_long_sword`），由 **AstrBot 插件**按名字取图并发送。
+> 图片文件仍存于 `knowledge/images/`（661 张 WebP / 7.47 MB）。
 
-```bash
-# 例：查 02h（Judgement Blade）长什么样
-curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_sword_two_handed_sword.webp
+**知识库侧**：每个物品条目有 `- **图片**: <名>` 字段（共 7301 处图片名引用，全部经校验存在）。
+
+**插件侧**：拼地址发送
+
+```
+https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图片名>.webp
 ```
 
 图片来自插件 `esr-wiki-overlay`，原图为 PNG，仓库内为 WebP q90（物品图约 PNG 的 29%，立绘/BOSS 图约 10%，肉眼无差异）。
 
-> **三个易错点**：
-> 1. 索引「图片」列给的是**不带扩展名**的文件名，拼 URL 时要加 `.webp`（本机原图是 `.png`）。
+> **易错点**：
+> 1. 图片名**不带扩展名**，拼 URL 时要加 `.webp`（本机原图是 `.png`）。换图床只需改插件里的 base，知识库不用动。
 > 2. 插件自带 `web-base-art.txt` 与 `web-unique-art.txt` 两张映射表，**对同一代码的图片有 574 处不同**。
 >    索引正文采用前者（精确模型），后者是同族代表图。冲突清单见索引附录。
-> 3. 另有 12 种特殊宝石（Frozen Soul / Shadow Quartz 等，共 36 个代码）插件**未提供任何图片**，索引中已标注，不要编造。
+> 3. **珠宝（17 件）与 12 种 ESR 专属宝石**（Frozen Soul / Shadow Quartz / Bitter Peridot 等）
+>    游戏内**本来就没有独立图标**，知识库里不写图片字段，插件收到无字段时不要发图，**不要编造文件名**。
+> 4. 命名不一致已处理：蓝宝石图名是 `saphire`（非 `sapphire`）、黑曜石用 `onyx`。
 
 ## 数据来源与口径
 

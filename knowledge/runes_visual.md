@@ -32,7 +32,7 @@
 
 ### I Rune
 
-![I Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_i_rune.webp)
+- **图片**: items_misc_rune_i_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -44,7 +44,7 @@
 
 ### U Rune
 
-![U Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_u_rune.webp)
+- **图片**: items_misc_rune_u_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -61,7 +61,7 @@
 
 ### Shi Rune
 
-![Shi Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_shi_rune.webp)
+- **图片**: items_misc_rune_shi_rune
 
 **All Items**
 
@@ -69,7 +69,7 @@
 
 ### Ka Rune
 
-![Ka Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ka_rune.webp)
+- **图片**: items_misc_rune_ka_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -85,7 +85,7 @@
 
 ### N Rune
 
-![N Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_n_rune.webp)
+- **图片**: items_misc_rune_n_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -97,7 +97,7 @@
 
 ### Ku Rune
 
-![Ku Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ku_rune.webp)
+- **图片**: items_misc_rune_ku_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -109,7 +109,7 @@
 
 ### Yo Rune
 
-![Yo Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_yo_rune.webp)
+- **图片**: items_misc_rune_yo_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -121,7 +121,7 @@
 
 ### Ki Rune
 
-![Ki Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ki_rune.webp)
+- **图片**: items_misc_rune_ki_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -133,7 +133,7 @@
 
 ### Ri Rune
 
-![Ri Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ri_rune.webp)
+- **图片**: items_misc_rune_ri_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -145,7 +145,7 @@
 
 ### Mi Rune
 
-![Mi Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_mi_rune.webp)
+- **图片**: items_misc_rune_mi_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -157,7 +157,7 @@
 
 ### Ya Rune
 
-![Ya Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ya_rune.webp)
+- **图片**: items_misc_rune_ya_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -169,7 +169,7 @@
 
 ### A Rune
 
-![A Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_a_rune.webp)
+- **图片**: items_misc_rune_a_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -185,7 +185,7 @@
 
 ### Tsu Rune
 
-![Tsu Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_tsu_rune.webp)
+- **图片**: items_misc_rune_tsu_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -201,7 +201,7 @@
 
 ### Chi Rune
 
-![Chi Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_chi_rune.webp)
+- **图片**: items_misc_rune_chi_rune
 
 **All Items**
 
@@ -209,7 +209,7 @@
 
 ### Sa Rune
 
-![Sa Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_sa_rune.webp)
+- **图片**: items_misc_rune_sa_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -226,7 +226,7 @@
 
 ### Yu Rune
 
-![Yu Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_yu_rune.webp)
+- **图片**: items_misc_rune_yu_rune
 
 **All Items**
 
@@ -234,7 +234,7 @@
 
 ### Ke Rune
 
-![Ke Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ke_rune.webp)
+- **图片**: items_misc_rune_ke_rune
 
 **All Items**
 
@@ -242,7 +242,7 @@
 
 ### E Rune
 
-![E Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_e_rune.webp)
+- **图片**: items_misc_rune_e_rune
 
 **All Items**
 
@@ -250,7 +250,7 @@
 
 ### Ko Rune
 
-![Ko Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ko_rune.webp)
+- **图片**: items_misc_rune_ko_rune
 
 **All Items**
 
@@ -258,7 +258,7 @@
 
 ### Ra Rune
 
-![Ra Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ra_rune.webp)
+- **图片**: items_misc_rune_ra_rune
 
 **All Items**
 
@@ -266,7 +266,7 @@
 
 ### O Rune
 
-![O Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_o_rune.webp)
+- **图片**: items_misc_rune_o_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -279,7 +279,7 @@
 
 ### Ho Rune
 
-![Ho Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ho_rune.webp)
+- **图片**: items_misc_rune_ho_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -295,7 +295,7 @@
 
 ### Me Rune
 
-![Me Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_me_rune.webp)
+- **图片**: items_misc_rune_me_rune
 
 **All Items**
 
@@ -303,7 +303,7 @@
 
 ### Ru Rune
 
-![Ru Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ru_rune.webp)
+- **图片**: items_misc_rune_ru_rune
 
 **All Items**
 
@@ -311,7 +311,7 @@
 
 ### Ta Rune
 
-![Ta Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ta_rune.webp)
+- **图片**: items_misc_rune_ta_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -323,7 +323,7 @@
 
 ### To Rune
 
-![To Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_to_rune.webp)
+- **图片**: items_misc_rune_to_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -335,7 +335,7 @@
 
 ### Wa Rune
 
-![Wa Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_wa_rune.webp)
+- **图片**: items_misc_rune_wa_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -347,7 +347,7 @@
 
 ### Ha Rune
 
-![Ha Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ha_rune.webp)
+- **图片**: items_misc_rune_ha_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -359,7 +359,7 @@
 
 ### Na Rune
 
-![Na Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_na_rune.webp)
+- **图片**: items_misc_rune_na_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -375,7 +375,7 @@
 
 ### Ni Rune
 
-![Ni Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ni_rune.webp)
+- **图片**: items_misc_rune_ni_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -387,7 +387,7 @@
 
 ### Se Rune
 
-![Se Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_se_rune.webp)
+- **图片**: items_misc_rune_se_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -403,7 +403,7 @@
 
 ### Fu Rune
 
-![Fu Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_fu_rune.webp)
+- **图片**: items_misc_rune_fu_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -415,7 +415,7 @@
 
 ### Ma Rune
 
-![Ma Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ma_rune.webp)
+- **图片**: items_misc_rune_ma_rune
 
 **All Items**
 
@@ -423,7 +423,7 @@
 
 ### Hi Rune
 
-![Hi Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_hi_rune.webp)
+- **图片**: items_misc_rune_hi_rune
 
 **All Items**
 
@@ -431,7 +431,7 @@
 
 ### Mo Rune
 
-![Mo Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_mo_rune.webp)
+- **图片**: items_misc_rune_mo_rune
 
 **All Items**
 
@@ -439,7 +439,7 @@
 
 ### No Rune
 
-![No Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_no_rune.webp)
+- **图片**: items_misc_rune_no_rune
 
 **All Items**
 
@@ -447,7 +447,7 @@
 
 ### Te Rune
 
-![Te Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_te_rune.webp)
+- **图片**: items_misc_rune_te_rune
 
 **All Items**
 
@@ -455,7 +455,7 @@
 
 ### Ro Rune
 
-![Ro Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ro_rune.webp)
+- **图片**: items_misc_rune_ro_rune
 
 **All Items**
 
@@ -463,7 +463,7 @@
 
 ### So Rune
 
-![So Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_so_rune.webp)
+- **图片**: items_misc_rune_so_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -475,7 +475,7 @@
 
 ### Mu Rune
 
-![Mu Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_mu_rune.webp)
+- **图片**: items_misc_rune_mu_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -487,7 +487,7 @@
 
 ### Ne Rune
 
-![Ne Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ne_rune.webp)
+- **图片**: items_misc_rune_ne_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -499,7 +499,7 @@
 
 ### Re Rune
 
-![Re Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_re_rune.webp)
+- **图片**: items_misc_rune_re_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -511,7 +511,7 @@
 
 ### Su Rune
 
-![Su Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_su_rune.webp)
+- **图片**: items_misc_rune_su_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -523,7 +523,7 @@
 
 ### He Rune
 
-![He Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_he_rune.webp)
+- **图片**: items_misc_rune_he_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -535,7 +535,7 @@
 
 ### Nu Rune
 
-![Nu Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_nu_rune.webp)
+- **图片**: items_misc_rune_nu_rune
 
 **All Items**
 
@@ -543,7 +543,7 @@
 
 ### Wo Rune
 
-![Wo Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_wo_rune.webp)
+- **图片**: items_misc_rune_wo_rune
 
 **All Items**
 
@@ -551,13 +551,13 @@
 
 ### Null Rune
 
-![Null Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_null_rune.webp)
+- **图片**: items_misc_rune_null_rune
 
 ## LoD Runes（33 颗）
 
 ### El Rune
 
-![El Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_el_rune.webp)
+- **图片**: items_misc_rune_el_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -569,7 +569,7 @@
 
 ### Eld Rune
 
-![Eld Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_eld_rune.webp)
+- **图片**: items_misc_rune_eld_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -586,7 +586,7 @@
 
 ### Tir Rune
 
-![Tir Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_tir_rune.webp)
+- **图片**: items_misc_rune_tir_rune
 
 **All Items**
 
@@ -594,7 +594,7 @@
 
 ### Nef Rune
 
-![Nef Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_nef_rune.webp)
+- **图片**: items_misc_rune_nef_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -606,7 +606,7 @@
 
 ### Eth Rune
 
-![Eth Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_eth_rune.webp)
+- **图片**: items_misc_rune_eth_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -618,7 +618,7 @@
 
 ### Ith Rune
 
-![Ith Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ith_rune.webp)
+- **图片**: items_misc_rune_ith_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -630,7 +630,7 @@
 
 ### Tal Rune
 
-![Tal Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_tal_rune.webp)
+- **图片**: items_misc_rune_tal_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -642,7 +642,7 @@
 
 ### Ral Rune
 
-![Ral Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ral_rune.webp)
+- **图片**: items_misc_rune_ral_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -654,7 +654,7 @@
 
 ### Ort Rune
 
-![Ort Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ort_rune.webp)
+- **图片**: items_misc_rune_ort_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -666,7 +666,7 @@
 
 ### Thul Rune
 
-![Thul Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_thul_rune.webp)
+- **图片**: items_misc_rune_thul_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -678,7 +678,7 @@
 
 ### Amn Rune
 
-![Amn Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_amn_rune.webp)
+- **图片**: items_misc_rune_amn_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -690,7 +690,7 @@
 
 ### Sol Rune
 
-![Sol Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_sol_rune.webp)
+- **图片**: items_misc_rune_sol_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -702,7 +702,7 @@
 
 ### Shael Rune
 
-![Shael Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_shael_rune.webp)
+- **图片**: items_misc_rune_shael_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -718,7 +718,7 @@
 
 ### Dol Rune
 
-![Dol Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_dol_rune.webp)
+- **图片**: items_misc_rune_dol_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -730,7 +730,7 @@
 
 ### Hel Rune
 
-![Hel Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_hel_rune.webp)
+- **图片**: items_misc_rune_hel_rune
 
 **All Items**
 
@@ -738,7 +738,7 @@
 
 ### Io Rune
 
-![Io Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_io_rune.webp)
+- **图片**: items_misc_rune_io_rune
 
 **All Items**
 
@@ -746,7 +746,7 @@
 
 ### Lum Rune
 
-![Lum Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_lum_rune.webp)
+- **图片**: items_misc_rune_lum_rune
 
 **All Items**
 
@@ -754,7 +754,7 @@
 
 ### Ko Rune
 
-![Ko Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ko_lod_rune.webp)
+- **图片**: items_misc_rune_ko_lod_rune
 
 **All Items**
 
@@ -762,7 +762,7 @@
 
 ### Fal Rune
 
-![Fal Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_fal_rune.webp)
+- **图片**: items_misc_rune_fal_rune
 
 **All Items**
 
@@ -770,7 +770,7 @@
 
 ### Lem Rune
 
-![Lem Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_lem_rune.webp)
+- **图片**: items_misc_rune_lem_rune
 
 **All Items**
 
@@ -778,7 +778,7 @@
 
 ### Pul Rune
 
-![Pul Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_pul_rune.webp)
+- **图片**: items_misc_rune_pul_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -791,7 +791,7 @@
 
 ### Um Rune
 
-![Um Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_um_rune.webp)
+- **图片**: items_misc_rune_um_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -803,7 +803,7 @@
 
 ### Mal Rune
 
-![Mal Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_mal_rune.webp)
+- **图片**: items_misc_rune_mal_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -815,7 +815,7 @@
 
 ### Ist Rune
 
-![Ist Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ist_rune.webp)
+- **图片**: items_misc_rune_ist_rune
 
 **All Items**
 
@@ -823,7 +823,7 @@
 
 ### Gul Rune
 
-![Gul Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_gul_rune.webp)
+- **图片**: items_misc_rune_gul_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -835,7 +835,7 @@
 
 ### Vex Rune
 
-![Vex Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_vex_rune.webp)
+- **图片**: items_misc_rune_vex_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -847,7 +847,7 @@
 
 ### Ohm Rune
 
-![Ohm Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ohm_rune.webp)
+- **图片**: items_misc_rune_ohm_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -859,7 +859,7 @@
 
 ### Lo Rune
 
-![Lo Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_lo_rune.webp)
+- **图片**: items_misc_rune_lo_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -871,7 +871,7 @@
 
 ### Sur Rune
 
-![Sur Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_sur_rune.webp)
+- **图片**: items_misc_rune_sur_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -887,7 +887,7 @@
 
 ### Ber Rune
 
-![Ber Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_ber_rune.webp)
+- **图片**: items_misc_rune_ber_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -899,7 +899,7 @@
 
 ### Jah Rune
 
-![Jah Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_jah_rune.webp)
+- **图片**: items_misc_rune_jah_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -915,7 +915,7 @@
 
 ### Cham Rune
 
-![Cham Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_cham_rune.webp)
+- **图片**: items_misc_rune_cham_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -927,7 +927,7 @@
 
 ### Zod Rune
 
-![Zod Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_zod_rune.webp)
+- **图片**: items_misc_rune_zod_rune
 
 **All Items**
 
@@ -937,7 +937,7 @@
 
 ### Moon Rune
 
-![Moon Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_moon_rune.webp)
+- **图片**: items_misc_rune_moon_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -951,7 +951,7 @@
 
 ### Fire Rune
 
-![Fire Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_fire_rune.webp)
+- **图片**: items_misc_rune_fire_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -965,7 +965,7 @@
 
 ### Water Rune
 
-![Water Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_water_rune.webp)
+- **图片**: items_misc_rune_water_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -979,7 +979,7 @@
 
 ### Wood Rune
 
-![Wood Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_wood_rune.webp)
+- **图片**: items_misc_rune_wood_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -993,7 +993,7 @@
 
 ### Metal Rune
 
-![Metal Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_metal_rune.webp)
+- **图片**: items_misc_rune_metal_rune
 
 **All Items**
 
@@ -1002,7 +1002,7 @@
 
 ### Earth Rune
 
-![Earth Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_earth_rune.webp)
+- **图片**: items_misc_rune_earth_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -1016,7 +1016,7 @@
 
 ### Sun Rune
 
-![Sun Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_sun_rune.webp)
+- **图片**: items_misc_rune_sun_rune
 
 **All Items**
 
@@ -1025,7 +1025,7 @@
 
 ### Thunder Rune
 
-![Thunder Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_thunder_rune.webp)
+- **图片**: items_misc_rune_thunder_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -1039,7 +1039,7 @@
 
 ### Wind Rune
 
-![Wind Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_wind_rune.webp)
+- **图片**: items_misc_rune_wind_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -1053,7 +1053,7 @@
 
 ### Dragon Rune
 
-![Dragon Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_dragon_rune.webp)
+- **图片**: items_misc_rune_dragon_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -1067,7 +1067,7 @@
 
 ### Life Rune
 
-![Life Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_life_rune.webp)
+- **图片**: items_misc_rune_life_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -1082,7 +1082,7 @@
 
 ### Death Rune
 
-![Death Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_death_rune.webp)
+- **图片**: items_misc_rune_death_rune
 
 **Weapon ( except Orb , Staff , Wand ) / Gloves / Missile / Mythical Arcane Staff**
 
@@ -1097,7 +1097,7 @@
 
 ### Heaven Rune
 
-![Heaven Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_heaven_rune.webp)
+- **图片**: items_misc_rune_heaven_rune
 
 **All Items**
 
@@ -1106,7 +1106,7 @@
 
 ### God Rune
 
-![God Rune](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_rune_god_rune.webp)
+- **图片**: items_misc_rune_god_rune
 
 **All Items**
 

@@ -161,7 +161,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 战斗法师（Battlemage）
 
-![battlemage](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_battlemage.webp)
+- **图片**: d2rloader_esr-wiki_wiki_battlemage
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -192,7 +192,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 剑圣（Blademaster）
 
-![blademaster](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_blademaster.webp)
+- **图片**: d2rloader_esr-wiki_wiki_blademaster
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -219,7 +219,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 秘术师（Arcanist）
 
-![arcanist](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_arcanist.webp)
+- **图片**: d2rloader_esr-wiki_wiki_arcanist
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -251,7 +251,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 血法师（Bloodmage）
 
-![bloodmage](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_bloodmage.webp)
+- **图片**: d2rloader_esr-wiki_wiki_bloodmage
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -286,7 +286,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 觉醒（Awakened）
 
-![awakened](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_awakened.webp)
+- **图片**: d2rloader_esr-wiki_wiki_awakened
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -318,7 +318,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 铁弩（Ironbolt）
 
-![ironbolt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_ironbolt.webp)
+- **图片**: d2rloader_esr-wiki_wiki_ironbolt
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -351,7 +351,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 星裔（Starborn）
 
-![starborn](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_starborn.webp)
+- **图片**: d2rloader_esr-wiki_wiki_starborn
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -377,7 +377,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 生命破坏者（Lifebreaker）
 
-![lifebreaker](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_lifebreaker.webp)
+- **图片**: d2rloader_esr-wiki_wiki_lifebreaker
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -408,7 +408,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 世界塑形者（Worldshaper）
 
-![worldshaper](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_worldshaper.webp)
+- **图片**: d2rloader_esr-wiki_wiki_worldshaper
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -444,7 +444,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 灵魂守卫（Soul Warden）
 
-![soulwarden](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_soulwarden.webp)
+- **图片**: d2rloader_esr-wiki_wiki_soulwarden
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -473,7 +473,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 姿态舞者（Stance Dancer）
 
-![stancedancer](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_stancedancer.webp)
+- **图片**: d2rloader_esr-wiki_wiki_stancedancer
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -518,7 +518,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 游牧（Nomad）
 
-![nomad](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_nomad.webp)
+- **图片**: d2rloader_esr-wiki_wiki_nomad
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -548,7 +548,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 神射手（Sharpshooter）
 
-![sharpshooter](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_sharpshooter.webp)
+- **图片**: d2rloader_esr-wiki_wiki_sharpshooter
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -575,7 +575,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 魔力守卫（Mana Warden）
 
-![manawarden](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_manawarden.webp)
+- **图片**: d2rloader_esr-wiki_wiki_manawarden
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）
@@ -608,7 +608,7 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 
 ## 狂战士（Berserker）
 
-![berserker](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/d2rloader_esr-wiki_wiki_berserker.webp)
+- **图片**: d2rloader_esr-wiki_wiki_berserker
 
 ### 阶级 1（Tier 1）
 - +1 职业技能等级（+1 to Class Skill Levels）

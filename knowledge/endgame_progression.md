@@ -130,7 +130,7 @@ Rewards that are expressed in average chance mean that those rewards can be incr
 
 ### Lucion's Whisper - Cellar of Pain
 
-![Lucion's Whisper - Cellar of Pain](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_lucion_whisper.webp)
+- **图片**: endgame_lucion_whisper
 
 From the abyssal depths of the Burning Hells, Lucion's Whisper emerges - a spectral harbinger of his master's will. A shadow wreathed in eldritch fire, he is neither fully demon nor shade, but a cursed echo of Lucion's own essence.
 
@@ -150,7 +150,7 @@ Other Generic Items/Materials
 
 ### Diablo's Hellhound - Chasm of Horror
 
-![Diablo's Hellhound - Chasm of Horror](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_diablo_hellhound.webp)
+- **图片**: endgame_diablo_hellhound
 
 From the blackened pits of the Burning Hells arises Diablo's personal hellhound. More than mere flesh and fang, it is a living nightmare, a manifestation of the Prime Evil's boundless wrath.
 
@@ -168,7 +168,7 @@ Other Generic Items/Materials
 
 ### Ancient Fallen Angel - Necropolis
 
-![Ancient Fallen Angel - Necropolis](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_ancient_fallen_angel.webp)
+- **图片**: endgame_ancient_fallen_angel
 
 Once a radiant warrior of the High Heavens, this Ancient Fallen Angel now wanders the void, a forsaken relic of the celestial war. Time has stripped away its luster, its once-glistening armor tarnished with the soot of shattered realms. Where golden wings once carried it upon divine light, now tattered remnants hang in ruin, charred by the fires of damnation.
 
@@ -188,7 +188,7 @@ Other Generic Items/Materials
 
 ### Terror in the Shadows - Infested Lair
 
-![Terror in the Shadows - Infested Lair](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_terror_in_the_shadows.webp)
+- **图片**: endgame_terror_in_the_shadows
 
 Deep beneath the earth, where the air grows thick with decay and unseen things scuttle beyond the veil of darkness, the an ancient horror that has woven its domain from fear itself lurks.
 
@@ -208,7 +208,7 @@ Other Generic Items/Materials
 
 ### Double Bosses - Chaos Rift
 
-![Double Bosses - Chaos Rift](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_double_bosses.webp)
+- **图片**: endgame_double_bosses
 
 The chaotic rift is highly unstable, which weakened the fabric of spacetime and allowed two tier 1 map bosses to find themselves together.
 
@@ -224,7 +224,7 @@ Other Generic Items/Materials
 
 ### Avatar of the Night - Labyrinth of Suffering
 
-![Avatar of the Night - Labyrinth of Suffering](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_avatar_of_the_night.webp)
+- **图片**: endgame_avatar_of_the_night
 
 When the sun fades and the veil of night descends, it awakens. A shadow among shadows, the Avatar of the Night moves with the silence of a hunting panther, its obsidian form blending seamlessly into the abyss.
 
@@ -246,7 +246,7 @@ Other Generic Items/Materials
 
 ### Herald of Doom - Endless Abyss
 
-![Herald of Doom - Endless Abyss](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_herald_of_doom.webp)
+- **图片**: endgame_herald_of_doom
 
 Long ago, before corruption blackened his soul, he walked among the Horadrim - a scholar of forbidden knowledge, a seeker of truth in the shadows of creation. But wisdom is a double-edged blade, and the one now known as the Herald of Doom saw too much. He gazed into the abyss of elemental power, not as a cautious ward, but as a willing disciple. And in return, the abyss gazed back.
 
@@ -270,7 +270,7 @@ Other Generic Items/Materials
 
 ### Glacial Behemoth - Frozen Wastes (Northern Descent)
 
-![Glacial Behemoth - Frozen Wastes (Northern Descent)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_glacial_behemoth.webp)
+- **图片**: endgame_glacial_behemoth
 
 Legends speak of a time when the Horadrim sought to imprison a great elemental force, fearing that its raw, unbridled power could challenge even the Prime Evils. But ice does not die. It does not fade. It waits. And when the seals upon its prison shattered, the Glacial Behemoth rose once more, its breath a storm of razor-sharp frost, its every step cracking the earth beneath an avalanche of death.
 
@@ -292,7 +292,7 @@ Other Generic Items/Materials
 
 ### The Taskmaster - Frozen Wastes (Southern Descent)
 
-![The Taskmaster - Frozen Wastes (Southern Descent)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_taskmaster.webp)
+- **图片**: endgame_taskmaster
 
 Clad in chains that bind not just flesh but souls, he does not fight alone. With a guttural command, he summons the wicked, tearing open the veil between worlds to unleash legions of fiends, each one bound to his iron will. But he does not simply send them to battle, he drives them, his very presence igniting a madness within his minions, pushing them beyond pain, beyond fear, beyond death itself.
 
@@ -314,7 +314,7 @@ Other Generic Items/Materials
 
 ### Baal's Disfigured Harbinger of Destruction - Shrine of Destruction
 
-![Baal's Disfigured Harbinger of Destruction - Shrine of Destruction](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_baal_disfigured_harbinger.webp)
+- **图片**: endgame_baal_disfigured_harbinger
 
 Once, it was a loyal and devoted servant of the Lord of Destruction, a chosen harbinger meant to spread ruin in Baal's name. For one fleeting moment, it dared to question, to hesitate before Baal's decree. And for that, it was unmade and remade, not destroyed, but left to suffer, reshaped by its master's boundless wrath. Baal did not grant death, he granted a lesson, an eternal scar, a grotesque reminder of what happens to those who defy the Lord of Destruction.
 
@@ -338,7 +338,7 @@ Other Generic Items/Materials
 
 ### Arbiter of Souls - Reliquary of Souls
 
-![Arbiter of Souls - Reliquary of Souls](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_arbiter_of_souls.webp)
+- **图片**: endgame_arbiter_of_souls
 
 In the endless war between Heaven and Hell, where angels and demons clash for dominion, there exists a force that serves neither side. Once, it may have been an angel, a being of celestial grace charged with guiding the dead to their destined afterlife. But that purpose was twisted, corrupted by the whispers of the Abyss, until it became something else entirely - a cold, impartial executioner, severed from both the light and the darkness.
 
@@ -360,7 +360,7 @@ Other Generic Items/Materials
 
 ### Mephisto the Invincible - Eye of the Storm
 
-![Mephisto the Invincible - Eye of the Storm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_mephisto.webp)
+- **图片**: endgame_mephisto
 
 Timeless heroes shattered his soulstone upon the Hellforge, watching as the fragments were swallowed by the abyss. They thought they had destroyed him. But hatred is not so easily destroyed. Deep within the smoldering veins of Hell, where the echoes of suffering never fade, the remnants of Mephisto's essence festered. Though his prison was broken, his malice endured, clinging to the very fabric of Hell itself. Every whisper of betrayal, every act of cruelty, every drop of innocent blood spilled upon the earth fed his lingering presence, reforging his spirit in the shadows. From the smoldering abyss, he rose anew. No longer bound to a soulstone, no longer constrained by the laws of the past - Mephisto had returned and is more powerful than ever before.
 
@@ -390,7 +390,7 @@ Other Generic Items/Materials
 
 ### Diablo the Invincible - Eye of the Storm
 
-![Diablo the Invincible - Eye of the Storm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_diablo_invincible.webp)
+- **图片**: endgame_diablo_invincible
 
 From the depths of the Abyss, where the very foundations of Hell burn hottest, the Infernal Crucible - an ancient relic, older than the Prime Evils themselves - began to stir. Legends claim it was where the first demons were shaped, where the essence of darkness itself was forged into form. And now, drawn by the echoes of his own shattered being, Diablo's remnants flowed into its flames, reforging the Lord of Terror into something greater, something unbreakable. He emerged not as the Diablo of old, but as something more. No longer bound to soulstones, no longer vulnerable to the rituals of men, he is Diablo the Invincible, terror incarnate, darkness given flesh, a force of pure, undying malevolence.
 
@@ -420,7 +420,7 @@ Other Generic Items/Materials
 
 ### Baal the Invincible - Eye of the Storm
 
-![Baal the Invincible - Eye of the Storm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_baal_invincible.webp)
+- **图片**: endgame_baal_invincible
 
 The world believed him undone. His body crumbled, his essence scattered as the Worldstone shattered, its ancient power unraveled in a cascade of celestial ruin. Baal had not perished, he had been absorbed into the very heart of creation. For years, his essence laid dormant, dispersed across the fragments of the Worldstone. But with every war, every act of destruction upon Sanctuary, his power slowly reformed, feeding off the chaos, the ruin, the unraveling of the world he once sought to corrupt. The cracks in reality deepened, the echoes of his will whispering through the fabric of existence itself. And then, the final fracture came. Baal rose again, no longer bound by a Prime Evil's flesh, no longer merely a demon lord. He was something greater now - something no longer of Hell, nor of Sanctuary, but of the broken foundation of the world itself. He did not simply command Destruction - he is now Destruction incarnate, more powerful than ever before.
 
@@ -448,7 +448,7 @@ Other Generic Items/Materials
 
 ### Guardians of Time - The Icecrown Citadel (The Edge of Eternity)
 
-![Guardians of Time - The Icecrown Citadel (The Edge of Eternity)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_guardians_of_time.webp)
+- **图片**: endgame_guardians_of_time
 
 Long ago, three warriors stood as the final guardians of Mount Arreat, sworn to keep the Worldstone from the hands of the unworthy. Korlic, Talic, and Madawc, champions of an age long past, stood against all who dared trespass. They were not driven by hatred nor by conquest - they were bound by duty, a sacred oath that transcended even death. But duty is a cruel master. When the Worldstone shattered, the power they once protected was lost, and with it, their purpose. Their bodies crumbled, their spirits dissolved into the void… or so the world believed. What the Nephalem did not realize was that the Ancients were never truly mortal. For centuries that passed in an instant, they drifted outside reality, watching as Sanctuary fell further into corruption. They saw humanity - the very children of the Worldstone - abandon their purpose, wielding their forbidden Nephalem power as if they were gods. They saw the wars, the betrayal, the reckless destruction of the balance once held sacred. And in the void, a new purpose took root. The Ancients did not return as protectors. They returned as executioners.
 
@@ -486,7 +486,7 @@ Other Generic Items/Materials
 
 ### The Lich King - The Icecrown Citadel (The Frozen Throne)
 
-![The Lich King - The Icecrown Citadel (The Frozen Throne)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_lich_king.webp)
+- **图片**: endgame_lich_king
 
 The boundaries between worlds are not as unbreakable as the scholars of Sanctuary once believed. The Worldstone stood as the anchor of reality, a divine barrier that separated Sanctuary from the influence of both the High Heavens and the Burning Hells. But when Tyrael shattered it, that barrier was forever weakened. And something else took notice. Far beyond the realms of the Eternal Conflict, in a world consumed by war and death, the Lich King ruled in cold silence. His dominion was absolute, his legions endless, yet the hunger for conquest knows no borders. For death is not confined to a single world, and the power of the Worldstone's destruction echoed through the void between realities, calling to something beyond Sanctuary's understanding. The Lich King does not seek to burn the world like the Prime Evils, nor to corrupt it with lies. He seeks to claim it. The Burning Hells revel in chaos; he brings order through death. The Heavens fight for justice; he believes justice is an illusion. To him, all things end in undeath, and even the angels and demons who have warred since time immemorial will bow before the frozen silence of eternity. Will you not put an end to his reign, he will enslave all of sanctuary. This is the end of all things.
 
@@ -534,7 +534,7 @@ This recipe can only be done once.
 
 ### Rathma - The Sanctum of the Dead (The Crepuscular Basilica)
 
-![Rathma - The Sanctum of the Dead (The Crepuscular Basilica)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_rathma.webp)
+- **图片**: endgame_rathma
 
 Beneath the dying light of Sanctuary, the heroes descended into the Sanctum of the Dead, a labyrinth of bone and whispering ash buried deep within the underworld. The air shimmered with trapped souls, their pale glow painting the black marble in spectral hues. They came seeking Rathma, the First Necromancer. Once guardian of balance, now its betrayer. The balance he once served had withered into obsession; he sought to unmake death, to master both ends of eternity. At his side stood Kor'nac, the Hollow Apostle, his most loyal revenant draped in the vestments of a forgotten faith. Flesh falling from his bone, and each word etched into his flesh pulsed with forbidden grace. His voice was a dirge that made even the spirits falter. Steel, flame, and faith met shadow and decay in that place where life had no meaning. The heroes knew they faced not just death, but its architect.
 
@@ -586,7 +586,7 @@ Magic Resist +5%
 
 ### Lucion - The Altar of Doomed Salvation (The Reliquary of False Light)
 
-![Lucion - The Altar of Doomed Salvation (The Reliquary of False Light)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/endgame_lucion.webp)
+- **图片**: endgame_lucion
 
 Lucion, the son of Mephisto and brother of Lilith, was once banished to the abyss after his failed bid to enslave Sanctuary under demonic order. But pure evil never dies, it festers. Through the corrupted faith of a forgotten cult, Lucion's essence was rekindled in secret, his soul bound to the embers of a dying world. Now reborn in a form of living flame, he seeks vengeance upon the living, believing the mortal realm should burn as the crucible for a new creation forged in his image. Every soul consumed strengthens his infernal light, feeding a fire that threatens to consume all existence. Only by severing his tether to the mortal plane and extinguishing the infernal core that fuels him can Lucion be stopped. Should he ascend beyond his current form, even the Prime Evils themselves would tremble before his wrath.
 

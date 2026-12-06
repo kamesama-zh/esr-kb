@@ -2,29 +2,54 @@
 
 来源: 本机 `esr-wiki-overlay` 插件 `web-base-art.txt`（1074 条底材映射）+ `web-unique-art.txt`（1087 条独特装备映射）
 数据基线: 本机 mod **3.3.04**
-图片: 已压缩为 WebP q90 存于本仓库 `knowledge/images/`，共 600 张
-更新: 2026-12-06
+图片: 已压缩为 WebP q90 存于本仓库 `knowledge/images/`，共 661 张
+更新: 2026-12-07（改为「文本写图片名 + 插件发图」架构）
 
-## 怎么用这份索引
+## 架构说明（重要）
 
-**玩家问「XX 长什么样」时**，按以下三步：
+**AstrBot 的知识库是向量化的，读不了图片。** 因此：
 
-1. 先在物品名或代码里找到对应行
-2. 取「图片」列的文件名
-3. 拼成完整地址给玩家：
+- 知识库文件里**不放图片**（`![]()` 会产生大量向量噪音，且完全无效）
+- 只写**图片名**（纯文本，如 `items_weapon_sword_long_sword`）
+- 图片文件本身仍存在仓库 `knowledge/images/` 里，由 **AstrBot 插件**按名字取用并发送
 
-```
-https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图片文件名>.webp
-```
-
-本机玩家也可以直接看：
+插件侧约定（2026-12-07 与用户确认）：
 
 ```
-H:\gamess\D2r3.29777\Mods\Eastern_Sun_Resurrected\d2rloader\plugins\esr-wiki-overlay\images\<图片文件名>.png
+知识库文本:  - **图片**: items_weapon_sword_long_sword
+插件拼地址:  <IMG_BASE>/items_weapon_sword_long_sword.webp
 ```
 
-> **重要**：图片列给的是**不带扩展名**的文件名（如 `items_weapon_sword_long_sword`）。
-> 仓库里存的是 `.webp`，本机原图是 `.png`。别把扩展名搞混。
+> `<IMG_BASE>` = `https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/`
+> 换图床只需改插件里的 base，知识库无需改动。
+
+## 各文件里的图片字段形式
+
+| 形式 | 出现文件 | 样例 |
+|---|---|---|
+| `- **图片**: <名>` | 独特装备、符文之语、符文、职业、BOSS | `- **图片**: items_weapon_axe_the_gnasher` |
+| 表格「图片」列 | `item_bases_stats.md` | `` | `qui` | `items_armor_armor_quilted_armor` | `` |
+| 表格「图片」列 | `item_image_index.md`（本文件） | `` `02h` | ... | `items_weapon_sword_two_handed_sword` `` |
+
+**插件解析建议**：优先匹配 `- **图片**: (\S+)`；表格形式取「图片」列。
+
+## 怎么查图（AI 回答时）
+
+1. 在对应物品文件里找该物品的条目
+2. 取其 `- **图片**:` 字段的值
+3. 把图片名交给插件发图；**不要在回答正文里拼 URL**
+
+> **重要**：图片名**不带扩展名**。仓库里存 `.webp`，本机原图是 `.png`。
+> 本机原图路径：`H:\gamess\D2r3.29777\Mods\Eastern_Sun_Resurrected\d2rloader\plugins\esr-wiki-overlay\images\<名>.png`
+
+## 哪些物品没有图
+
+以下类型游戏内**本来就没有独立图标**，知识库里不写图片字段，插件收到无图片字段时不要发图：
+
+- 珠宝（Jewel）—— 通用小图标，17 件独特珠宝均无图
+- ESR 专属宝石：Bitter Peridot / Dark Azurite / Burning Sulphur / Enigmatic Cinnabar /
+  Pulsing Opal / Shadow Quartz / Solid Mercury / Tainted Tourmaline / Tomb Jade /
+  Bleeding Stone / Frozen Soul / Storm Amber（经典 7 种宝石有图）
 
 ## 关于两张映射表的差异（必读）
 

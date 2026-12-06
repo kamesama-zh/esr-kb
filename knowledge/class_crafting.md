@@ -29,7 +29,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Helm
 
-![Amazon Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_diadem.webp)
+- **图片**: items_armor_circlet_diadem
 
 - +(1 to 2) to Amazon Skill Levels
 - +(80-100)% Enhanced Defense
@@ -39,7 +39,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Boots
 
-![Amazon Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Amazon Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -49,7 +49,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Gloves
 
-![Amazon Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Amazon Skill Levels
 - +(20 to 30)% Increased Attack Speed
@@ -59,7 +59,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Belt
 
-![Amazon Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Amazon Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -69,7 +69,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Shield
 
-![Amazon Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) to Amazon Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -79,7 +79,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Torso
 
-![Amazon Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Amazon Skill Levels
 - +(80-100)% Enhanced Defense
@@ -89,7 +89,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Amulet
 
-![Amazon Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet.webp)
+- **图片**: items_misc_amulet_amulet
 
 - +(1 to 2) To Amazon Skill Levels
 - +(20 to 30) to Dexterity
@@ -99,7 +99,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Ring
 
-![Amazon Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring5.webp)
+- **图片**: items_misc_ring_ring5
 
 - +1-2 To Amazon Skill Levels
 - +(30 to 45) to Dexterity
@@ -109,7 +109,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Weapon
 
-![Amazon Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_bow_whichwild_string.webp)
+- **图片**: items_weapon_bow_whichwild_string
 
 - +(1 to 2) To Amazon Skill Levels
 - 25-35% Increased Attack Speed
@@ -118,7 +118,7 @@ To craft combine the following in the Horadric Cube: Spider's Silk + Perfect Eme
 
 ### Amazon Crafted Weapon (Other-Class Base)
 
-![Amazon Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -131,7 +131,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Helm
 
-![Assassin Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_circlet.webp)
+- **图片**: items_armor_circlet_circlet
 
 - +(1 to 2) To Assassin Skill Levels
 - +(80-100)% Enhanced Defense
@@ -141,7 +141,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Boots
 
-![Assassin Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Assassin Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -151,7 +151,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Gloves
 
-![Assassin Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Assassin Skill Levels
 - +(20 to 30)% Increased Attack Speed
@@ -161,7 +161,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Belt
 
-![Assassin Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Assassin Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -171,7 +171,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Shield
 
-![Assassin Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) To Assassin Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -181,7 +181,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Torso
 
-![Assassin Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Assassin Skill Levels
 - +(80-100)% Enhanced Defense
@@ -191,7 +191,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Amulet
 
-![Assassin Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet2.webp)
+- **图片**: items_misc_amulet_amulet2
 
 - +(1 to 2) To Assassin Skill Levels
 - +(20 to 30) to Dexterity
@@ -201,7 +201,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Ring
 
-![Assassin Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring4.webp)
+- **图片**: items_misc_ring_ring4
 
 - +(1 to 2) To Assassin Skill Levels
 - +(30 to 45) to Dexterity
@@ -212,7 +212,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Weapon
 
-![Assassin Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_h2h_scissors_katar.webp)
+- **图片**: items_weapon_h2h_scissors_katar
 
 - +(1 to 2) To Assassin Skill Levels
 - 25-35% Increased Attack Speed
@@ -221,7 +221,7 @@ To craft combine the following in the Horadric Cube: Dragon Stone + Perfect Ruby
 
 ### Assassin Crafted Weapon (Other-Class Base)
 
-![Assassin Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -234,7 +234,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Helm
 
-![Barbarian Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_helmet_assault_helmet.webp)
+- **图片**: items_armor_helmet_assault_helmet
 
 - +(1 to 2) To Barbarian Skill Levels
 - +(80-100)% Enhanced Defense
@@ -244,7 +244,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Boots
 
-![Barbarian Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_plate_boots.webp)
+- **图片**: items_armor_boot_plate_boots
 
 - +1 To Barbarian Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -254,7 +254,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Gloves
 
-![Barbarian Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_gaunlets_h.webp)
+- **图片**: items_armor_glove_gaunlets_h
 
 - +1 To Barbarian Skill Levels
 - +(20 to 30)% Increased Attack Speed
@@ -264,7 +264,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Belt
 
-![Barbarian Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_girdle_h.webp)
+- **图片**: items_armor_belt_girdle_h
 
 - +1 To Barbarian Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -274,7 +274,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Shield
 
-![Barbarian Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) To Barbarian Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -284,7 +284,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Torso
 
-![Barbarian Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_ancient_armor.webp)
+- **图片**: items_armor_armor_ancient_armor
 
 - +(1 to 2) To Barbarian Skill Levels
 - +(80-100)% Enhanced Defense
@@ -294,7 +294,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Amulet
 
-![Barbarian Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet3.webp)
+- **图片**: items_misc_amulet_amulet3
 
 - +(1 to 2) To Barbarian Skill Levels
 - +(20 to 30) to Strength
@@ -304,7 +304,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Ring
 
-![Barbarian Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring3.webp)
+- **图片**: items_misc_ring_ring3
 
 - +(1 to 2) To Barbarian Skill Levels
 - +(20 to 30) to Strength
@@ -314,7 +314,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Weapon
 
-![Barbarian Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_hammer_maul.webp)
+- **图片**: items_weapon_hammer_maul
 
 - +(1 to 2) To Barbarian Skill Levels
 - 25-35% Increased Attack Speed
@@ -323,7 +323,7 @@ To craft combine the following in the Horadric Cube: Forging Hammer + Perfect Am
 
 ### Barbarian Crafted Weapon (Other-Class Base)
 
-![Barbarian Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -337,7 +337,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Helm
 
-![Druid Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_circlet.webp)
+- **图片**: items_armor_circlet_circlet
 
 - +(1 to 2) To Druid Skill Levels
 - +(80-100)% Enhanced Defense
@@ -347,7 +347,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Boots
 
-![Druid Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Druid Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -357,7 +357,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Gloves
 
-![Druid Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Druid Skill Levels
 - +(20 to 30)% Increased Attack Speed
@@ -367,7 +367,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Belt
 
-![Druid Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Druid Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -377,7 +377,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Shield
 
-![Druid Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) To Druid Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -387,7 +387,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Torso
 
-![Druid Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Druid Skill Levels
 - +(80-100)% Enhanced Defense
@@ -397,7 +397,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Amulet
 
-![Druid Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet1.webp)
+- **图片**: items_misc_amulet_amulet1
 
 - +(1 to 2) To Druid Skill Levels
 - +(20 to 30) to Vitality
@@ -407,7 +407,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Ring
 
-![Druid Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring4.webp)
+- **图片**: items_misc_ring_ring4
 
 - +(1 to 2) To Druid Skill Levels
 - +(20 to 30) to Vitality
@@ -417,7 +417,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Weapon
 
-![Druid Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_club_stoutnail.webp)
+- **图片**: items_weapon_club_stoutnail
 
 - +(1 to 2) To Druid Skill Levels
 - 25-35% Increased Attack Speed
@@ -426,7 +426,7 @@ To craft combine the following in the Horadric Cube: Tyranium Ore + Perfect Topa
 
 ### Druid Crafted Weapon (Other-Class Base)
 
-![Druid Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -439,7 +439,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Helm
 
-![Necromancer Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_circlet.webp)
+- **图片**: items_armor_circlet_circlet
 
 - +(1 to 2) To Necromancer Skill Levels
 - +(80-100)% Enhanced Defense
@@ -449,7 +449,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Boots
 
-![Necromancer Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Necromancer Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -459,7 +459,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Gloves
 
-![Necromancer Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Necromancer Skill Levels
 - +(20 to 30)% Faster Cast Rate
@@ -469,7 +469,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Belt
 
-![Necromancer Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Necromancer Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -479,7 +479,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Shield
 
-![Necromancer Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) To Necromancer Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -489,7 +489,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Torso
 
-![Necromancer Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Necromancer Skill Levels
 - +(80-100)% Enhanced Defense
@@ -499,7 +499,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Amulet
 
-![Necromancer Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet.webp)
+- **图片**: items_misc_amulet_amulet
 
 - +(1 to 2) To Necromancer Skill Levels
 - +(20 to 30) to Energy
@@ -509,7 +509,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Ring
 
-![Necromancer Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring3.webp)
+- **图片**: items_misc_ring_ring3
 
 - +(1 to 2) To Necromancer Skill Levels
 - +(30-45) To Energy
@@ -519,7 +519,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Weapon
 
-![Necromancer Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_wand_blackhand_key.webp)
+- **图片**: items_weapon_wand_blackhand_key
 
 - +(1 to 2) To Necromancer Skill Levels
 - 25-35% Increased Attack Speed
@@ -528,7 +528,7 @@ To craft combine the following in the Horadric Cube: Blackmoor + Perfect Skull +
 
 ### Necromancer Crafted Weapon (Other-Class Base)
 
-![Necromancer Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -541,7 +541,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Helm
 
-![Paladin Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_circlet.webp)
+- **图片**: items_armor_circlet_circlet
 
 - +(1 to 2) To Paladin Skill Levels
 - +(80-100)% Enhanced Defense
@@ -551,7 +551,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Boots
 
-![Paladin Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Paladin Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -561,7 +561,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Gloves
 
-![Paladin Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Paladin Skill Levels
 - +(20 to 30)% Increased Attack Speed
@@ -571,7 +571,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Belt
 
-![Paladin Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Paladin Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -581,7 +581,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Shield
 
-![Paladin Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) To Paladin Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -591,7 +591,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Torso
 
-![Paladin Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Paladin Skill Levels
 - +(80-100)% Enhanced Defense
@@ -601,7 +601,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Amulet
 
-![Paladin Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet2.webp)
+- **图片**: items_misc_amulet_amulet2
 
 - +(1 to 2) To Paladin Skill Levels
 - +(20 to 30) to Strength
@@ -611,7 +611,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Ring
 
-![Paladin Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring2.webp)
+- **图片**: items_misc_ring_ring2
 
 - +(1 to 2) To Paladin Skill Levels
 - +(20 to 30) to Strength
@@ -622,7 +622,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Weapon
 
-![Paladin Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_scepter_scepter.webp)
+- **图片**: items_weapon_scepter_scepter
 
 - +(1 to 2) To Paladin Skill Levels
 - 25-35% Increased Attack Speed
@@ -631,7 +631,7 @@ To craft combine the following in the Horadric Cube: Holy Symbol + Perfect Diamo
 
 ### Paladin Crafted Weapon (Other-Class Base)
 
-![Paladin Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -645,7 +645,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Helm
 
-![Sorceress Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_circlet.webp)
+- **图片**: items_armor_circlet_circlet
 
 - +(1 to 2) To Sorceress Skill Levels
 - +(80-100)% Enhanced Defense
@@ -655,7 +655,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Boots
 
-![Sorceress Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Sorceress Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -665,7 +665,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Gloves
 
-![Sorceress Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Sorceress Skill Levels
 - +(20 to 30)% Faster Cast Rate
@@ -675,7 +675,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Belt
 
-![Sorceress Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Sorceress Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -685,7 +685,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Shield
 
-![Sorceress Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_shield_kite_shield.webp)
+- **图片**: items_armor_shield_kite_shield
 
 - +(1 to 2) To Sorceress Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -695,7 +695,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Torso
 
-![Sorceress Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Sorceress Skill Levels
 - +(80-100)% Enhanced Defense
@@ -705,7 +705,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Amulet
 
-![Sorceress Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet3.webp)
+- **图片**: items_misc_amulet_amulet3
 
 - +(1 to 2) To Sorceress Skill Levels
 - +(20 to 30) to Energy
@@ -715,7 +715,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Ring
 
-![Sorceress Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring1.webp)
+- **图片**: items_misc_ring_ring1
 
 - +(1 to 2) To Sorceress Skill Levels
 - +(20-30) To Energy
@@ -725,7 +725,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Weapon
 
-![Sorceress Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_orb_dragon_stone.webp)
+- **图片**: items_weapon_orb_dragon_stone
 
 - +(1 to 2) To Sorceress Skill Levels
 - 25-35% Increased Attack Speed
@@ -734,7 +734,7 @@ To craft combine the following in the Horadric Cube: Crushed Gem + Perfect Sapph
 
 ### Sorceress Crafted Weapon (Other-Class Base)
 
-![Sorceress Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
@@ -747,7 +747,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Helm
 
-![Warlock Crafted Helm](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_circlet_circlet.webp)
+- **图片**: items_armor_circlet_circlet
 
 - +(1 to 2) To Warlock Skill Levels
 - +(80-100)% Enhanced Defense
@@ -757,7 +757,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Boots
 
-![Warlock Crafted Boots](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_boot_heavy_boots.webp)
+- **图片**: items_armor_boot_heavy_boots
 
 - +1 To Warlock Skill Levels
 - +(20 to 30)% Faster Run/Walk
@@ -767,7 +767,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Gloves
 
-![Warlock Crafted Gloves](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_glove_heavy_gloves.webp)
+- **图片**: items_armor_glove_heavy_gloves
 
 - +1 To Warlock Skill Levels
 - +(20 to 30)% Faster Cast Rate
@@ -777,7 +777,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Belt
 
-![Warlock Crafted Belt](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_belt_heavy_belt.webp)
+- **图片**: items_armor_belt_heavy_belt
 
 - +1 To Warlock Skill Levels
 - +(20 to 30)% Faster Hit Recovery
@@ -787,7 +787,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Shield
 
-![Warlock Crafted Shield](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_grimoires_codex.webp)
+- **图片**: items_armor_grimoires_codex
 
 - +(1 to 2) To Warlock Skill Levels
 - +(20 to 30)% Faster Block Rate
@@ -797,7 +797,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Torso
 
-![Warlock Crafted Torso](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_armor_armor_hard_leather_armor.webp)
+- **图片**: items_armor_armor_hard_leather_armor
 
 - +(1 to 2) To Warlock Skill Levels
 - +(80-100)% Enhanced Defense
@@ -807,7 +807,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Amulet
 
-![Warlock Crafted Amulet](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_amulet_amulet1.webp)
+- **图片**: items_misc_amulet_amulet1
 
 - +(1 to 2) To Warlock Skill Levels
 - +(20 to 30) to Energy
@@ -817,7 +817,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Ring
 
-![Warlock Crafted Ring](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_misc_ring_ring.webp)
+- **图片**: items_misc_ring_ring
 
 - +(1 to 2) To Warlock Skill Levels
 - +(20-30) To Energy
@@ -827,7 +827,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Weapon
 
-![Warlock Crafted Weapon](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_sword_warlock_blade.webp)
+- **图片**: items_weapon_sword_warlock_blade
 
 - +(1 to 2) To Warlock Skill Levels
 - 25-35% Increased Attack Speed
@@ -836,7 +836,7 @@ To craft combine the following in the Horadric Cube: Void Shard + Perfect Obsidi
 
 ### Warlock Crafted Weapon (Other-Class Base)
 
-![Warlock Crafted Weapon (Other-Class Base)](https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/items_weapon_mace_super_khalim_flail.webp)
+- **图片**: items_weapon_mace_super_khalim_flail
 
 - +(25 to 35)% Increased Attack Speed
 - +(150 to 200)% Enhanced Damage
