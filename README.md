@@ -44,7 +44,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 | `newbie_guide.md` | 游戏内 Wiki 入门 21 节：起步 / 重置 / 战役 / 捡什么 / 镶嵌 / 锻造 / 地狱生存 / 终局路线 |
 | `mod_gameplay_guide.md` | 以本机数据表反向梳理的 8 模块机制说明（数值最准，需一定基础） |
 | `damage_scaling.md` | **伤害加成归属**：哪些技能吃哪种加成（**四层判据**：`skills.txt` 的 `EType` → `missiles.txt` 的 `EType`+`ApplyMastery=1` → **`EMin`/`EMax` 伤害池是否非空** → `SrcDam`），含「月爆 Moonstorm 吃不吃魔法伤害」判定案例（结论：**不吃**——无伤害池，`ApplyMastery` 空转；`passive_mag2_mastery` 走 `op=11` 只加 `magicmindam`/`magicmaxdam`） |
-| `endgame_progression.md` | 升华 15 职业 5 阶 + 18 张终局地图 + 灵魂容器 + 武器精通 + 击杀记录 + 专精（含 33 张立绘/BOSS 图） |
+| `endgame_progression.md` | 升华 15 职业 5 阶 + 18 张终局地图 + 灵魂容器 + 武器精通 + 击杀记录 + 专精（含 33 张立绘/BOSS 图；升华 Tier 2-5 按官网 3.6 口径） |
 | `endgame_special_craft.md` | 腐化 / 祝福 / 圣化 / 英雄之旗全结果，**按装备部位分表** |
 | `class_crafting.md` | 9 职业 × 10 部位的职业手工装备配方与属性（含 80 张图） |
 | `merc_and_oskills.md` | 16 种雇佣兵技能组合 + O-Skill 说明 |

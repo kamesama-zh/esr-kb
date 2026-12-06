@@ -85,21 +85,19 @@ _In order to get an Ascendancy Stone , you need to kill 5 special superuniques o
 
 ### 第 2 阶挑战（Tier 2 Challenge）
 
-第二阶需要击杀地狱难度下奈拉塞克领域中的尼拉塞克，并将升华之石与自身合成。 你需要在角色身上带有漩涡效果时进行合成。
+在地狱难度下，于尼拉塞克的领域中击杀他，即可达成第 2 阶。**无需合成、无需漩涡效果。**
 
-_The second tier is achieved by killing Nihalthak in his domain on hell difficulty and transmuting the ascendancy stone with itself. You need to transmute it while you have the swirls active on your character._
+_The second tier is achieved by killing Nihalthak in his domain on hell difficulty._
 
-- **输入 (Input)**: 升华之石（Ascendancy Stone）
-  **输出 (Output)**: 升华之石 升级至第 2 阶（Ascendancy Stone Upgraded to Tier 2）
+> 旧版（3.6 前）要求「将升华之石与自身合成，且需带漩涡效果」。官网 3.6 已取消该步骤，勿再按旧法回答。
 
 ### 第 3 阶挑战（Tier 3 Challenge）
 
-第三阶需要击杀超级崔斯特瑞姆的所有 BOSS， 且彼此间隔不超过一分钟、过程中不死亡 ，并使用枫叶与升华之石合成。 即使击杀最后一个 BOSS 后你身上仍有漩涡效果，若距击杀第一个 BOSS 已超过一分钟也无法触发。
+击杀超级崔斯特瑞姆的所有 BOSS，且彼此间隔不超过一分钟、过程中不死亡，即可达成第 3 阶。**无需枫叶合成。**
 
-_The third tier is achieved by killing all of Uber Tristram bosses within one minute of each other without dying and transmuting the ascendancy stone with a Maple Leaf. Even if you have the swirls active on your character after you killed the last boss, it will not work if it passed more than 1 minute since you killed the first one._
+_The third tier is achieved by killing all of Uber Tristram bosses within one minute of each other without dying._
 
-- **输入 (Input)**: 升华之石 枫叶（Ascendancy Stone Maple Leaf）
-  **输出 (Output)**: 升华之石 升级至第 3 阶（Ascendancy Stone Upgraded to Tier 3）
+> 旧版（3.6 前）要求「用枫叶与升华之石合成」。官网 3.6 已取消该步骤。
 
 ### 第 4 阶挑战（Tier 4 Challenge）
 
@@ -107,21 +105,15 @@ _The third tier is achieved by killing all of Uber Tristram bosses within one mi
 
 _The fourth tier is achieved by collecting 10 Primordial Soulstones that drop from any endgame map boss. Once you have captured 10 Primordial Soulstones, the tier 4 will be unlocked automatically. Note that the soulstones are stored on your character and you can't interact with them. You can check your progress in the ascendancy panel._
 
-旧版配方（官网 3.6 前，部分资料仍沿用，供参考）：
-
-- **输入 (Input)**: 升华之石 已捕获原始灵魂石：10/10 2 枫叶（Ascendancy Stone Primordial Soulstones Captured: 10/10 2 Maple Leaves）
-  **输出 (Output)**: 升华之石 升级至第 4 阶（Ascendancy Stone Upgraded to Tier 4）
+> 旧版（3.6 前）要求「集满 10 颗后再用 2 枫叶合成」。官网 3.6 改为集满即自动解锁，**不再需要枫叶**。
 
 ### 第 5 阶挑战（Tier 5 Challenge）
 
-击杀任意第 5 阶地图的头目，即可达成第 5 阶。
+击杀任意第 5 阶地图的头目，即可达成第 5 阶。**无需枫叶合成、无需漩涡效果。**
 
 _The fifth tier is achieved by killing any tier 5 map boss._
 
-旧版配方（官网 3.6 前，部分资料仍沿用，供参考）：使用 3 枫叶与升华之石合成，且需在角色身上带有漩涡效果时进行。
-
-- **输入 (Input)**: 升华之石 3 枫叶（Ascendancy Stone 3 Maple Leaves）
-  **输出 (Output)**: 升华之石 升级至第 5 阶（Ascendancy Stone Upgraded to Tier 5）
+> 旧版（3.6 前）要求「用 3 枫叶与升华之石合成，且需带漩涡效果」。官网 3.6 已取消该步骤。
 
 ### 巫妖王加成（Lich King Bonus）
 

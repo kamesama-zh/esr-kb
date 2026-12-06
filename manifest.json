@@ -29,9 +29,9 @@
       "file": "knowledge/ascendancies.md",
       "name_zh": "升华职业",
       "category": "升华职业/专精",
-      "description": "升华流程 + 15 职业 75 阶级加成中英对照；含官网 3.6 巫妖王加成与第4/5阶自动解锁更新",
-      "lines": 629,
-      "bytes": 36318,
+      "description": "升华职业（中英对照）如何升华 + 15 职业 / 75 阶级加成；Tier 2-5 按官网 3.6 口径（自动解锁，无枫叶合成）+ 巫妖王加成",
+      "lines": 621,
+      "bytes": 35354,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancies.md"
     },
     {
@@ -245,9 +245,9 @@
       "file": "knowledge/ascendancy_challenges.md",
       "name_zh": "升华试炼",
       "category": "终局内容",
-      "description": "12 表/99 行，含击杀笔记 7+17 条配方",
-      "lines": 101,
-      "bytes": 10530,
+      "description": "升华试炼（中英对照）12 表 / 99 行；Tier 2-5 按官网 3.6 口径（自动解锁，无枫叶合成）+ 巫妖王加成",
+      "lines": 105,
+      "bytes": 9964,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancy_challenges.md"
     },
     {
@@ -263,9 +263,9 @@
       "file": "knowledge/endgame_progression.md",
       "name_zh": "终局与进阶系统汇编",
       "category": "终局内容",
-      "description": "升华15职业5阶加成 + 18张终局地图BOSS技能掉落 + 灵魂容器 + 武器精通 + 击杀记录 + 专精；含 33 张职业立绘与 BOSS 实机图",
-      "lines": 1403,
-      "bytes": 100866,
+      "description": "升华 + 终局地图 18 张 + 灵魂容器 + 武器精通 + 击杀记录 + 专精；升华 Tier 2-5 按官网 3.6 口径修正（含版本差异速查表）",
+      "lines": 1434,
+      "bytes": 102230,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/endgame_progression.md"
     },
     {

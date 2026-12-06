@@ -72,30 +72,34 @@ _In order to get an Ascendancy Stone , you need to kill 5 special superuniques o
 - **输入 (Input)**: 创造宝珠 4 瑕疵黑曜石（Orb of Creation 4 Blemished Obsidian）
   **输出 (Output)**: 狂战士升华石（Berserker Ascendancy Stone）
 
-第二阶需要击杀地狱难度下奈拉塞克领域中的尼拉塞克，并将升华之石与自身合成。 你需要在角色身上带有漩涡效果时进行合成。
+在地狱难度下，于尼拉塞克的领域中击杀尼拉塞克，即可达成第 2 阶。**无需合成、无需漩涡效果。**
 
-_The second tier is achieved by killing Nihalthak in his domain on hell difficulty and transmuting the ascendancy stone with itself. You need to transmute it while you have the swirls active on your character._
+_The second tier is achieved by killing Nihalthak in his domain on hell difficulty._
 
-- **输入 (Input)**: 升华之石（Ascendancy Stone）
-  **输出 (Output)**: 升华之石 升级至第 2 阶（Ascendancy Stone Upgraded to Tier 2）
+> 旧版（官网 3.6 前）要求「将升华之石与自身合成，且需带漩涡效果」，官网 3.6 已取消该步骤。
 
-第三阶需要击杀超级崔斯特瑞姆的所有 BOSS， 且彼此间隔不超过一分钟、过程中不死亡 ，并使用枫叶与升华之石合成。 即使击杀最后一个 BOSS 后你身上仍有漩涡效果，若距击杀第一个 BOSS 已超过一分钟也无法触发。
+击杀超级崔斯特瑞姆的所有 BOSS，且彼此间隔不超过一分钟、过程中不死亡，即可达成第 3 阶。**无需枫叶合成。**
 
-_The third tier is achieved by killing all of Uber Tristram bosses within one minute of each other without dying and transmuting the ascendancy stone with a Maple Leaf. Even if you have the swirls active on your character after you killed the last boss, it will not work if it passed more than 1 minute since you killed the first one._
+_The third tier is achieved by killing all of Uber Tristram bosses within one minute of each other without dying._
 
-- **输入 (Input)**: 升华之石 枫叶（Ascendancy Stone Maple Leaf）
-  **输出 (Output)**: 升华之石 升级至第 3 阶（Ascendancy Stone Upgraded to Tier 3）
+> 旧版（官网 3.6 前）要求「用枫叶与升华之石合成」，官网 3.6 已取消该步骤。
 
-第四阶需要收集 10 颗 原始灵魂石 ，它们掉落于任何终局地图 BOSS。你每次只能将一颗原始灵魂石与升华之石合成。当升华之石中已捕获 10 颗原始灵魂石后，即可使用 2 枫叶合成以升华至第 4 阶。
+收集 10 颗**原始灵魂石**（掉落于任意终局地图 BOSS）。集满 10 颗后第 4 阶**自动解锁**；灵魂石储存在角色身上、无法交互，可在升华面板查看进度。
 
-_The fourth tier is achieved by collecting 10 Primordial Soulstones that drop from any endgame map boss. You can only transmute one Primordial Stone at a time with the Ascendancy Stone. Once you have captured 10 Primordial Soulstones in the Ascendancy Stone, you will be able to transmute it with 2 Maple Leaves to ascend to tier 4._
+_The fourth tier is achieved by collecting 10 Primordial Soulstones that drop from any endgame map boss. Once you have captured 10 Primordial Soulstones, the tier 4 will be unlocked automatically. Note that the soulstones are stored on your character and you can't interact with them. You can check your progress in the ascendancy panel._
 
-- **输入 (Input)**: 升华之石 已捕获原始灵魂石：10/10 2 枫叶（Ascendancy Stone Primordial Soulstones Captured: 10/10 2 Maple Leaves）
-  **输出 (Output)**: 升华之石 升级至第 4 阶（Ascendancy Stone Upgraded to Tier 4）
+> 旧版（官网 3.6 前）要求「逐颗与升华之石合成，集满 10 颗后再用 2 枫叶合成」，官网 3.6 已改为集满即自动解锁。
 
-第五阶需要击杀任一第 5 阶地图 BOSS，并使用 3 枫叶与升华之石合成。 你需要在角色身上带有漩涡效果时进行合成。
+击杀任一第 5 阶地图 BOSS，即可达成第 5 阶。**无需枫叶合成、无需漩涡效果。**
 
-_The fifth tier is achieved by killing any tier 5 map boss and transmuting the ascendancy stone with 3 Maple Leaves. You need to transmute it while you have the swirls active on your character._
+_The fifth tier is achieved by killing any tier 5 map boss._
 
-- **输入 (Input)**: 升华之石 3 枫叶（Ascendancy Stone 3 Maple Leaves）
-  **输出 (Output)**: 升华之石 升级至第 5 阶（Ascendancy Stone Upgraded to Tier 5）
+> 旧版（官网 3.6 前）要求「用 3 枫叶与升华之石合成，且需带漩涡效果」，官网 3.6 已取消该步骤。
+
+### 巫妖王加成（Lich King Bonus）
+
+在 `/players 8` 难度下击杀巫妖王（Lich King），解锁额外加成：**第 3 与第 4 阶的属性成长加成提高 10%**。
+
+_Killing the Lich King on /players 8 difficulty unlocks an additional bonus that increases the tier 3 and 4 stat scaling bonuses by 10%._
+
+> 此机制为官网 3.6 新增，本机 mod 3.3.04 的 wiki 数据中不存在该条目。

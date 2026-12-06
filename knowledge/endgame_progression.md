@@ -35,21 +35,52 @@
 
 ### Higher Tier Challenges
 
+> **口径：以官网 3.6 为准（2026-12-07 修正）。**
+> 官网 3.6 已**取消全部「用枫叶合成升级」的步骤**，第 2–5 阶改为**达成条件即自动解锁**。
+> 本机 mod 3.3.04 的旧版 wiki 仍写着合成配方，那是过期内容，不要再按旧配方回答。
+> 详见 `ascendancies.md`（已按官网 3.6 同步）。
+
 #### Tier 2
 
-The second tier is achieved by killing Nihalthak in his domain on hell difficulty and transmuting the ascendancy stone with itself. You need to transmute it while you have the swirls active on your character.
+Kill Nihalthak in his domain on hell difficulty. No transmute, no swirls required.
+
+击杀地狱难度尼拉塞克领域中的尼拉塞克即可，**不再需要**把升华之石与自身合成，也**不再需要**漩涡效果。
 
 #### Tier 3
 
-The third tier is achieved by killing all of Uber Tristram bosses within one minute of each other without dying and transmuting the ascendancy stone with a Maple Leaf. Even if you have the swirls active on your character after you killed the last boss, it will not work if it passed more than 1 minute since you killed the first one.
+Kill all of Uber Tristram bosses within one minute of each other, without dying.
+
+击杀超级崔斯特姆的全部 BOSS，彼此间隔不超过一分钟、过程中不死亡即可，**不再需要**用枫叶合成。
 
 #### Tier 4
 
-The fourth tier is achieved by collecting 10 Primordial Soulstones that drop from any endgame map boss. You can only transmute one Primordial Stone at a time with the Ascendancy Stone. Once you have captured 10 Primordial Soulstones in the Ascendancy Stone, you will be able to transmute it with 2 Maple Leaves to ascend to tier 4.
+Collect 10 Primordial Soulstones that drop from any endgame map boss. Once you have captured 10, tier 4 unlocks automatically. The soulstones are stored on your character and cannot be interacted with; check progress in the ascendancy panel.
+
+收集 10 颗原始灵魂石（Primordial Soulstones，任意终局地图 BOSS 掉落）。集满 10 颗后第 4 阶**自动解锁**，**不再需要**用 2 枫叶合成。灵魂石存放在角色身上、无法交互，进度可在升华面板查看。
 
 #### Tier 5
 
-The fifth tier is achieved by killing any tier 5 map boss and transmuting the ascendancy stone with 3 Maple Leaves. You need to transmute it while you have the swirls active on your character.
+Kill any tier 5 map boss. Unlocks automatically.
+
+击杀任意第 5 阶地图 BOSS 即自动解锁，**不再需要**用 3 枫叶合成，也**不再需要**漩涡效果。
+
+#### 巫妖王加成（Lich King Bonus）
+
+在 `/players 8` 难度下击杀巫妖王（Lich King），解锁额外加成：**第 3 与第 4 阶的属性成长加成提高 10%**。
+
+> 此机制为官网 3.6 新增，本机 mod 3.3.04 的 wiki 数据中**不存在**该条目。
+
+#### 版本差异速查（回答时别说错）
+
+| 阶层 | 官网 3.6（现行口径） | 本机 3.3.04 wiki（已过期） |
+|---|---|---|
+| Tier 2 | 击杀尼拉塞克即解锁 | 击杀 + 升华石自身合成 + 需漩涡 |
+| Tier 3 | 1 分钟内连杀 Uber 三王即解锁 | 击杀 + 枫叶合成 |
+| Tier 4 | 集满 10 灵魂石**自动**解锁 | 10 灵魂石 + **2 枫叶**合成 |
+| Tier 5 | 击杀 T5 图 BOSS 即解锁 | 击杀 + **3 枫叶**合成 + 需漩涡 |
+| 巫妖王加成 | **有**（T3/T4 加成 +10%） | **无此条目** |
+
+> 群友若在 3.3.04 上按旧配方操作仍有效，但**回答时以官网 3.6 为准**，遇到版本不符再解释差异。
 
 ### Arcanist
 
