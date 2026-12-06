@@ -253,10 +253,10 @@
     {
       "file": "knowledge/damage_scaling.md",
       "name_zh": "伤害加成归属机制",
-      "category": "综合指南",
-      "description": "哪些技能吃哪种伤害加成。按 skills.txt 的 EType 判定：fire/cold/ltng/pois/mag 各吃对应 mastery，EType 为空则不吃任何元素魔法加成（只吃物理）。含 98 个魔法技能清单与月爆 Moonstorm 的判定案例",
-      "lines": 275,
-      "bytes": 17099,
+      "category": "机制与流程",
+      "description": "哪些技能吃哪种伤害加成。三层判据：①skills.txt 的 EType ②missiles.txt 的 EType+ApplyMastery=1 ③SrcDam 武器伤害百分比。实测 65 个技能技能层 EType 为空、伤害类型在 missile 层。含月爆 Moonstorm 判定案例（100% 物理转魔法，吃魔法加成）与 6 条常见误区",
+      "lines": 356,
+      "bytes": 22035,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/damage_scaling.md"
     },
     {
