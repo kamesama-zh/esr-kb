@@ -22,7 +22,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube
 curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 ```
 
-## 文件清单（39 个）
+## 文件清单（40 个）
 
 ### 图文合一表（图 + 属性，查装备首选）
 
@@ -43,6 +43,7 @@ curl -L https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/manifest.json
 |---|---|
 | `newbie_guide.md` | 游戏内 Wiki 入门 21 节：起步 / 重置 / 战役 / 捡什么 / 镶嵌 / 锻造 / 地狱生存 / 终局路线 |
 | `mod_gameplay_guide.md` | 以本机数据表反向梳理的 8 模块机制说明（数值最准，需一定基础） |
+| `damage_scaling.md` | **伤害加成归属**：哪些技能吃哪种加成（按 `EType` 判定），含 98 个魔法技能清单与「月爆 Moonstorm 吃不吃魔法伤害」判定案例 |
 | `endgame_progression.md` | 升华 15 职业 5 阶 + 18 张终局地图 + 灵魂容器 + 武器精通 + 击杀记录 + 专精（含 33 张立绘/BOSS 图） |
 | `endgame_special_craft.md` | 腐化 / 祝福 / 圣化 / 英雄之旗全结果，**按装备部位分表** |
 | `class_crafting.md` | 9 职业 × 10 部位的职业手工装备配方与属性（含 80 张图） |
