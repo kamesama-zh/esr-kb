@@ -1,0 +1,17 @@
+# 行尾策略（重要，勿轻易改动）
+#
+# 本仓库现有 41 个知识库文件以 **CRLF** 入库（历史形态），
+# manifest.json 的 bytes 字段记录的是「GitHub raw 实际返回的字节数」。
+#
+# 如果在这里启用 eol=lf 或让 git 做行尾规范化：
+#   1. 所有已提交文件会被整体重写行尾 -> git diff 出现「全文件删+全文件增」的假改动
+#   2. manifest 的 41 个 bytes 全部失效，需要逐个重算
+#
+# 因此这里统一声明为 **-text**（不做任何行尾转换），让 git 原样保存。
+
+* -text
+
+*.webp binary
+*.png binary
+*.jpg binary
+*.ico binary

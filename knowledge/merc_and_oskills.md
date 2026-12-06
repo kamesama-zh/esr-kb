@@ -1,4 +1,4 @@
-# ESR 雇佣兵与 O-Skill
+# 雇佣兵与 O-Skill
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `merc-oskill` 页
 数据基线: 本机 mod **3.3.04**
@@ -20,6 +20,11 @@ O-Skill 指「装备赋予的技能」—— 不是本职业技能，但能被�
 | Desert Mercenary | Off - Nightmare | Holy Freeze, Zeal, Vengeance, Judgement |
 | Desert Mercenary | Comb - Hell | Conviction, Zeal, Vengeance, Judgement |
 | Desert Mercenary | Def - Hell | Vigor, Fend, Concentrate, Dance of Death |
+
+#### Mercenaries（表2）
+
+| Hireling | Subtype | Skills |
+|---|---|---|
 | Desert Mercenary | Off - Hell | Holy Shock, Fend, Spearstorm, Dance of Death |
 | Eastern Sorcerer | Fire | Fire Damage Aura, Firestorm, Volcano, Flameburst |
 | Eastern Sorcerer | Cold | Cold Damage Aura, Whirlpool, Monsoon, Frozen Blast |
@@ -41,6 +46,11 @@ O-Skill 指「装备赋予的技能」—— 不是本职业技能，但能被�
 | Super Nova | A 150% weapon damage converted to lightning damage screen wide area of effect nova that knockbacks all enemies. |
 | Spirit of Nature Mastery | A passive skill granting 1% physical resist and 5% life (additive with feral mastery bonus) per level. |
 | Warm Up | A buff that grants 2% attack speed, 2% movement speed, 2% cast speed, 10% mana regen per level. Also regenerates life equal to ~10 life per second per level. |
+
+#### Oskills（表2）
+
+| Skill | Description |
+|---|---|
 | Blades of Ice/Claws of Thunder/Fists of Fire Discharge | Procs that discharge a simulated 3 charges charge up skill when they proc. They take the same synergies as the regular skills. Unlike the Physical finisher discharge procs, those take the level of the proc itself rather than the learned skill. |
 | Fire/Cold/Lightning Damage Aura | Aura that grants 5% specific Spell Damage to affected party members per level. |
 | Fire/Cold/Lightning Pierce Aura | Aura that lowers the resistances to the specific element of nearby enemies by 1% per level. |
@@ -51,6 +61,11 @@ O-Skill 指「装备赋予的技能」—— 不是本职业技能，但能被�
 | Trophy of Sustenance | A buff that grants 150% Increased Maximum Life and Mana. Lasts 20 seconds. |
 | Trophy of Resistances | A buff that grants 100% Elemental and Poison Resistances and 50% Physical and Magic Resistances. Lasts 20 seconds. |
 | Trophy of Stats | A buff that grants 150 to All Attributes. Lasts 20 seconds. |
+
+#### Oskills（表3）
+
+| Skill | Description |
+|---|---|
 | Trophy of Skills | A buff that grants 10 to All Skills. Lasts 20 seconds. |
 | Delirium | A buff that grants 50% Bonus to All Attributes, 15 Life on Striking and Curse Immunity (does NOT clear present curses) for 4 seconds. |
 | Fire/Cold/Lightning Flash | A multiple shot type attack that fires 1 fire/cold/lightning bolt + 1 per 5 levels in a cone. Each bolt has 100% inherent pierce chance and converts all physical damage to its respective element. Deals 125% weapon damage. |
@@ -61,6 +76,11 @@ O-Skill 指「装备赋予的技能」—— 不是本职业技能，但能被�
 | Singularity | A spell that deals 50% of nearby enemies' current health as magic damage instantly. Area of effect is 10 + 2/3 per level yards. |
 | Death's Web | A spell covers the battlefield in spider webs, reducing poison resistance of the enemies that walk over them by 75% and their base movement speed by 100%. |
 | Multiple Shot Ballista | Summon a static construct that fires multiple arrows at multiple enemy. The construct inherits your physical attack damage and all your attack modifiers except procs. Can summon an extra ballista for every 50000 defense. Does not scale with trap limit modifier. |
+
+#### Oskills（表4）
+
+| Skill | Description |
+|---|---|
 | Harpoon Ballista | Summon a static construct that fires powerful stunning attacks at a single enemy. The construct inherits your physical attack damage and all your attack modifiers except procs. Can summon an extra ballista for every 50000 defense. Does not scale with trap limit modifier. |
 | Lightning Cascade | An attack that fires a lightning bolt towards every enemy on the screen. Each bolt deals 100% weapon damage converted to lightning. |
 | Glacial Inferno | A cataclysmic wave of frost that freezes all surrounding monsters for 8 seconds and deals 50% weapon damage as cold damage. |

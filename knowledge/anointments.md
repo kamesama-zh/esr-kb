@@ -1,4 +1,4 @@
-# ESR 装备祝福 (Anointments) 中英对照
+# 装备祝福
 
 来源: 官方站无对应页面（旧攻略站 d2r.dpdns.org 已失效）
 更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）

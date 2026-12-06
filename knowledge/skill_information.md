@@ -1,4 +1,4 @@
-# ESR 技能介绍 (Skill Information) 中英对照
+# 技能介绍
 
 来源: https://easternsunresurrected.com/zhCN/skill_information.htm
 更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
@@ -92,22 +92,32 @@ _Here you can find information about mercenaries and various oskills. If you thi
 
 ## Oskill（Oskills）
 
-### 箭矢、火焰／冰冷／闪电／魔法强化箭（Arrow, Fire/Cold/Lightning/Magic Enhanced Arrow）
+### 箭矢、火焰／冰冷／闪电／魔法强化箭
+
+> 标题补充：Arrow, Fire/Cold/Lightning/Magic Enhanced Arrow
 - **类型 (Type)**: 造成 100% 武器伤害且无法贯穿的简单箭矢。元素强化变体将 100% 物理伤害转化为对应伤害类型。（A simple arrow that deals 100% weapon damage and that cannot pierce. The elemental enhanced variants convert 100% of physical damage to the corresponding damage type.）
 
-### 掷斧、火焰／冰冷／闪电／魔法强化斧（Axe Throw, Fire/Cold/Lightning/Magic Enhanced Axe）
+### 掷斧、火焰／冰冷／闪电／魔法强化斧
+
+> 标题补充：Axe Throw, Fire/Cold/Lightning/Magic Enhanced Axe
 - **类型 (Type)**: 造成 100% 武器伤害且无法贯穿的简单飞斧。元素强化变体将 100% 物理伤害转化为对应伤害类型。（A simple axe that deals 100% weapon damage and that cannot pierce. The elemental enhanced variants convert 100% of physical damage to the corresponding damage type.）
 
-### 火焰／冰冷／闪电／毒素／魔法／风之涌浪（Fire/Cold/Lightning/Poison/Magic/Wind Surge）
+### 火焰／冰冷／闪电／毒素／魔法／风之涌浪
+
+> 标题补充：Fire/Cold/Lightning/Poison/Magic/Wind Surge
 - **类型 (Type)**: 小型范围即时法术伤害技能。每个技能从其对应元素的所有法术获得协同加成（例如：火焰涌浪从所有直接伤害火焰法术——如烈焰爆发或火山——获得协同加成）。与其他触发不同，这些技能继承十字弓的伤害加成。（A small area of effect instant spell damage skill. Each skill gets synergy bonuses from all spells of their attuned element (e.g. Fire Surge gets synergy bonuses from all direct damage fire spells, like Flameburst or Volcano). Unlike other procs, those inherit the bonus damage from crossbows.）
 
 ### 元素涌动（Elemental Surge）
 - **类型 (Type)**: 火焰、冰冷、闪电、魔法与风之涌浪 5 合 1。（A fire, cold, lightning, magic and wind surge 5 in 1.）
 
-### 火焰／冰冷／闪电／魔法／风之烙印（Fire/Cold/Lightning/Magic/Wind Brand）
+### 火焰／冰冷／闪电／魔法／风之烙印
+
+> 标题补充：Fire/Cold/Lightning/Magic/Wind Brand
 - **类型 (Type)**: 在目标敌人身上附著烙印的技能，延迟 0.4 秒后造成转化为对应元素的 100% 武器伤害。（A skill that attaches a brand to the target enemy and deals 100% weapon damage converted to the respective element after a delay of 0.4 seconds.）
 
-### 火焰／冰冷／闪电／魔法／非元素尖刺新星（Fire/Cold/Lightning/Magic/Non-Elemental Spike Nova）
+### 火焰／冰冷／闪电／魔法／非元素尖刺新星
+
+> 标题补充：Fire/Cold/Lightning/Magic/Non-Elemental Spike Nova
 - **类型 (Type)**: 释放 64 道尖刺新星、造成 100% 武器伤害转化为对应元素伤害的技能。（A skill that releases a 100% weapon damage converted to the respective element 64 spikes nova.）
 
 ### 时间延迟（Time Lapse）
@@ -122,16 +132,24 @@ _Here you can find information about mercenaries and various oskills. If you thi
 ### 热身（Warm Up）
 - **类型 (Type)**: 每等级提供 2% 攻击速度、2% 移动速度、2% 施法速度、10% 法力回复。同时每秒回复约 10 点生命（每等级）。（A buff that grants 2% attack speed, 2% movement speed, 2% cast speed, 10% mana regen per level. Also regenerates life equal to ~10 life per second per level.）
 
-### 冰之刃／雷之爪／火之拳释放（Blades of Ice/Claws of Thunder/Fists of Fire Discharge）
+### 冰之刃／雷之爪／火之拳释放
+
+> 标题补充：Blades of Ice/Claws of Thunder/Fists of Fire Discharge
 - **类型 (Type)**: 触发时释放模拟 3 层蓄力的蓄力技能。它们享有与常规技能相同的协同。与物理终结技的释放触发不同，这些触发使用触发本身的等级而非已学习的技能等级。（Procs that discharge a simulated 3 charges charge up skill when they proc. They take the same synergies as the regular skills. Unlike the Physical finisher discharge procs, those take the level of the proc itself rather than the learned skill.）
 
-### 火焰／冰冷／闪电伤害灵气（Fire/Cold/Lightning Damage Aura）
+### 火焰／冰冷／闪电伤害灵气
+
+> 标题补充：Fire/Cold/Lightning Damage Aura
 - **类型 (Type)**: 每等级为受影响队友提供 5% 对应法术伤害的灵气。（Aura that grants 5% specific Spell Damage to affected party members per level.）
 
-### 火焰／冰冷／闪电贯穿灵气（Fire/Cold/Lightning Pierce Aura）
+### 火焰／冰冷／闪电贯穿灵气
+
+> 标题补充：Fire/Cold/Lightning Pierce Aura
 - **类型 (Type)**: 每等级降低附近敌人对应元素抗性 1% 的灵气。（Aura that lowers the resistances to the specific element of nearby enemies by 1% per level.）
 
-### 龙之怒／处决释放（Dragon Fury/Execute Discharge）
+### 龙之怒／处决释放
+
+> 标题补充：Dragon Fury/Execute Discharge
 - **类型 (Type)**: 此效果以物品触发形式出现，触发时会向敌人释放一记完全蓄力、当前等级（即已学习的技能等级，而非触发等级）的龙之怒／处决。（This comes as a proc on items and when it procs, you get a fully charged, current level (skill level learned, not proc level) Dragon Fury/Execute discharged on the enemy.）
 
 ### 物理伤害增伤（Trophy of Physical Damage）
@@ -158,7 +176,9 @@ _Here you can find information about mercenaries and various oskills. If you thi
 ### 谵妄（Delirium）
 - **类型 (Type)**: 提供 50% 全属性加成、15 打击时生命与诅咒免疫（ 无 清除当前诅咒）4 秒。（A buff that grants 50% Bonus to All Attributes, 15 Life on Striking and Curse Immunity (does NOT clear present curses) for 4 seconds.）
 
-### 火焰／冰冷／闪电闪光（Fire/Cold/Lightning Flash）
+### 火焰／冰冷／闪电闪光
+
+> 标题补充：Fire/Cold/Lightning Flash
 - **类型 (Type)**: 多重射击型攻击，以锥形发射 1 发火焰／冰冷／闪电弹 + 每 5 等级 1 发。每发弹矢具有 100% 内建贯穿几率，并将所有物理伤害转化为对应元素。造成 125% 武器伤害。（A multiple shot type attack that fires 1 fire/cold/lightning bolt + 1 per 5 levels in a cone. Each bolt has 100% inherent pierce chance and converts all physical damage to its respective element. Deals 125% weapon damage.）
 
 ### 枷锁（Shackles）

@@ -1,4 +1,4 @@
-# ESR 符文图文表
+# 符文图文表
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `runes` 页
 数据基线: 本机 mod **3.3.04**
@@ -1137,6 +1137,11 @@ Heaven Rune and God Rune instead require four different Catalyst Stones together
 | Null Rune<br>Burning Surphur | Thunder Rune |
 | Null Rune<br>Tainted Tourmarine | Wind Rune |
 | Null Rune<br>Storm Amber | Dragon Rune |
+
+#### How to Acquire Elemental Runes（1 颗）（表2）
+
+| Ingredients | Result |
+|---|---|
 | Null Rune<br>Pulsing Opal | Life Rune |
 | Null Rune<br>Shadow Quartz | Death Rune |
 | Null Rune<br>Bleeding Stone<br>Dark Azurite<br>Bitter Peridot<br>Tainted Tourmarine | Heaven Rune |

@@ -1,4 +1,4 @@
-# ESR 宝石之语 (Gem Words) 中英对照
+# 宝石之语
 
 来源: easternsunresurrected.com 官方 Gemwords 页 (简中页 + 英文页)
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。

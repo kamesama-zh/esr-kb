@@ -1,4 +1,4 @@
-# ESR 升华职业（Ascendancy Classes）中英对照
+# 升华职业
 
 > **本文件是升华系统的唯一权威源。**
 > 升华相关的任何问题——**挑战条件（Tier 1-5）、升华石配方、15 职业各阶加成、巫妖王加成**——
@@ -20,7 +20,9 @@
 更新（2026-12-07）: Tier 2-5 按官网 3.6 改为「达成即自动解锁」；修复 15 个职业立绘死链；合并原 ascendancy_challenges.md
 格式: 中文为主, 英文原文附于括号内, 便于中英文检索。
 
-## 如何进行升华（How to Unlock and Upgrade Ascendancies）
+## 如何进行升华
+
+> 标题补充：How to Unlock and Upgrade Ascendancies
 
 ### 升华系统规则（Ascendancy Rules）
 
@@ -28,7 +30,9 @@
 
 _Ascendancies are powerful specializations that shape how you play, granting unique skills and bonuses. Ascendancies are granted through a special charm called the Ascendancy Stone that can only be obtained after completing several special encounters. Ascendancy stones can be further upgraded (meaning you can further ascend) by completing specific challenges, some of which are tied to very hard endgame content. There are 5 ascendancy tiers you can attain, each challenge being harder than the previous one, but the bonuses being stronger as well. Ascendancy Stones cannot be shared to other characters . You can only have one ascendancy stone equipped at any time. Needless to say, each tier can only be achieved once. However, you can achieve them in any order. Due to an engine limitation, the special effect from tier 4 will not apply if you haven't ascended to tier 3 first . Once you ascend to tier 3, tier 4 will automatically take effect. Ascendancy stones cannot be modified by regular means (they cannot be corrupted, anointed, broken down for maple leaves etc.). After you die, you need to reequip the Ascendancy Stone in order to regain the bonuses, due to an engine limitation._
 
-### 第 1 阶挑战：获得升华之石（Tier 1 Challenge: Obtaining the Ascendancy Stone）
+### 第 1 阶挑战：获得升华之石
+
+> 标题补充：Tier 1 Challenge: Obtaining the Ascendancy Stone
 
 如何获得 升华石 ，你需要在地狱难度击败 5 个分散在各处的特殊超级独特怪物， 每个怪物都会掉落一种元素宝珠，将这些宝珠进行合成后可获得 创造宝珠 。 接着，你可以使用 创造宝珠 与特定颜色的宝石进行融合，从而解锁你所选择的升华能力。
 
@@ -153,6 +157,11 @@ _Killing the Lich King on /players 8 difficulty unlocks an additional bonus that
 | 生命破坏者 | 破命者 | Lifebreaker |
 | 世界塑形者 | 塑界者 | Worldshaper |
 | 灵魂守卫 | 灵魂守卫 | Soul Warden |
+
+#### 升华职业一览（Ascendancy Classes）（表2）
+
+| 本文译名 | 官网 3.6 简中译名 | 英文原名 |
+|---|---|---|
 | 姿态舞者 | 架式舞者 | Stance Dancer |
 | 游牧 | 游牧者 | Nomad |
 | 神射手 | 神射手 | Sharpshooter |

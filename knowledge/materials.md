@@ -1,4 +1,4 @@
-# ESR 道具介绍 (Materials) 中英对照
+# 道具介绍
 
 来源: 官方站无对应页面（旧攻略站 d2r.dpdns.org 已失效）
 更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
@@ -18,7 +18,9 @@
 
 - 合成道具 =盒子公式合成（Crafted item =Cube formula crafting）
 
-## 原版红门介绍-火炬（Original Red Portal Guide - Torch）
+## 原版红门介绍-火炬
+
+> 标题补充：Original Red Portal Guide - Torch
 
 １．凑齐三种钥匙后就可以用赫拉迪克方块开启随机的传送门， 建议在同一场游戏中、一次准备三组钥匙，总共九支，这样就可以百分之百开出每一只王。 ２．打败三个传送门的小BOSS分别是伊卒尔、都瑞尔，还有莉莉丝，将他们击败就可以获得开启挑战三大BOSS红门的专用道具 伊卒尔会掉墨菲斯托的脑 都瑞尔会掉巴尔的眼睛 莉莉丝则是暗黑破坏神的角 ３．当你凑齐这三样道具后，就能用赫拉迪克方块打开[超级崔斯特瑞姆]红门。
 
@@ -60,7 +62,9 @@ _Storage System Put storage items into the Horadric Cube to transform; cycle unt
 - **用处 (Use)**: 可储存魔法及稀有戒指、护身符、珠宝、符咒、箭矢、弩箭（Can store magic and rare rings, amulets, jewels, charms, arrows and bolts）
 - **来源 (Source)**: 第一章找[基德]购买（Buy from [Gheed] in Act 1）
 
-## 基本及重要道具 合成道具 为盒子公式合成 更详细资料查看 盒子公式（Basic and Important Items Crafted item are made via cube formula. See Cube Recipes）
+## 基本及重要道具 合成道具 为盒子公式合成 更详细资料查看 盒子公式
+
+> 标题补充：Basic and Important Items Crafted item are made via cube formula. See Cube Recipes
 
 ### 新手礼包（Starter Pack）
 - **用处 (Use)**: 放到盒子打开内有:死亡笔记 + 伤害增幅器 + 莉莉丝的低语 可通过 传送之书 + 鉴定之书 合成（Open it in the cube to receive: Kill Ledger + Damage Augmenter + Lilith's Whisper Can be crafted via Tome of Town Portal + Tome of Identify）
@@ -150,7 +154,9 @@ _Storage System Put storage items into the Horadric Cube to transform; cycle unt
 - **用处 (Use)**: 地狱火炬的材料之一（One of the materials for the Hellfire Torch）
 - **来源 (Source)**: 红门[超级崔斯特瑞姆]（Red portal [Uber Tristram]）
 
-### 墨菲斯托的燃烧之脑（Mephisto's Enhanced Brain）
+### 墨菲斯托的燃烧之脑
+
+> 标题补充：Mephisto's Enhanced Brain
 - **用处 (Use)**: 地狱火炬的材料之一（One of the materials for the Hellfire Torch）
 - **来源 (Source)**: 红门[超级崔斯特瑞姆]（Red portal [Uber Tristram]）
 
@@ -182,7 +188,9 @@ _Storage System Put storage items into the Horadric Cube to transform; cycle unt
 - **用处 (Use)**: 灵魂容器不能作为项链佩戴 查看详细资料（Soul Vessel cannot be worn as an amulet View details）
 - **来源 (Source)**: 红门地图（Red Portal Maps）
 
-## 符文 在东日中一共有4套符文（Runes There are 4 rune sets in ESR）
+## 符文 在东日中一共有4套符文
+
+> 标题补充：Runes There are 4 rune sets in ESR
 
 ### 原符（LoD）
 - **用处 (Use)**: 暗黑2原有的符文,可做原版的符文之语,最高为33号（Original Diablo 2 runes; can make classic runewords, up to rune 33）
@@ -204,7 +212,9 @@ _Storage System Put storage items into the Horadric Cube to transform; cycle unt
 - **用处 (Use)**: 强力符文,可做新符文之语,一共14个汉符（Powerful runes; can make new runewords; 14 Han Runes in total）
 - **来源 (Source)**: 无掉落,合成道具（No drops; crafted item）
 
-## 新红门地图1-5阶 在东日中一共有20张新的红门地图每一阶有4个不同的关卡（New Red Portal Maps, Tiers 1-5 ESR has 20 new Red Portal maps; each tier has 4 different levels）
+## 新红门地图1-5阶 在东日中一共有20张新的红门地图每一阶有4个不同的关卡
+
+> 标题补充：New Red Portal Maps, Tiers 1-5 ESR has 20 new Red Portal maps; each tier has 4 different levels
 
 ### 一阶红门（Tier 1 Red Portal）
 - **用处 (Use)**: 共有4张不一样的一阶红门地图关卡（4 different Tier 1 Red Portal map levels）
@@ -230,7 +240,9 @@ _Storage System Put storage items into the Horadric Cube to transform; cycle unt
 - **用处 (Use)**: 大量哥布林的红门地图关卡（Red Portal map level with many goblins）
 - **来源 (Source)**: 1-5阶新红门地图（New Red Portal maps, tiers 1-5）
 
-## 龙石循环道具 把龙石放入 [赫拉迪姆方块] 转化,可循环转化以下道具（Dragon Stone Cycle Items Put Dragon Stones into the Horadric Cube to transform; cycle through the following items）
+## 龙石循环道具 把龙石放入 [赫拉迪姆方块] 转化,可循环转化以下道具
+
+> 标题补充：Dragon Stone Cycle Items Put Dragon Stones into the Horadric Cube to transform; cycle through the following items
 
 ### 龙石（Dragon Stone）
 - **用处 (Use)**: 打造装备材料 兑换-刺客职业戒指/项链（Equipment crafting material Redeem - Assassin class rings/amulets）
@@ -260,7 +272,9 @@ _Storage System Put storage items into the Horadric Cube to transform; cycle unt
 - **用处 (Use)**: 蜘蛛丝转化-打造装备材料 兑换-德鲁伊职业戒指/项链（Spider Silk transform - crafting material Redeem - Druid class rings/amulets）
 - **来源 (Source)**: 无掉落（No drops）
 
-## 光环石 光环石可提供信念、活力、冥想等灵气（Aura Stones Aura Stones provide Conviction, Vigor, Meditation and other auras）
+## 光环石 光环石可提供信念、活力、冥想等灵气
+
+> 标题补充：Aura Stones Aura Stones provide Conviction, Vigor, Meditation and other auras
 
 ### 绿色光环石（Green Aura Stone）
 - **用处 (Use)**: 与护身符合成提供-精准祝福灵气 提高物理攻击命中率（Combine with a charm to grant - Blessed Aim aura Increases physical attack rating）
@@ -406,7 +420,9 @@ _Organ Materials Organs include: Heart, Soul, Brain, Eye, Scalp, Horn, Fang, Jaw
 - **用处 (Use)**: 可强化装备,[灵药]的材料（Can enhance equipment; material for [Elixir]）
 - **来源 (Source)**: 所有地图掉落（Drops from all maps）
 
-## 祝福道具 更详细资料查看 装备祝福（Blessed Items See the Cube Formula for more details Equipment Blessing）
+## 祝福道具 更详细资料查看 装备祝福
+
+> 标题补充：Blessed Items See the Cube Formula for more details Equipment Blessing
 
 ### 祝福宝珠（Orb of Anointment）
 - **用处 (Use)**: 祝福道具（Blessed Items）
@@ -420,13 +436,17 @@ _Organ Materials Organs include: Heart, Soul, Brain, Eye, Scalp, Horn, Fang, Jaw
 - **用处 (Use)**: 祝福独特咒符（Blessed unique charm）
 - **来源 (Source)**: 红门风暴之眼BOSS掉落（Drops from the Storm Eye boss in red portals）
 
-### 墨菲斯托的恶魔之脑（Mephisto's Demonic Brain）
+### 墨菲斯托的恶魔之脑
+
+> 标题补充：Mephisto's Demonic Brain
 - **用处 (Use)**: 祝福独特咒符（Blessed unique charm）
 - **来源 (Source)**: 红门风暴之眼BOSS掉落（Drops from the Storm Eye boss in red portals）
 
 ## 传奇消耗品（Legendary Consumables）
 
-### 莉莉丝的结晶之泪（Lilith's Crystallized Tear）
+### 莉莉丝的结晶之泪
+
+> 标题补充：Lilith's Crystallized Tear
 - **用处 (Use)**: 对任意武器附加+1魔法精通（Adds +1 to Magic Mastery to any weapon）
 - **来源 (Source)**: 终局地图掉落（Drops from endgame maps）
 
@@ -434,7 +454,9 @@ _Organ Materials Organs include: Heart, Soul, Brain, Eye, Scalp, Horn, Fang, Jaw
 - **用处 (Use)**: 对任意有耐久度的武器附加无形属性（Adds Ethereal property to any weapon with durability）
 - **来源 (Source)**: 终局地图掉落（Drops from endgame maps）
 
-### 路西恩的圣化遗物（Lucion's Relic of Sanctification）
+### 路西恩的圣化遗物
+
+> 标题补充：Lucion's Relic of Sanctification
 - **用处 (Use)**: 将珠宝放入合成以圣化，并获得各种加成（Put a jewel in the cube to sanctify it and gain various bonuses）
 - **来源 (Source)**: 5阶红门路西恩掉落（Drops from Lucion in Tier 5 red portals）
 

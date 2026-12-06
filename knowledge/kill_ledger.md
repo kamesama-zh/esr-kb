@@ -1,4 +1,4 @@
-# ESR 击杀记录（死亡笔记） (Kill Ledger) 中英对照
+# 击杀记录
 
 来源: https://easternsunresurrected.com/zhCN/kill_ledger.htm
 更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）

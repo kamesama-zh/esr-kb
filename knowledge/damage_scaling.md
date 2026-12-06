@@ -1,4 +1,4 @@
-# ESR 伤害加成归属机制（哪些技能吃哪种加成）
+# 伤害加成归属机制
 
 来源: 本机 `data/global/excel/skills.txt`（1638 技能）+ `missiles.txt`（4135 missile）
 数据基线: 本机 mod **3.3.04**

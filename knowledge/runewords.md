@@ -1,4 +1,4 @@
-# ESR 符文之语 (Runewords) 资料
+# 符文之语 资料
 
 来源: Eastern Sun Resurrected 官方数据库 (easternsunresurrected.com)
 符文命名已按中文玩家习惯映射: 新符1-46 / 原符1-33 / 汉符(月火水土金雷风龙生死了天神) / 空白符文。

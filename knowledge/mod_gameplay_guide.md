@@ -1,4 +1,4 @@
-# Eastern Sun Resurrected · 游戏内容分段梳理（基于本机数据）
+# 游戏内容分段梳理
 
 > **数据基线**：`H:\gamess\D2r3.29777\Mods\Eastern_Sun_Resurrected`（**mod 版本 3.3.04**）
 > **提取方式**：直接解析 `Eastern_Sun_Resurrected.mpq/data/global/excel/` 下的原始 txt 数据表，不依赖网页二手描述
@@ -58,6 +58,11 @@ ESR 的装备基底沿用暗黑二的「普通 → 扩展 → 精英」三阶体
 | `wand` | Wand | 魔杖 | 26 |
 | `xbow` | Crossbow | 十字弓 | 26 |
 | `scep` | Scepter | 权杖 | 24 |
+
+#### 1.2 武器分类（37 个类型编码）（表2）
+
+| 编码 | 英文类型 | 中文 | 数量 |
+|---|---|---|---|
 | `hamm` | Hammer | 锤 | 23 |
 | `jave` | Javelin | 标枪 | 23 |
 | `mace` | Mace | 钉头锤 | 21 |
@@ -141,6 +146,9 @@ ESR 用 `Equiv1` 字段建立父子关系，父类型决定词缀可用性与加
 | `1or2handed` / `2handed` | 单手可双手 / 强制双手 | |
 
 **护甲关键字段**
+
+
+#### 1.4 装备数值构成（表2）
 
 | 字段 | 含义 |
 |---|---|
@@ -237,6 +245,11 @@ ESR 用 `Equiv1` 字段建立父子关系，父类型决定词缀可用性与加
 | Vessel（灵魂容器） | **880** | 前缀 `Vessel` | 灵魂容器系统 |
 | Socket（镶嵌） | **753** | 含 `socket` 关键字 | 打孔与取孔 |
 | Multi（多重） | **718** | 前缀 `Multi` | 多产物配方 |
+
+#### 3.1 总规模（这是 ESR 最核心的特色）（表2）
+
+| 家族 | 条目数 | 统计口径 | 说明 |
+|---|---|---|---|
 | Remove（移除） | **704** | 前缀 `Remove` | 移除装备上的效果 |
 | Sanctification（圣化） | **656** | 含 `sanctification` | 命名格式 `<部位> Sanctification <编号>` |
 | Decal（贴花） | **427** | 前缀 `Decal` | 贴花升级链 |
@@ -247,6 +260,11 @@ ESR 用 `Equiv1` 字段建立父子关系，父类型决定词缀可用性与加
 | Tier（地图阶层） | **236** | 前缀 `Tier` | 含 `Tier N Map ...` 地图物品 |
 | Map Randomization | **200** | 含 `map randomization` | 终局地图随机化 |
 | Scroll（卷轴） | **158** | 前缀 `Scroll` | 卷轴重铸/升级 |
+
+#### 3.1 总规模（这是 ESR 最核心的特色）（表3）
+
+| 家族 | 条目数 | 统计口径 | 说明 |
+|---|---|---|---|
 | Trap（陷阱配方） | **140** | 前缀 `Trap` | 带技能门槛的陷阱类 |
 | Kill Ledger | **88** | 前缀 `Kill Ledger` | 击杀账簿 |
 | Branded（烙印） | **48** | 前缀 `Branded` | 烙印物品 |
@@ -325,6 +343,11 @@ ESR 用 `Equiv1` 字段建立父子关系，父类型决定词缀可用性与加
 | **击杀账簿 Kill Ledger** | **88** 条 | 累计击杀换奖励，分 6 阶 |
 | **烙印 Branded** | **48** 条 | 烙印物品系统 |
 | **改造 Tinkering** | **36** 条 | `Tinkering Adds Life +1: Equipment + 3 Hearts`——用器官材料给装备加固定属性 |
+
+#### 3.3.7 其他重要系统（表2）
+
+| 系统 | 条目数 | 关键机制 |
+|---|---|---|
 | **龙之石 D-Stoning** | **26** 条 | `Dstone Transformation`；另有 `Anya's Gift D-Stone` |
 
 ### 3.4 配方字段解读（cubemain.txt）
@@ -343,6 +366,9 @@ ESR 用 `Equiv1` 字段建立父子关系，父类型决定词缀可用性与加
 
 **`op` 值分布（实测）**
 
+
+#### 3.4 配方字段解读（cubemain.txt）（表2）
+
 | op | 数量 | 典型用途 |
 |---|---|---|
 | 18 | 10580 | 主要配方模式（受膏/坩埚/暗金/移除等） |
@@ -356,6 +382,9 @@ ESR 用 `Equiv1` 字段建立父子关系，父类型决定词缀可用性与加
 | 4 | 2 | 特殊模式 |
 
 **输入代码语法速查**
+
+
+#### 3.4 配方字段解读（cubemain.txt）（表3）
 
 | 写法 | 含义 |
 |---|---|
@@ -431,6 +460,11 @@ ESR 的伤害加成分为**三个层次**，这是理解配装的关键：
 |---|---|---|---|---|
 | 斧 Axe | Hand Axe | 100 | — | **纯力量** |
 | 剑 Sword | Short Sword | 100 | — | **纯力量** |
+
+#### 4.3 力量与敏捷的伤害贡献（表2）
+
+| 武器类型 | 代表基底 | Str | Dex | 结论 |
+|---|---|---|---|---|
 | 钉头锤 Mace | Mace | 100 | — | **纯力量** |
 | 棍棒 Club | Club | 100 | — | **纯力量** |
 | 长矛 Spear | Spear | 100 | — | **纯力量** |
@@ -441,6 +475,11 @@ ESR 的伤害加成分为**三个层次**，这是理解配装的关键：
 | **锤 Hammer** | War Hammer | **110** | — | **力量超额加成** |
 | 弓 Bow | Short Bow | — | 75 | **纯敏捷** |
 | 亚马逊弓 | Stag Bow | — | 75 | **纯敏捷** |
+
+#### 4.3 力量与敏捷的伤害贡献（表3）
+
+| 武器类型 | 代表基底 | Str | Dex | 结论 |
+|---|---|---|---|---|
 | 匕首 Knife | Dagger | 100 | 50 | **力量为主** |
 | 死灵匕首 | Ritualistic Dagger | 100 | 75 | **力量为主** |
 | 双手武士刀 | Katana | 100 | 50 | **力量为主** |
@@ -476,6 +515,11 @@ ESR 有一整套「随等级成长」的加成属性，这是它区别于原版�
 | `dmg-dem/lvl` | `item_damage_demon_perlevel` | 每级加对恶魔伤害 |
 | `dmg-und/lvl` | `item_damage_undead_perlevel` | 每级加对不死伤害 |
 | `crit-dmg/lvl` | `item_criticaldamage_perlevel` | 每级加暴击伤害 |
+
+#### 4.4 按等级/按时间的动态加成（表2）
+
+| 属性代码 | stat | 含义 |
+|---|---|---|
 | `pierce-dmg/lvl` | `item_piercedmg_perlevel` | 每级加物理穿透 |
 
 **按时间（`/time`）变体**：`dmg/time`、`dmg-cold/time`、`dmg-dem/time` 等，机制类似但按游戏时间计算，多见于特殊装备。
@@ -501,6 +545,11 @@ ESR 的穿透分两类，这是破免疫的关键：
 | 属性 | stat | 作用 |
 |---|---|---|
 | `pierce-immunity-fire` | `item_pierce_fire_immunity` | 破火焰免疫 |
+
+#### 4.5 元素穿透（Pierce）机制（表2）
+
+| 属性 | stat | 作用 |
+|---|---|---|
 | `pierce-immunity-cold` | `item_pierce_cold_immunity` | 破冰冷免疫 |
 | `pierce-immunity-light` | `item_pierce_light_immunity` | 破闪电免疫 |
 | `pierce-immunity-poison` | `item_pierce_poison_immunity` | 破毒素免疫 |
@@ -515,6 +564,11 @@ ESR 的穿透分两类，这是破免疫的关键：
 |---|---|---|
 | `ignore-undead-resist` | `skill_bypass_undead` | 完全无视不死抗性 |
 | `ignore-demon-resist` | `skill_bypass_demons` | 完全无视恶魔抗性 |
+
+#### 4.5 元素穿透（Pierce）机制（表3）
+
+| 属性 | stat | 说明 |
+|---|---|---|
 | `ignore-beast-resist` | `skill_bypass_beasts` | 完全无视野兽抗性 |
 
 ### 4.6 法术伤害加成
@@ -594,6 +648,11 @@ ESR 为几乎所有可成长属性都配了一个 `_cap`（上限覆盖）属性
 | **防御** | `armorclass_cap`、`item_armor_percent_cap`、`toblock_cap` |
 | **命中** | `tohit_cap` |
 | **穿透** | `passive_*_pierce_cap`（火/冰/电/毒/魔/物理 6 类） |
+
+#### 5.3 上限突破机制（ESR 最核心的底层设计）（表2）
+
+| 类别 | 覆盖属性示例 |
+|---|---|
 | **吸血吸蓝** | `lifedrain_cap`、`manadrain_cap` |
 | **掉落收益** | `item_goldbonus_cap`、`item_magicbonus_cap`、`item_addexperience_cap` |
 | **其他** | `hpregen_cap`、`manarecoverybonus_cap`、`velocitypercent_cap`、`item_healafterkill_cap`、`item_reducedprices_cap`、`item_lightradius_cap`、`item_nonclassskill_cap`、`item_attackertakesdamage_cap` |
@@ -727,6 +786,11 @@ propertygroups.txt 中 perfect-amethyst-weap：
 | `r02` | U Rune | 3 | `r27` | Wa Rune | 38 |
 | `r03` | Shi Rune | 4 | `r28` | Ha Rune | 39 |
 | `r04` | Ka Rune | 5 | `r29` | Na Rune | 40 |
+
+#### 7.3 符文体系（131 种，远超原版 33 种）（表2）
+
+| 编码 | 名称 | 等级 | 编码 | 名称 | 等级 |
+|---|---|---|---|---|---|
 | `r05` | N Rune | 6 | `r30` | Ni Rune | 42 |
 | `r06` | Ku Rune | 7 | `r31` | Se Rune | 43 |
 | `r07` | Yo Rune | 9 | `r32` | Fu Rune | 44 |
@@ -737,6 +801,11 @@ propertygroups.txt 中 perfect-amethyst-weap：
 | `r12` | A Rune | 17 | `r37` | Te Rune | 50 |
 | `r13` | Tsu Rune | 19 | `r38` | Ro Rune | 51 |
 | `r14` | Chi Rune | 20 | `r39` | So Rune | 52 |
+
+#### 7.3 符文体系（131 种，远超原版 33 种）（表3）
+
+| 编码 | 名称 | 等级 | 编码 | 名称 | 等级 |
+|---|---|---|---|---|---|
 | `r15` | Sa Rune | 22 | `r40` | Mu Rune | 54 |
 | `r16` | Yu Rune | 23 | `r41` | Ne Rune | 55 |
 | `r17` | Ke Rune | 24 | `r42` | Re Rune | 56 |
@@ -747,6 +816,11 @@ propertygroups.txt 中 perfect-amethyst-weap：
 | `r22` | Ho Rune | 31 | `r48` | Hu Rune | 44 |
 | `r23` | Me Rune | 32 | `r50` | Null Rune | 60 |
 | `r24` | Ru Rune | 34 | | | |
+
+#### 7.3 符文体系（131 种，远超原版 33 种）（表4）
+
+| 编码 | 名称 | 等级 | 编码 | 名称 | 等级 |
+|---|---|---|---|---|---|
 | `r25` | Ta Rune | 35 | | | |
 
 > 编号 `r47` / `r49` 在表中**不存在**，所以 `r01~r50` 实际只有 48 条。
@@ -758,6 +832,11 @@ propertygroups.txt 中 perfect-amethyst-weap：
 | `r51` | El | 11 | `r68` | Ko | 39 |
 | `r52` | Eld | 11 | `r69` | Fal | 41 |
 | `r53` | Tir | 13 | `r70` | Lem | 43 |
+
+#### 7.3 符文体系（131 种，远超原版 33 种）（表5）
+
+| 编码 | 名称 | 等级 | 编码 | 名称 | 等级 |
+|---|---|---|---|---|---|
 | `r54` | Nef | 13 | `r71` | Pul | 45 |
 | `r55` | Eth | 15 | `r72` | Um | 47 |
 | `r56` | Ith | 15 | `r73` | Mal | 49 |
@@ -768,6 +847,11 @@ propertygroups.txt 中 perfect-amethyst-weap：
 | `r61` | Amn | 25 | `r78` | Lo | 59 |
 | `r62` | Sol | 27 | `r79` | Sur | 61 |
 | `r63` | Shael | 29 | `r80` | Ber | 63 |
+
+#### 7.3 符文体系（131 种，远超原版 33 种）（表6）
+
+| 编码 | 名称 | 等级 | 编码 | 名称 | 等级 |
+|---|---|---|---|---|---|
 | `r64` | Dol | 31 | `r81` | Jah | 65 |
 | `r65` | Hel | 33（**等级需求 0**） | `r82` | Cham | 67 |
 | `r66` | Io | 35 | `r83` | Zod | 69 |
@@ -899,6 +983,11 @@ Moon（月）、Fire（火）、Water（水）、Wood（木）、Metal（金）�
 | `runes.txt` | 1243 | 205 KB | 符文之语 |
 | `properties.txt` | 805 | 80 KB | 属性定义 |
 | `propertygroups.txt` | 1412 | 203 KB | 属性组合 |
+
+#### 附：数据表索引（供进一步查询）（表2）
+
+| 数据表 | 行数 | 大小 | 主要内容 |
+|---|---|---|---|
 | `itemstatcost.txt` | 1069 | 104 KB | 属性数值规则 |
 | `cubemain.txt` | 20296 | 4.6 MB | 全部合成配方 |
 | `magicprefix.txt` | 920 | 82 KB | 魔法前缀 |

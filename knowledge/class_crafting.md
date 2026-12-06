@@ -1,4 +1,4 @@
-# ESR 职业制作 Class Crafting
+# 职业制作
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `class-crafting` 页
 数据基线: 本机 mod **3.3.04**

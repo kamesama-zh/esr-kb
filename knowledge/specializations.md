@@ -1,4 +1,6 @@
-# 专精（Specializations）中英对照
+# 专精
+
+> 标题补充：Specializations）中英对照
 
 来源: easternsunresurrected.com/zhCN/specializations.htm（Eastern Sun Resurrected 官方资料库）
 
@@ -27,6 +29,11 @@
 | 宝石灌注（Gem Infusion） | 将一颗完美宝石与一块随机石合成，即可制作一瓶随机辅助药水。（You can craft a random utility potion by transmuting a perfect gem with a randomizing stone.） |
 | 复合协同（Compounded Synergy） | 你身上每有一种不同的药水效果生效，所有药水的效果提高5%。（The effect of all potions is increased by 5% for every different potion effect you have active on you.） |
 | 精明灵药（Savvy Elixirs） | 你有25%的几率获得辅助药水的效果而不消耗它。（You have a 25% chance to gain the effects of an utility potion without consuming it.） |
+
+#### 炼金术士（Alchemist）（表2）
+
+| 天赋 | 效果 |
+|---|---|
 | 无尽药瓶（Endless Vials） | 生命或法力已满时，治疗和法力药水的效果不再结束。（Healing and mana potions’ effects no longer expire when at full life or mana.） |
 | 炼金卓越（Alchemical Excellence） | 掉落或你制作的辅助药水有25%的几率改为成为更高级的变体。（Utility potions that drop or that you craft have a 25% chance to become a greater variant instead.） |
 | 转生灵药（Elixir of Reincarnation） | 将5块龙石合成，即可制作转生灵药。受到致命伤害时，它会使你的生命和法力完全恢复，并使你获得1秒无敌。冷却时间：300秒。（You can craft Elixir of Reincarnation by transmuting 5 Dragon Stones which brings you back to full life and mana on taking fatal damage and granting you a 1 second invincibility. Usage cooldown: 300 seconds.） |
@@ -47,6 +54,11 @@
 | 无视痛苦（Ignore Pain） | 每件已装备的护甲每有一点耐久度，获得1%的额外基础防御。（Every equipped armor piece gains 1% additional base defense for every point of durability.） |
 | 心头之好（One’s Favorite） | 你已装备武器上所有属性的数值提高10%。（Increase the magnitude of all modifiers on your equipped weapon by 10%.） |
 | 无形精通（Ethereal Mastery） | 已装备的无形武器获得25%的额外基础物理伤害，并且在你装备无形武器时，你获得10%的额外总法术伤害。（Equipped ethereal weapons gain 25% more base physical damage and you gain 10% more total spell damage while you have an ethereal weapon equipped.） |
+
+#### 铁匠（Blacksmith）（表2）
+
+| 天赋 | 效果 |
+|---|---|
 | 坚不可摧（Unbreakable） | 已装备的装备不再损失耐久度，并且你的所有装备每有25点耐久度，你获得1%的总伤害。（Equipped gear no longer loses durability and you gain 1% total damage per 25 durability points across your gear.） |
 | 完美平衡（Perfect Balance） | 近战武器的攻击距离增加3，投射物速度提高25%。（You have 3 additional range with melee weapons and 25% increased projectile speed.） |
 | 真正的大师（True Master） | 你可以对任何武器类型使用任何武器精通代币。（You can use any weapon mastery tokens on any weapon type.） |
@@ -67,6 +79,11 @@
 | 璀璨品质（Brilliant Quality） | 掉落或打造的珠宝有15%的几率使其中一条属性的数值翻倍。（Jewels have a 25% chance to have one of their modifiers double in magnitude.） |
 | 棱镜共鸣（Prismatic Resonance） | 你每镶嵌一颗不同颜色的宝石，宝石的效果提高6%。（Gain 6% increased effect of gems for every gem of a different color you have socketed.） |
 | 共鸣指环（My Precious） | 你的魔法戒指和护身符的属性效果提高25%，稀有戒指和护身符的属性效果提高15%。（You can only wear one ring, but its modifiers are doubled） |
+
+#### 珠宝匠（Jeweler）（表2）
+
+| 天赋 | 效果 |
+|---|---|
 | 传家宝抛光（Hallowed Accessories） | 暗金戒指和护身符的属性效果提高10%。（You can sanctify rings and amulets.） |
 | 宝石匠的精准（Six Peas in a Pod） | 同一装备上每镶嵌一颗相同的宝石，宝石效果提高6%。（Gems gain 6% increased effect for each identical gem socketed in the same item.） |
 | 原初宝石（Primordial Jewels） | 每个珠宝在镶嵌时都会获得其显示的完美宝石的随机属性。（Each jewel gains a random modifier of the perfect gem it displays when socketed.） |
@@ -87,6 +104,11 @@
 | 一人之废（One Man’s Trash） | 魔法护甲和武器会以其出售价值的金币形式掉落。（Magic armor and weapons drop as their sell worth in gold.） |
 | 无形交换（Ethereal Exchange） | 通过优惠券创造的物品有5%的几率变为无形。（Items created by coupons have a 5% chance to turn ethereal.） |
 | 远古发现（Ancient Finds） | 神话暗金物品的掉落几率提高25%。（Increase the drop chance of mythical unique items by 25%.） |
+
+#### 考古学家（Archaeologist）（表2）
+
+| 天赋 | 效果 |
+|---|---|
 | 收藏家版（Collector’s Edition） | 普通优惠券有25%的几率升级为扩展，扩展优惠券有15%的几率升级为精华。（Normal coupons have a 25% chance to upgrade to exceptional and exceptional coupons have a 15% chance to upgrade to elite.） |
 | 纯净成形（Pure Formation） | 碎裂与瑕疵的水晶有2%的几率升级为普通等级。（Chipped and flawed crystals have a 2% chance to upgrade to normal grade.） |
 | 压倒性力量（Power Overwhelming） | 你可以在魔法物品中制作符文之语。你可以像普通稀有度的物品一样为魔法武器和防具打孔。（You can create runewords in magic items. You can socket magic weapons and armor as if they were of normal rarity.） |

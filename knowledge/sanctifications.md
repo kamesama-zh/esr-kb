@@ -1,4 +1,4 @@
-# ESR 圣化（Sanctification） 中英对照
+# 圣化
 
 来源: easternsunresurrected.com 官方 Special Crafting Outcomes 页 (简中页 + 英文页)
 格式: 中文为主, 英文原文附于括号内, 便于中英文检索。

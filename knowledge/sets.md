@@ -1,4 +1,4 @@
-# ESR 套装 (Sets) 中英对照
+# 套装
 
 来源: easternsunresurrected.com 官方数据库 (简体中文页 + 英文页中英对照)
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
@@ -23,7 +23,8 @@
 
 ## 利克索的羽毛（Lixo's Feathers）
 
-- **图片**: items_armor_circlet_faceguard , items_armor_circlet_hachigane
+- **图片**: items_armor_circlet_faceguard
+- **图片**: items_armor_circlet_hachigane
 - **利索的飞翼 面甲 (ci4) 等级 35 / 需求等级 30 赌博物品：哈奇甘 (cix) +15% 攻击评级加成 +0.5 攻击评级提升 (依角色等级而定) +30 以敏捷 工艺点数：(25 to 35)（Lixo's Flight Faceguard (ci4) Lvl 35 / Req Lvl 30 Gamble Item: Hachigane (cix) +15% Bonus to Attack Rating +0.5 to Attack Rating (Based on Character Level) +30 to Dexterity Tinkering Points: (25 to 35)）**
   所有抗性 +30 闪电吸收 +3% （2 件物品） 减少的伤害 5 魔法伤害减少 5 （3 件物品）（All Resists +30 Lightning Absorb +3% (2 items) Damage Reduced by 5 Magic Damage Reduced by 5 (3 items)）
 - **部分套装加成（Partial Set Bonus）**: +1 对弓和弩技能 (Amazon Only) +10 以敏捷 （2 件物品）（+1 to Bow and Crossbow Skills (Amazon Only) +10 to Dexterity (2 items)）
@@ -55,7 +56,8 @@
 
 ## 米莉亚陛下（Milea's Majesty）
 
-- **图片**: items_armor_circlet_diadem , items_armor_circlet_circlet
+- **图片**: items_armor_circlet_diadem
+- **图片**: items_armor_circlet_circlet
 - **米莉亚的王冠 权冠 (ci3) 等级 70 / 需求等级 70 赌博物品：饰环 (ci0) +15% 物理伤害吸取为法力 +15% 物理伤害转化为生命偷取 +30 防御 所有抗性 +30 工艺点数：(25 to 35) 镶孔 (1 to 3)（Milea's Crown Diadem (ci3) Lvl 70 / Req Lvl 70 Gamble Item: Circlet (ci0) +15% Physical Damage Leeched as Mana +15% Physical Damage Leeched as Life +30 Defense All Resists +30 Tinkering Points: (25 to 35) Socketed (1 to 3)）**
   +100 生命 +100 生命值 （2 件物品） 装备时获得等级 15 的 专注 光环 （3 件物品）（+100 to Life +100 to Mana (2 items) Level 15 Concentration Aura When Equipped (3 items)）
 - **部分套装加成（Partial Set Bonus）**: +200% 增强伤害 +500 防御 （2 件物品）（+200% Enhanced Damage +500 Defense (2 items)）
@@ -137,7 +139,9 @@
 - **部分套装加成（Partial Set Bonus）**: 增加最大生命 +20% 物理抗性：+15% （2 件物品）（Increase Maximum Life +20% Physical Resist: +15% (2 items)）
 - **完整套装加成（Full Set Bonus）**: 有 33% 几率在近战攻击时施放 1 级的 收割灵魂 +3 到野蛮人技能等级 +40% 提升攻击速度 +20% 更快的击中恢复 +10 To 附魔 +10 所有属性 所有抗性 +30 +75% 更好的获得魔法物品的机会（33% Chance to Cast Level 1 Reap Souls on Melee Attack +3 to Barbarian Skill Levels +40% Increased Attack Speed +20% Faster Hit Recovery +10 To Enchant +10 to All Attributes All Resists +30 +75% Better Chance of Getting Magic Items）
 
-## 凯恩的破坏手段（Kain's Means of Destruction）
+## 凯恩的破坏手段
+
+> 标题补充：Kain's Means of Destruction
 
 - **图片**: items_weapon_sword_great_sword
 - **血之男爵 大剑 (gsd) 等级 35 / 需求等级 30 赌博物品：大剑 (gsd) +200% 增强伤害 +1.5 对攻击的最大伤害 (依角色等级而定) +12% 物理伤害转化为生命偷取 工艺点数：(25 to 35)（Blood Baron Great Sword (gsd) Lvl 35 / Req Lvl 30 Gamble Item: Great Sword (gsd) +200% Enhanced Damage +1.5 to Maximum Damage to Attacks (Based on Character Level) +12% Physical Damage Leeched as Life Tinkering Points: (25 to 35)）**
@@ -284,7 +288,9 @@
 - **部分套装加成（Partial Set Bonus）**: 恢复生命 +15 恢复法力 +75% （2 件物品） 增加最大生命 +20% 增加最大魔法值 +20% （3 件物品）（Replenish Life +15 Regenerate Mana +75% (2 items) Increase Maximum Life +20% Increase Maximum Mana +20% (3 items)）
 - **完整套装加成（Full Set Bonus）**: 剧毒新星与毒素爆发现在会释放冰寒新星 +5 到死灵法师技能等级 +1 To 元素形态 +3 To 冰寒专精 +20 所有属性 +5% 最大魔法抗性 +5% 所有最大抗性 所有抗性 +40（Poison Nova and Poison Explosion now release cold novas +5 to Necromancer Skill Levels +1 To Elemental Form +3 To Cold Mastery +20 to All Attributes +5% to Maximum Magic Resist +5% to All Maximum Resists All Resists +40）
 
-## 黑暗兄弟会条例（Ordinance of the Dark Brotherhood）
+## 黑暗兄弟会条例
+
+> 标题补充：Ordinance of the Dark Brotherhood
 
 - **图片**: items_armor_helmet_bone_helm
 - **死亡天使的面具 恶魔头骨 (yh9) 等级 70 / 需求等级 70 赌博物品：骨盔 (bhm) 击中时有 5% 几率施展等级 1 寒冷烙印 +600% 提升防御 魔法吸收 +5% 冰冷吸收 +3% 工艺点数：(25 to 35) 镶孔 (1 to 2)（Mask of the Angel of Death Demon Skull (yh9) Lvl 70 / Req Lvl 70 Gamble Item: Bone Helm (bhm) 5% Chance to Cast Level 1 Cold Brand on Striking +600% Enhanced Defense Magic Absorb +5% Cold Absorb +3% Tinkering Points: (25 to 35) Socketed (1 to 2)）**
@@ -377,7 +383,8 @@
 
 ## 歌姬的诡计（Divada's Trickery）
 
-- **图片**: items_armor_circlet_coronet , items_armor_circlet_circlet
+- **图片**: items_armor_circlet_coronet
+- **图片**: items_armor_circlet_circlet
 - **迪瓦达的头饰 冕冠 (ci1) 等级 45 / 需求等级 45 赌博物品：饰环 (ci0) +2 冰霜技能 (Sorceress Only) +1 到女巫技能等级 魔法伤害减少 10 工艺点数：(25 to 35)（Divada's Tiara Coronet (ci1) Lvl 45 / Req Lvl 45 Gamble Item: Circlet (ci0) +2 to Cold Skills (Sorceress Only) +1 to Sorceress Skill Levels Magic Damage Reduced by 10 Tinkering Points: (25 to 35)）**
   +75 防御 冰冷吸收 +8% （2 件物品） 当你杀敌时有 15% 几率施展等级 25 漩涡 （3 件物品）（+75 Defense Cold Absorb +8% (2 items) 15% Chance to Cast Level 25 Whirlpool when you Kill an Enemy (3 items)）
 - **部分套装加成（Partial Set Bonus）**: +20% 更快的奔跑/行走 +20% 更快施法速度 （2 件物品） 当你杀敌时有 10% 几率施展等级 30 冰川之枪 增加最大生命 +25% （3 件物品）（+20% Faster Run/Walk +20% Faster Cast Rate (2 items) 10% Chance to Cast Level 30 Glacial Spike when you Kill an Enemy Increase Maximum Life +25% (3 items)）
@@ -385,7 +392,8 @@
 
 ## 雷斯林的救赎（Raistlin's Salvation）
 
-- **图片**: items_armor_circlet_tiara , items_armor_circlet_hachigane
+- **图片**: items_armor_circlet_tiara
+- **图片**: items_armor_circlet_hachigane
 - **雷斯特林的瞥视 王冠 (ci2) 等级 55 / 需求等级 55 赌博物品：哈奇甘 (cix) -15% 对敌人火焰抗性 +2 防御 (依角色等级而定) 工艺点数：(25 to 35) 镶孔 (1 to 2)（Raistlin's Glance Tiara (ci2) Lvl 55 / Req Lvl 55 Gamble Item: Hachigane (cix) -15% to Enemy Fire Resist +2 Defense (Based on Character Level) Tinkering Points: (25 to 35) Socketed (1 to 2)）**
   -15% 对敌人冰冷抗性 +1 To 物理精通 （2 件物品） -15% 对敌人闪电抗性 +1 To 伤害加深 （3 件物品）（-15% to Enemy Cold Resist +1 To Physical Mastery (2 items) -15% to Enemy Lightning Resist +1 To Amplify Damage (3 items)）
 - **部分套装加成（Partial Set Bonus）**: +60% 更快施法速度 +150 对攻击的最大伤害 （2 件物品） 恢复生命 +20 恢复法力 +60% （3 件物品）（+60% Faster Cast Rate +150 to Maximum Damage to Attacks (2 items) Replenish Life +20 Regenerate Mana +60% (3 items)）
@@ -468,7 +476,8 @@
 
 ## 奥托吕克斯的魔法工具（Kashya's Survival Kit）
 
-- **图片**: items_armor_armor_quilted_armor , items_weapon_bow_short_bow
+- **图片**: items_armor_armor_quilted_armor
+- **图片**: items_weapon_bow_short_bow
 - **奥托吕克斯长袍 绗缝铠甲 (qui) 等级 5 / 需求等级 3 赌博物品：绗缝铠甲 (qui) +30 防御 +5 以敏捷 所有抗性 +10 工艺点数：(25 to 35)（Rogue's Bow-N (merc only) Short Bow (sbw) Lvl 10 / Req Lvl 10 Gamble Item: Short Bow (sbw) +100% Enhanced Damage +1 to Maximum Damage to Attacks (Based on Character Level) +2 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 2.5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +4 防御 (依角色等级而定) +15 以敏捷 （2 件物品） +20% 更快的奔跑/行走 （3 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: 增加最大生命 +10% 增加最大魔法值 +10% （2 件物品）（+1 to All Skills +50 to Life (2 items)）
@@ -476,15 +485,19 @@
 
 ## 阿喀琉斯的优势（Greiz's Desert Pride）
 
-- **图片**: items_armor_glove_gaunlets_h , items_weapon_spear_spetum
+- **图片**: items_armor_glove_gaunlets_h
+- **图片**: items_weapon_spear_spetum
 - **阿喀琉斯之力 护手 (hgl) 等级 25 / 需求等级 20 赌博物品：护手 (hgl) +20% 增强伤害 +20% 提升攻击速度 +20% 攻击评级加成 工艺点数：(25 to 35)（Mercenary's Pike-N (merc only) Spetum (spt) Lvl 20 / Req Lvl 15 Gamble Item: Spetum (spt) +100% Enhanced Damage +1 to Maximum Damage to Attacks (Based on Character Level) +2 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 2.5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +1 对攻击的最大伤害 (依角色等级而定) +1.25 攻击评级提升 (依角色等级而定) （2 件物品） +20% 攻击评级加成 （3 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +20% 致命一击 增加最大生命 +10% （2 件物品）（+1 to All Skills +50 to Life (2 items)）
 - **完整套装加成（Full Set Bonus）**: +2 所有技能加成 +20% 提升攻击速度 +20% 击碎打击几率 所有抗性 +20 物理抗性：+15%（+1 to All Skills +15 to All Attributes Increase Maximum Life +20% +5% to Maximum Magic Resist +5% to All Maximum Resists Damage Reduced by 10 Attacker Takes Damage of 200）
 
-## 暗黑破坏神的终结（Asheara's Iron Wolf Division）
+## 暗黑破坏神的终结
 
-- **图片**: items_armor_helmet_full_helm , items_weapon_sword_broad_sword
+> 标题补充：Asheara's Iron Wolf Division
+
+- **图片**: items_armor_helmet_full_helm
+- **图片**: items_weapon_sword_broad_sword
 - **灵魂头盔 全盔 (fhl) 等级 30 / 需求等级 25 赌博物品：全盔 (fhl) +5% 物理伤害吸取为法力 +5% 物理伤害转化为生命偷取 +3.5 防御 (依角色等级而定) +15 生命值 工艺点数：(25 to 35)（Iron Wolf's Broad Sword-N (merc only) Broad Sword (bsd) Lvl 25 / Req Lvl 20 Gamble Item: Broad Sword (bsd) +20% Faster Cast Rate +20% to Fire Spell Damage +20% to Cold Spell Damage +20% to Lightning Spell Damage Tinkering Points: (25 to 35) Socketed (3)）**
   恢复生命 +15 恢复法力 +45% （2 件物品） +15 生命值 （3 件物品）（+1 to All Skills (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +20% 提升攻击速度 +150% 对恶魔的伤害 （2 件物品） 增加最大生命 +15% 增加最大魔法值 +15% （3 件物品）（+1 to All Skills +50 to Life (2 items)）
@@ -492,7 +505,8 @@
 
 ## 行星的崇拜（Qual-Kehk's Barbaric Gear）
 
-- **图片**: items_armor_helmet_full_helm , items_weapon_sword_bastard_sword
+- **图片**: items_armor_helmet_full_helm
+- **图片**: items_weapon_sword_bastard_sword
 - **萨恩的守护 头盔 (xhl) 等级 40 / 需求等级 35 赌博物品：全盔 (fhl) +100% 提升防御 火焰吸收 +5% 减少的伤害 20 魔法伤害减少 20 工艺点数：(25 to 35)（Barbarian's Point-N (merc only) Bastard Sword (bsw) Lvl 30 / Req Lvl 25 Gamble Item: Bastard Sword (bsw) +100% Enhanced Damage +1 to Maximum Damage to Attacks (Based on Character Level) +2 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 2.5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   冰冷吸收 +5% （2 件物品） 闪电吸收 +5% （3 件物品） 所有抗性 +40 （4 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: 增加最大生命 +15% 增加最大魔法值 +15% （2 件物品） +50% 增强伤害 无法被冰冻 （3 件物品）（+1 to All Skills +50 to Life (2 items)）
@@ -508,23 +522,30 @@
 
 ## 牧羊人的喜悦（Greiz's Desert Pride）
 
-- **图片**: items_weapon_staff_gnarled_staff , items_weapon_spear_spetum
+- **图片**: items_weapon_staff_gnarled_staff
+- **图片**: items_weapon_spear_spetum
 - **幽谷之杖 石化法杖 (1cs) 等级 65 / 需求等级 60 赌博物品：扭曲法杖 (cst) +300% 增强伤害 +50% 提升攻击速度 -50% 目标防御 +100% 提升防御 工艺点数：(25 to 35) 镶孔 (1 to 2)（Mercenary's Pike-NM (merc only) Yari (9st) Lvl 45 / Req Lvl 35 Gamble Item: Spetum (spt) +150% Enhanced Damage +1.25 to Maximum Damage to Attacks (Based on Character Level) +3 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +6 To 召唤灰熊 +5 To 召唤骷髅王 （2 件物品） 击中时有 5% 几率施展等级 45 静电力场 +4 To 自然之灵 （3 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +150% 从怪物身上获得额外金币 +150% 更好的获得魔法物品的机会 （2 件物品）（+1 to All Skills +75 to Life (2 items)）
 - **完整套装加成（Full Set Bonus）**: +20% 召唤伤害属性总倍数 +5 所有技能加成 +2 对攻击的最大伤害 (依角色等级而定) +3 To 不死狂热 +3 To 野性召唤 +150 生命 +150 生命值 物理抗性：+30%（+2 to All Skills +20 to All Attributes Increase Maximum Life +20% +7% to Maximum Magic Resist +7% to All Maximum Resists Damage Reduced by 15 Attacker Takes Damage of 400）
 
-## 塔塞尔霍夫的旅行装备（Asheara's Iron Wolf Division）
+## 塔塞尔霍夫的旅行装备
 
-- **图片**: items_armor_armor_elven_chain , items_weapon_sword_broad_sword
+> 标题补充：Asheara's Iron Wolf Division
+
+- **图片**: items_armor_armor_elven_chain
+- **图片**: items_weapon_sword_broad_sword
 - **塔索霍夫的紧身上衣 林间锁链 (ylv) 等级 80 / 需求等级 70 赌博物品：精灵链甲 (elv) +150% 增强伤害 被击中时有 5% 几率施展等级 30 气旋护甲 被击中时有 5% 几率施展等级 30 骸骨护甲 被击中时有 5% 几率施展等级 30 心灵护盾 +150% 提升防御 +30 生命值 工艺点数：(25 to 35) 镶孔 (1 to 4)（Iron Wolf's Broad Sword-NM (merc only) Battle Sword (9bs) Lvl 50 / Req Lvl 40 Gamble Item: Broad Sword (bsd) +20% Faster Cast Rate +20% to Fire Spell Damage +20% to Cold Spell Damage +20% to Lightning Spell Damage Tinkering Points: (25 to 35) Socketed (3)）**
   +75% 从怪物身上获得额外金币 +75% 更好的获得魔法物品的机会 （2 件物品） 忽略目标的防御 （3 件物品）（+1 to All Skills (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +25 生命值 +25 生命值 （2 件物品）（+1 to All Skills +75 to Life (2 items)）
 - **完整套装加成（Full Set Bonus）**: +3 所有技能加成 +20% 更快施法速度 +40% 更快的击中恢复 +400 防御 所有抗性 +50 找到物品数量提高 +20% +100% 从怪物身上获得额外金币 +100% 更好的获得魔法物品的机会（+2 to All Skills +2 To Fire Mastery +1 To Lightning Mastery +1 To Cold Mastery Increase Maximum Life +25% +7% to Maximum Magic Resist +7% to All Maximum Resists Damage Reduced by 15）
 
-## 卡夏的生存工具包（Qual-Kehk's Barbaric Gear）
+## 卡夏的生存工具包
 
-- **图片**: items_weapon_bow_short_bow , items_weapon_sword_bastard_sword
+> 标题补充：Qual-Kehk's Barbaric Gear
+
+- **图片**: items_weapon_bow_short_bow
+- **图片**: items_weapon_sword_bastard_sword
 - **盗贼之弓-N(仅佣兵) 短弓 (sbw) 等级 10 / 需求等级 10 赌博物品：短弓 (sbw) +100% 增强伤害 +1 对攻击的最大伤害 (依角色等级而定) +2 攻击评级提升 (依角色等级而定) +0.5% 击碎打击几率 (依角色等级而定) +0.5% 致命一击 (依角色等级而定) 攻击者反伤：2.5 (依角色等级而定) 工艺点数：(25 to 35) 镶孔 (3)（Barbarian's Point-NM (merc only) Gothic Sword (9b9) Lvl 55 / Req Lvl 45 Gamble Item: Bastard Sword (bsw) +150% Enhanced Damage +1.25 to Maximum Damage to Attacks (Based on Character Level) +3 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +150% 增强伤害 （2 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +1 所有技能加成 +50 生命 （2 件物品）（+1 to All Skills +75 to Life (2 items)）
@@ -532,7 +553,8 @@
 
 ## 格雷兹的沙漠骄傲（Kashya's Survival Kit）
 
-- **图片**: items_weapon_spear_spetum , items_weapon_bow_short_bow
+- **图片**: items_weapon_spear_spetum
+- **图片**: items_weapon_bow_short_bow
 - **佣兵长矛-N(仅佣兵) 长矛 (spt) 等级 20 / 需求等级 15 赌博物品：长矛 (spt) +100% 增强伤害 +1 对攻击的最大伤害 (依角色等级而定) +2 攻击评级提升 (依角色等级而定) +0.5% 击碎打击几率 (依角色等级而定) +0.5% 致命一击 (依角色等级而定) 攻击者反伤：2.5 (依角色等级而定) 工艺点数：(25 to 35) 镶孔 (3)（Rogue's Bow-H (merc only) Spiderwoven Bow (1sb) Lvl 60 / Req Lvl 50 Gamble Item: Short Bow (sbw) +200% Enhanced Damage +1.5 to Maximum Damage to Attacks (Based on Character Level) +4 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 7.5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +150% 增强伤害 （2 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +1 所有技能加成 +50 生命 （2 件物品）（+1 to All Skills +100 to Life (2 items)）
@@ -540,23 +562,30 @@
 
 ## 艾席拉的铁狼师（Greiz's Desert Pride）
 
-- **图片**: items_weapon_sword_broad_sword , items_weapon_spear_spetum
+- **图片**: items_weapon_sword_broad_sword
+- **图片**: items_weapon_spear_spetum
 - **铁狼的宽剑-N(仅佣兵) 宽剑 (bsd) 等级 25 / 需求等级 20 赌博物品：宽剑 (bsd) +20% 更快施法速度 +20% 火焰法术伤害 +20% 冰冷法术伤害 +20% 对闪电法术伤害 工艺点数：(25 to 35) 镶孔 (3)（Mercenary's Pike-H (merc only) Ranseur (0st) Lvl 70 / Req Lvl 55 Gamble Item: Spetum (spt) +200% Enhanced Damage +1.5 to Maximum Damage to Attacks (Based on Character Level) +4 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 7.5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +1 所有技能加成 （2 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +1 所有技能加成 +50 生命 （2 件物品）（+1 to All Skills +100 to Life (2 items)）
 - **完整套装加成（Full Set Bonus）**: +1 所有技能加成 +1 To 火焰专精 +1 To 闪电专精 +1 To 冰寒专精 增加最大生命 +25% +5% 最大魔法抗性 +5% 所有最大抗性 减少的伤害 10（+3 to All Skills +25 to All Attributes Increase Maximum Life +20% +10% to Maximum Magic Resist +10% to All Maximum Resists Damage Reduced by 20 Attacker Takes Damage of 600）
 
-## 夸尔凯克的野蛮装备（Asheara's Iron Wolf Division）
+## 夸尔凯克的野蛮装备
 
-- **图片**: items_weapon_sword_bastard_sword , items_weapon_sword_broad_sword
+> 标题补充：Asheara's Iron Wolf Division
+
+- **图片**: items_weapon_sword_bastard_sword
+- **图片**: items_weapon_sword_broad_sword
 - **野蛮人尖刺-N(仅佣兵) 混合剑 (bsw) 等级 30 / 需求等级 25 赌博物品：混合剑 (bsw) +100% 增强伤害 +1 对攻击的最大伤害 (依角色等级而定) +2 攻击评级提升 (依角色等级而定) +0.5% 击碎打击几率 (依角色等级而定) +0.5% 致命一击 (依角色等级而定) 攻击者反伤：2.5 (依角色等级而定) 工艺点数：(25 to 35) 镶孔 (3)（Iron Wolf's Broad Sword-H (merc only) Viking Sword (0bs) Lvl 75 / Req Lvl 60 Gamble Item: Broad Sword (bsd) +20% Faster Cast Rate +20% to Fire Spell Damage +20% to Cold Spell Damage +20% to Lightning Spell Damage Tinkering Points: (25 to 35) Socketed (3)）**
   +150% 增强伤害 （2 件物品）（+1 to All Skills (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +1 所有技能加成 +50 生命 （2 件物品）（+1 to All Skills +100 to Life (2 items)）
 - **完整套装加成（Full Set Bonus）**: +1 所有技能加成 +15 所有属性 增加最大生命 +20% +5% 最大魔法抗性 +5% 所有最大抗性 减少的伤害 10 攻击者反伤：200（+3 to All Skills +3 To Fire Mastery +1 To Lightning Mastery +1 To Cold Mastery Increase Maximum Life +25% +10% to Maximum Magic Resist +10% to All Maximum Resists Damage Reduced by 20）
 
-## 卡夏的生存工具包（Qual-Kehk's Barbaric Gear）
+## 卡夏的生存工具包
 
-- **图片**: items_weapon_bow_short_bow , items_weapon_sword_bastard_sword
+> 标题补充：Qual-Kehk's Barbaric Gear
+
+- **图片**: items_weapon_bow_short_bow
+- **图片**: items_weapon_sword_bastard_sword
 - **盗贼之弓-NM(仅佣兵) 边缘弓 (8sb) 等级 35 / 需求等级 30 赌博物品：短弓 (sbw) +150% 增强伤害 +1.25 对攻击的最大伤害 (依角色等级而定) +3 攻击评级提升 (依角色等级而定) +0.5% 击碎打击几率 (依角色等级而定) +0.5% 致命一击 (依角色等级而定) 攻击者反伤：5 (依角色等级而定) 工艺点数：(25 to 35) 镶孔 (3)（Barbarian's Point-H (merc only) Dark Sword (0b0) Lvl 80 / Req Lvl 65 Gamble Item: Bastard Sword (bsw) +200% Enhanced Damage +1.5 to Maximum Damage to Attacks (Based on Character Level) +4 to Attack Rating (Based on Character Level) +0.5% Chance of Crushing Blow (Based on Character Level) +0.5% Deadly Strike (Based on Character Level) Attacker Takes Damage of 7.5 (Based on Character Level) Tinkering Points: (25 to 35) Socketed (3)）**
   +150% 增强伤害 （2 件物品）（+150% Enhanced Damage (2 items)）
 - **部分套装加成（Partial Set Bonus）**: +1 所有技能加成 +75 生命 （2 件物品）（+1 to All Skills +100 to Life (2 items)）

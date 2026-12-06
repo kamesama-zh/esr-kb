@@ -1,4 +1,4 @@
-# ESR 套装图文总表
+# 套装图文总表
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `set-items` 页
 数据基线: 本机 mod **3.3.04**
@@ -25,6 +25,11 @@
 | Druid | 32 |
 | Warlock | 32 |
 | Hireling | 51 |
+
+#### 总览（共 342 件部件）（表2）
+
+| 分类 | 件数 |
+|---|---|
 | **合计** | **342** |
 
 ## Generic（40 件）
@@ -717,6 +722,11 @@
 | **Iron Wolf's Guard** | Dragon Shield | 40 | Iron Wolf's Guard Nightmare<br>+30% Faster Hit Recovery<br>+150% Enhanced Defense<br>Attacker Takes Damage of 400<br>Tinkering Points: (25 to 35)<br>Socketed (3)<br>(2 Items)<br>+1 to All Skills<br>Required Level: 40 | `items_armor_shield_iron_wolf_shield` |
 | **Iron Wolf's Broad Sword** | Viking Sword | 60 | Iron Wolf's Broad Sword Hell<br>+20% Faster Cast Rate<br>+20% to Fire Spell Damage<br>+20% to Cold Spell Damage<br>+20% to Lightning Spell Damage<br>Tinkering Points: (25 to 35)<br>Socketed (3)<br>(2 Items)<br>+1 to All Skills<br>Required Level: 60 | `items_weapon_sword_griswolds_edge` |
 | **Iron Wolf's Robes** | Chain Shirt | 60 | Iron Wolf's Robes Hell<br>Slain Monsters Rest in Peace<br>+500% Enhanced Defense<br>Cold Resist +1.5% (Based on Character Level)<br>Lightning Resist +1.5% (Based on Character Level)<br>Fire Resist +1.5% (Based on Character Level)<br>Poison Resist +1.5% (Based on Character Level)<br>Tinkering Points: (25 to 35)<br>Socketed (3)<br>(2 Items)<br>+200% Enhanced Defense<br>Required Level: 60 | `items_armor_armor_robe` |
+
+#### Asheara's Iron Wolf Division（12 件）（表2）
+
+| 部件 | 底材 | 需求等级 | 属性 | 示例图 |
+|---|---|---|---|---|
 | **Iron Wolf's Coif** | Tusk Helm | 60 | Iron Wolf's Coif Hell<br>+1 to All Skills<br>+4.5 to Life (Based on Character Level)<br>Replenish Life +25<br>Tinkering Points: (25 to 35)<br>Socketed (2)<br>(2 Items)<br>+300 Defense<br>Required Level: 60 | `items_armor_helmet_coif_of_glory` |
 | **Iron Wolf's Guard** | Military Shield | 60 | Iron Wolf's Guard Hell<br>+30% Faster Hit Recovery<br>+200% Enhanced Defense<br>Attacker Takes Damage of 600<br>Tinkering Points: (25 to 35)<br>Socketed (3)<br>(2 Items)<br>+1 to All Skills<br>Required Level: 60 | `items_armor_shield_iron_wolf_shield` |
 
@@ -776,5 +786,10 @@
 | **Qual-Kehk's Barbaric Gear** | — | — | Set bonus<br>Qual-Kehk's Barbaric Gear<br>Partial Set Bonus<br>+1 to All Skills<br>+75 to Life<br>(2 items)<br>Full Set Bonus<br>+2 to All Skills<br>+20 to All Attributes<br>Increase Maximum Life +20%<br>+7% to Maximum Magic Resist<br>+7% to All Maximum Resists<br>Damage Reduced by 15<br>Attacker Takes Damage of 400 | `items_misc_shard_bulkathos_nightmare` |
 | **Kashya's Survival Kit** | — | — | Set bonus<br>Kashya's Survival Kit<br>Partial Set Bonus<br>+1 to All Skills<br>+100 to Life<br>(2 items)<br>Full Set Bonus<br>+3 to All Skills<br>+25 to All Attributes<br>Increase Maximum Life +30%<br>+10% to Maximum Magic Resist<br>+10% to All Maximum Resists<br>Damage Reduced by 20<br>Attacker Takes Damage of 600 | `items_misc_shard_bulkathos_nightmare` |
 | **Greiz's Desert Pride** | — | — | Set bonus<br>Greiz's Desert Pride<br>Partial Set Bonus<br>+1 to All Skills<br>+100 to Life<br>(2 items)<br>Full Set Bonus<br>+3 to All Skills<br>+25 to All Attributes<br>Increase Maximum Life +20%<br>+10% to Maximum Magic Resist<br>+10% to All Maximum Resists<br>Damage Reduced by 20<br>Attacker Takes Damage of 600 | `items_misc_shard_bulkathos_nightmare` |
+
+#### （未标注套装）（12 件）（表2）
+
+| 部件 | 底材 | 需求等级 | 属性 | 示例图 |
+|---|---|---|---|---|
 | **Asheara's Iron Wolf Division** | — | — | Set bonus<br>Asheara's Iron Wolf Division<br>Partial Set Bonus<br>+1 to All Skills<br>+100 to Life<br>(2 items)<br>Full Set Bonus<br>+3 to All Skills<br>+3 To Fire Mastery<br>+1 To Lightning Mastery<br>+1 To Cold Mastery<br>Increase Maximum Life +25%<br>+10% to Maximum Magic Resist<br>+10% to All Maximum Resists<br>Damage Reduced by 20 | `items_misc_shard_bulkathos_nightmare` |
 | **Qual-Kehk's Barbaric Gear** | — | — | Set bonus<br>Qual-Kehk's Barbaric Gear<br>Partial Set Bonus<br>+1 to All Skills<br>+100 to Life<br>(2 items)<br>Full Set Bonus<br>+3 to All Skills<br>+25 to All Attributes<br>Increase Maximum Life +20%<br>+10% to Maximum Magic Resist<br>+10% to All Maximum Resists<br>Damage Reduced by 20<br>Attacker Takes Damage of 600 | `items_misc_shard_bulkathos_nightmare` |

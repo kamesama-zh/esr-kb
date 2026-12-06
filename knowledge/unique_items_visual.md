@@ -1,4 +1,4 @@
-# ESR 独特装备图文总表
+# 独特装备图文总表
 
 来源: 本机 `esr-wiki-overlay` 插件的 `wiki-data.txt`（游戏内 Wiki 全量数据，18 页 / 153 条目 / 4632 个物品块）
 数据基线: 本机 mod **3.3.04**
@@ -37,6 +37,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | 手套 | 31 |
 | 戒指 | 43 |
 | 项链 | 44 |
+
+#### 总览（共 1106 件）（表2）
+
+| 分类 | 件数 |
+|---|---|
 | 珠宝 | 17 |
 | 咒符 | 9 |
 | 箭袋 | 14 |
@@ -48,8 +53,7 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 
 > 底材：Mythical Demonic Wand ｜ 需求等级：90
 
-图片：`mythical_mephistoswill`
-
+- **图片**: mythical_mephistoswill
 ```
 You can no longer raise Skeleton Warriors
 You can Raise +100-150% More Skeletal Mages
@@ -69,8 +73,7 @@ Damage Reduced by 50-60
 
 > 底材：Mythical Seraphic Scepter ｜ 需求等级：90
 
-图片：`mythical_inariusrodofinfinitethought`
-
+- **图片**: mythical_inariusrodofinfinitethought
 ```
 Your Holy Auras have a 25% chance to crit for
 1% more total damage per 50 energy
@@ -92,8 +95,7 @@ Socketed 1-2
 
 > 底材：Mythical Celestial Scepter ｜ 需求等级：90
 
-图片：`mythical_luxaeternahopeofdawn`
-
+- **图片**: mythical_luxaeternahopeofdawn
 ```
 25% Chance to Cast Level 60 Starfall on Casting a Skill
 Level 20-30 Redemption Aura When Equipped
@@ -112,8 +114,7 @@ Level 20-30 Redemption Aura When Equipped
 
 > 底材：Mythical Titan's Maul ｜ 需求等级：90
 
-图片：`mythical_mjolnir`
-
+- **图片**: mythical_mjolnir
 ```
 Gain 3 Maximum Lightning Damage per 1 Strength
 Adds 1-5000 Lightning Damage to Attacks
@@ -134,8 +135,7 @@ Requirements +500%
 
 > 底材：Mythical Rapier ｜ 需求等级：90
 
-图片：`mythical_natalyasbloodiedexecutioner`
-
+- **图片**: mythical_natalyasbloodiedexecutioner
 ```
 Adds 1%-150% Bleed Damage over %.2f seconds
 25% Chance to Cast Level 40 Blink Strike when you Kill an Enemy
@@ -155,8 +155,7 @@ Damage Reduced by 50-60
 
 > 底材：Mythical Balanced Dagger ｜ 需求等级：90
 
-图片：`mythical_talrashasfinalwhisper`
-
+- **图片**: mythical_talrashasfinalwhisper
 ```
 Adds 3-4 Fire, 2-5 Cold, 1-7 Lightning Damage to Attacks per 4 Dexterity
 Cloak of Shadows now pierces elemental instead of physical resist at double effectiveness
@@ -176,8 +175,7 @@ Cloak of Shadows now pierces elemental instead of physical resist at double effe
 
 > 底材：Mythical Arcane Staff ｜ 需求等级：90
 
-图片：`mythical_monkeykingsbar`
-
+- **图片**: mythical_monkeykingsbar
 ```
 +200-300% Enhanced Damage
 Adds 400%-500% Bleed Damage over %.2f seconds
@@ -199,8 +197,7 @@ Adds 400%-500% Bleed Damage over %.2f seconds
 
 > 底材：Mythical Marksman Bow ｜ 需求等级：90
 
-图片：`mythical_doomfletchsprism`
-
+- **图片**: mythical_doomfletchsprism
 ```
 Gain 25% of Physical Damage as Extra Damage of each Element
 Your elemental damage can now crit
@@ -219,8 +216,7 @@ Your elemental damage can now crit
 
 > 底材：Mythical Odysseus Crossbow ｜ 需求等级：90
 
-图片：`mythical_burizadokyanon`
-
+- **图片**: mythical_burizadokyanon
 ```
 Adds 2000-3000 Cold Damage to Attacks over 40 Seconds
 +75-100% Total Crossbow Damage
@@ -241,8 +237,7 @@ Adds 2000-3000 Cold Damage to Attacks over 40 Seconds
 
 > 底材：Mythical Scissors Suwayyah ｜ 需求等级：90
 
-图片：`mythical_durielsclawsoffesteringagony`
-
+- **图片**: mythical_durielsclawsoffesteringagony
 ```
 2% Chance to Cast Level 60 Blades of Ice Discharge on Striking
 17% Chance to Cast Level 1 Execute Discharge on Melee Attack
@@ -263,8 +258,7 @@ Level 30-50 Holy Freeze Aura When Equipped
 
 > 底材：Mythical Dimensional Shard ｜ 需求等级：90
 
-图片：`mythical_imperiusundyingwrath`
-
+- **图片**: mythical_imperiusundyingwrath
 ```
 You have a 25% chance to gain 1% Lightning Spell Damage per 100 Strength when Taking Damage for 5 Seconds
 This effect can stack up to 25 times
@@ -284,8 +278,7 @@ Increase Maximum Mana +40-50%
 
 > 底材：Mythical Ceremonial Dagger ｜ 需求等级：90
 
-图片：`mythical_rathmaseternalreign`
-
+- **图片**: mythical_rathmaseternalreign
 ```
 If you have at least 1000 vitality, your Raised Skeletons
 and your Summoned Skeleton King can use Empowered Poison Weapon
@@ -306,8 +299,7 @@ Physical Resist: +15-20%
 
 > 底材：Mythical Soul Destroyer ｜ 需求等级：90
 
-图片：`mythical_thegrimreapersharvester`
-
+- **图片**: mythical_thegrimreapersharvester
 ```
 15% additional Physical Damage and 5% Summon Damage per Level
 Undead Frenzy has 0 Cooldown and Reap Souls now provides
@@ -332,8 +324,7 @@ Curse Duration Reduced by 100%
 
 > 底材：Mythical Magic Blade ｜ 需求等级：90
 
-图片：`mythical_mephistosnightmare`
-
+- **图片**: mythical_mephistosnightmare
 ```
 With at least 1000% Fire, Cold and Lightning Resists Combined
 this weapon can summon up to five times more Hydras.
@@ -353,8 +344,7 @@ Physical Resist: +20-30%
 
 > 底材：Mythical Petrified Staff ｜ 需求等级：90
 
-图片：`mythical_thetriunesharbingerofapocalypse`
-
+- **图片**: mythical_thetriunesharbingerofapocalypse
 ```
 This item can be corrupted up to 10 times
 Increase the Triumvirate Orb's damage by 10% for every corruption
@@ -382,8 +372,7 @@ Fire Resist +50-75%
 
 > 底材：Mythical Ancient Bow ｜ 需求等级：90
 
-图片：`mythical_orion`
-
+- **图片**: mythical_orion
 ```
 Attacks have a 10% chance to deal three times more total damage
 3% Chance to Cast Level 60 Lightning Flash on Striking
@@ -403,8 +392,7 @@ Attacks have a 10% chance to deal three times more total damage
 
 > 底材：Mythical Matriarchal Javelin ｜ 需求等级：90
 
-图片：`mythical_athuluasfinalhunt`
-
+- **图片**: mythical_athuluasfinalhunt
 ```
 Pyre, Frost, Plague Javelin and Lightning Fury fire
 twice as many javelins when below 33% Life
@@ -423,8 +411,7 @@ Elemental Absorb 2-3%
 
 > 底材：Mythical Whale Hunter ｜ 需求等级：90
 
-图片：`mythical_rathmasendlesslybleedingspine`
-
+- **图片**: mythical_rathmasendlesslybleedingspine
 ```
 Each stack of Blood Empowerment grants 10 Maximum Damage, 2% Attack Speed
 and 2% Life Steal at the cost of 10 Life per second per stack. Lasts 3 seconds
@@ -448,8 +435,7 @@ Curse Duration Reduced by 40-50%
 
 > 底材：Mythical Ancient Shards ｜ 需求等级：90
 
-图片：`mythical_yaeriuscelestialbeacon`
-
+- **图片**: mythical_yaeriuscelestialbeacon
 ```
 You have a small chance to summon Light's Fiery Beacons on the battlefield on hitting an enemy
 that grant 15% Total Physical Attack Damage and 15% Maximum Life when you pick them up
@@ -470,8 +456,7 @@ Attacks Ignore All Resists of Demons
 
 > 底材：Mythical Shillelagh ｜ 需求等级：90
 
-图片：`mythical_ancienttotemofscosglen`
-
+- **图片**: mythical_ancienttotemofscosglen
 ```
 Every 5 attacks, you gain Resonance with a specific element, empowering the element and
 making Flameburst, Twister or Frozen Blast fire three times more projectiles, respectively
@@ -493,8 +478,7 @@ All Resists +40-60
 
 > 底材：Mythical Celestial Sword ｜ 需求等级：90
 
-图片：`mythical_eldruinexcaliburofthelight`
-
+- **图片**: mythical_eldruinexcaliburofthelight
 ```
 Holy skills triggered by El'Druin deal Weapon Damage as Magic Damage
 Gain 25% Enhanced Damage for every point of Light Radius
@@ -516,8 +500,7 @@ Physical Resist: +15-30%
 
 > 底材：Mythical Mage Staff ｜ 需求等级：90
 
-图片：`mythical_orpheuspillarofhope`
-
+- **图片**: mythical_orpheuspillarofhope
 ```
 Each Stack of Underworld Empowerment grants 5%
 Poison, Magic and Physical Spell Damage for 2 seconds
@@ -537,8 +520,7 @@ Magic Damage Reduced by 50
 
 > 底材：Mythical Katana ｜ 需求等级：90
 
-图片：`mythical_tsukuyomisdyinglight`
-
+- **图片**: mythical_tsukuyomisdyinglight
 ```
 Attacks have a 3% chance to deal five times more total damage
 +200-300% Enhanced Damage
@@ -558,8 +540,7 @@ Magic Resist +10-20%
 
 > 底材：Mythical Arreat's Hatchet ｜ 需求等级：90
 
-图片：`mythical_voidcrescentofathousandcuts`
-
+- **图片**: mythical_voidcrescentofathousandcuts
 ```
 Each stack of Spectral Maim reduces the enemy Magic Resists by 0.2%
 and makes them take 5 Additional Physical Damage for 1 second
@@ -582,8 +563,7 @@ Curse Duration Reduced by 40-50%
 
 > 底材：Mythical Kagekiri ｜ 需求等级：90
 
-图片：`mythical_baalsvilewhisper`
-
+- **图片**: mythical_baalsvilewhisper
 ```
 Gain 1% Cold Spell Damage per 50 Dexterity
 Adds 2000-3000 Cold Damage to Attacks over 20 Seconds
@@ -602,8 +582,7 @@ Adds 2000-3000 Cold Damage to Attacks over 20 Seconds
 
 > 底材：Mythical Abyssal Blade ｜ 需求等级：90
 
-图片：`mythical_voidforge`
-
+- **图片**: mythical_voidforge
 ```
 Gain 100% of physical damage as extra damage of a random
 element between fire, cold and lightning
@@ -620,8 +599,7 @@ Increase Maximum Life +30-40%
 
 > 底材：Mythical Hemp Band ｜ 需求等级：90
 
-图片：`mythical_headhunter`
-
+- **图片**: mythical_headhunter
 ```
 2% Chance to Cast Level 1 Trophy of Speed when you Kill an Enemy
 2% Chance to Cast Level 1 Trophy of Physical Damage when you Kill an Enemy
@@ -642,8 +620,7 @@ Increase Maximum Life +25-30%
 
 > 底材：Mythical Dream Spirit ｜ 需求等级：90
 
-图片：`mythical_avatarofnaturesinfusedhorns`
-
+- **图片**: mythical_avatarofnaturesinfusedhorns
 ```
 If you have at least 1000 dexterity, your Wolves can use Pounce
 +1-2 to Non-Unique Summons Limit
@@ -663,8 +640,7 @@ If you have at least 1000 dexterity, your Wolves can use Pounce
 
 > 底材：Mythical Gemstoned Armor ｜ 需求等级：90
 
-图片：`mythical_aegisofcorruption`
-
+- **图片**: mythical_aegisofcorruption
 ```
 If you have 20 Corrupted Items or more Equipped, your Direct Damage
 Spells that have a Base Cooldown have their Total Damage Doubled
@@ -686,8 +662,7 @@ All Resists +50-60
 
 > 底材：Mythical Diadem ｜ 需求等级：90
 
-图片：`mythical_tathametsawakening`
-
+- **图片**: mythical_tathametsawakening
 ```
 Your Teleport now automatically casts Elemental Nova on use
 Elemental Novas cast this way count as being attuned to all elements,
@@ -707,8 +682,7 @@ Socketed 0-2
 
 > 底材：Mythical Diadem ｜ 需求等级：90
 
-图片：`mythical_tathametsawakening`
-
+- **图片**: mythical_tathametsawakening
 ```
 Your Teleport now automatically casts Elemental Nova on use
 Elemental Novas cast this way count as being attuned to all elements,
@@ -728,8 +702,7 @@ Socketed 0-2
 
 > 底材：Mythical Diadem ｜ 需求等级：90
 
-图片：`mythical_tathametsawakening`
-
+- **图片**: mythical_tathametsawakening
 ```
 Your Teleport now automatically casts Elemental Nova on use
 Elemental Novas cast this way count as being attuned to all elements,
@@ -749,8 +722,7 @@ Socketed 0-2
 
 > 底材：Mythical Light Plate ｜ 需求等级：90
 
-图片：`mythical_thesoulengine`
-
+- **图片**: mythical_thesoulengine
 ```
 You are immune to poison
 Your maximum life is 1
@@ -770,8 +742,7 @@ Increase Maximum Mana +30-50%
 
 > 底材：Amulet ｜ 需求等级：90
 
-图片：`mythical_mythicalhighlordswrath`
-
+- **图片**: mythical_mythicalhighlordswrath
 ```
 You have 10% chance to deal three times more total damage
 +2 to All Skills
@@ -788,8 +759,7 @@ Physical Resist: +10-15%
 
 > 底材：Ring ｜ 需求等级：90
 
-图片：`mythical_thetiesthatbind`
-
+- **图片**: mythical_thetiesthatbind
 ```
 Wearing two different The Ties That Bind variants
 causes their properties to double in magnitude
@@ -806,8 +776,7 @@ Fire Resist +50%
 
 > 底材：Amulet ｜ 需求等级：90
 
-图片：`mythical_vesselofsouls`
-
+- **图片**: mythical_vesselofsouls
 ```
 A mysterious force emanates from within, you can hear the trapped souls...
 Souls Remaining: 2000
@@ -831,8 +800,7 @@ Cannot Be Frozen
 
 > 底材：Jewel ｜ 需求等级：60
 
-图片：`mythical_emberofcreation`
-
+- **图片**: mythical_emberofcreation
 ```
 +1 to Random Class Skill
 +20 Level Required
@@ -844,8 +812,7 @@ Cannot Be Frozen
 
 > 底材：Large Charm ｜ 需求等级：90
 
-图片：`mythical_eternalhourglassofthetimelesssands`
-
+- **图片**: mythical_eternalhourglassofthetimelesssands
 ```
 You have a small chance to gain maximum cooldown reduction for 3 seconds on kill
 +1 to All Skills
@@ -861,8 +828,7 @@ You have a small chance to gain maximum cooldown reduction for 3 seconds on kill
 
 > 底材：Amulet ｜ 需求等级：90
 
-图片：`mythical_lichkingsessence`
-
+- **图片**: mythical_lichkingsessence
 ```
 If you have 15 or more Anointed Items, you have 25% chance on kill to gain
 1% Fire Spell Damage and 3-6 Fire Damage to Attacks for every 1% Fire Resist for 3 seconds
@@ -884,8 +850,7 @@ Cannot Be Frozen
 
 > 底材：Mythical Death Blade ｜ 需求等级：90
 
-图片：`mythical_frostmourne`
-
+- **图片**: mythical_frostmourne
 ```
 1% Chance to Cast Level 60 Eternal Winter on Striking
 Indestructible
@@ -907,8 +872,7 @@ Elemental Absorb 8-10%
 
 > 底材：Small Charm ｜ 需求等级：90
 
-图片：`mythical_rathmaseternalskull`
-
+- **图片**: mythical_rathmaseternalskull
 ```
 1% Chance to Cast Level 25 Time Lapse when Struck
 +1 to All Skills
@@ -924,8 +888,7 @@ Curse Duration Reduced by 20-30%
 
 > 底材：Hand Axe ｜ 需求等级：5
 
-图片：`items_weapon_axe_the_gnasher`
-
+- **图片**: items_weapon_axe_the_gnasher
 ```
 +1% Increased Attack Speed (Based on Character Level)
 +1% Enhanced Maximum Damage (Based on Character Level)
@@ -939,8 +902,7 @@ Curse Duration Reduced by 20-30%
 
 > 底材：Axe ｜ 需求等级：9
 
-图片：`items_weapon_axe_deathspade`
-
+- **图片**: items_weapon_axe_deathspade
 ```
 +200-300% Enhanced Damage
 -30% Increased Attack Speed
@@ -954,8 +916,7 @@ Requirements +100%
 
 > 底材：Double Axe ｜ 需求等级：15
 
-图片：`items_weapon_axe_double_axe`
-
+- **图片**: items_weapon_axe_double_axe
 ```
 Attacks Ignore All Resists of the Undead
 Ethereal (Cannot be Repaired)
@@ -974,8 +935,7 @@ Magic Resist +10-20%
 
 > 底材：Military Pick ｜ 需求等级：21
 
-图片：`items_weapon_axe_mindrend`
-
+- **图片**: items_weapon_axe_mindrend
 ```
 15% Chance to Cast Level 10 Thrown Axe on Striking
 +20-30% Faster Run/Walk
@@ -989,8 +949,7 @@ Magic Resist +10-20%
 
 > 底材：War Axe ｜ 需求等级：27
 
-图片：`items_weapon_axe_axe_of_souls`
-
+- **图片**: items_weapon_axe_axe_of_souls
 ```
 25% Chance to Cast Level 5 Wrath of the Ancients on Melee Attack
 Level 5-10 Sanctuary Aura When Equipped
@@ -1006,8 +965,7 @@ Level 5-10 Sanctuary Aura When Equipped
 
 > 底材：Large Axe ｜ 需求等级：8
 
-图片：`items_weapon_axe_large_axe`
-
+- **图片**: items_weapon_axe_large_axe
 ```
 100% Chance to Cast Level 1 Lightning Surge when you Kill an Enemy
 10% Chance to Cast Level 1 Nova when Struck
@@ -1022,8 +980,7 @@ Level 5-10 Sanctuary Aura When Equipped
 
 > 底材：Broad Axe ｜ 需求等级：14
 
-图片：`items_weapon_axe_broad_axe`
-
+- **图片**: items_weapon_axe_broad_axe
 ```
 +170-210% Enhanced Damage
 +10-30% Increased Attack Speed
@@ -1041,8 +998,7 @@ Freezes target +3
 
 > 底材：Battle Axe ｜ 需求等级：19
 
-图片：`items_weapon_axe_the_chieftan`
-
+- **图片**: items_weapon_axe_the_chieftan
 ```
 +50-100% Enhanced Damage
 33% Chance to Cast Level 15 Fury when you Kill an Enemy
@@ -1056,8 +1012,7 @@ Ignore Target's Defense
 
 > 底材：Great Axe ｜ 需求等级：25
 
-图片：`items_weapon_axe_brainhew`
-
+- **图片**: items_weapon_axe_brainhew
 ```
 +80-120% Enhanced Damage
 100% Chance to Cast Level 2 Poison Weapon on Melee Attack
@@ -1073,8 +1028,7 @@ Ignore Target's Defense
 
 > 底材：Giant Axe ｜ 需求等级：29
 
-图片：`items_weapon_axe_giant_axe`
-
+- **图片**: items_weapon_axe_giant_axe
 ```
 +150-225% Enhanced Damage
 5% Chance to Cast Level 8 Amplify Damage on Striking
@@ -1089,8 +1043,7 @@ Repairs 1 durability in 10 seconds
 
 > 底材：Hatchet ｜ 需求等级：36
 
-图片：`items_weapon_axe_the_gnasher`
-
+- **图片**: items_weapon_axe_the_gnasher
 ```
 Adds 300-500 Fire Damage to Attacks
 Adds 300-500 Lightning Damage to Attacks
@@ -1109,8 +1062,7 @@ All Resists +15-45
 
 > 底材：Cleaver ｜ 需求等级：39
 
-图片：`items_weapon_axe_deathspade`
-
+- **图片**: items_weapon_axe_deathspade
 ```
 +180-230% Enhanced Damage
 100% Chance to Cast Level 1 Fury on Melee Attack
@@ -1127,8 +1079,7 @@ Ignore Target's Defense
 
 > 底材：Twin Axe ｜ 需求等级：43
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 Adds 300-500 Fire Damage to Attacks
 Adds 1-800 Lightning Damage to Attacks
@@ -1143,8 +1094,7 @@ Adds 1-800 Lightning Damage to Attacks
 
 > 底材：Crowbill ｜ 需求等级：45
 
-图片：`items_weapon_axe_mindrend`
-
+- **图片**: items_weapon_axe_mindrend
 ```
 +500% Enhanced Damage
 25% Chance to Cast Level 20 Spike Nova when you Kill an Enemy
@@ -1161,8 +1111,7 @@ Requirements +300%
 
 > 底材：Naga ｜ 需求等级：48
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 Adds 50%-100% Bleed Damage over %.2f seconds
 50% Chance to Cast Level 20 Thrown Axe on Striking
@@ -1177,8 +1126,7 @@ Adds 50%-100% Bleed Damage over %.2f seconds
 
 > 底材：Military Axe ｜ 需求等级：35
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 +150-225% Enhanced Damage
 +40-60% Increased Attack Speed
@@ -1195,8 +1143,7 @@ Adds 50%-100% Bleed Damage over %.2f seconds
 
 > 底材：Bearded Axe ｜ 需求等级：39
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 You gain +1 to maximum damage for every 50 maximum life
 Weapon Mastery (Ritualistic Dagger Variant)
@@ -1213,8 +1160,7 @@ Weapon Mastery (Ritualistic Dagger Variant)
 
 > 底材：Tabar ｜ 需求等级：41
 
-图片：`items_weapon_axe_stormrider`
-
+- **图片**: items_weapon_axe_stormrider
 ```
 +200-300% Enhanced Damage
 33% Chance to Cast Level 40 Sigil: Lethargy on Melee Attack
@@ -1230,8 +1176,7 @@ Weapon Mastery (Ritualistic Dagger Variant)
 
 > 底材：Gothic Axe ｜ 需求等级：42
 
-图片：`items_weapon_axe_brainhew`
-
+- **图片**: items_weapon_axe_brainhew
 ```
 Your attack are severely slowed and you gain 3-5 cold damage to attacks per 1% cold resist
 +200-300% Enhanced Damage
@@ -1246,8 +1191,7 @@ Cannot Be Frozen
 
 > 底材：Ancient Axe ｜ 需求等级：45
 
-图片：`items_weapon_axe_the_minataur`
-
+- **图片**: items_weapon_axe_the_minataur
 ```
 +200-300% Enhanced Damage
 100% Chance to Cast Level 1 Taunt on Melee Attack
@@ -1263,8 +1207,7 @@ Damage Reduced by 20-30
 
 > 底材：Barbarian Tomahawk ｜ 需求等级：63
 
-图片：`items_weapon_axe_the_gnasher`
-
+- **图片**: items_weapon_axe_the_gnasher
 ```
 10% Chance to Cast Level 1 Static Field on Striking
 5% Chance to Cast Level 40 Lightning Surge on Striking
@@ -1279,8 +1222,7 @@ Damage Reduced by 20-30
 
 > 底材：Precision Cleaver ｜ 需求等级：60
 
-图片：`items_weapon_axe_deathspade`
-
+- **图片**: items_weapon_axe_deathspade
 ```
 +230-280% Enhanced Damage
 Level 6-12 Divinity Aura When Equipped
@@ -1299,8 +1241,7 @@ Level 6-12 Divinity Aura When Equipped
 
 > 底材：Duo Axe ｜ 需求等级：64
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 Every melee attack grants you 10% life steal and damage reduced by 20
 Maximum stacks: 10
@@ -1316,8 +1257,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Razor Axe ｜ 需求等级：68
 
-图片：`items_weapon_axe_mindrend`
-
+- **图片**: items_weapon_axe_mindrend
 ```
 Every monster killed drops extra gold which is unaffected by gold find
 +50% Faster Run/Walk
@@ -1332,8 +1272,7 @@ Every monster killed drops extra gold which is unaffected by gold find
 
 > 底材：Viking Axe ｜ 需求等级：73
 
-图片：`items_weapon_axe_war_axe`
-
+- **图片**: items_weapon_axe_war_axe
 ```
 10% Chance to Cast Level 60 Blizzard on Striking
 17% Chance to Cast Level 60 Time Stop when you Kill an Enemy
@@ -1350,8 +1289,7 @@ Requirements +100%
 
 > 底材：Brawn Axe ｜ 需求等级：61
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 You gain 10% enhanced damage and 1% physical resist per kill
 but increased attack speed no longer applies
@@ -1369,8 +1307,7 @@ Maximum stacks: 100
 
 > 底材：Heavy Axe ｜ 需求等级：63
 
-图片：`items_weapon_axe_axe`
-
+- **图片**: items_weapon_axe_axe
 ```
 +200-300% Enhanced Damage
 Level 10-20 Concentration Aura When Equipped
@@ -1387,8 +1324,7 @@ Physical Resist: +20-40%
 
 > 底材：Split Axe ｜ 需求等级：65
 
-图片：`items_weapon_axe_the_chieftan`
-
+- **图片**: items_weapon_axe_the_chieftan
 ```
 +250-300% Enhanced Damage
 50% Chance to Cast Level 60 Cleave on Melee Attack
@@ -1406,8 +1342,7 @@ Requirements +50%
 
 > 底材：Guillotine Axe ｜ 需求等级：70
 
-图片：`items_weapon_axe_wings_fallen_phoenix`
-
+- **图片**: items_weapon_axe_wings_fallen_phoenix
 ```
 +150-200% Enhanced Damage
 Adds 1500-2000 Fire Damage to Attacks
@@ -1426,8 +1361,7 @@ Fire Absorb +3-5%
 
 > 底材：Slayer Axe ｜ 需求等级：72
 
-图片：`items_weapon_axe_the_minataur`
-
+- **图片**: items_weapon_axe_the_minataur
 ```
 Gain 1% deadly strike damage for every 5% life steal
 but lose 1% physical resist for every 10% life steal
@@ -1445,8 +1379,7 @@ Increase Maximum Life +20-40%
 
 > 底材：Hand Axe ｜ 需求等级：3
 
-图片：`items_weapon_axe_the_gnasher`
-
+- **图片**: items_weapon_axe_the_gnasher
 ```
 100% Chance to Cast Level 5 Cleave when you Kill an Enemy
 +20 to Minimum Damage to Attacks
@@ -1460,8 +1393,7 @@ Increase Maximum Life +20-40%
 
 > 底材：Axe ｜ 需求等级：6
 
-图片：`items_weapon_axe_deathspade`
-
+- **图片**: items_weapon_axe_deathspade
 ```
 +100-150% Enhanced Damage
 Adds 25%-50% Bleed Damage over %.2f seconds
@@ -1475,8 +1407,7 @@ Adds 25%-50% Bleed Damage over %.2f seconds
 
 > 底材：Double Axe ｜ 需求等级：10
 
-图片：`items_weapon_axe_double_axe`
-
+- **图片**: items_weapon_axe_double_axe
 ```
 Attacks Ignore All Resists of Demons
 +30% Faster Run/Walk
@@ -1491,8 +1422,7 @@ Attacks Ignore All Resists of Demons
 
 > 底材：Military Pick ｜ 需求等级：14
 
-图片：`items_weapon_axe_mindrend`
-
+- **图片**: items_weapon_axe_mindrend
 ```
 +100% Enhanced Damage
 -20% Increased Attack Speed
@@ -1506,8 +1436,7 @@ Ignore Target's Defense
 
 > 底材：War Axe ｜ 需求等级：18
 
-图片：`items_weapon_axe_war_axe`
-
+- **图片**: items_weapon_axe_war_axe
 ```
 +100-150% Enhanced Damage
 Adds 100%-200% Bleed Damage over %.2f seconds
@@ -1521,8 +1450,7 @@ Replenish Life +100-150
 
 > 底材：Large Axe ｜ 需求等级：5
 
-图片：`items_weapon_axe_large_axe`
-
+- **图片**: items_weapon_axe_large_axe
 ```
 +100-125% Enhanced Damage
 Adds 100-125 Cold Damage to Attacks over 4 Seconds
@@ -1536,8 +1464,7 @@ All Resists +20-40
 
 > 底材：Broad Axe ｜ 需求等级：9
 
-图片：`items_weapon_axe_broad_axe`
-
+- **图片**: items_weapon_axe_broad_axe
 ```
 Adds 400%-500% Bleed Damage over %.2f seconds
 -50% Base Attack Speed
@@ -1552,8 +1479,7 @@ Adds 400%-500% Bleed Damage over %.2f seconds
 
 > 底材：Battle Axe ｜ 需求等级：13
 
-图片：`items_weapon_axe_the_chieftan`
-
+- **图片**: items_weapon_axe_the_chieftan
 ```
 +100% Enhanced Damage
 10% Chance to Cast Level 10 Battle Orders when you Kill an Enemy
@@ -1570,8 +1496,7 @@ All Resists +50
 
 > 底材：Great Axe ｜ 需求等级：17
 
-图片：`items_weapon_axe_brainhew`
-
+- **图片**: items_weapon_axe_brainhew
 ```
 33% Chance to Cast Level 15 Fire Surge when you Kill an Enemy
 33% Chance to Cast Level 15 Cold Surge when you Kill an Enemy
@@ -1590,8 +1515,7 @@ All Resists +50
 
 > 底材：Giant Axe ｜ 需求等级：20
 
-图片：`items_weapon_axe_giant_axe`
-
+- **图片**: items_weapon_axe_giant_axe
 ```
 +40-80 to Minimum Damage to Attacks
 +50-100 to Maximum Damage to Attacks
@@ -1605,8 +1529,7 @@ Requirements +300%
 
 > 底材：Hatchet ｜ 需求等级：25
 
-图片：`items_weapon_axe_the_gnasher`
-
+- **图片**: items_weapon_axe_the_gnasher
 ```
 Adds 200-300 Cold Damage to Attacks over 2 Seconds
 15% Chance to Cast Level 20 Cold Enhanced Axe on Striking
@@ -1622,8 +1545,7 @@ Cold Resist +75%
 
 > 底材：Cleaver ｜ 需求等级：27
 
-图片：`items_weapon_axe_deathspade`
-
+- **图片**: items_weapon_axe_deathspade
 ```
 Adds 400%-600% Bleed Damage over %.2f seconds
 50% Chance to Cast Level 30 Cleave on Melee Attack
@@ -1638,8 +1560,7 @@ Requirements +300%
 
 > 底材：Twin Axe ｜ 需求等级：30
 
-图片：`items_weapon_axe_double_axe`
-
+- **图片**: items_weapon_axe_double_axe
 ```
 +200-300% Enhanced Damage
 3% Chance to Cast Level 40 Whirlpool on Striking
@@ -1654,8 +1575,7 @@ Requirements +300%
 
 > 底材：Crowbill ｜ 需求等级：31
 
-图片：`items_weapon_axe_mindrend`
-
+- **图片**: items_weapon_axe_mindrend
 ```
 +100-200% Enhanced Damage
 50% Chance to Cast Level 25 Concentrate on Melee Attack
@@ -1670,8 +1590,7 @@ Knockback
 
 > 底材：Naga ｜ 需求等级：33
 
-图片：`items_weapon_axe_war_axe`
-
+- **图片**: items_weapon_axe_war_axe
 ```
 Adds 150%-200% Bleed Damage over %.2f seconds
 +150-200% Enhanced Damage
@@ -1688,8 +1607,7 @@ Adds 150%-200% Bleed Damage over %.2f seconds
 
 > 底材：Military Axe ｜ 需求等级：24
 
-图片：`items_weapon_axe_large_axe`
-
+- **图片**: items_weapon_axe_large_axe
 ```
 +200-300% Enhanced Damage
 -50% Base Run/Walk Speed
@@ -1708,8 +1626,7 @@ Physical Resist: +20-30%
 
 > 底材：Bearded Axe ｜ 需求等级：27
 
-图片：`items_weapon_axe_broad_axe`
-
+- **图片**: items_weapon_axe_broad_axe
 ```
 100% Chance to Cast Level 40 Glacial Spike on Melee Attack
 100% Chance to Cast Level 40 Fire Ball on Melee Attack
@@ -1728,8 +1645,7 @@ Requirements -100%
 
 > 底材：Tabar ｜ 需求等级：28
 
-图片：`items_weapon_axe_stormrider`
-
+- **图片**: items_weapon_axe_stormrider
 ```
 You can phase through enemies
 +200-300% Enhanced Damage
@@ -1744,8 +1660,7 @@ You can phase through enemies
 
 > 底材：Gothic Axe ｜ 需求等级：29
 
-图片：`items_weapon_axe_brainhew`
-
+- **图片**: items_weapon_axe_brainhew
 ```
 3% Chance to Cast Level 40 Pierce Flesh & Bone on Striking
 5% Chance to Cast Level 25 Abyss on Striking
@@ -1761,8 +1676,7 @@ You can phase through enemies
 
 > 底材：Ancient Axe ｜ 需求等级：31
 
-图片：`items_weapon_axe_the_minataur`
-
+- **图片**: items_weapon_axe_the_minataur
 ```
 +200-300% Enhanced Damage
 50% Chance to Cast Level 20 Stun on Melee Attack
@@ -1779,8 +1693,7 @@ Requirements +200%
 
 > 底材：Decapitator ｜ 需求等级：52
 
-图片：`items_weapon_axe_the_chieftan`
-
+- **图片**: items_weapon_axe_the_chieftan
 ```
 Adds 1500-2000 Fire Damage to Attacks
 +200-300% Enhanced Damage
@@ -1796,8 +1709,7 @@ Increase Maximum Life +40-50%
 
 > 底材：Champion Axe ｜ 需求等级：56
 
-图片：`items_weapon_axe_brainhew`
-
+- **图片**: items_weapon_axe_brainhew
 ```
 Gain 1 maximum damage per 25 strength
 +400-500% Enhanced Damage
@@ -1814,8 +1726,7 @@ Gain 1 maximum damage per 25 strength
 
 > 底材：Tomahawk ｜ 需求等级：53
 
-图片：`items_weapon_axe_the_gnasher`
-
+- **图片**: items_weapon_axe_the_gnasher
 ```
 +100-200% Enhanced Damage
 25% Chance to Cast Level 30 Spike Nova when Struck
@@ -1830,8 +1741,7 @@ Attacker Takes Damage of 20 (Based on Character Level)
 
 > 底材：Ettin Axe ｜ 需求等级：72
 
-图片：`items_weapon_axe_double_axe`
-
+- **图片**: items_weapon_axe_double_axe
 ```
 Gain 25% enhanced damage, 5% spell damage, 5% maximum life and mana
 and 5% summon damage per socketed rune (null rune is worth 3 runes)
@@ -1851,8 +1761,7 @@ Socketed (6)
 
 > 底材：Berserker Axe ｜ 需求等级：56
 
-图片：`items_weapon_axe_war_axe`
-
+- **图片**: items_weapon_axe_war_axe
 ```
 On melee attack, gain 150% base attack speed. Every attack
 lowers your base attack speed by 10% and increases your total
@@ -1870,8 +1779,7 @@ Adds 250%-350% Bleed Damage over %.2f seconds
 
 > 底材：Glorious Axe ｜ 需求等级：60
 
-图片：`items_weapon_axe_giant_axe`
-
+- **图片**: items_weapon_axe_giant_axe
 ```
 You have a 33% chance on kill to stun all nearby enemies,
 dealing 150% weapon damage and applying a 100% physical resist debuff
@@ -1889,8 +1797,7 @@ Requirements +100-200%
 
 > 底材：Silver-edged Axe ｜ 需求等级：59
 
-图片：`items_weapon_axe_broad_axe`
-
+- **图片**: items_weapon_axe_broad_axe
 ```
 Gain 1% dodge for every 2% missing life, but your total defense is reduced by 100%
 Every 9 seconds, gain 100% total attack damage for 3 seconds
@@ -1908,8 +1815,7 @@ Repairs 1 durability in 3 seconds
 
 > 底材：War Spike ｜ 需求等级：50
 
-图片：`items_weapon_axe_mindrend`
-
+- **图片**: items_weapon_axe_mindrend
 ```
 Gain 20 maximum lightning damage to attacks for every 1% base
 movement speed or 4% faster run/walk
@@ -1928,8 +1834,7 @@ Slows Target by +30-50%
 
 > 底材：Wand ｜ 需求等级：5
 
-图片：`items_weapon_wand_iros_torch`
-
+- **图片**: items_weapon_wand_iros_torch
 ```
 +1 to Poison and Bone Skills (Necromancer Only)
 +1 to Necromancer Skill Levels
@@ -1948,8 +1853,7 @@ Poison Length Reduced by +50%
 
 > 底材：Yew Wand ｜ 需求等级：14
 
-图片：`items_weapon_wand_yew_wand`
-
+- **图片**: items_weapon_wand_yew_wand
 ```
 +1-2 to Summoning Skills (Necromancer Only)
 +1 to Necromancer Skill Levels
@@ -1965,8 +1869,7 @@ Poison Length Reduced by +50%
 
 > 底材：Bone Wand ｜ 需求等级：20
 
-图片：`items_weapon_wand_gravenspine`
-
+- **图片**: items_weapon_wand_gravenspine
 ```
 +1 to All Skills
 +30% Faster Cast Rate
@@ -1982,8 +1885,7 @@ Cannot Be Frozen
 
 > 底材：Grim Wand ｜ 需求等级：28
 
-图片：`items_weapon_wand_blackhand_key`
-
+- **图片**: items_weapon_wand_blackhand_key
 ```
 +1-2 to Summoning Skills (Druid Only)
 +1-2 to Summoning Skills (Necromancer Only)
@@ -2001,8 +1903,7 @@ All Resists +15-30
 
 > 底材：Burnt Wand ｜ 需求等级：33
 
-图片：`items_weapon_wand_cinderspark`
-
+- **图片**: items_weapon_wand_cinderspark
 ```
 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy
 +2-3 to Fire Skills
@@ -2018,8 +1919,7 @@ All Resists +15-30
 
 > 底材：Petrified Wand ｜ 需求等级：35
 
-图片：`items_weapon_wand_wand`
-
+- **图片**: items_weapon_wand_wand
 ```
 +200-300% Enhanced Damage
 25% Chance to Cast Level 20 Spike Nova when you Kill an Enemy
@@ -2032,8 +1932,7 @@ Socketed (3)
 
 > 底材：Tomb Wand ｜ 需求等级：36
 
-图片：`items_weapon_wand_gravenspine`
-
+- **图片**: items_weapon_wand_gravenspine
 ```
 +1-2 to Necromancer Skill Levels
 +1-2 to Warlock Skills
@@ -2048,8 +1947,7 @@ Regenerate Mana +50-100%
 
 > 底材：Grave Wand ｜ 需求等级：43
 
-图片：`items_weapon_wand_blackhand_key`
-
+- **图片**: items_weapon_wand_blackhand_key
 ```
 33% Chance to Cast Level 40 Magic Surge when you Kill an Enemy
 +10-20 To Bone Spirit (Necromancer Only)
@@ -2065,8 +1963,7 @@ Regenerate Mana +100-200%
 
 > 底材：Sacred Wand ｜ 需求等级：73
 
-图片：`items_weapon_wand_arm_skeleton`
-
+- **图片**: items_weapon_wand_arm_skeleton
 ```
 +1-3 to All Skills
 +1-10 to Summoning Skills (Necromancer Only)
@@ -2083,8 +1980,7 @@ Magic Resist +10-20%
 
 > 底材：Sepulcher Wand ｜ 需求等级：75
 
-图片：`items_weapon_wand_wand`
-
+- **图片**: items_weapon_wand_wand
 ```
 Reduce the poison resist of nearby enemies by 50%
 This effect resets to 0 after kill, maxing out after 5 seconds
@@ -2100,8 +1996,7 @@ Replenish Life +800-1000
 
 > 底材：Callous Wand ｜ 需求等级：77
 
-图片：`items_weapon_wand_gravenspine`
-
+- **图片**: items_weapon_wand_gravenspine
 ```
 50% Chance to Cast Level 30 Fire Surge when you Kill an Enemy
 -10-30% to Enemy Fire Resist
@@ -2118,8 +2013,7 @@ Cannot Be Frozen
 
 > 底材：Demonic Wand ｜ 需求等级：80
 
-图片：`items_weapon_wand_blackhand_key`
-
+- **图片**: items_weapon_wand_blackhand_key
 ```
 17% Chance to Cast Level 60 War Cry when you Kill an Enemy
 5% Chance to Cast Level 60 Howl when you Kill an Enemy
@@ -2136,8 +2030,7 @@ Level 10-25 Sanctuary Aura When Equipped
 
 > 底材：Wand ｜ 需求等级：3
 
-图片：`items_weapon_wand_iros_torch`
-
+- **图片**: items_weapon_wand_iros_torch
 ```
 100% Chance to Cast Level 1 Fire Surge when you Kill an Enemy
 100% Chance to Cast Level 3 Blaze when you Kill an Enemy
@@ -2151,8 +2044,7 @@ Regenerate Mana +50-100%
 
 > 底材：Yew Wand ｜ 需求等级：9
 
-图片：`items_weapon_wand_yew_wand`
-
+- **图片**: items_weapon_wand_yew_wand
 ```
 100% Chance to Cast Level 5 Lightning Surge when you Kill an Enemy
 100% Chance to Cast Level 15 Zap on Melee Attack
@@ -2166,8 +2058,7 @@ Damage Reduced by 1-20
 
 > 底材：Bone Wand ｜ 需求等级：14
 
-图片：`items_weapon_wand_gravenspine`
-
+- **图片**: items_weapon_wand_gravenspine
 ```
 50% Chance to Cast Level 15 Poison Explosion when you Kill an Enemy
 +2 to Necromancer Skill Levels
@@ -2180,8 +2071,7 @@ Damage Reduced by 1-20
 
 > 底材：Grim Wand ｜ 需求等级：23
 
-图片：`items_weapon_wand_grim_wand`
-
+- **图片**: items_weapon_wand_grim_wand
 ```
 +1 to Maximum Curses
 50% Chance to Cast Level 25 Poison Surge when Struck
@@ -2195,8 +2085,7 @@ Regenerate Mana +50-100%
 
 > 底材：Burnt Wand ｜ 需求等级：23
 
-图片：`items_weapon_wand_wand`
-
+- **图片**: items_weapon_wand_wand
 ```
 100% Chance to Cast Level 60 Volcano When you Die
 100% Chance to Cast Level 60 Orb of Winter When you Die
@@ -2215,8 +2104,7 @@ Regenerate Mana +50-100%
 
 > 底材：Petrified Wand ｜ 需求等级：25
 
-图片：`items_weapon_wand_yew_wand`
-
+- **图片**: items_weapon_wand_yew_wand
 ```
 Level 5-10 Prayer Aura When Equipped
 +1 to All Skills
@@ -2232,8 +2120,7 @@ Regenerate Mana +100-200%
 
 > 底材：Tomb Wand ｜ 需求等级：25
 
-图片：`items_weapon_wand_gravenspine`
-
+- **图片**: items_weapon_wand_gravenspine
 ```
 Skeleton King gains 3 times more damage and life, but
 you can't summon or raise any other minions
@@ -2247,8 +2134,7 @@ you can't summon or raise any other minions
 
 > 底材：Grave Wand ｜ 需求等级：34
 
-图片：`items_weapon_wand_blackhand_key`
-
+- **图片**: items_weapon_wand_blackhand_key
 ```
 50% Chance to Cast Level 30 Bone Wave when you Kill an Enemy
 33% Chance to Cast Level 50 Pierce Flesh & Bone when Struck
@@ -2265,8 +2151,7 @@ you can't summon or raise any other minions
 
 > 底材：Unearthed Wand ｜ 需求等级：72
 
-图片：`items_weapon_wand_grim_wand`
-
+- **图片**: items_weapon_wand_grim_wand
 ```
 25% Chance to Cast Level 1 Death's Web when you Kill an Enemy
 100% Chance to Cast Level 60 Poison Surge when you Kill an Enemy
@@ -2281,8 +2166,7 @@ you can't summon or raise any other minions
 
 > 底材：Lich Wand ｜ 需求等级：63
 
-图片：`items_weapon_wand_gravenspine`
-
+- **图片**: items_weapon_wand_gravenspine
 ```
 Bone Spear and Bone Spirit deal 40% less damage, but are shadowed by a fire spear
 and a cold spirit dealing fire and cold damage equal to the magic damage
@@ -2301,8 +2185,7 @@ Fire Resist +60-80%
 
 > 底材：Club ｜ 需求等级：3
 
-图片：`items_weapon_club_felloak`
-
+- **图片**: items_weapon_club_felloak
 ```
 +3 to Life
 +1 to Mana
@@ -2314,8 +2197,7 @@ All Resists +50
 
 > 底材：Spiked Club ｜ 需求等级：5
 
-图片：`items_weapon_club_stoutnail`
-
+- **图片**: items_weapon_club_stoutnail
 ```
 +30-60% Enhanced Damage
 Adds 50-100 Cold Damage to Attacks over 6 Seconds
@@ -2329,8 +2211,7 @@ Adds 50-100 Cold Damage to Attacks over 6 Seconds
 
 > 底材：Cudgel ｜ 需求等级：34
 
-图片：`items_weapon_club_felloak`
-
+- **图片**: items_weapon_club_felloak
 ```
 Weapon Mastery (Blessed Edge Variant)
 10% Chance to Cast Level 20 Judgement on Melee Attack
@@ -2347,8 +2228,7 @@ Regenerate Mana +200%
 
 > 底材：Barbed Club ｜ 需求等级：38
 
-图片：`items_weapon_club_stoutnail`
-
+- **图片**: items_weapon_club_stoutnail
 ```
 Adds 200%-300% Bleed Damage over %.2f seconds
 33% Chance to Cast Level 1 Spike Nova when you Kill an Enemy
@@ -2363,8 +2243,7 @@ Adds 200%-300% Bleed Damage over %.2f seconds
 
 > 底材：Cranium Basher ｜ 需求等级：58
 
-图片：`items_weapon_club_caveman_fury`
-
+- **图片**: items_weapon_club_caveman_fury
 ```
 Every 5 melee attacks, unleash a Conflagrate wave
 Each hit reduces enemy fire resist by 1%. Maximum stacks: 50
@@ -2382,8 +2261,7 @@ Adds 500-750 Fire Damage to Attacks
 
 > 底材：Thorned Club ｜ 需求等级：60
 
-图片：`items_weapon_club_darth_maul`
-
+- **图片**: items_weapon_club_darth_maul
 ```
 20% Chance to Cast Level 50 Glacial Inferno on Melee Attack
 5% Chance to Cast Level 60 Absolute Zero when you Kill an Enemy
@@ -2400,8 +2278,7 @@ Adds 500-750 Fire Damage to Attacks
 
 > 底材：Club ｜ 需求等级：2
 
-图片：`items_weapon_club_felloak`
-
+- **图片**: items_weapon_club_felloak
 ```
 +20-30% Increased Attack Speed
 +10 to Maximum Fire Damage to Attacks (Based on Character Level)
@@ -2415,8 +2292,7 @@ Fire Resist +60%
 
 > 底材：Spiked Club ｜ 需求等级：3
 
-图片：`items_weapon_club_stoutnail`
-
+- **图片**: items_weapon_club_stoutnail
 ```
 50% Chance to Cast Level 10 Spike Nova when Struck
 20% Chance to Cast Level 1 Arrow on Striking
@@ -2430,8 +2306,7 @@ Attacker Takes Damage of 5 (Based on Character Level)
 
 > 底材：Cudgel ｜ 需求等级：23
 
-图片：`items_weapon_club_felloak`
-
+- **图片**: items_weapon_club_felloak
 ```
 +100-200% Enhanced Damage
 Adds 400-500 Cold Damage to Attacks over 5 Seconds
@@ -2452,8 +2327,7 @@ Adds 400-500 Cold Damage to Attacks over 5 Seconds
 
 > 底材：Barbed Club ｜ 需求等级：26
 
-图片：`items_weapon_club_stoutnail`
-
+- **图片**: items_weapon_club_stoutnail
 ```
 Adds 250%-300% Bleed Damage over %.2f seconds
 +150-250% Enhanced Damage
@@ -2467,8 +2341,7 @@ Adds 250%-300% Bleed Damage over %.2f seconds
 
 > 底材：Tyrant Club ｜ 需求等级：50
 
-图片：`items_weapon_club_stoutnail`
-
+- **图片**: items_weapon_club_stoutnail
 ```
 You have a 10% chance to crit for 1% more total attack damage
 for every 1% deadly strike over 100%
@@ -2487,8 +2360,7 @@ Fire Resist +75%
 
 > 底材：Truncheon ｜ 需求等级：54
 
-图片：`items_weapon_club_felloak`
-
+- **图片**: items_weapon_club_felloak
 ```
 You have a 35% chance to release icy bolts on melee attack that seek
 enemies, dealing 25% weapon damage as cold and return to you
@@ -2508,8 +2380,7 @@ Freezes target +20-30
 
 > 底材：Scepter ｜ 需求等级：5
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 +1 to Paladin Skill Levels
 +30% Increased Attack Speed
@@ -2524,8 +2395,7 @@ Freezes target +20-30
 
 > 底材：Grand Scepter ｜ 需求等级：13
 
-图片：`items_weapon_scepter_grand_scepter`
-
+- **图片**: items_weapon_scepter_grand_scepter
 ```
 +80-130% Enhanced Damage
 +1 to Paladin Skill Levels
@@ -2542,8 +2412,7 @@ Attacker Takes Damage of 20 (Based on Character Level)
 
 > 底材：Great Scepter ｜ 需求等级：21
 
-图片：`items_weapon_scepter_great_scepter`
-
+- **图片**: items_weapon_scepter_great_scepter
 ```
 +1 to All Skills
 +1-2 to Paladin Skill Levels
@@ -2558,8 +2427,7 @@ All Resists +30-50
 
 > 底材：War Scepter ｜ 需求等级：23
 
-图片：`items_weapon_scepter_war_scepter`
-
+- **图片**: items_weapon_scepter_war_scepter
 ```
 Attacks Ignore All Resists of Demons
 +100-200% Enhanced Damage
@@ -2575,8 +2443,7 @@ Attacks Ignore All Resists of Demons
 
 > 底材：Rune Scepter ｜ 需求等级：37
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 Adds 150%-250% Bleed Damage over %.2f seconds
 +70-120% Enhanced Damage
@@ -2593,8 +2460,7 @@ Adds 150%-250% Bleed Damage over %.2f seconds
 
 > 底材：Holy Water Sprinkler ｜ 需求等级：38
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 +25% Increased Attack Speed
 +20% Faster Hit Recovery
@@ -2611,8 +2477,7 @@ Socketed (3)
 
 > 底材：Consecrated Scepter ｜ 需求等级：42
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 +220-260% Enhanced Damage
 2% Chance to Cast Level 30 Fist of the Heavens on Striking
@@ -2629,8 +2494,7 @@ Socketed (3)
 
 > 底材：Divine Scepter ｜ 需求等级：42
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 You gain 10% magic damage on casting a skill for 2 seconds, up to 50%
 100% Chance to Cast Level 1 Unknown Skill on Casting a Skill
@@ -2647,8 +2511,7 @@ Damage Reduced by 25-40
 
 > 底材：Celestial Scepter ｜ 需求等级：64
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 Gain 200% total physical damage and total defense
 bonus per second while you charge, up to 600%
@@ -2666,8 +2529,7 @@ Melee Attacks and Base Smite Damage +50-75
 
 > 底材：Holy Scepter ｜ 需求等级：67
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 Every time you hit an enemy, apply a judgement stack for 2 seconds
 At maximum stacks, lower the enemy's magic and
@@ -2686,8 +2548,7 @@ Slain Monsters Rest in Peace
 
 > 底材：Seraphic Scepter ｜ 需求等级：71
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 Gain a purification stack for 3 seconds on kill. At 20 stacks, you have a 20% chance
 per attack to release a Purification Nova, dealing 100% weapon damage and
@@ -2706,8 +2567,7 @@ lowering all resists of all enemies by 30%
 
 > 底材：Blessed Scepter ｜ 需求等级：76
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 5% Chance to Cast Level 60 Fire Surge when you Kill an Enemy
 5% Chance to Cast Level 60 Cold Surge when you Kill an Enemy
@@ -2725,8 +2585,7 @@ lowering all resists of all enemies by 30%
 
 > 底材：Scepter ｜ 需求等级：3
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 Adds 25-50 Cold Damage to Attacks over 4 Seconds
 +25-50% Enhanced Damage
@@ -2741,8 +2600,7 @@ Slows Target by +50-75%
 
 > 底材：Grand Scepter ｜ 需求等级：11
 
-图片：`items_weapon_scepter_grand_scepter`
-
+- **图片**: items_weapon_scepter_grand_scepter
 ```
 Adds 50%-100% Bleed Damage over %.2f seconds
 +1 to Paladin Skill Levels
@@ -2758,8 +2616,7 @@ Attacker Takes Damage of 5 (Based on Character Level)
 
 > 底材：War Scepter ｜ 需求等级：16
 
-图片：`items_weapon_scepter_war_scepter`
-
+- **图片**: items_weapon_scepter_war_scepter
 ```
 Adds 1-500 Lightning Damage to Attacks
 3% Chance to Cast Level 20 Call of the Ancients on Striking
@@ -2773,8 +2630,7 @@ Level 10-20 Holy Shock Aura When Equipped
 
 > 底材：Rune Scepter ｜ 需求等级：25
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 +300-400% Enhanced Damage
 10% Chance to Cast Level 40 Freezing Claws on Melee Attack
@@ -2791,8 +2647,7 @@ Ignore Target's Defense
 
 > 底材：Holy Water Sprinkler ｜ 需求等级：26
 
-图片：`items_weapon_scepter_grand_scepter`
-
+- **图片**: items_weapon_scepter_grand_scepter
 ```
 Increased attack speed no longer applies
 Adds 600%-700% Bleed Damage over %.2f seconds
@@ -2810,8 +2665,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Divine Scepter ｜ 需求等级：29
 
-图片：`items_weapon_scepter_war_scepter`
-
+- **图片**: items_weapon_scepter_war_scepter
 ```
 +100% Enhanced Damage
 20% Chance to Cast Level 30 Judgement on Melee Attack
@@ -2829,8 +2683,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Mighty Scepter ｜ 需求等级：48
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 Your fist of the heavens no longer spawns holy bolts, but its cooldown
 is reduced by 75%, gains 3 times more damage and every cast applies
@@ -2850,8 +2703,7 @@ Regenerate Mana +100-150%
 
 > 底材：Caduceus ｜ 需求等级：54
 
-图片：`items_weapon_scepter_war_scepter`
-
+- **图片**: items_weapon_scepter_war_scepter
 ```
 Gain 2000 attacker takes damage and 100 physical and magic
 damage reduction per second, up to 3 seconds. Moving resets the bonus
@@ -2868,8 +2720,7 @@ Attacker Takes Damage of 1000-2500
 
 > 底材：Mighty Scepter ｜ 需求等级：64
 
-图片：`items_weapon_scepter_scepter`
-
+- **图片**: items_weapon_scepter_scepter
 ```
 You have a 20% chance to redeem all nearby enemies on melee attack,
 freeing their soul and dealing 100% weapon damage as magic. You gain 50-100
@@ -2890,8 +2741,7 @@ Magic Resist +20-30%
 
 > 底材：Mace ｜ 需求等级：9
 
-图片：`items_weapon_mace_bonemash`
-
+- **图片**: items_weapon_mace_bonemash
 ```
 +30% Increased Attack Speed
 +400-500% Damage to Undead
@@ -2906,8 +2756,7 @@ Magic Resist +20-30%
 
 > 底材：Morning Star ｜ 需求等级：15
 
-图片：`items_weapon_mace_bloodrise`
-
+- **图片**: items_weapon_mace_bloodrise
 ```
 Adds 200%-300% Bleed Damage over %.2f seconds
 50% Chance to Cast Level 20 Thrown Axe on Striking
@@ -2921,8 +2770,7 @@ Slows Target by +20-40%
 
 > 底材：Flail ｜ 需求等级：21
 
-图片：`items_weapon_mace_flail`
-
+- **图片**: items_weapon_mace_flail
 ```
 +100-200% Enhanced Damage
 100% Chance to Cast Level 1 Stun on Melee Attack
@@ -2937,8 +2785,7 @@ Requirements +100%
 
 > 底材：Flanged Mace ｜ 需求等级：39
 
-图片：`items_weapon_mace_mace`
-
+- **图片**: items_weapon_mace_mace
 ```
 You gain 1% spell damage per 2000 mana per 25 levels
 You can phase through enemies
@@ -2955,8 +2802,7 @@ Physical Resist: -15%
 
 > 底材：Jagged Star ｜ 需求等级：42
 
-图片：`items_weapon_mace_bloodrise`
-
+- **图片**: items_weapon_mace_bloodrise
 ```
 50% Chance to Cast Level 40 Magic Arrow on Melee Attack
 +40% Increased Attack Speed
@@ -2972,8 +2818,7 @@ Physical Resist: -15%
 
 > 底材：Knout ｜ 需求等级：45
 
-图片：`items_weapon_mace_mace`
-
+- **图片**: items_weapon_mace_mace
 ```
 25% Chance to Cast Level 50 Poison Weapon when you Kill an Enemy
 +2% Enhanced Maximum Damage (Based on Character Level)
@@ -2989,8 +2834,7 @@ Poison Length Reduced by +75%
 
 > 底材：Arcane Mace ｜ 需求等级：63
 
-图片：`items_weapon_mace_caesar_revenge`
-
+- **图片**: items_weapon_mace_caesar_revenge
 ```
 +250-350% Enhanced Damage
 50% Chance to Cast Level 40 Crucify when Struck
@@ -3007,8 +2851,7 @@ Poison Length Reduced by +75%
 
 > 底材：Serrated Star ｜ 需求等级：65
 
-图片：`items_weapon_mace_bloodrise`
-
+- **图片**: items_weapon_mace_bloodrise
 ```
 Each hit applies a debuff that makes your physical attacks deal
 10 additional unscalable damage per hit for 2 seconds. Maximum stacks: 100
@@ -3026,8 +2869,7 @@ Level 10-20 Might Aura When Equipped
 
 > 底材：Dire Flail ｜ 需求等级：69
 
-图片：`items_weapon_mace_mace`
-
+- **图片**: items_weapon_mace_mace
 ```
 Your attacks have 3% chance to deal 5 times more damage
 15% Chance to Cast Level 45 Thunder Star on Melee Attack
@@ -3043,8 +2885,7 @@ Slows Target by +20-30%
 
 > 底材：Mace ｜ 需求等级：6
 
-图片：`items_weapon_mace_mace`
-
+- **图片**: items_weapon_mace_mace
 ```
 25% Chance to Cast Level 10 Shock Wave on Melee Attack
 -20% Increased Attack Speed
@@ -3058,8 +2899,7 @@ Requirements +300%
 
 > 底材：Morning Star ｜ 需求等级：10
 
-图片：`items_weapon_mace_bloodrise`
-
+- **图片**: items_weapon_mace_bloodrise
 ```
 Weapon Mastery (Ritualistic Dagger Variant)
 Adds 400%-500% Bleed Damage over %.2f seconds
@@ -3074,8 +2914,7 @@ Adds 400%-500% Bleed Damage over %.2f seconds
 
 > 底材：Flail ｜ 需求等级：14
 
-图片：`items_weapon_mace_flail`
-
+- **图片**: items_weapon_mace_flail
 ```
 +100% Enhanced Damage
 1% Chance to Cast Level 15 Battle Orders on Striking
@@ -3091,8 +2930,7 @@ Adds 400%-500% Bleed Damage over %.2f seconds
 
 > 底材：Flanged Mace ｜ 需求等级：27
 
-图片：`items_weapon_mace_mace`
-
+- **图片**: items_weapon_mace_mace
 ```
 +200-300% Enhanced Damage
 15% Chance to Cast Level 30 Cold Enhanced Axe on Striking
@@ -3109,8 +2947,7 @@ Cannot Be Frozen
 
 > 底材：Jagged Star ｜ 需求等级：29
 
-图片：`items_weapon_mace_bloodrise`
-
+- **图片**: items_weapon_mace_bloodrise
 ```
 Adds 400-600 Fire Damage to Attacks
 3% Chance to Cast Level 40 Rain of Fire on Striking
@@ -3126,8 +2963,7 @@ Knockback
 
 > 底材：Knout ｜ 需求等级：31
 
-图片：`items_weapon_mace_flail`
-
+- **图片**: items_weapon_mace_flail
 ```
 Adds 1-1000 Lightning Damage to Attacks
 17% Chance to Cast Level 40 Storm Nexus on Melee Attack
@@ -3144,8 +2980,7 @@ Adds 1-1000 Lightning Damage to Attacks
 
 > 底材：Devil Star ｜ 需求等级：52
 
-图片：`items_weapon_mace_bloodrise`
-
+- **图片**: items_weapon_mace_bloodrise
 ```
 +300-400% Enhanced Damage
 25% Chance to Cast Level 50 Vengeance on Melee Attack
@@ -3167,8 +3002,7 @@ Adds 1-1000 Lightning Damage to Attacks
 
 > 底材：Scourge ｜ 需求等级：51
 
-图片：`items_weapon_mace_flail`
-
+- **图片**: items_weapon_mace_flail
 ```
 Gain 0.05% cold pierce and 1-2 cold damage to attacks for 2 seconds on striking.
 Maximum stacks: 1000. Every 5 seconds, summon a tornado that follows you and
@@ -3187,8 +3021,7 @@ Cannot Be Frozen
 
 > 底材：Scourge ｜ 需求等级：73
 
-图片：`items_weapon_mace_flail`
-
+- **图片**: items_weapon_mace_flail
 ```
 Ball Lightning periodically forms around you and when you are
 close enough, arcs back to you, dealing 25% weapon damage
@@ -3207,8 +3040,7 @@ as lightning to the first enemy in its path
 
 > 底材：War Hammer ｜ 需求等级：27
 
-图片：`items_weapon_hammer_silver_rule`
-
+- **图片**: items_weapon_hammer_silver_rule
 ```
 50% Chance to Cast Level 20 Holy Bolt on Melee Attack
 +1 to All Skills
@@ -3224,8 +3056,7 @@ Damage Reduced by 10-15
 
 > 底材：Maul ｜ 需求等级：24
 
-图片：`items_weapon_hammer_bonesob`
-
+- **图片**: items_weapon_hammer_bonesob
 ```
 +50-125% Enhanced Damage
 +1 to All Skills
@@ -3241,8 +3072,7 @@ All Resists +30
 
 > 底材：Great Maul ｜ 需求等级：29
 
-图片：`items_weapon_hammer_great_maul`
-
+- **图片**: items_weapon_hammer_great_maul
 ```
 +200-300% Enhanced Damage
 100% Chance to Cast Level 1 Overwhelm on Melee Attack
@@ -3257,8 +3087,7 @@ Requirements +100%
 
 > 底材：Battle Hammer ｜ 需求等级：43
 
-图片：`items_weapon_hammer_war_hammer`
-
+- **图片**: items_weapon_hammer_war_hammer
 ```
 Adds 1-500 Lightning Damage to Attacks
 25% Chance to Cast Level 30 Thunder Strike on Melee Attack
@@ -3276,8 +3105,7 @@ Requirements +50%
 
 > 底材：War Club ｜ 需求等级：48
 
-图片：`items_weapon_hammer_vulcan_piledriver`
-
+- **图片**: items_weapon_hammer_vulcan_piledriver
 ```
 +50-100% Enhanced Damage
 Adds 300-500 Fire Damage to Attacks
@@ -3295,8 +3123,7 @@ Requirements +50%
 
 > 底材：Martel de Fer ｜ 需求等级：45
 
-图片：`items_weapon_hammer_the_gavel_of_pain`
-
+- **图片**: items_weapon_hammer_the_gavel_of_pain
 ```
 +400-500% Enhanced Damage
 50% Chance to Cast Level 45 Shock Wave on Melee Attack
@@ -3312,8 +3139,7 @@ Requirements +200%
 
 > 底材：Military Hammer ｜ 需求等级：79
 
-图片：`items_weapon_hammer_millers_hammer`
-
+- **图片**: items_weapon_hammer_millers_hammer
 ```
 20% Chance to Cast Level 50 Abyss on Casting a Skill
 100% Chance to Cast Level 50 Blessed Hammer on Melee Attack
@@ -3331,8 +3157,7 @@ Requirements +200%
 
 > 底材：Ancient Maul ｜ 需求等级：71
 
-图片：`items_weapon_hammer_war_hammer`
-
+- **图片**: items_weapon_hammer_war_hammer
 ```
 +300-400% Enhanced Damage
 -50% Increased Attack Speed
@@ -3349,8 +3174,7 @@ Physical Resist: +10-20%
 
 > 底材：Titan's Maul ｜ 需求等级：74
 
-图片：`items_weapon_hammer_mjolnir`
-
+- **图片**: items_weapon_hammer_mjolnir
 ```
 The chain lightning coming from this weapon
 deals 100% weapon damage as lightning
@@ -3370,8 +3194,7 @@ Requirements +500%
 
 > 底材：War Hammer ｜ 需求等级：18
 
-图片：`items_weapon_hammer_war_hammer`
-
+- **图片**: items_weapon_hammer_war_hammer
 ```
 100% Chance to Cast Level 1 Overwhelm when you Kill an Enemy
 -20% Increased Attack Speed
@@ -3386,8 +3209,7 @@ Ignore Target's Defense
 
 > 底材：Maul ｜ 需求等级：16
 
-图片：`items_weapon_hammer_bonesob`
-
+- **图片**: items_weapon_hammer_bonesob
 ```
 +200-300% Enhanced Damage
 50% Chance to Cast Level 1 Berserk on Melee Attack
@@ -3401,8 +3223,7 @@ Fire Resist +75%
 
 > 底材：Great Maul ｜ 需求等级：20
 
-图片：`items_weapon_hammer_great_maul`
-
+- **图片**: items_weapon_hammer_great_maul
 ```
 +150-250% Enhanced Damage
 Adds 1-500 Lightning Damage to Attacks
@@ -3419,8 +3240,7 @@ Requirements -100%
 
 > 底材：Battle Hammer ｜ 需求等级：30
 
-图片：`items_weapon_hammer_war_hammer`
-
+- **图片**: items_weapon_hammer_war_hammer
 ```
 Adds 800%-800% Bleed Damage over %.2f seconds
 5% Chance to Cast Level 40 Cataclysm on Striking
@@ -3436,8 +3256,7 @@ Socketed (1)
 
 > 底材：War Club ｜ 需求等级：33
 
-图片：`items_weapon_hammer_maul`
-
+- **图片**: items_weapon_hammer_maul
 ```
 Adds 200%-200% Bleed Damage over %.2f seconds
 +300-400% Enhanced Damage
@@ -3452,8 +3271,7 @@ Adds 200%-200% Bleed Damage over %.2f seconds
 
 > 底材：Martel de Fer ｜ 需求等级：31
 
-图片：`items_weapon_hammer_the_gavel_of_pain`
-
+- **图片**: items_weapon_hammer_the_gavel_of_pain
 ```
 +400-500% Enhanced Damage
 3% Chance to Cast Level 40 Weaken on Striking
@@ -3469,8 +3287,7 @@ Requirements +100%
 
 > 底材：Legendary Mallet ｜ 需求等级：71
 
-图片：`items_weapon_hammer_war_hammer`
-
+- **图片**: items_weapon_hammer_war_hammer
 ```
 33% chance on melee attack to call down a devastating lightning bolt
 that releases a nova. Gains synergy damage from all direct lightning
@@ -3490,8 +3307,7 @@ Lightning Resist +75%
 
 > 底材：Thunder Maul ｜ 需求等级：69
 
-图片：`items_weapon_hammer_great_maul`
-
+- **图片**: items_weapon_hammer_great_maul
 ```
 Gain 1 minimum damage and 1% crushing blow
 damage for every 1% crushing blow
@@ -3510,8 +3326,7 @@ All Resists +50
 
 > 底材：Legendary Mallet ｜ 需求等级：54
 
-图片：`items_weapon_hammer_war_hammer`
-
+- **图片**: items_weapon_hammer_war_hammer
 ```
 You have a 17% chance to unleash a trail of spikes on melee attack,
 dealing 25% weapon damage. Enemies struck take 10 additional
@@ -3531,8 +3346,7 @@ Physical Resist: +20%
 
 > 底材：Ogre Maul ｜ 需求等级：54
 
-图片：`items_weapon_hammer_maul`
-
+- **图片**: items_weapon_hammer_maul
 ```
 While moving or channeling, tornadoes manifest around you that seek nearby enemies,
 deal 25% weapon damage and reduce physical resist by 1% per hit, up to 50%
@@ -3549,8 +3363,7 @@ Indestructible
 
 > 底材：Thunder Maul ｜ 需求等级：55
 
-图片：`items_weapon_hammer_great_maul`
-
+- **图片**: items_weapon_hammer_great_maul
 ```
 While attacking or channeling, crack the earth around you. Releasing the pressure
 sends forth earthly spikes that seek enemies and deal 25% weapon damage
@@ -3568,8 +3381,7 @@ fire damage to attacks equal to your physical damage
 
 > 底材：Short Sword ｜ 需求等级：2
 
-图片：`items_weapon_sword_short_sword`
-
+- **图片**: items_weapon_sword_short_sword
 ```
 Level 1 Cloak of Shadows Aura When Equipped
 +30% Increased Attack Speed
@@ -3583,8 +3395,7 @@ Damage Reduced by 3-6
 
 > 底材：Scimitar ｜ 需求等级：7
 
-图片：`items_misc_amulet_the_rising_sun`
-
+- **图片**: items_misc_amulet_the_rising_sun
 ```
 25% Chance to Cast Level 5 Fire Bolt on Melee Attack
 15% Chance to Cast Level 3 Fire Ball on Melee Attack
@@ -3598,8 +3409,7 @@ Replenish Life +50-100
 
 > 底材：Sabre ｜ 需求等级：10
 
-图片：`items_weapon_sword_krintizs_skewer`
-
+- **图片**: items_weapon_sword_krintizs_skewer
 ```
 25% Chance to Cast Level 10 Cleave on Melee Attack
 +2% Enhanced Maximum Damage (Based on Character Level)
@@ -3613,8 +3423,7 @@ Replenish Life +50-100
 
 > 底材：Falchion ｜ 需求等级：13
 
-图片：`items_weapon_sword_gleamscythe`
-
+- **图片**: items_weapon_sword_gleamscythe
 ```
 +100% Enhanced Damage
 -30% Increased Attack Speed
@@ -3631,8 +3440,7 @@ Replenish Life +50-100
 
 > 底材：Crystal Sword ｜ 需求等级：13
 
-图片：`items_weapon_sword_rainbow_power`
-
+- **图片**: items_weapon_sword_rainbow_power
 ```
 33% Chance to Cast Level 5 Fire Surge when you Kill an Enemy
 33% Chance to Cast Level 5 Cold Surge when you Kill an Enemy
@@ -3650,8 +3458,7 @@ Replenish Life +50-100
 
 > 底材：Broad Sword ｜ 需求等级：17
 
-图片：`items_weapon_sword_griswolds_edge`
-
+- **图片**: items_weapon_sword_griswolds_edge
 ```
 +30% Increased Attack Speed
 +30 to Minimum Damage to Attacks
@@ -3666,8 +3473,7 @@ Socketed 2-4
 
 > 底材：Long Sword ｜ 需求等级：22
 
-图片：`items_weapon_sword_hellplague`
-
+- **图片**: items_weapon_sword_hellplague
 ```
 3% Chance to Cast Level 30 Lightning Flash on Striking
 +30-40% Faster Run/Walk
@@ -3684,8 +3490,7 @@ Socketed 2-4
 
 > 底材：War Sword ｜ 需求等级：29
 
-图片：`items_weapon_sword_war_sword`
-
+- **图片**: items_weapon_sword_war_sword
 ```
 +100-200% Enhanced Damage
 +1-2 to All Skills
@@ -3702,8 +3507,7 @@ Socketed 2-4
 
 > 底材：Two-Handed Sword ｜ 需求等级：12
 
-图片：`items_weapon_sword_two_handed_sword`
-
+- **图片**: items_weapon_sword_two_handed_sword
 ```
 +100-150% Enhanced Damage
 100% Chance to Cast Level 1 Poison Weapon on Melee Attack
@@ -3718,8 +3522,7 @@ Poison Resist +20-40%
 
 > 底材：Claymore ｜ 需求等级：19
 
-图片：`items_weapon_sword_claymore`
-
+- **图片**: items_weapon_sword_claymore
 ```
 +50-100% Enhanced Damage
 5% Chance to Cast Level 10 Howl on Melee Attack
@@ -3734,8 +3537,7 @@ Poison Resist +20-40%
 
 > 底材：Giant Sword ｜ 需求等级：23
 
-图片：`items_weapon_sword_giant_sword`
-
+- **图片**: items_weapon_sword_giant_sword
 ```
 +50-100% Enhanced Damage
 +35% Increased Attack Speed
@@ -3753,8 +3555,7 @@ Poison Resist +20-40%
 
 > 底材：Bastard Sword ｜ 需求等级：26
 
-图片：`items_weapon_sword_bastard_sword`
-
+- **图片**: items_weapon_sword_bastard_sword
 ```
 +50-75% Enhanced Damage
 +1 to Maximum Curses
@@ -3773,8 +3574,7 @@ Requirements +100%
 
 > 底材：Flamberge ｜ 需求等级：26
 
-图片：`items_weapon_sword_flamberge`
-
+- **图片**: items_weapon_sword_flamberge
 ```
 Adds 100-150 Cold Damage to Attacks over 2 Seconds
 5% Chance to Cast Level 20 Blizzard on Striking
@@ -3790,8 +3590,7 @@ Cannot Be Frozen
 
 > 底材：Great Sword ｜ 需求等级：29
 
-图片：`items_weapon_sword_great_sword`
-
+- **图片**: items_weapon_sword_great_sword
 ```
 +90-140% Enhanced Damage
 +1-4 to Warcries (Barbarian Only)
@@ -3808,8 +3607,7 @@ Cannot Be Frozen
 
 > 底材：Gladius ｜ 需求等级：30
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 5% Chance to Cast Level 30 Conflagrate on Melee Attack
 17% Chance to Cast Level 20 Fire Surge when you Kill an Enemy
@@ -3824,8 +3622,7 @@ Physical Resist: +10-15%
 
 > 底材：Cutlass ｜ 需求等级：31
 
-图片：`items_weapon_sword_blood_crescent`
-
+- **图片**: items_weapon_sword_blood_crescent
 ```
 +150-200% Enhanced Damage
 10% Chance to Cast Level 35 Fire Ball on Striking
@@ -3841,8 +3638,7 @@ Increase Maximum Mana +25-50%
 
 > 底材：Shamshir ｜ 需求等级：33
 
-图片：`items_weapon_sword_hexfire`
-
+- **图片**: items_weapon_sword_hexfire
 ```
 3% Chance to Cast Level 15 Pierce Flesh & Bone on Striking
 5% Chance to Cast Level 30 Magic Surge on Striking
@@ -3860,8 +3656,7 @@ Physical Resist: +10-20%
 
 > 底材：Tulwar ｜ 需求等级：35
 
-图片：`items_weapon_sword_gleamscythe`
-
+- **图片**: items_weapon_sword_gleamscythe
 ```
 5% Chance to Cast Level 30 Twister on Striking
 17% Chance to Cast Level 25 Sandstorm when you Kill an Enemy
@@ -3876,8 +3671,7 @@ Physical Resist: +10-20%
 
 > 底材：Dimensional Blade ｜ 需求等级：37
 
-图片：`items_weapon_sword_ginthers_rift`
-
+- **图片**: items_weapon_sword_ginthers_rift
 ```
 50% Chance to Cast Level 30 Glacial Spike on Melee Attack
 Level 10-20 Cold Pierce Aura When Equipped
@@ -3894,8 +3688,7 @@ Cannot Be Frozen
 
 > 底材：Battle Sword ｜ 需求等级：39
 
-图片：`items_weapon_sword_griswolds_edge`
-
+- **图片**: items_weapon_sword_griswolds_edge
 ```
 +100-175% Enhanced Damage
 25% Chance to Cast Level 20 Zeal on Melee Attack
@@ -3910,8 +3703,7 @@ Socketed 2-3
 
 > 底材：Rune Sword ｜ 需求等级：41
 
-图片：`items_weapon_sword_plague_bearer`
-
+- **图片**: items_weapon_sword_plague_bearer
 ```
 3% Chance to Cast Level 50 Pierce Flesh & Bone on Striking
 33% Chance to Cast Level 40 Magic Surge when you Kill an Enemy
@@ -3928,8 +3720,7 @@ Requirements +100%
 
 > 底材：Ancient Sword ｜ 需求等级：42
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 +50% Faster Run/Walk
 +50% Increased Attack Speed
@@ -3948,8 +3739,7 @@ Socketed (3)
 
 > 底材：Espandon ｜ 需求等级：42
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 +150-300% Enhanced Damage
 3% Chance to Cast Level 40 Decrepify on Striking
@@ -3965,8 +3755,7 @@ Regenerate Mana +150-300%
 
 > 底材：Dacian Falx ｜ 需求等级：43
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 +125-150% Enhanced Damage
 100% Chance to Cast Level 15 Poison Surge on Melee Attack
@@ -3982,8 +3771,7 @@ Poison Length Reduced by +75%
 
 > 底材：Tusk Sword ｜ 需求等级：44
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 10% Chance to Cast Level 40 Concentrate when Struck
 +150 to Minimum Damage to Attacks
@@ -4000,8 +3788,7 @@ Requirements +100-200%
 
 > 底材：Gothic Sword ｜ 需求等级：45
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 +50-100% Enhanced Damage
 -50% Base Attack Speed
@@ -4016,8 +3803,7 @@ Requirements +100-200%
 
 > 底材：Zweihander ｜ 需求等级：46
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 +100-200% Enhanced Damage
 50% Chance to Cast Level 10 Hailstorm on Melee Attack
@@ -4035,8 +3821,7 @@ Level 5-10 Conviction Aura When Equipped
 
 > 底材：Executioner Sword ｜ 需求等级：48
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 Gain 1% base attack and movement speed per hit for 4 seconds, up to 50%
 +200% Enhanced Damage
@@ -4051,8 +3836,7 @@ Gain 1% base attack and movement speed per hit for 4 seconds, up to 50%
 
 > 底材：Gladiator Blade ｜ 需求等级：58
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 Grants 1% physical resist, base attack and movement speed and 10% enhanced damage
 for 10 seconds on striking. Maximum stacks: 100
@@ -4070,8 +3854,7 @@ Physical Resist: -15%
 
 > 底材：Desert Sword ｜ 需求等级：59
 
-图片：`items_weapon_sword_blood_crescent`
-
+- **图片**: items_weapon_sword_blood_crescent
 ```
 Striking an enemy grants you 50 maximum lightning damage and -0.5% to
 enemy lightning resist for 5 seconds. Twinkle procs spawn more
@@ -4090,8 +3873,7 @@ Cannot Be Frozen
 
 > 底材：Rapier ｜ 需求等级：61
 
-图片：`items_weapon_sword_hexfire`
-
+- **图片**: items_weapon_sword_hexfire
 ```
 You have a 25% chance on kill to gain Ice Fury, granting 50% of physical
 damage as cold damage to attacks, 100% chance to freeze and makes
@@ -4110,8 +3892,7 @@ your cold damage to attacks able to crit
 
 > 底材：Okrist ｜ 需求等级：62
 
-图片：`items_weapon_sword_gleamscythe`
-
+- **图片**: items_weapon_sword_gleamscythe
 ```
 Hits apply a 100% physical resist debuff for 1 second on enemies
 below 25% life. Attacks have a 3% chance to deal 5 times more damage
@@ -4128,8 +3909,7 @@ Requirements +200%
 
 > 底材：Jeweled Edge ｜ 需求等级：64
 
-图片：`items_weapon_sword_lightsabre`
-
+- **图片**: items_weapon_sword_lightsabre
 ```
 This weapon has a small chance to break on striking
 lowering total physical attack damage by 100% for 0.4 seconds
@@ -4148,8 +3928,7 @@ Socketed 2-3
 
 > 底材：Viking Sword ｜ 需求等级：66
 
-图片：`items_weapon_sword_glacial_form`
-
+- **图片**: items_weapon_sword_glacial_form
 ```
 Gain glacial form, increasing 10% cold spell damage per second, up to 100% cold damage
 The glacial form is lost when hit, resetting the bonus. This effect can stack
@@ -4166,8 +3945,7 @@ Cannot Be Frozen
 
 > 底材：Arcane Sword ｜ 需求等级：69
 
-图片：`items_weapon_sword_hellplague`
-
+- **图片**: items_weapon_sword_hellplague
 ```
 25% Chance to Cast Level 60 War Cry when you Kill an Enemy
 1% Chance to Cast Level 60 Battle Command when you Kill an Enemy
@@ -4183,8 +3961,7 @@ Cannot Be Frozen
 
 > 底材：Trojan Sword ｜ 需求等级：70
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 Each kill heals you for 5% of maximum life and grants 50% enhanced damage
 and 5% base attack speed for 2 seconds. Maximum stacks: 20
@@ -4202,8 +3979,7 @@ Requirements +500%
 
 > 底材：Judgement Blade ｜ 需求等级：64
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 Gain 12.5-25 magic damage to attacks for every 1% maximum life missing
 5% Chance to Cast Level 45 Judgement on Melee Attack
@@ -4221,8 +3997,7 @@ Magic Damage Reduced by 50-100
 
 > 底材：Titan's Dagger ｜ 需求等级：67
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 Gain 1000% enhanced damage when you are at full hit points
 +30-40% Increased Attack Speed
@@ -4239,8 +4014,7 @@ Requirements +100-200%
 
 > 底材：Lithe Blade ｜ 需求等级：74
 
-图片：`items_weapon_sword_long_sword`
-
+- **图片**: items_weapon_sword_long_sword
 ```
 33% Chance to Cast Level 45 Undead Frenzy when you Kill an Enemy
 Level 5-10 Blessed Aim Aura When Equipped
@@ -4256,8 +4030,7 @@ Physical Resist: +10-20%
 
 > 底材：Dark Sword ｜ 需求等级：70
 
-图片：`items_weapon_sword_blacktongue`
-
+- **图片**: items_weapon_sword_blacktongue
 ```
 +250-300% Enhanced Damage
 10% Chance to Cast Level 60 Poison Weapon on Melee Attack
@@ -4275,8 +4048,7 @@ Slows Target by +30%
 
 > 底材：Hellfire Sword ｜ 需求等级：73
 
-图片：`items_weapon_sword_fires_of_sunlight`
-
+- **图片**: items_weapon_sword_fires_of_sunlight
 ```
 Adds 2000-8000 Fire Damage to Attacks
 33% Chance to Cast Level 60 Fire Surge when you Kill an Enemy
@@ -4294,8 +4066,7 @@ Requirements +300%
 
 > 底材：Death Blade ｜ 需求等级：80
 
-图片：`items_weapon_sword_the_patriarch`
-
+- **图片**: items_weapon_sword_the_patriarch
 ```
 Increases your total physical attack damage by 50%
 Increased attack speed no longer applies
@@ -4312,8 +4083,7 @@ Requirements +200%
 
 > 底材：Short Sword ｜ 需求等级：1
 
-图片：`items_weapon_sword_short_sword`
-
+- **图片**: items_weapon_sword_short_sword
 ```
 +100% Enhanced Damage
 +10 to Minimum Damage to Attacks
@@ -4329,8 +4099,7 @@ Requirements +200%
 
 > 底材：Scimitar ｜ 需求等级：4
 
-图片：`items_weapon_sword_blood_crescent`
-
+- **图片**: items_weapon_sword_blood_crescent
 ```
 Adds 50%-100% Bleed Damage over %.2f seconds
 +20-30% Increased Attack Speed
@@ -4343,8 +4112,7 @@ Adds 50%-100% Bleed Damage over %.2f seconds
 
 > 底材：Sabre ｜ 需求等级：7
 
-图片：`items_weapon_sword_krintizs_skewer`
-
+- **图片**: items_weapon_sword_krintizs_skewer
 ```
 +100-150% Enhanced Damage
 +20-30% Increased Attack Speed
@@ -4359,8 +4127,7 @@ Ignore Target's Defense
 
 > 底材：Falchion ｜ 需求等级：9
 
-图片：`items_weapon_sword_gleamscythe`
-
+- **图片**: items_weapon_sword_gleamscythe
 ```
 25% Chance to Cast Level 1 Magic Enhanced Axe on Striking
 +30% Faster Run/Walk
@@ -4377,8 +4144,7 @@ Ignore Target's Defense
 
 > 底材：Broad Sword ｜ 需求等级：11
 
-图片：`items_weapon_sword_griswolds_edge`
-
+- **图片**: items_weapon_sword_griswolds_edge
 ```
 +100-200% Enhanced Damage
 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy
@@ -4397,8 +4163,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Long Sword ｜ 需求等级：15
 
-图片：`items_weapon_sword_hellplague`
-
+- **图片**: items_weapon_sword_hellplague
 ```
 Adds 200%-300% Bleed Damage over %.2f seconds
 +100-200% Enhanced Damage
@@ -4413,8 +4178,7 @@ Poison Resist +25-50%
 
 > 底材：War Sword ｜ 需求等级：20
 
-图片：`items_weapon_sword_war_sword`
-
+- **图片**: items_weapon_sword_war_sword
 ```
 +100-150% Enhanced Damage
 +2 to All Skills
@@ -4432,8 +4196,7 @@ Fire Resist +40-60%
 
 > 底材：Two-Handed Sword ｜ 需求等级：8
 
-图片：`items_weapon_sword_shadowfang`
-
+- **图片**: items_weapon_sword_shadowfang
 ```
 +100-150% Enhanced Damage
 50% Chance to Cast Level 1 Freezing Claws on Melee Attack
@@ -4449,8 +4212,7 @@ Freezes target +3
 
 > 底材：Claymore ｜ 需求等级：13
 
-图片：`items_weapon_sword_claymore`
-
+- **图片**: items_weapon_sword_claymore
 ```
 25% Chance to Cast Level 10 Bone Spirit when you Kill an Enemy
 100% Chance to Cast Level 10 Magic Surge when you Kill an Enemy
@@ -4465,8 +4227,7 @@ Magic Resist +10%
 
 > 底材：Giant Sword ｜ 需求等级：16
 
-图片：`items_weapon_sword_kinemils_awl`
-
+- **图片**: items_weapon_sword_kinemils_awl
 ```
 25% Chance to Cast Level 15 Crucify on Melee Attack
 Level 10-15 Holy Fire Aura When Equipped
@@ -4481,8 +4242,7 @@ Magic Damage Reduced by 10-15
 
 > 底材：Bastard Sword ｜ 需求等级：18
 
-图片：`items_weapon_sword_blacktongue`
-
+- **图片**: items_weapon_sword_blacktongue
 ```
 100% Chance to Cast Level 20 Poison Surge on Melee Attack
 100% Chance to Cast Level 20 Poison Nova on Melee Attack
@@ -4499,8 +4259,7 @@ Poison Length Reduced by +75%
 
 > 底材：Flamberge ｜ 需求等级：18
 
-图片：`items_weapon_sword_flamberge`
-
+- **图片**: items_weapon_sword_flamberge
 ```
 +100-150% Enhanced Damage
 20% Chance to Cast Level 10 Fend on Melee Attack
@@ -4514,8 +4273,7 @@ Poison Length Reduced by +75%
 
 > 底材：Great Sword ｜ 需求等级：20
 
-图片：`items_weapon_sword_the_patriarch`
-
+- **图片**: items_weapon_sword_the_patriarch
 ```
 15% Chance to Cast Level 20 Concentrate on Melee Attack
 15% Chance to Cast Level 20 Dragon Blade on Melee Attack
@@ -4532,8 +4290,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Gladius ｜ 需求等级：25
 
-图片：`items_weapon_sword_short_sword`
-
+- **图片**: items_weapon_sword_short_sword
 ```
 Adds 80%-120% Bleed Damage over %.2f seconds
 +150-200% Enhanced Damage
@@ -4549,8 +4306,7 @@ Adds 80%-120% Bleed Damage over %.2f seconds
 
 > 底材：Cutlass ｜ 需求等级：25
 
-图片：`items_weapon_sword_blood_crescent`
-
+- **图片**: items_weapon_sword_blood_crescent
 ```
 +200-250% Enhanced Damage
 +50% Increased Attack Speed
@@ -4566,8 +4322,7 @@ Slows Target by +30%
 
 > 底材：Shamshir ｜ 需求等级：23
 
-图片：`items_weapon_sword_hexfire`
-
+- **图片**: items_weapon_sword_hexfire
 ```
 +100-150% Enhanced Damage
 3% Chance to Cast Level 40 Lower Resist on Striking
@@ -4584,8 +4339,7 @@ Fire Resist +90%
 
 > 底材：Tulwar ｜ 需求等级：35
 
-图片：`items_weapon_sword_falchion`
-
+- **图片**: items_weapon_sword_falchion
 ```
 +40% Faster Run/Walk
 +60% Increased Attack Speed
@@ -4600,8 +4354,7 @@ Socketed (2)
 
 > 底材：Dimensional Blade ｜ 需求等级：25
 
-图片：`items_weapon_sword_ginthers_rift`
-
+- **图片**: items_weapon_sword_ginthers_rift
 ```
 +100-150% Enhanced Damage
 33% Chance to Cast Level 20 Abyss when you Kill an Enemy
@@ -4617,8 +4370,7 @@ Magic Damage Reduced by 20-40
 
 > 底材：Battle Sword ｜ 需求等级：27
 
-图片：`items_weapon_sword_broad_sword`
-
+- **图片**: items_weapon_sword_broad_sword
 ```
 50% Chance to Cast Level 20 Stun on Melee Attack
 -20% Increased Attack Speed
@@ -4634,8 +4386,7 @@ Requirements +100%
 
 > 底材：Rune Sword ｜ 需求等级：28
 
-图片：`items_weapon_sword_plague_bearer`
-
+- **图片**: items_weapon_sword_plague_bearer
 ```
 Adds 1500-2000 Poison Damage to Attacks over 10.24 Seconds
 10% Chance to Cast Level 30 Spike Nova when you Kill an Enemy
@@ -4651,8 +4402,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Ancient Sword ｜ 需求等级：29
 
-图片：`items_weapon_sword_war_sword`
-
+- **图片**: items_weapon_sword_war_sword
 ```
 +50-125% Enhanced Damage
 +2 to All Skills
@@ -4668,8 +4418,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Espandon ｜ 需求等级：29
 
-图片：`items_weapon_sword_shadowfang`
-
+- **图片**: items_weapon_sword_shadowfang
 ```
 Adds 600-800 Cold Damage to Attacks over 4 Seconds
 5% Chance to Cast Level 25 Permafrost on Melee Attack
@@ -4685,8 +4434,7 @@ Slows Target by +35%
 
 > 底材：Dacian Falx ｜ 需求等级：30
 
-图片：`items_weapon_sword_claymore`
-
+- **图片**: items_weapon_sword_claymore
 ```
 +300-350% Enhanced Damage
 33% Chance to Cast Level 30 Freezing Claws on Melee Attack
@@ -4702,8 +4450,7 @@ Freezes target +3
 
 > 底材：Tusk Sword ｜ 需求等级：30
 
-图片：`items_weapon_sword_kinemils_awl`
-
+- **图片**: items_weapon_sword_kinemils_awl
 ```
 +200-300% Enhanced Damage
 3% Chance to Cast Level 45 Amplify Damage on Striking
@@ -4718,8 +4465,7 @@ Increase Maximum Life +40-50%
 
 > 底材：Gothic Sword ｜ 需求等级：31
 
-图片：`items_weapon_sword_blacktongue`
-
+- **图片**: items_weapon_sword_blacktongue
 ```
 2% Chance to Cast Level 40 Fist of the Heavens on Striking
 15% Chance to Cast Level 30 Magic Enhanced Axe on Striking
@@ -4738,8 +4484,7 @@ Lightning Resist +40-50%
 
 > 底材：Zweihander ｜ 需求等级：32
 
-图片：`items_weapon_sword_todesfaelle_flamme`
-
+- **图片**: items_weapon_sword_todesfaelle_flamme
 ```
 10% Chance to Cast Level 50 Blaze when Struck
 10% Chance to Cast Level 30 Conflagrate on Melee Attack
@@ -4754,8 +4499,7 @@ Physical Resist: +20-30%
 
 > 底材：Executioner Sword ｜ 需求等级：33
 
-图片：`items_weapon_sword_the_patriarch`
-
+- **图片**: items_weapon_sword_the_patriarch
 ```
 50% Chance to Cast Level 30 Spike Nova when Struck
 Level 10-30 Thorns Aura When Equipped
@@ -4772,8 +4516,7 @@ Attacker Takes Damage of 20 (Based on Character Level)
 
 > 底材：Phase Blade ｜ 需求等级：46
 
-图片：`items_weapon_sword_lightsabre`
-
+- **图片**: items_weapon_sword_lightsabre
 ```
 Every 5 attacks, unleash a deadly flurry of bolts that seek nearby enemies,
 dealing 75% weapon damage as lightning and that return to you
@@ -4791,8 +4534,7 @@ Lightning Absorb +4-5%
 
 > 底材：Champion Sword ｜ 需求等级：55
 
-图片：`items_weapon_sword_blacktongue`
-
+- **图片**: items_weapon_sword_blacktongue
 ```
 Each attack applies a 200% debuff to a random
 elemental resist for 2 seconds, but the other two are
@@ -4811,8 +4553,7 @@ Increase Maximum Life +40-50%
 
 > 底材：Colossus Blade ｜ 需求等级：72
 
-图片：`items_weapon_sword_the_patriarch`
-
+- **图片**: items_weapon_sword_the_patriarch
 ```
 You have a 2% chance to deal 10 times more total physical attack damage
 Total physical minimum attack damage is reduced by 100%
@@ -4831,8 +4572,7 @@ Adds 1%-1000% Bleed Damage over %.2f seconds
 
 > 底材：Elegant Blade ｜ 需求等级：48
 
-图片：`items_weapon_sword_hexfire`
-
+- **图片**: items_weapon_sword_hexfire
 ```
 Adds 150%-200% Bleed Damage over %.2f seconds
 +300-400% Enhanced Damage
@@ -4848,8 +4588,7 @@ Adds 150%-200% Bleed Damage over %.2f seconds
 
 > 底材：Ataghan ｜ 需求等级：52
 
-图片：`items_weapon_sword_blood_crescent`
-
+- **图片**: items_weapon_sword_blood_crescent
 ```
 +200-300% Enhanced Damage
 20% Chance to Cast Level 1 Fire Swarm on Melee Attack
@@ -4869,8 +4608,7 @@ Fire Absorb +2-4%
 
 > 底材：Phase Blade ｜ 需求等级：76
 
-图片：`items_weapon_sword_crystal_sword`
-
+- **图片**: items_weapon_sword_crystal_sword
 ```
 You have a 50% chance to cast a flurry of magic bolts on melee attack that
 swarm around you. The swarm gains 5% more total damage per 1% magic resist you have
@@ -4889,8 +4627,7 @@ Increase Maximum Life +50-60%
 
 > 底材：Balrog Blade ｜ 需求等级：56
 
-图片：`items_weapon_sword_kinemils_awl`
-
+- **图片**: items_weapon_sword_kinemils_awl
 ```
 Gain 10% fire pierce per second while not stationary, up to 50%
 At maximum stacks, you have a 5% chance to summon fires below enemies
@@ -4909,8 +4646,7 @@ Fire Absorb +4-5%
 
 > 底材：Cryptic Sword ｜ 需求等级：56
 
-图片：`items_weapon_sword_hellplague`
-
+- **图片**: items_weapon_sword_hellplague
 ```
 You have a 5% chance to unleash icy winds on melee attack or skill cast
 The winds freeze any enemies for 1 second, increased by cold pierce, and deal
@@ -4930,8 +4666,7 @@ Cannot Be Frozen
 
 > 底材：Legend Sword ｜ 需求等级：61
 
-图片：`items_weapon_sword_dreadfang`
-
+- **图片**: items_weapon_sword_dreadfang
 ```
 Mirrored Blades now creates twice more clones, but
 total damage is reduced by 25%
@@ -4949,8 +4684,7 @@ total damage is reduced by 25%
 
 > 底材：Dagger ｜ 需求等级：4
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 100% Chance to Cast Level 2 Fire Bolt on Melee Attack
 25% Chance to Cast Level 1 Fire Ball on Melee Attack
@@ -4963,8 +4697,7 @@ Fire Resist +45%
 
 > 底材：Dirk ｜ 需求等级：11
 
-图片：`items_weapon_knife_dirk`
-
+- **图片**: items_weapon_knife_dirk
 ```
 5% Chance to Cast Level 5 Howl on Casting a Skill
 +1 to All Skills
@@ -4977,8 +4710,7 @@ Poison Length Reduced by +75%
 
 > 底材：Kris ｜ 需求等级：19
 
-图片：`items_weapon_knife_kriss`
-
+- **图片**: items_weapon_knife_kriss
 ```
 3% Chance to Cast Level 10 Storm Nexus on Striking
 100% Chance to Cast Level 10 Zap on Melee Attack
@@ -4993,8 +4725,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Blade ｜ 需求等级：25
 
-图片：`items_weapon_knife_blade`
-
+- **图片**: items_weapon_knife_blade
 ```
 Adds 500-1000 Poison Damage to Attacks over 10.24 Seconds
 5% Chance to Cast Level 15 Poison Surge on Striking
@@ -5009,8 +4740,7 @@ All Resists +20
 
 > 底材：Poignard ｜ 需求等级：32
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 +75-125% Enhanced Damage
 25% Chance to Cast Level 15 Fend on Melee Attack
@@ -5024,8 +4754,7 @@ All Resists +20
 
 > 底材：Rondel ｜ 需求等级：36
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 +125-180% Enhanced Damage
 +1 to All Skills
@@ -5042,8 +4771,7 @@ Poison Length Reduced by +100%
 
 > 底材：Cinquedeas ｜ 需求等级：38
 
-图片：`items_weapon_knife_wizardspike`
-
+- **图片**: items_weapon_knife_wizardspike
 ```
 25% Chance to Cast Level 1 Teleport when Struck
 5% Chance to Cast Level 20 Orb of Winter on Casting a Skill
@@ -5062,8 +4790,7 @@ All Resists +50
 
 > 底材：Stiletto ｜ 需求等级：41
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Weapon Mastery (Ninja To Variant)
 Adds 30%-40% Bleed Damage over %.2f seconds
@@ -5080,8 +4807,7 @@ Adds 30%-40% Bleed Damage over %.2f seconds
 
 > 底材：Carved Bone ｜ 需求等级：60
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Gain 1% fire spell damage for every 5% fire resist over the cap
 12% Chance to Cast Level 50 Seeking Flames on Casting a Skill
@@ -5096,8 +4822,7 @@ Fire Absorb +3-5%
 
 > 底材：Mithral Knife ｜ 需求等级：61
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Weapon Mastery (Wretched Scythe Variant)
 25% Chance to Cast Level 60 Petrify on Casting a Skill
@@ -5114,8 +4839,7 @@ Drain Life -500
 
 > 底材：Fang Knife ｜ 需求等级：65
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Gain 15%-25% bleed damage over 1 second and 1 life on
 striking for 1 second when you hit an enemy, but lose
@@ -5134,8 +4858,7 @@ striking for 1 second when you hit an enemy, but lose
 
 > 底材：Ancient Spike ｜ 需求等级：69
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Your summons are immune to curses
 -2 to Non-Unique Summons Limit
@@ -5151,8 +4874,7 @@ Your summons are immune to curses
 
 > 底材：Dagger ｜ 需求等级：4
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 +5-10 To Find Treasure
 +1 To Luck of the Ancients
@@ -5165,8 +4887,7 @@ Your summons are immune to curses
 
 > 底材：Dirk ｜ 需求等级：7
 
-图片：`items_weapon_knife_dirk`
-
+- **图片**: items_weapon_knife_dirk
 ```
 +50-100% Enhanced Damage
 +60-80% Increased Attack Speed
@@ -5181,8 +4902,7 @@ All Resists +30-40
 
 > 底材：Kris ｜ 需求等级：13
 
-图片：`items_weapon_knife_the_jade_tan_do`
-
+- **图片**: items_weapon_knife_the_jade_tan_do
 ```
 Adds 1000 Poison Damage to Attacks over 10.24 Seconds
 +200-300 to Attack Rating
@@ -5197,8 +4917,7 @@ Cannot Be Frozen
 
 > 底材：Blade ｜ 需求等级：17
 
-图片：`items_weapon_knife_blade`
-
+- **图片**: items_weapon_knife_blade
 ```
 +50% Faster Cast Rate
 Replenish Life +400-500
@@ -5215,8 +4934,7 @@ Magic Damage Reduced by 10-15
 
 > 底材：Poignard ｜ 需求等级：22
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Adds 160%-200% Bleed Damage over %.2f seconds
 17% Chance to Cast Level 30 Spike Nova when you Kill an Enemy
@@ -5230,8 +4948,7 @@ Adds 160%-200% Bleed Damage over %.2f seconds
 
 > 底材：Rondel ｜ 需求等级：25
 
-图片：`items_weapon_knife_dirk`
-
+- **图片**: items_weapon_knife_dirk
 ```
 +500% Enhanced Damage
 5% Chance to Cast Level 30 Find Rejuvenation on Striking
@@ -5246,8 +4963,7 @@ Ignore Target's Defense
 
 > 底材：Cinquedeas ｜ 需求等级：26
 
-图片：`items_weapon_knife_the_jade_tan_do`
-
+- **图片**: items_weapon_knife_the_jade_tan_do
 ```
 25% Chance to Cast Level 45 Poison Nova when you Kill an Enemy
 25% Chance to Cast Level 45 Poison Explosion when you Kill an Enemy
@@ -5263,8 +4979,7 @@ Socketed 1-2
 
 > 底材：Stiletto ｜ 需求等级：28
 
-图片：`items_weapon_knife_stormspike`
-
+- **图片**: items_weapon_knife_stormspike
 ```
 100% Chance to Cast Level 30 Conduit when you Kill an Enemy
 +40-50% Faster Cast Rate
@@ -5280,8 +4995,7 @@ Lightning Resist +75%
 
 > 底材：Bone Knife ｜ 需求等级：58
 
-图片：`items_weapon_knife_wizardspike`
-
+- **图片**: items_weapon_knife_wizardspike
 ```
 Your spells have a 15% chance to crit for 1% more
 total damage per 500 maximum mana
@@ -5299,8 +5013,7 @@ Magic Damage Reduced by 40-50
 
 > 底材：Fanged Knife ｜ 需求等级：54
 
-图片：`items_weapon_knife_the_jade_tan_do`
-
+- **图片**: items_weapon_knife_the_jade_tan_do
 ```
 Gain 2%-2% bleed damage over 1 second for every 1% life steal you have
 Adds 100%-150% Bleed Damage over %.2f seconds
@@ -5316,8 +5029,7 @@ Adds 100%-150% Bleed Damage over %.2f seconds
 
 > 底材：Legend Spike ｜ 需求等级：66
 
-图片：`items_weapon_knife_blade`
-
+- **图片**: items_weapon_knife_blade
 ```
 Gain magic damage to attacks equal to your fire damage to attacks
 You have a 1% chance to release a converging spirit nova
@@ -5336,8 +5048,7 @@ Ignore Target's Defense
 
 > 底材：Mithril Point ｜ 需求等级：67
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Your spells have a 15% chance to crit for 1% more
 total damage per 500 maximum life
@@ -5354,8 +5065,7 @@ Physical Resist: +10-20%
 
 > 底材：Throwing Knife ｜ 需求等级：3
 
-图片：`items_weapon_knife_throwing_knife`
-
+- **图片**: items_weapon_knife_throwing_knife
 ```
 +100-150% Enhanced Damage
 15% Chance to Cast Level 20 Thrown Axe on Striking
@@ -5370,8 +5080,7 @@ Physical Resist: +10-20%
 
 > 底材：Balanced Knife ｜ 需求等级：9
 
-图片：`items_weapon_knife_balanced_knife`
-
+- **图片**: items_weapon_knife_balanced_knife
 ```
 +50-80% Enhanced Damage
 1% Chance to Cast Level 10 Poison Weapon on Striking
@@ -5386,8 +5095,7 @@ Physical Resist: +10-20%
 
 > 底材：Battle Dart ｜ 需求等级：24
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 +100-150% Enhanced Damage
 17% Chance to Cast Level 25 Ricochet when you Kill an Enemy
@@ -5405,8 +5113,7 @@ Physical Resist: +10-20%
 
 > 底材：War Dart ｜ 需求等级：30
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 1% Chance to Cast Level 45 Whirlpool on Striking
 10% Chance to Cast Level 40 Wind Surge when you Kill an Enemy
@@ -5424,8 +5131,7 @@ Physical Resist: +10-20%
 
 > 底材：Throwing Dagger ｜ 需求等级：54
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 Your attacks apply a 100% physical resist reduction debuff
 against enemies above 75% life for one second
@@ -5444,8 +5150,7 @@ against enemies above 75% life for one second
 
 > 底材：Balanced Dagger ｜ 需求等级：64
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 This item cannot be modified by any cube recipe
 +1-500% Enhanced Damage
@@ -5463,8 +5168,7 @@ Socketed 0-2
 
 > 底材：Battle Dart ｜ 需求等级：35
 
-图片：`items_weapon_knife_throwing_knife`
-
+- **图片**: items_weapon_knife_throwing_knife
 ```
 Each hit applies a debuff that makes your physical attacks deal
 5 additional unscalable damage per hit for 2 seconds. Maximum stacks: 100
@@ -5478,8 +5182,7 @@ Each hit applies a debuff that makes your physical attacks deal
 
 > 底材：Winged Knife ｜ 需求等级：60
 
-图片：`items_weapon_knife_warshrike`
-
+- **图片**: items_weapon_knife_warshrike
 ```
 Your attacks have 3% chance to deal 5 times more damage
 5% Chance to Cast Level 1 Execute Discharge when you Kill an Enemy
@@ -5494,8 +5197,7 @@ Requirements +300%
 
 > 底材：Throwing Axe ｜ 需求等级：5
 
-图片：`items_weapon_axe_throwing_axe`
-
+- **图片**: items_weapon_axe_throwing_axe
 ```
 Adds 30-100 Fire Damage to Attacks
 +30% Increased Attack Speed
@@ -5510,8 +5212,7 @@ Adds 30-100 Fire Damage to Attacks
 
 > 底材：Balanced Axe ｜ 需求等级：12
 
-图片：`items_weapon_axe_balanced_axe`
-
+- **图片**: items_weapon_axe_balanced_axe
 ```
 +50-100% Enhanced Damage
 3% Chance to Cast Level 30 Amplify Damage on Striking
@@ -5527,8 +5228,7 @@ Adds 30-100 Fire Damage to Attacks
 
 > 底材：Francisca ｜ 需求等级：27
 
-图片：`items_weapon_axe_hand_axe`
-
+- **图片**: items_weapon_axe_hand_axe
 ```
 +100-150% Enhanced Damage
 1% Chance to Cast Level 40 Battle Command when you Kill an Enemy
@@ -5545,8 +5245,7 @@ Adds 30-100 Fire Damage to Attacks
 
 > 底材：Hurlbat ｜ 需求等级：32
 
-图片：`items_weapon_axe_hand_axe`
-
+- **图片**: items_weapon_axe_hand_axe
 ```
 +100-200% Enhanced Damage
 Level 5-15 Might Aura When Equipped
@@ -5563,8 +5262,7 @@ Physical Resist: +5-10%
 
 > 底材：Throwing Hatchet ｜ 需求等级：57
 
-图片：`items_weapon_axe_hand_axe`
-
+- **图片**: items_weapon_axe_hand_axe
 ```
 Weapon Mastery (Tribal Hatchet Variant)
 +200-250% Enhanced Damage
@@ -5583,8 +5281,7 @@ Freezes target +5
 
 > 底材：Balanced Hatchet ｜ 需求等级：67
 
-图片：`items_weapon_axe_hand_axe`
-
+- **图片**: items_weapon_axe_hand_axe
 ```
 1% Chance to Cast Level 60 Cataclysm on Striking
 2% Chance to Cast Level 30 Inner Sight on Striking
@@ -5601,8 +5298,7 @@ Freezes target +5
 
 > 底材：Francisca ｜ 需求等级：45
 
-图片：`items_weapon_axe_throwing_axe`
-
+- **图片**: items_weapon_axe_throwing_axe
 ```
 Adds 75%-125% Bleed Damage over %.2f seconds
 +3% Enhanced Maximum Damage (Based on Character Level)
@@ -5616,8 +5312,7 @@ Adds 75%-125% Bleed Damage over %.2f seconds
 
 > 底材：Winged Axe ｜ 需求等级：54
 
-图片：`items_weapon_axe_balanced_axe`
-
+- **图片**: items_weapon_axe_balanced_axe
 ```
 Gain 1%-2% bleed damage for 0.4 seconds for every 1% deadly strike over the cap
 You have 10% chance on striking to throw an axe that deals 100% weapon damage and returns back
@@ -5635,8 +5330,7 @@ Each axe caught increases the bleed bonus by 4%, up to 100%
 
 > 底材：Flying Axe ｜ 需求等级：56
 
-图片：`items_weapon_axe_throwing_axe`
-
+- **图片**: items_weapon_axe_throwing_axe
 ```
 Your elemental damage to attacks can crit
 You gain 1% crit damage for every 250 strength
@@ -5654,8 +5348,7 @@ Increase Maximum Life +20-30%
 
 > 底材：Javelin ｜ 需求等级：1
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 +100% Increased Attack Speed
 +1 to Maximum Damage to Attacks (Based on Character Level)
@@ -5667,8 +5360,7 @@ Replenish Life +25-50
 
 > 底材：Pilum ｜ 需求等级：4
 
-图片：`items_weapon_javelin_pilum`
-
+- **图片**: items_weapon_javelin_pilum
 ```
 +50-100% Enhanced Damage
 100% Chance to Cast Level 1 Fire Surge when you Kill an Enemy
@@ -5682,8 +5374,7 @@ Replenish Life +25-50
 
 > 底材：Short Spear ｜ 需求等级：9
 
-图片：`items_weapon_javelin_short_spear`
-
+- **图片**: items_weapon_javelin_short_spear
 ```
 1% Chance to Cast Level 15 Lightning Surge on Striking
 +20% to All Speeds
@@ -5696,8 +5387,7 @@ Replenish Life +25-50
 
 > 底材：Glaive ｜ 需求等级：14
 
-图片：`items_weapon_javelin_glaive`
-
+- **图片**: items_weapon_javelin_glaive
 ```
 +1 to All Skills
 +1 to Javelin and Spear Skills (Amazon Only)
@@ -5712,8 +5402,7 @@ Requirements -100%
 
 > 底材：Throwing Spear ｜ 需求等级：19
 
-图片：`items_weapon_javelin_throwing_spear`
-
+- **图片**: items_weapon_javelin_throwing_spear
 ```
 +50-100% Enhanced Damage
 +20% Increased Attack Speed
@@ -5730,8 +5419,7 @@ Requirements +50%
 
 > 底材：War Javelin ｜ 需求等级：25
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 25% Chance to Cast Level 40 Lightning Enhanced Arrow on Striking
 +40-60% Increased Attack Speed
@@ -5746,8 +5434,7 @@ Socketed 1-2
 
 > 底材：Great Pilum ｜ 需求等级：32
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 33% Chance to Cast Level 20 Poison Surge when you Kill an Enemy
 +2-4 to Poison Skills
@@ -5762,8 +5449,7 @@ Poison Length Reduced by +75%
 
 > 底材：Simbilan ｜ 需求等级：35
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 +150-200% Enhanced Damage
 5% Chance to Cast Level 20 Decrepify on Striking
@@ -5780,8 +5466,7 @@ Drain Life -150
 
 > 底材：Spiculum ｜ 需求等级：41
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 1% Chance to Cast Level 30 Orb of Winter on Striking
 3% Chance to Cast Level 30 Blizzard on Striking
@@ -5797,8 +5482,7 @@ Drain Life -150
 
 > 底材：Harpoon ｜ 需求等级：46
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 +150-200% Enhanced Damage
 3% Chance to Cast Level 50 Amplify Damage on Striking
@@ -5817,8 +5501,7 @@ Requirements +150%
 
 > 底材：Ancient Shards ｜ 需求等级：57
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 1% Chance to Cast Level 50 Lightning Cascade on Striking
 +60% Increased Attack Speed
@@ -5834,8 +5517,7 @@ Requirements +150%
 
 > 底材：Dire Pilum ｜ 需求等级：59
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 This weapon has a much slower attack rate
 +300-400% Enhanced Damage
@@ -5852,8 +5534,7 @@ Requirements +500%
 
 > 底材：Lissom Spear ｜ 需求等级：63
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 +200-300% Enhanced Damage
 +20-30% Increased Attack Speed
@@ -5871,8 +5552,7 @@ Requirements +500%
 
 > 底材：Ahab Spear ｜ 需求等级：68
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 2% Chance to Cast Level 50 Pyre Javelin on Striking
 2% Chance to Cast Level 50 Lightning Fury on Striking
@@ -5890,8 +5570,7 @@ Requirements +100%
 
 > 底材：Whale Hunter ｜ 需求等级：71
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 Reduces target's physical resist by 3% per 4% of its current life for 5 second
 -20% Increased Attack Speed
@@ -5905,8 +5584,7 @@ Socketed 1-2
 
 > 底材：Winged Harpoon ｜ 需求等级：56
 
-图片：`items_weapon_javelin_throwing_spear`
-
+- **图片**: items_weapon_javelin_throwing_spear
 ```
 Gain 50% of physical damage to attack bonuses as extra poison
 damage to attacks that is dealt instantly
@@ -5924,8 +5602,7 @@ Your poison attack damage can now crit
 
 > 底材：Balrog Spear ｜ 需求等级：54
 
-图片：`items_weapon_javelin_short_spear`
-
+- **图片**: items_weapon_javelin_short_spear
 ```
 Cinders appear every second. Touching one opens a demonic portal
 that launches fire bolts at nearby enemies for 25% weapon damage as fire
@@ -5942,8 +5619,7 @@ Adds 1000-1500 Fire Damage to Attacks
 
 > 底材：Ghost Glaive ｜ 需求等级：60
 
-图片：`items_weapon_javelin_glaive`
-
+- **图片**: items_weapon_javelin_glaive
 ```
 You have a 1% chance to release a malevolent spirit
 storm on striking, dealing devastating magic damage
@@ -5962,8 +5638,7 @@ Ethereal (Cannot be Repaired)
 
 > 底材：Spear ｜ 需求等级：8
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 1% Chance to Cast Level 10 Supernova on Striking
 +15-25% Faster Run/Walk
@@ -5977,8 +5652,7 @@ Ethereal (Cannot be Repaired)
 
 > 底材：Trident ｜ 需求等级：12
 
-图片：`items_weapon_spear_trident`
-
+- **图片**: items_weapon_spear_trident
 ```
 Adds 100-150 Cold Damage to Attacks
 50% Chance to Cast Level 2 Cold Wave on Melee Attack
@@ -5993,8 +5667,7 @@ Regenerate Mana +50-100%
 
 > 底材：Brandistock ｜ 需求等级：17
 
-图片：`items_weapon_spear_brandistock`
-
+- **图片**: items_weapon_spear_brandistock
 ```
 +50-100% Enhanced Damage
 +1 to All Skills
@@ -6010,8 +5683,7 @@ Regenerate Mana +50-100%
 
 > 底材：Spetum ｜ 需求等级：22
 
-图片：`items_weapon_spear_spetum`
-
+- **图片**: items_weapon_spear_spetum
 ```
 +100% Enhanced Damage
 25% Chance to Cast Level 10 Concentrate on Melee Attack
@@ -6025,8 +5697,7 @@ Physical Resist: +10-20%
 
 > 底材：Pike ｜ 需求等级：27
 
-图片：`items_weapon_spear_pike`
-
+- **图片**: items_weapon_spear_pike
 ```
 +100-150% Enhanced Damage
 -20% Increased Attack Speed
@@ -6042,8 +5713,7 @@ Requirements +100%
 
 > 底材：War Spear ｜ 需求等级：31
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +230-270% Enhanced Damage
 7% Chance to Cast Level 30 Conduit on Striking
@@ -6061,8 +5731,7 @@ Lightning Resist +50%
 
 > 底材：Fuscina ｜ 需求等级：33
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 Weapon Mastery (Mana Blade Variant)
 +220-260% Enhanced Damage
@@ -6078,8 +5747,7 @@ Socketed (2)
 
 > 底材：War Fork ｜ 需求等级：35
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +100-150% Enhanced Damage
 +1 to All Skills
@@ -6095,8 +5763,7 @@ All Resists +20-40
 
 > 底材：Yari ｜ 需求等级：37
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +100-200% Enhanced Damage
 15% Chance to Cast Level 30 Spike Nova when you Kill an Enemy
@@ -6112,8 +5779,7 @@ All Resists +20-40
 
 > 底材：Lance ｜ 需求等级：39
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 3% Chance to Cast Level 40 Lightning Fury on Striking
 3% Chance to Cast Level 40 Pyre Javelin on Striking
@@ -6130,8 +5796,7 @@ Socketed (2)
 
 > 底材：Guisarme ｜ 需求等级：61
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +1-400% Enhanced Damage
 +1-5 to All Skills
@@ -6148,8 +5813,7 @@ Socketed (2)
 
 > 底材：Grapnel ｜ 需求等级：64
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +100-200% Enhanced Damage
 100% Chance to Cast Level 60 Concentrate on Melee Attack
@@ -6168,8 +5832,7 @@ Magic Damage Reduced by 40-50
 
 > 底材：Dragon Spear ｜ 需求等级：66
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 Every attack increases the number of fires of Dragon's Breath by 1, up to 20
 2% Chance to Cast Level 50 Dragon's Breath on Striking
@@ -6186,8 +5849,7 @@ Increase Maximum Life +20-30%
 
 > 底材：Ranseur ｜ 需求等级：70
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 5% Chance to Cast Level 45 Storm Nexus on Melee Attack
 10% Chance to Cast Level 60 Conduit on Striking
@@ -6203,8 +5865,7 @@ Increase Maximum Life +20-30%
 
 > 底材：Impaler ｜ 需求等级：75
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 Gain 1% poison pierce on striking for 4 seconds, stacking up to 100%
 Adds 10000-20000 Poison Damage to Attacks over 10.24 Seconds
@@ -6221,8 +5882,7 @@ Poison Length Reduced by +75-125%
 
 > 底材：Spear ｜ 需求等级：5
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +80-120% Enhanced Damage
 20% Chance to Cast Level 25 Fire Enhanced Axe on Striking
@@ -6236,8 +5896,7 @@ Poison Length Reduced by +75-125%
 
 > 底材：Trident ｜ 需求等级：8
 
-图片：`items_weapon_spear_razortine`
-
+- **图片**: items_weapon_spear_razortine
 ```
 Level 10-20 Thorns Aura When Equipped
 +30% Increased Attack Speed
@@ -6251,8 +5910,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Brandistock ｜ 需求等级：11
 
-图片：`items_weapon_spear_brandistock`
-
+- **图片**: items_weapon_spear_brandistock
 ```
 +100-250% Enhanced Damage
 +10-20% Physical Damage Leeched as Life
@@ -6266,8 +5924,7 @@ Socketed 1-2
 
 > 底材：Spetum ｜ 需求等级：15
 
-图片：`items_weapon_spear_spetum`
-
+- **图片**: items_weapon_spear_spetum
 ```
 Adds 1-250 Lightning Damage to Attacks
 50% Chance to Cast Level 1 Charged Claws on Melee Attack
@@ -6283,8 +5940,7 @@ Replenish Life +200-300
 
 > 底材：Pike ｜ 需求等级：18
 
-图片：`items_weapon_spear_pike`
-
+- **图片**: items_weapon_spear_pike
 ```
 +250-300% Enhanced Damage
 Adds 150%-200% Bleed Damage over %.2f seconds
@@ -6299,8 +5955,7 @@ Physical Resist: +20-30%
 
 > 底材：War Spear ｜ 需求等级：21
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 Weapon Mastery (Maiden Spear Variant)
 Adds 150%-200% Bleed Damage over %.2f seconds
@@ -6315,8 +5970,7 @@ Adds 150%-200% Bleed Damage over %.2f seconds
 
 > 底材：Fuscina ｜ 需求等级：23
 
-图片：`items_weapon_spear_razortine`
-
+- **图片**: items_weapon_spear_razortine
 ```
 +150-200% Enhanced Damage
 50% Chance to Cast Level 20 Stun on Melee Attack
@@ -6332,8 +5986,7 @@ Slows Target by +35%
 
 > 底材：War Fork ｜ 需求等级：25
 
-图片：`items_weapon_spear_soulfeast_tine`
-
+- **图片**: items_weapon_spear_soulfeast_tine
 ```
 50% Chance to Cast Level 30 Reap Souls when you Kill an Enemy
 Level 10-30 Sanctuary Aura When Equipped
@@ -6350,8 +6003,7 @@ Level 10-30 Sanctuary Aura When Equipped
 
 > 底材：Yari ｜ 需求等级：31
 
-图片：`items_weapon_spear_spetum`
-
+- **图片**: items_weapon_spear_spetum
 ```
 Gain 1% Minimum and Maximum Bleed Damage over
 1 second for every 1% crushing blow you have
@@ -6368,8 +6020,7 @@ Indestructible
 
 > 底材：Lance ｜ 需求等级：33
 
-图片：`items_weapon_spear_pike`
-
+- **图片**: items_weapon_spear_pike
 ```
 +200-300% Enhanced Damage
 20% Chance to Cast Level 40 Judgement on Melee Attack
@@ -6385,8 +6036,7 @@ Requirements +300%
 
 > 底材：Mancatcher ｜ 需求等级：56
 
-图片：`items_weapon_spear_brandistock`
-
+- **图片**: items_weapon_spear_brandistock
 ```
 Adds 19200-38400 Poison Damage to Attacks over 3 Seconds
 Adds 450%-525% Bleed Damage over %.2f seconds
@@ -6405,8 +6055,7 @@ Adds 450%-525% Bleed Damage over %.2f seconds
 
 > 底材：War Pike ｜ 需求等级：55
 
-图片：`items_weapon_spear_pike`
-
+- **图片**: items_weapon_spear_pike
 ```
 You have a 100% chance to launch a penetrating, 200% weapon
 damage spear on melee attack that stuns for 1 second
@@ -6426,8 +6075,7 @@ Physical Resist: +30-50%
 
 > 底材：Hyperion Spear ｜ 需求等级：64
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 You gain 1%-2% bleed damage over 1 second per 5 dexterity
 Dexterity no longer grants attack rating
@@ -6446,8 +6094,7 @@ You have a 35% chance to release 5 needles dealing
 
 > 底材：Bardiche ｜ 需求等级：8
 
-图片：`items_weapon_polearm_bardiche`
-
+- **图片**: items_weapon_polearm_bardiche
 ```
 +50-100% Enhanced Damage
 +20% Increased Attack Speed
@@ -6462,8 +6109,7 @@ You have a 35% chance to release 5 needles dealing
 
 > 底材：Voulge ｜ 需求等级：14
 
-图片：`items_weapon_polearm_voulge`
-
+- **图片**: items_weapon_polearm_voulge
 ```
 +70-120% Enhanced Damage
 Level 5-10 Sanctuary Aura When Equipped
@@ -6477,8 +6123,7 @@ All Resists +20-30
 
 > 底材：Scythe ｜ 需求等级：19
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 +2-4 to Summoning Skills (Necromancer Only)
 +2-4 to Summoning Skills (Druid Only)
@@ -6494,8 +6139,7 @@ All Resists +20-30
 
 > 底材：Poleaxe ｜ 需求等级：25
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 3% Chance to Cast Level 20 Amplify Damage on Striking
 +20% Increased Attack Speed
@@ -6508,8 +6152,7 @@ All Resists +20-30
 
 > 底材：Halberd ｜ 需求等级：28
 
-图片：`items_weapon_polearm_halberd`
-
+- **图片**: items_weapon_polearm_halberd
 ```
 +130-180% Enhanced Damage
 +50% Faster Hit Recovery
@@ -6525,8 +6168,7 @@ Magic Damage Reduced by 10-15
 
 > 底材：War Scythe ｜ 需求等级：29
 
-图片：`items_weapon_polearm_war_scythe`
-
+- **图片**: items_weapon_polearm_war_scythe
 ```
 +50-150% Enhanced Damage
 +2 to All Skills
@@ -6542,8 +6184,7 @@ Increase Maximum Mana +20%
 
 > 底材：Lochaber Axe ｜ 需求等级：41
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +100-200% Enhanced Damage
 +2 to All Skills
@@ -6561,8 +6202,7 @@ Replenish Life +300-500
 
 > 底材：Bill ｜ 需求等级：42
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +100-300% Enhanced Damage
 +3-7 to Barbarian Skill Levels
@@ -6580,8 +6220,7 @@ Replenish Life +300-500
 
 > 底材：Battle Scythe ｜ 需求等级：42
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +100-150% Enhanced Damage
 1% Chance to Cast Level 10 Fury on Striking
@@ -6600,8 +6239,7 @@ Requirements -50%
 
 > 底材：Partizan ｜ 需求等级：43
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +100-200% Enhanced Damage
 5% Chance to Cast Level 20 Maelstrom Cascade on Striking
@@ -6615,8 +6253,7 @@ Magic Damage Reduced by 20-30
 
 > 底材：Bec-de-Corbin ｜ 需求等级：44
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +100-150% Enhanced Damage
 2% Chance to Cast Level 30 Confuse on Striking
@@ -6631,8 +6268,7 @@ Magic Damage Reduced by 20-30
 
 > 底材：Grim Scythe ｜ 需求等级：45
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 Weapon Mastery (Ritualistic Dagger Variant)
 +150-250% Enhanced Damage
@@ -6647,8 +6283,7 @@ Increase Maximum Life +20-40%
 
 > 底材：Urgrosh ｜ 需求等级：60
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +150-200% Enhanced Damage
 1% Chance to Cast Level 40 Supernova when Struck
@@ -6667,8 +6302,7 @@ All Resists +40
 
 > 底材：Pole Gauche ｜ 需求等级：64
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +400-500% Enhanced Damage
 15% Chance to Cast Level 45 Fury when you Kill an Enemy
@@ -6684,8 +6318,7 @@ Drain Life -1000--800
 
 > 底材：Shadow Scythe ｜ 需求等级：61
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 1% Chance to Cast Level 30 Spiritstorm on Striking
 +3% Enhanced Maximum Damage (Based on Character Level)
@@ -6700,8 +6333,7 @@ Magic Resist +20-30%
 
 > 底材：Royal Partizan ｜ 需求等级：67
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +220-260% Enhanced Damage
 3% Chance to Cast Level 60 Fist of the Heavens on Striking
@@ -6717,8 +6349,7 @@ Replenish Life +300
 
 > 底材：Guardian ｜ 需求等级：70
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +200-300% Enhanced Damage
 5% Chance to Cast Level 60 Whirlpool on Striking
@@ -6736,8 +6367,7 @@ Magic Damage Reduced by 15-50
 
 > 底材：Death Reaper ｜ 需求等级：71
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +300-500% Enhanced Damage
 100% Chance to Cast Level 1 Time Lapse when you Kill an Enemy
@@ -6756,8 +6386,7 @@ Requirements +200%
 
 > 底材：Bardiche ｜ 需求等级：5
 
-图片：`items_weapon_polearm_bardiche`
-
+- **图片**: items_weapon_polearm_bardiche
 ```
 +100-200% Enhanced Damage
 +40-50% Increased Attack Speed
@@ -6771,8 +6400,7 @@ Socketed 1-2
 
 > 底材：Voulge ｜ 需求等级：9
 
-图片：`items_weapon_polearm_voulge`
-
+- **图片**: items_weapon_polearm_voulge
 ```
 +20% Faster Run/Walk
 +50% Increased Attack Speed
@@ -6785,8 +6413,7 @@ Damage Reduced by 10-20
 
 > 底材：Scythe ｜ 需求等级：13
 
-图片：`items_weapon_polearm_soul_harvest`
-
+- **图片**: items_weapon_polearm_soul_harvest
 ```
 3% Chance to Cast Level 30 Amplify Damage on Striking
 +50-100 to Maximum Damage to Attacks
@@ -6801,8 +6428,7 @@ Damage Reduced by 10-20
 
 > 底材：Poleaxe ｜ 需求等级：17
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +50-100% Enhanced Damage
 +1 to All Skills
@@ -6816,8 +6442,7 @@ All Resists +25-50
 
 > 底材：Halberd ｜ 需求等级：19
 
-图片：`items_weapon_polearm_halberd`
-
+- **图片**: items_weapon_polearm_halberd
 ```
 +50% Faster Hit Recovery
 +30 to Minimum Damage to Attacks
@@ -6833,8 +6458,7 @@ Slows Target by +50%
 
 > 底材：War Scythe ｜ 需求等级：20
 
-图片：`items_weapon_polearm_war_scythe`
-
+- **图片**: items_weapon_polearm_war_scythe
 ```
 +50-100% Enhanced Damage
 100% Chance to Cast Level 20 Magic Surge when you Kill an Enemy
@@ -6848,8 +6472,7 @@ Slows Target by +50%
 
 > 底材：Lochaber Axe ｜ 需求等级：28
 
-图片：`items_weapon_polearm_bardiche`
-
+- **图片**: items_weapon_polearm_bardiche
 ```
 +200-300% Enhanced Damage
 20% Chance to Cast Level 30 Find Rejuvenation when you Kill an Enemy
@@ -6864,8 +6487,7 @@ Increase Maximum Life +40-50%
 
 > 底材：Bill ｜ 需求等级：29
 
-图片：`items_weapon_polearm_voulge`
-
+- **图片**: items_weapon_polearm_voulge
 ```
 +100-200% Enhanced Damage
 3% Chance to Cast Level 50 Weaken on Striking
@@ -6880,8 +6502,7 @@ Socketed (3)
 
 > 底材：Battle Scythe ｜ 需求等级：29
 
-图片：`items_weapon_polearm_athenas_wrath`
-
+- **图片**: items_weapon_polearm_athenas_wrath
 ```
 10% Chance to Cast Level 20 Thrown Axe on Striking
 +2-4 to Druid Skill Levels
@@ -6896,8 +6517,7 @@ Socketed (3)
 
 > 底材：Partizan ｜ 需求等级：30
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 +150-250% Enhanced Damage
 15% Chance to Cast Level 30 Stun on Melee Attack
@@ -6915,8 +6535,7 @@ Socketed (3)
 
 > 底材：Bec-de-Corbin ｜ 需求等级：30
 
-图片：`items_weapon_polearm_halberd`
-
+- **图片**: items_weapon_polearm_halberd
 ```
 10% Chance to Cast Level 40 Monsoon on Melee Attack
 2% Chance to Cast Level 40 Frozen Blast on Striking
@@ -6931,8 +6550,7 @@ Damage Reduced by 30-40
 
 > 底材：Grim Scythe ｜ 需求等级：31
 
-图片：`items_weapon_polearm_war_scythe`
-
+- **图片**: items_weapon_polearm_war_scythe
 ```
 25% Chance to Cast Level 40 Fire Enhanced Spike Nova when you Kill an Enemy
 +2% Enhanced Maximum Damage (Based on Character Level)
@@ -6948,8 +6566,7 @@ Requirements +200%
 
 > 底材：Giant Thresher ｜ 需求等级：76
 
-图片：`items_weapon_polearm_war_scythe`
-
+- **图片**: items_weapon_polearm_war_scythe
 ```
 You have a 50% chance on melee attack to unleash a flurry of lightning bolts
 that arc and return to you. Each bolt that returns successfully empowers the next
@@ -6968,8 +6585,7 @@ Lightning Resist +75%
 
 > 底材：Cryptic Axe ｜ 需求等级：84
 
-图片：`items_weapon_polearm_poleaxe`
-
+- **图片**: items_weapon_polearm_poleaxe
 ```
 Enemies you kill have a 1% chance to drop a big pile of gold
 The gold dropped is not affected by gold find
@@ -6985,8 +6601,7 @@ Socketed 1-6
 
 > 底材：Thresher ｜ 需求等级：67
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 At maximum stacks, unleash a barrage of souls on melee attacks
 dealing 25% weapon damage, half converted to magic
@@ -7005,8 +6620,7 @@ Physical Resist: +10-30%
 
 > 底材：Ogre Axe ｜ 需求等级：51
 
-图片：`items_weapon_polearm_bardiche`
-
+- **图片**: items_weapon_polearm_bardiche
 ```
 You gain 1%-2% bleed damage over 1 second for every 2% physical spell damage
 +200-300% Enhanced Damage
@@ -7025,8 +6639,7 @@ You gain 1%-2% bleed damage over 1 second for every 2% physical spell damage
 
 > 底材：Short Staff ｜ 需求等级：5
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 +2 to Cold Skills
 +15-30 to Life
@@ -7040,8 +6653,7 @@ All Resists +10-25
 
 > 底材：Long Staff ｜ 需求等级：9
 
-图片：`items_weapon_staff_long_staff`
-
+- **图片**: items_weapon_staff_long_staff
 ```
 +1 to Fire Skills
 +10-30% Faster Cast Rate
@@ -7055,8 +6667,7 @@ All Resists +10-25
 
 > 底材：Gnarled Staff ｜ 需求等级：18
 
-图片：`items_weapon_staff_gnarled_staff`
-
+- **图片**: items_weapon_staff_gnarled_staff
 ```
 -50% Base Run/Walk Speed
 +1-2 to All Skills
@@ -7070,8 +6681,7 @@ Half Freeze Duration
 
 > 底材：Battle Staff ｜ 需求等级：21
 
-图片：`items_weapon_staff_battle_staff`
-
+- **图片**: items_weapon_staff_battle_staff
 ```
 Level 1-5 Salvation Aura When Equipped
 +1-2 to Sorceress Skill Levels
@@ -7085,8 +6695,7 @@ Physical Resist: +10-20%
 
 > 底材：War Staff ｜ 需求等级：28
 
-图片：`items_weapon_staff_war_staff`
-
+- **图片**: items_weapon_staff_war_staff
 ```
 Every 5 seconds you gain 100% spell damage attuned to fire, cold or lightning
 +0-1 to All Skills
@@ -7102,8 +6711,7 @@ Regenerate Mana +0-100%
 
 > 底材：Jo Staff ｜ 需求等级：28
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 Weapon Mastery (Sorceress Orb: Tripled Cooldowns)
 +5-10 To Zap (Sorceress Only)
@@ -7120,8 +6728,7 @@ Damage Reduced by 10-20
 
 > 底材：Quarterstaff ｜ 需求等级：31
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 Level 5-10 Cleansing Aura When Equipped
 +1-2 to Poison Skills
@@ -7136,8 +6743,7 @@ Curse Duration Reduced by 50%
 
 > 底材：Cedar Staff ｜ 需求等级：35
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 +150-200% Enhanced Damage
 +3 to All Skills
@@ -7155,8 +6761,7 @@ All Resists +30
 
 > 底材：Gothic Staff ｜ 需求等级：39
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 +4 to Sorceress Skill Levels
 +10-20 To Power Overwhelming (Sorceress Only)
@@ -7172,8 +6777,7 @@ Requirements +100%
 
 > 底材：Rune Staff ｜ 需求等级：41
 
-图片：`items_weapon_staff_skullcollector`
-
+- **图片**: items_weapon_staff_skullcollector
 ```
 25% Chance to Cast Level 2 Time Lapse when Struck
 +2-4 to All Skills
@@ -7189,8 +6793,7 @@ Damage Reduced by 30-50
 
 > 底材：Elder Cane ｜ 需求等级：59
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 17% Chance to Cast Level 50 Raging Gale when you Kill an Enemy
 17% Chance to Cast Level 50 Scorch when you Kill an Enemy
@@ -7207,8 +6810,7 @@ Cannot Be Frozen
 
 > 底材：Mystic Staff ｜ 需求等级：63
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 Level 5-10 Meditation Aura When Equipped
 Level 5-10 Resist Fire Aura When Equipped
@@ -7224,8 +6826,7 @@ Level 10-20 Conviction Aura When Equipped
 
 > 底材：Petrified Staff ｜ 需求等级：67
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 +100-200% Enhanced Damage
 +4 to All Skills
@@ -7245,8 +6846,7 @@ Physical Resist: +30%
 
 > 底材：Mage Staff ｜ 需求等级：71
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 Weapon Mastery (Mana Blade Variant)
 25% Chance to Cast Level 60 Fanatic Swing on Melee Attack
@@ -7267,8 +6867,7 @@ Weapon Mastery (Mana Blade Variant)
 
 > 底材：Arcane Staff ｜ 需求等级：75
 
-图片：`items_weapon_staff_skullcollector`
-
+- **图片**: items_weapon_staff_skullcollector
 ```
 Every kill grants you 1% experience gained for 5 seconds, up to 100%
 +7 to Sorceress Skill Levels
@@ -7286,8 +6885,7 @@ Regenerate Mana +200-250%
 
 > 底材：Short Staff ｜ 需求等级：3
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 50% Chance to Cast Level 3 Scorch on Casting a Skill
 +1-3 to Fire Skills
@@ -7301,8 +6899,7 @@ Fire Resist +30-50%
 
 > 底材：Long Staff ｜ 需求等级：6
 
-图片：`items_weapon_staff_long_staff`
-
+- **图片**: items_weapon_staff_long_staff
 ```
 Adds 200-300 Poison Damage to Attacks over 1 Seconds
 100% Chance to Cast Level 5 Poison Surge when you Kill an Enemy
@@ -7316,8 +6913,7 @@ Poison Resist +50%
 
 > 底材：Gnarled Staff ｜ 需求等级：12
 
-图片：`items_weapon_staff_lazarus_spire`
-
+- **图片**: items_weapon_staff_lazarus_spire
 ```
 100% Chance to Cast Level 10 Lightning Surge when you Kill an Enemy
 1% Chance to Cast Level 25 Time Lapse when Struck
@@ -7332,8 +6928,7 @@ Lightning Resist +75%
 
 > 底材：Battle Staff ｜ 需求等级：14
 
-图片：`items_weapon_staff_battle_staff`
-
+- **图片**: items_weapon_staff_battle_staff
 ```
 25% Chance to Cast Level 5 Firestorm when you Kill an Enemy
 +1 to All Skills
@@ -7349,8 +6944,7 @@ Fire Resist +75%
 
 > 底材：War Staff ｜ 需求等级：19
 
-图片：`items_weapon_staff_war_staff`
-
+- **图片**: items_weapon_staff_war_staff
 ```
 Adds 25%-50% Bleed Damage over %.2f seconds
 3% Chance to Cast Level 40 Wind Surge when you Kill an Enemy
@@ -7365,8 +6959,7 @@ Physical Resist: +10-20%
 
 > 底材：Jo Staff ｜ 需求等级：21
 
-图片：`items_weapon_staff_short_staff`
-
+- **图片**: items_weapon_staff_short_staff
 ```
 Level 25-30 Thorns Aura When Equipped
 +2-3 to All Skills
@@ -7381,8 +6974,7 @@ Magic Damage Reduced by 20-30
 
 > 底材：Quarterstaff ｜ 需求等级：31
 
-图片：`items_weapon_staff_long_staff`
-
+- **图片**: items_weapon_staff_long_staff
 ```
 +1-300% Enhanced Damage
 33% Chance to Cast Level 20 Stun on Melee Attack
@@ -7400,8 +6992,7 @@ Magic Damage Reduced by 20-30
 
 > 底材：Cedar Staff ｜ 需求等级：25
 
-图片：`items_weapon_staff_lazarus_spire`
-
+- **图片**: items_weapon_staff_lazarus_spire
 ```
 +1-3 to All Skills
 +30-40% Faster Cast Rate
@@ -7417,8 +7008,7 @@ Socketed 2-3
 
 > 底材：Gothic Staff ｜ 需求等级：27
 
-图片：`items_weapon_staff_battle_staff`
-
+- **图片**: items_weapon_staff_battle_staff
 ```
 50% Chance to Cast Level 40 Time Stop when you Kill an Enemy
 +1-2 to All Skills
@@ -7433,8 +7023,7 @@ Increase Maximum Mana +80-100%
 
 > 底材：Rune Staff ｜ 需求等级：28
 
-图片：`items_weapon_staff_skullcollector`
-
+- **图片**: items_weapon_staff_skullcollector
 ```
 75% Chance to Cast Level 40 Bone Spirit when you Kill an Enemy
 17% Chance to Cast Level 40 Bone Armor when Struck
@@ -7448,8 +7037,7 @@ Increase Maximum Mana +80-100%
 
 > 底材：Archon Staff ｜ 需求等级：65
 
-图片：`items_weapon_staff_skullcollector`
-
+- **图片**: items_weapon_staff_skullcollector
 ```
 Gain 1% total spell damage for every 2 unspent skill points
 Gain 1 life and mana for every point of your lowest elemental spell damage
@@ -7468,8 +7056,7 @@ Increase Maximum Mana +20-30%
 
 > 底材：Elder Staff ｜ 需求等级：52
 
-图片：`items_weapon_staff_lazarus_spire`
-
+- **图片**: items_weapon_staff_lazarus_spire
 ```
 Your spells have a 10% chance to crit for 1% more total
 damage for every 1% experience gained
@@ -7487,8 +7074,7 @@ Magic Damage Reduced by 30-40
 
 > 底材：Short Bow ｜ 需求等级：3
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 Adds 10-15 Cold Damage to Attacks over 8 Seconds
 +10-20% Increased Attack Speed
@@ -7506,8 +7092,7 @@ Socketed 1-2
 
 > 底材：Hunter's Bow ｜ 需求等级：9
 
-图片：`items_weapon_bow_hunters_bow`
-
+- **图片**: items_weapon_bow_hunters_bow
 ```
 Adds 20-40 Fire Damage to Attacks
 +70-100% Enhanced Damage
@@ -7522,8 +7107,7 @@ Fire Resist +1% (Based on Character Level)
 
 > 底材：Long Bow ｜ 需求等级：14
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 +30% Increased Attack Speed
 +20-30 to Minimum Damage to Attacks
@@ -7538,8 +7122,7 @@ Fire Resist +1% (Based on Character Level)
 
 > 底材：Short Battle Bow ｜ 需求等级：25
 
-图片：`items_weapon_bow_short_battle_bow`
-
+- **图片**: items_weapon_bow_short_battle_bow
 ```
 +120-170% Enhanced Damage
 +30% Increased Attack Speed
@@ -7557,8 +7140,7 @@ Regenerate Mana +40%
 
 > 底材：Composite Bow ｜ 需求等级：20
 
-图片：`items_weapon_sword_plague_bearer`
-
+- **图片**: items_weapon_sword_plague_bearer
 ```
 +40-80% Enhanced Damage
 Adds 500 Poison Damage to Attacks over 10.24 Seconds
@@ -7573,8 +7155,7 @@ Adds 500 Poison Damage to Attacks over 10.24 Seconds
 
 > 底材：Long Battle Bow ｜ 需求等级：26
 
-图片：`items_weapon_bow_long_battle_bow`
-
+- **图片**: items_weapon_bow_long_battle_bow
 ```
 +75-150% Enhanced Damage
 5% Chance to Cast Level 10 Arrow on Striking
@@ -7588,8 +7169,7 @@ Adds 500 Poison Damage to Attacks over 10.24 Seconds
 
 > 底材：Short War Bow ｜ 需求等级：27
 
-图片：`items_weapon_bow_short_war_bow`
-
+- **图片**: items_weapon_bow_short_war_bow
 ```
 5% Chance to Cast Level 10 Lightning Surge on Striking
 +1-2 to All Skills
@@ -7605,8 +7185,7 @@ Ignore Target's Defense
 
 > 底材：Long War Bow ｜ 需求等级：28
 
-图片：`items_weapon_bow_long_war_bow`
-
+- **图片**: items_weapon_bow_long_war_bow
 ```
 +100-200% Enhanced Damage
 5% Chance to Cast Level 10 Magic Arrow on Striking
@@ -7621,8 +7200,7 @@ Ignore Target's Defense
 
 > 底材：Edge Bow ｜ 需求等级：28
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +100-120% Enhanced Damage
 Adds 300-600 Poison Damage to Attacks over 2 Seconds
@@ -7638,8 +7216,7 @@ Adds 300-600 Poison Damage to Attacks over 2 Seconds
 
 > 底材：Razor Bow ｜ 需求等级：31
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 20% Chance to Cast Level 20 Fire Enhanced Arrow on Striking
 +60-80% Increased Attack Speed
@@ -7654,8 +7231,7 @@ Requirements +50-100%
 
 > 底材：Cedar Bow ｜ 需求等级：33
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +300-400% Enhanced Damage
 5% Chance to Cast Level 40 Wind Surge on Striking
@@ -7674,8 +7250,7 @@ Requirements +300%
 
 > 底材：Double Bow ｜ 需求等级：36
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 3% Chance to Cast Level 30 War Cry on Striking
 5% Chance to Cast Level 30 Howl when Struck
@@ -7693,8 +7268,7 @@ Damage Reduced by 10-30
 
 > 底材：Short Siege Bow ｜ 需求等级：39
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +100-200% Enhanced Damage
 25% Chance to Cast Level 30 Freezing Arrow when you Kill an Enemy
@@ -7710,8 +7284,7 @@ Fire Resist +30-50%
 
 > 底材：Large Siege Bow ｜ 需求等级：41
 
-图片：`items_weapon_bow_long_battle_bow`
-
+- **图片**: items_weapon_bow_long_battle_bow
 ```
 +100% Increased Attack Speed
 +2% Enhanced Maximum Damage (Based on Character Level)
@@ -7726,8 +7299,7 @@ Requirements -100%
 
 > 底材：Rune Bow ｜ 需求等级：43
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 25% Chance to Cast Level 40 Lightning Surge when you Kill an Enemy
 Level 2-8 Lightning Damage Aura Aura When Equipped
@@ -7744,8 +7316,7 @@ Level 2-8 Lightning Damage Aura Aura When Equipped
 
 > 底材：Gothic Bow ｜ 需求等级：46
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +50-100% Piercing Attack
 +3% Enhanced Maximum Damage (Based on Character Level)
@@ -7759,8 +7330,7 @@ Level 2-8 Lightning Damage Aura Aura When Equipped
 
 > 底材：Spiderwoven Bow ｜ 需求等级：59
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 5% Chance to Cast Level 50 Lightning Surge on Striking
 25% Chance to Cast Level 50 Fire Surge when you Kill an Enemy
@@ -7777,8 +7347,7 @@ Level 5-10 Fire Damage Aura Aura When Equipped
 
 > 底材：Sharp Bow ｜ 需求等级：61
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +270-310% Enhanced Damage
 20% Chance to Cast Level 25 Arrow on Striking
@@ -7791,8 +7360,7 @@ Level 5-10 Fire Damage Aura Aura When Equipped
 
 > 底材：Shade Bow ｜ 需求等级：62
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +300-400% Enhanced Damage
 +1-3 to All Skills
@@ -7810,8 +7378,7 @@ Level 5-10 Fire Damage Aura Aura When Equipped
 
 > 底材：Dark Bow ｜ 需求等级：65
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 1% Chance to Cast Level 60 Fist of the Heavens on Striking
 3% Chance to Cast Level 60 Petrify on Striking
@@ -7827,8 +7394,7 @@ Level 5-10 Fire Damage Aura Aura When Equipped
 
 > 底材：Rogue Bow ｜ 需求等级：67
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 Attacks Ignore All Resists of the Undead
 +200-250% Enhanced Damage
@@ -7844,8 +7410,7 @@ Level 20-30 Sanctuary Aura When Equipped
 
 > 底材：Marksman Bow ｜ 需求等级：70
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 Every second, shoot a random elemental arrow at a nearby enemy
 The aura level determines the level of the arrows
@@ -7864,8 +7429,7 @@ Level 25-50 Wild Airs of the Elements Aura When Equipped
 
 > 底材：Arcane Bow ｜ 需求等级：73
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +200-300% Enhanced Damage
 Level 10-20 Defiance Aura When Equipped
@@ -7882,8 +7446,7 @@ Socketed 1-2
 
 > 底材：Ancient Bow ｜ 需求等级：77
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 +50% Faster Cast Rate
 +4% Enhanced Maximum Damage (Based on Character Level)
@@ -7900,8 +7463,7 @@ Socketed 1-2
 
 > 底材：Short Bow ｜ 需求等级：4
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 Adds 75%-100% Bleed Damage over %.2f seconds
 +50-150% Enhanced Damage
@@ -7914,8 +7476,7 @@ Adds 75%-100% Bleed Damage over %.2f seconds
 
 > 底材：Hunter's Bow ｜ 需求等级：9
 
-图片：`items_weapon_bow_hunters_bow`
-
+- **图片**: items_weapon_bow_hunters_bow
 ```
 3% Chance to Cast Level 20 Petrify on Striking
 +20% Faster Run/Walk
@@ -7930,8 +7491,7 @@ Slows Target by +50%
 
 > 底材：Long Bow ｜ 需求等级：10
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 Adds 100-150 Fire Damage to Attacks
 +100-200% Enhanced Damage
@@ -7946,8 +7506,7 @@ Adds 100-150 Fire Damage to Attacks
 
 > 底材：Composite Bow ｜ 需求等级：14
 
-图片：`items_weapon_bow_piercerib`
-
+- **图片**: items_weapon_bow_piercerib
 ```
 +50% Increased Attack Speed
 +100% Piercing Attack
@@ -7961,8 +7520,7 @@ Adds 100-150 Fire Damage to Attacks
 
 > 底材：Short Battle Bow ｜ 需求等级：17
 
-图片：`items_weapon_bow_pullspite`
-
+- **图片**: items_weapon_bow_pullspite
 ```
 100% Chance to Cast Level 3 Lightning Surge on Striking
 +30-50% Increased Attack Speed
@@ -7976,8 +7534,7 @@ Adds 100-150 Fire Damage to Attacks
 
 > 底材：Long Battle Bow ｜ 需求等级：18
 
-图片：`items_weapon_bow_long_battle_bow`
-
+- **图片**: items_weapon_bow_long_battle_bow
 ```
 +2 to All Skills
 +1-2 to Bow and Crossbow Skills (Amazon Only)
@@ -7992,8 +7549,7 @@ Requirements +200%
 
 > 底材：Short War Bow ｜ 需求等级：18
 
-图片：`items_weapon_bow_hellclap`
-
+- **图片**: items_weapon_bow_hellclap
 ```
 +100-150% Enhanced Damage
 1% Chance to Cast Level 20 Fire Claws on Striking
@@ -8009,8 +7565,7 @@ Fire Resist +75%
 
 > 底材：Long War Bow ｜ 需求等级：19
 
-图片：`items_weapon_bow_long_war_bow`
-
+- **图片**: items_weapon_bow_long_war_bow
 ```
 25% Chance to Cast Level 5 Berserk when you Kill an Enemy
 2% Chance to Cast Level 15 Bone Wave on Striking
@@ -8027,8 +7582,7 @@ Physical Resist: +20%
 
 > 底材：Edge Bow ｜ 需求等级：21
 
-图片：`items_weapon_bow_short_bow`
-
+- **图片**: items_weapon_bow_short_bow
 ```
 Adds 1-500 Lightning Damage to Attacks
 5% Chance to Cast Level 30 Zap on Striking
@@ -8044,8 +7598,7 @@ Adds 1-500 Lightning Damage to Attacks
 
 > 底材：Razor Bow ｜ 需求等级：22
 
-图片：`items_weapon_bow_hunters_bow`
-
+- **图片**: items_weapon_bow_hunters_bow
 ```
 Adds 100%-150% Bleed Damage over %.2f seconds
 +100-150% Enhanced Damage
@@ -8060,8 +7613,7 @@ Requirements +100%
 
 > 底材：Cedar Bow ｜ 需求等级：23
 
-图片：`items_weapon_bow_kuko_shakaku`
-
+- **图片**: items_weapon_bow_kuko_shakaku
 ```
 5% Chance to Cast Level 30 Immolation Arrow on Striking
 +10-30% Increased Attack Speed
@@ -8076,8 +7628,7 @@ Requirements +100%
 
 > 底材：Double Bow ｜ 需求等级：25
 
-图片：`items_weapon_bow_piercerib`
-
+- **图片**: items_weapon_bow_piercerib
 ```
 Adds 300-400 Cold Damage to Attacks over 4 Seconds
 +50-100% Enhanced Damage
@@ -8094,8 +7645,7 @@ Adds 300-400 Cold Damage to Attacks over 4 Seconds
 
 > 底材：Short Siege Bow ｜ 需求等级：33
 
-图片：`items_weapon_bow_whichwild_string`
-
+- **图片**: items_weapon_bow_whichwild_string
 ```
 +150-250% Enhanced Damage
 1% Chance to Cast Level 30 Magic Arrow on Striking
@@ -8111,8 +7661,7 @@ Socketed 1-2
 
 > 底材：Large Siege Bow ｜ 需求等级：28
 
-图片：`items_weapon_bow_long_battle_bow`
-
+- **图片**: items_weapon_bow_long_battle_bow
 ```
 +300-400% Enhanced Damage
 33% Chance to Cast Level 30 Overwhelm when you Kill an Enemy
@@ -8129,8 +7678,7 @@ Requirements +200%
 
 > 底材：Rune Bow ｜ 需求等级：30
 
-图片：`items_weapon_bow_hellclap`
-
+- **图片**: items_weapon_bow_hellclap
 ```
 +1-2 to All Skills
 +2-3 to Amazon Skill Levels
@@ -8147,8 +7695,7 @@ All Resists +20-30
 
 > 底材：Gothic Bow ｜ 需求等级：32
 
-图片：`items_weapon_bow_long_war_bow`
-
+- **图片**: items_weapon_bow_long_war_bow
 ```
 Enemies have a 10% chance to drop gold on striking them which is unaffected by gold find
 Gain 200% attack speed if you have no gold in your inventory
@@ -8164,8 +7711,7 @@ Adds 1-500 Lightning Damage to Attacks
 
 > 底材：Crusader Bow ｜ 需求等级：55
 
-图片：`items_weapon_bow_long_battle_bow`
-
+- **图片**: items_weapon_bow_long_battle_bow
 ```
 Gain 75%-150% bleed damage per second while not moving, up to 5 stacks
 At maximum stacks, you have a 10% chance to fire a 200% weapon damage arrow on striking
@@ -8184,8 +7730,7 @@ Your attacks have 3% chance to deal 5 times more damage
 
 > 底材：Hydra Bow ｜ 需求等级：65
 
-图片：`items_weapon_bow_long_war_bow`
-
+- **图片**: items_weapon_bow_long_war_bow
 ```
 While moving, gain 5% Total Attack Damage per second, up to 25% and
 tornadoes spawn nearby that seek out enemies, dealing 25% Weapon Damage
@@ -8202,8 +7747,7 @@ Knockback
 
 > 底材：Ward Bow ｜ 需求等级：52
 
-图片：`items_weapon_bow_hellclap`
-
+- **图片**: items_weapon_bow_hellclap
 ```
 Gain +1 to maximum damage for every 3000 attack rating,
 up to a maximum of 10 million attack rating
@@ -8222,8 +7766,7 @@ up to a maximum of 10 million attack rating
 
 > 底材：Light Crossbow ｜ 需求等级：9
 
-图片：`items_weapon_bow_light_crossbow`
-
+- **图片**: items_weapon_bow_light_crossbow
 ```
 +40% Increased Attack Speed
 +30 to Minimum Damage to Attacks
@@ -8239,8 +7782,7 @@ up to a maximum of 10 million attack rating
 
 > 底材：Crossbow ｜ 需求等级：18
 
-图片：`items_weapon_bow_crossbow`
-
+- **图片**: items_weapon_bow_crossbow
 ```
 Adds 100-250 Fire Damage to Attacks
 +60-100% Enhanced Damage
@@ -8253,8 +7795,7 @@ Fire Absorb +75%
 
 > 底材：Heavy Crossbow ｜ 需求等级：27
 
-图片：`items_weapon_bow_hellcast`
-
+- **图片**: items_weapon_bow_hellcast
 ```
 +150-200% Enhanced Damage
 1% Chance to Cast Level 45 Cold Flash on Striking
@@ -8269,8 +7810,7 @@ Freezes target +1
 
 > 底材：Repeating Crossbow ｜ 需求等级：28
 
-图片：`items_weapon_bow_doomspittle`
-
+- **图片**: items_weapon_bow_doomspittle
 ```
 5% Chance to Cast Level 20 Holy Rain on Striking
 +50% Increased Attack Speed
@@ -8283,8 +7823,7 @@ Freezes target +1
 
 > 底材：Arbalest ｜ 需求等级：32
 
-图片：`items_weapon_bow_crossbow`
-
+- **图片**: items_weapon_bow_crossbow
 ```
 +100% Enhanced Damage
 50% Chance to Cast Level 30 Arrow on Striking
@@ -8297,8 +7836,7 @@ Slows Target by +10-20%
 
 > 底材：Siege Crossbow ｜ 需求等级：36
 
-图片：`items_weapon_bow_crossbow`
-
+- **图片**: items_weapon_bow_crossbow
 ```
 Adds 100-200 Fire Damage to Attacks
 Adds 140-160 Cold Damage to Attacks over 4 Seconds
@@ -8316,8 +7854,7 @@ Adds 1-300 Lightning Damage to Attacks
 
 > 底材：Ballista ｜ 需求等级：41
 
-图片：`items_weapon_bow_hellcast`
-
+- **图片**: items_weapon_bow_hellcast
 ```
 +400-500% Enhanced Damage
 5% Chance to Cast Level 30 Spike Nova when you Kill an Enemy
@@ -8331,8 +7868,7 @@ Requirements +100%
 
 > 底材：Chu-Ko-Nu ｜ 需求等级：49
 
-图片：`items_weapon_bow_doomspittle`
-
+- **图片**: items_weapon_bow_doomspittle
 ```
 +100-200% Enhanced Damage
 1% Chance to Cast Level 60 Burst of Speed on Striking
@@ -8349,8 +7885,7 @@ Requirements +100%
 
 > 底材：Choice Crossbow ｜ 需求等级：61
 
-图片：`items_weapon_bow_crossbow`
-
+- **图片**: items_weapon_bow_crossbow
 ```
 Each hit applies a debuff that lowers enemy physical resist
 and movement speed by 5% for 0.2 seconds. Maximum stacks: 100
@@ -8365,8 +7900,7 @@ and movement speed by 5% for 0.2 seconds. Maximum stacks: 100
 
 > 底材：Marksman Crossbow ｜ 需求等级：78
 
-图片：`items_weapon_bow_crossbow`
-
+- **图片**: items_weapon_bow_crossbow
 ```
 10% Chance to Cast Level 40 Spike Nova when you Kill an Enemy
 Level 5-15 Fanaticism Aura When Equipped
@@ -8382,8 +7916,7 @@ Level 5-15 Fanaticism Aura When Equipped
 
 > 底材：Odysseus Crossbow ｜ 需求等级：66
 
-图片：`items_weapon_bow_hellcast`
-
+- **图片**: items_weapon_bow_hellcast
 ```
 2% Chance to Cast Level 60 Freezing Arrow on Striking
 2% Chance to Cast Level 60 Lightning Arrow on Striking
@@ -8401,8 +7934,7 @@ Level 5-15 Fanaticism Aura When Equipped
 
 > 底材：Assassin Crossbow ｜ 需求等级：71
 
-图片：`items_weapon_bow_doomspittle`
-
+- **图片**: items_weapon_bow_doomspittle
 ```
 You have a small chance to launch a cascade of bolts every 4 attacks
 when hitting an enemy, each bolt dealing 25% weapon damage
@@ -8417,8 +7949,7 @@ Weapon Mastery (Reflex Bow Variant)
 
 > 底材：Light Crossbow ｜ 需求等级：6
 
-图片：`items_weapon_bow_leadcrow`
-
+- **图片**: items_weapon_bow_leadcrow
 ```
 +100-200% Enhanced Damage
 5% Chance to Cast Level 10 Multiple Shot on Striking
@@ -8432,8 +7963,7 @@ Knockback
 
 > 底材：Crossbow ｜ 需求等级：12
 
-图片：`items_weapon_bow_ichorsting`
-
+- **图片**: items_weapon_bow_ichorsting
 ```
 Adds 150%-200% Bleed Damage over %.2f seconds
 +50-100% Enhanced Damage
@@ -8448,8 +7978,7 @@ Adds 150%-200% Bleed Damage over %.2f seconds
 
 > 底材：Heavy Crossbow ｜ 需求等级：18
 
-图片：`items_weapon_bow_hellcast`
-
+- **图片**: items_weapon_bow_hellcast
 ```
 +150-250% Enhanced Damage
 25% Chance to Cast Level 20 Exploding Arrow when you Kill an Enemy
@@ -8464,8 +7993,7 @@ Adds 150%-200% Bleed Damage over %.2f seconds
 
 > 底材：Repeating Crossbow ｜ 需求等级：19
 
-图片：`items_weapon_bow_doomspittle`
-
+- **图片**: items_weapon_bow_doomspittle
 ```
 2% Chance to Cast Level 15 Rain of Fire on Striking
 2% Chance to Cast Level 15 Orb of Winter on Striking
@@ -8480,8 +8008,7 @@ Adds 150%-200% Bleed Damage over %.2f seconds
 
 > 底材：Arbalest ｜ 需求等级：22
 
-图片：`items_weapon_bow_langer_briser`
-
+- **图片**: items_weapon_bow_langer_briser
 ```
 Adds 150%-250% Bleed Damage over %.2f seconds
 +300-400% Enhanced Damage
@@ -8496,8 +8023,7 @@ Knockback
 
 > 底材：Siege Crossbow ｜ 需求等级：25
 
-图片：`items_weapon_bow_pus_spiter`
-
+- **图片**: items_weapon_bow_pus_spiter
 ```
 3% Chance to Cast Level 30 Poison Weapon on Striking
 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking
@@ -8512,8 +8038,7 @@ Requirements -50%
 
 > 底材：Ballista ｜ 需求等级：41
 
-图片：`mythical_burizadokyanon`
-
+- **图片**: mythical_burizadokyanon
 ```
 2% Chance to Cast Level 60 Hailstorm on Striking
 10% Chance to Cast Level 60 Absolute Zero when you Kill an Enemy
@@ -8529,8 +8054,7 @@ Freezes target +20
 
 > 底材：Chu-Ko-Nu ｜ 需求等级：34
 
-图片：`items_weapon_bow_doomspittle`
-
+- **图片**: items_weapon_bow_doomspittle
 ```
 10% Chance to Cast Level 40 Conflagrate when you Kill an Enemy
 10% Chance to Cast Level 60 Fire Surge on Striking
@@ -8546,8 +8070,7 @@ Ignore Target's Defense
 
 > 底材：Demon Crossbow ｜ 需求等级：56
 
-图片：`items_weapon_bow_doomspittle`
-
+- **图片**: items_weapon_bow_doomspittle
 ```
 Each hit drains 1% movement and attack speed and 10% enhanced
 damage from the enemy. Stacks up to 100 times.
@@ -8561,8 +8084,7 @@ damage from the enemy. Stacks up to 100 times.
 
 > 底材：Colossus Crossbow ｜ 需求等级：60
 
-图片：`items_weapon_bow_hellcast`
-
+- **图片**: items_weapon_bow_hellcast
 ```
 Enemies lose 1% elemental resists per 500 fire damage
 5% chance to freeze (including bosses) for 0.04 seconds per 1000 cold damage
@@ -8581,8 +8103,7 @@ Adds 1500-2000 Fire Damage to Attacks
 
 > 底材：Katar ｜ 需求等级：5
 
-图片：`items_weapon_h2h_katar`
-
+- **图片**: items_weapon_h2h_katar
 ```
 Adds 25-50 Cold Damage to Attacks over 1 Seconds
 +75-100% Enhanced Damage
@@ -8595,8 +8116,7 @@ Adds 25-50 Cold Damage to Attacks over 1 Seconds
 
 > 底材：Wrist Blade ｜ 需求等级：9
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +40-50% Enhanced Damage
 +1-2 to Martial Arts (Assassin Only)
@@ -8611,8 +8131,7 @@ Adds 25-50 Cold Damage to Attacks over 1 Seconds
 
 > 底材：Hatchet Hands ｜ 需求等级：12
 
-图片：`items_weapon_h2h_hatchet_hands`
-
+- **图片**: items_weapon_h2h_hatchet_hands
 ```
 +80-120% Enhanced Damage
 +1-2 to Shadow Disciplines (Assassin Only)
@@ -8627,8 +8146,7 @@ Damage Reduced by 5-10
 
 > 底材：Cestus ｜ 需求等级：13
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Adds 50-100 Fire Damage to Attacks
 Adds 40-80 Cold Damage to Attacks over 3 Seconds
@@ -8644,8 +8162,7 @@ Adds 1-180 Lightning Damage to Attacks
 
 > 底材：Claws ｜ 需求等级：15
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +100-150% Enhanced Damage
 +10% Increased Attack Speed
@@ -8662,8 +8179,7 @@ All Resists +10
 
 > 底材：Blade Talons ｜ 需求等级：19
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 15% Chance to Cast Level 1 Spike Nova when you Kill an Enemy
 Level 5-15 Thorns Aura When Equipped
@@ -8679,8 +8195,7 @@ Attacker Takes Damage of 5 (Based on Character Level)
 
 > 底材：Scissors Katar ｜ 需求等级：22
 
-图片：`items_weapon_h2h_scissors_katar`
-
+- **图片**: items_weapon_h2h_scissors_katar
 ```
 +2-3 to Traps (Assassin Only)
 +2-3 to Martial Arts (Assassin Only)
@@ -8698,8 +8213,7 @@ Requirements +100%
 
 > 底材：Quhab ｜ 需求等级：32
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +100-150% Enhanced Damage
 3% Chance to Cast Level 25 Petrify on Striking
@@ -8717,8 +8231,7 @@ Regenerate Mana +80-100%
 
 > 底材：Wrist Spike ｜ 需求等级：29
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +80-100% Enhanced Damage
 33% Chance to Cast Level 20 Arrow on Striking
@@ -8734,8 +8247,7 @@ Regenerate Mana +80-100%
 
 > 底材：Fascia ｜ 需求等级：32
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 5% Chance to Cast Level 20 Static Field when you Kill an Enemy
 10% Chance to Cast Level 20 Shock Web when you Kill an Enemy
@@ -8752,8 +8264,7 @@ Damage Reduced by 20-40
 
 > 底材：Hand Scythe ｜ 需求等级：35
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +0-1 to Trap Limit
 +100-200% Enhanced Damage
@@ -8771,8 +8282,7 @@ Physical Resist: +5-10%
 
 > 底材：Greater Claws ｜ 需求等级：38
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Weapon Mastery (Assassin Claw: Single Discharge)
 +50% Increased Attack Speed
@@ -8791,8 +8301,7 @@ Damage Reduced by 10-20
 
 > 底材：Greater Talons ｜ 需求等级：42
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Your attacks and spells have a 5% chance
 to gain 500% poison spell damage
@@ -8809,8 +8318,7 @@ Poison Length Reduced by +50%
 
 > 底材：Scissors Quhab ｜ 需求等级：45
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 20% Chance to Cast Level 30 Magic Enhanced Axe on Striking
 +60% Increased Attack Speed
@@ -8827,8 +8335,7 @@ Magic Resist +5-15%
 
 > 底材：Suwayyah ｜ 需求等级：55
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 You have a 1% chance to deal ten times more physical attack damage
 +1-300% Enhanced Damage
@@ -8845,8 +8352,7 @@ Requirements +100%
 
 > 底材：Wrist Sword ｜ 需求等级：56
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +400-500% Enhanced Damage
 25% Chance to Cast Level 50 Spike Nova when you Kill an Enemy
@@ -8863,8 +8369,7 @@ Requirements +800%
 
 > 底材：War Fist ｜ 需求等级：58
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Phoenix Strike procs from this weapon always discharge the cold charge
 Phoenix strike procs from this weapon are affected by weapon mastery bonus
@@ -8882,8 +8387,7 @@ Cannot Be Frozen
 
 > 底材：Battle Cestus ｜ 需求等级：61
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Attacks with this weapon have 15% chance to deal double damage and decrease
 enemy physical resist by 3% and movement speed by 5%. Maximum stacks: 20
@@ -8901,8 +8405,7 @@ enemy physical resist by 3% and movement speed by 5%. Maximum stacks: 20
 
 > 底材：Feral Claws ｜ 需求等级：65
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 +200-300% Enhanced Damage
 1% Chance to Cast Level 60 Cloak of Shadows on Striking
@@ -8919,8 +8422,7 @@ Damage Reduced by 30-50
 
 > 底材：Runic Talons ｜ 需求等级：70
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Halves the number of active traps, but doubles their damage
 This effect does not stack
@@ -8938,8 +8440,7 @@ Regenerate Mana +100-200%
 
 > 底材：Scissors Suwayyah ｜ 需求等级：68
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 6% Chance to Cast Level 60 Fists of Fire Discharge on Melee Attack
 6% Chance to Cast Level 60 Claws of Thunder Discharge on Melee Attack
@@ -8959,8 +8460,7 @@ Physical Resist: +10-20%
 
 > 底材：Greater Talons ｜ 需求等级：42
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Every kill grants you 1% life steal, base movement and
 attack speed and 5% enhanced damage for 4 seconds
@@ -8978,8 +8478,7 @@ Maximum stacks: 100
 
 > 底材：Wrist Sword ｜ 需求等级：52
 
-图片：`items_weapon_h2h_katar`
-
+- **图片**: items_weapon_h2h_katar
 ```
 Reduce all trap limit to 1. Poison Sentry trap limit equals half their combined limit
 +50% Increased Attack Speed
@@ -8997,8 +8496,7 @@ Poison Length Reduced by +75%
 
 > 底材：Battle Cestus ｜ 需求等级：62
 
-图片：`items_weapon_h2h_shadowkiller`
-
+- **图片**: items_weapon_h2h_shadowkiller
 ```
 You gain 20% total physical attack damage per second while moving, up to 100%
 Stacks decay slowly while not moving and they reset on getting damaged
@@ -9016,8 +8514,7 @@ Ethereal (Cannot be Repaired)
 
 > 底材：Feral Claws ｜ 需求等级：53
 
-图片：`items_weapon_h2h_claws`
-
+- **图片**: items_weapon_h2h_claws
 ```
 Dragon Tail gains 1% total fire damage bonus for every 10 strength,
 but gains an unmodifiable 4 second cooldown
@@ -9035,8 +8532,7 @@ but gains an unmodifiable 4 second cooldown
 
 > 底材：Eagle Orb ｜ 需求等级：7
 
-图片：`items_weapon_orb_eagle_orb`
-
+- **图片**: items_weapon_orb_eagle_orb
 ```
 +1 to All Skills
 +10-20% Faster Cast Rate
@@ -9050,8 +8546,7 @@ Regenerate Mana +80-100%
 
 > 底材：Sacred Globe ｜ 需求等级：10
 
-图片：`items_weapon_orb_sacred_globe`
-
+- **图片**: items_weapon_orb_sacred_globe
 ```
 +1-3 to Fire Skills (Sorceress Only)
 +1-3 to Lightning Skills (Sorceress Only)
@@ -9069,8 +8564,7 @@ Socketed (1)
 
 > 底材：Smoked Sphere ｜ 需求等级：16
 
-图片：`items_weapon_orb_smoked_sphere`
-
+- **图片**: items_weapon_orb_smoked_sphere
 ```
 100% Chance to Cast Level 3 Cold Surge when you Kill an Enemy
 +20% Faster Run/Walk
@@ -9085,8 +8579,7 @@ Socketed (1)
 
 > 底材：Clasped Orb ｜ 需求等级：19
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 +300-500% Enhanced Damage
 Indestructible
@@ -9104,8 +8597,7 @@ Indestructible
 
 > 底材：Jared's Stone ｜ 需求等级：22
 
-图片：`items_weapon_orb_dragon_stone`
-
+- **图片**: items_weapon_orb_dragon_stone
 ```
 17% Chance to Cast Level 10 Rain of Fire when you Kill an Enemy
 +2 to Fire Skills
@@ -9121,8 +8613,7 @@ Requirements +100%
 
 > 底材：Glowing Orb ｜ 需求等级：30
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 +2 to Sorceress Skill Levels
 +10-20 To Bone Armor
@@ -9139,8 +8630,7 @@ Socketed (2)
 
 > 底材：Crystalline Globe ｜ 需求等级：34
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 100% Chance to Cast Level 10 Fire Surge when you Kill an Enemy
 +2-3 to Fire Skills (Sorceress Only)
@@ -9156,8 +8646,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Cloudy Sphere ｜ 需求等级：33
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 17% Chance to Cast Level 25 Fist of the Heavens when you Kill an Enemy
 5% Chance to Cast Level 60 Magic Surge when you Kill an Enemy
@@ -9173,8 +8662,7 @@ Replenish Life +250-500
 
 > 底材：Sparkling Ball ｜ 需求等级：40
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 25% Chance to Cast Level 30 Zap when you Kill an Enemy
 25% Chance to Cast Level 40 Time Stop when Struck
@@ -9191,8 +8679,7 @@ All Resists +25-50
 
 > 底材：Swirling Crystal ｜ 需求等级：42
 
-图片：`items_weapon_orb_dragon_stone`
-
+- **图片**: items_weapon_orb_dragon_stone
 ```
 +1-5 to All Skills
 +40% Faster Cast Rate
@@ -9209,8 +8696,7 @@ All Resists +20
 
 > 底材：Heavenly Stone ｜ 需求等级：55
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 Lower nearby enemies' elemental resists by 3%, movement
 speed by 5% and physical damage by 5% for every point
@@ -9230,8 +8716,7 @@ in the elemental tab with the fewest hard points
 
 > 底材：Eldritch Orb ｜ 需求等级：57
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 Every kill grants you 1% fire spell damage. On reaching 50 stacks,
 you release a level 60 fully charged Conflagrate and the stacks reset.
@@ -9249,8 +8734,7 @@ Magic Damage Reduced by 25-50
 
 > 底材：Demon Heart ｜ 需求等级：61
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 On kill, gain a hunger stack for 3 seconds. Drains 10% of max life per second above 20% life
 restores 10% of max life per second below 20% life. Gain elemental spell damage
@@ -9269,8 +8753,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Vortex Orb ｜ 需求等级：66
 
-图片：`items_misc_body_part_baals_eye`
-
+- **图片**: items_misc_body_part_baals_eye
 ```
 5% Chance to Cast Level 45 Orb of Winter when Struck
 +1-3 to All Skills
@@ -9287,8 +8770,7 @@ Regenerate Mana +100-150%
 
 > 底材：Dimensional Shard ｜ 需求等级：70
 
-图片：`items_weapon_orb_clasped_orb`
-
+- **图片**: items_weapon_orb_clasped_orb
 ```
 +1 to All Skills
 +2-4 to Sorceress Skill Levels
@@ -9306,8 +8788,7 @@ Increase Maximum Mana +50%
 
 > 底材：Swirling Crystal ｜ 需求等级：42
 
-图片：`items_weapon_orb_dragon_stone`
-
+- **图片**: items_weapon_orb_dragon_stone
 ```
 5% Chance to Cast Level 10 Time Lapse when Struck
 100% Chance to Cast Level 40 Time Stop when you Kill an Enemy
@@ -9323,8 +8804,7 @@ Increase Maximum Mana +50-100%
 
 > 底材：Dimensional Shard ｜ 需求等级：65
 
-图片：`items_weapon_orb_dragon_stone`
-
+- **图片**: items_weapon_orb_dragon_stone
 ```
 Gain 1% to All Maximum Resists per 100% Cold Resist
 -40-20% Total Fire Resist
@@ -9345,8 +8825,7 @@ Cold Resist +1-200%
 
 > 底材：Eldritch Orb ｜ 需求等级：57
 
-图片：`items_weapon_orb_sacred_globe`
-
+- **图片**: items_weapon_orb_sacred_globe
 ```
 Zap skill tree now gains synergy bonuses from fire bolt skill tree
 and fire bolt skill tree gains synergy bonuses from zap skill tree
@@ -9366,8 +8845,7 @@ Regenerate Mana +100-500%
 
 > 底材：Stag Bow ｜ 需求等级：14
 
-图片：`items_weapon_bow_stag_bow`
-
+- **图片**: items_weapon_bow_stag_bow
 ```
 Adds 100-200 Fire Damage to Attacks
 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy
@@ -9381,8 +8859,7 @@ Adds 100-200 Fire Damage to Attacks
 
 > 底材：Reflex Bow ｜ 需求等级：22
 
-图片：`items_weapon_bow_reflex_bow`
-
+- **图片**: items_weapon_bow_reflex_bow
 ```
 +150-250% Enhanced Damage
 +20-30% Faster Run/Walk
@@ -9398,8 +8875,7 @@ Slows Target by +15-30%
 
 > 底材：Precision Bow ｜ 需求等级：30
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 +1-2 to All Skills
 +1-2 to Bow and Crossbow Skills (Amazon Only)
@@ -9417,8 +8893,7 @@ Slows Target by +15-30%
 
 > 底材：Ashwood Bow ｜ 需求等级：29
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 +150-200% Enhanced Damage
 5% Chance to Cast Level 30 Amplify Damage on Striking
@@ -9433,8 +8908,7 @@ Slows Target by +15-30%
 
 > 底材：Ceremonial Bow ｜ 需求等级：42
 
-图片：`items_weapon_bow_reflex_bow`
-
+- **图片**: items_weapon_bow_reflex_bow
 ```
 +150-200% Enhanced Damage
 15% Chance to Cast Level 30 Arrow on Striking
@@ -9450,8 +8924,7 @@ Slows Target by +15-30%
 
 > 底材：Tuigan Bow ｜ 需求等级：52
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 Every attack grants you 3% fire, cold or lightning spell damage
 per level. Element attunement cycles with every attack
@@ -9469,8 +8942,7 @@ Weapon Mastery (Stag Bow Variant)
 
 > 底材：Matriarchal Bow ｜ 需求等级：56
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 Gain 4% gold find and 1% lightning spell damage per 10000 carried gold
 Maximum stacks: 250
@@ -9487,8 +8959,7 @@ Level 5-10 Vigor Aura When Equipped
 
 > 底材：Grand Matron Bow ｜ 需求等级：62
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 Gain 75% total physical attack damage while
 running, but lose 50% while not running
@@ -9507,8 +8978,7 @@ running, but lose 50% while not running
 
 > 底材：Elven Bow ｜ 需求等级：71
 
-图片：`items_weapon_bow_long_bow`
-
+- **图片**: items_weapon_bow_long_bow
 ```
 Your hits reduce enemy either fire, cold or lightning resist by 75%,
 but increases their other two elemental resists by 35%
@@ -9528,8 +8998,7 @@ Fire Resist +40-50%
 
 > 底材：Ceremonial Bow ｜ 需求等级：42
 
-图片：`items_weapon_bow_reflex_bow`
-
+- **图片**: items_weapon_bow_reflex_bow
 ```
 +100% Enhanced Damage
 -30% Increased Attack Speed
@@ -9544,8 +9013,7 @@ Fire Resist +40-50%
 
 > 底材：Matriarchal Bow ｜ 需求等级：56
 
-图片：`items_weapon_bow_hellclap`
-
+- **图片**: items_weapon_bow_hellclap
 ```
 You have a 5% chance to summon a vicious raven that
 can attack enemies up to 5 times before disappearing
@@ -9565,8 +9033,7 @@ Level 10-20 Blessed Aim Aura When Equipped
 
 > 底材：Maiden Spear ｜ 需求等级：14
 
-图片：`items_weapon_spear_maiden_spear`
-
+- **图片**: items_weapon_spear_maiden_spear
 ```
 +75-125% Enhanced Damage
 3% Chance to Cast Level 20 Maelstrom Cascade on Striking
@@ -9582,8 +9049,7 @@ Lightning Absorb +1-3%
 
 > 底材：Maiden Pike ｜ 需求等级：22
 
-图片：`items_weapon_spear_maiden_pike`
-
+- **图片**: items_weapon_spear_maiden_pike
 ```
 +160-190% Enhanced Damage
 +2 to Amazon Skill Levels
@@ -9600,8 +9066,7 @@ All Resists +10-30
 
 > 底材：Ceremonial Spear ｜ 需求等级：32
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +200-250% Enhanced Damage
 20% Chance to Cast Level 40 Fire Enhanced Spike Nova when you Kill an Enemy
@@ -9619,8 +9084,7 @@ All Resists +10-30
 
 > 底材：Ceremonial Pike ｜ 需求等级：42
 
-图片：`items_weapon_spear_maiden_pike`
-
+- **图片**: items_weapon_spear_maiden_pike
 ```
 +170-220% Enhanced Damage
 10% Chance to Cast Level 20 Arrow on Striking
@@ -9639,8 +9103,7 @@ Physical Resist: +10%
 
 > 底材：Matriarchal Spear ｜ 需求等级：60
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 While moving, gain 10% to all maximum resists,
 but total defense is reduced by 100%
@@ -9659,8 +9122,7 @@ Requirements -100%
 
 > 底材：Matriarchal Pike ｜ 需求等级：70
 
-图片：`items_weapon_spear_raiden_staff`
-
+- **图片**: items_weapon_spear_raiden_staff
 ```
 +4% Enhanced Maximum Damage (Based on Character Level)
 +1-100 to Maximum Damage to Attacks
@@ -9677,8 +9139,7 @@ Slows Target by +10-25%
 
 > 底材：Ceremonial Pike ｜ 需求等级：42
 
-图片：`items_weapon_spear_maiden_pike`
-
+- **图片**: items_weapon_spear_maiden_pike
 ```
 50% Chance to Cast Level 30 Fend when Struck
 +20-40% Increased Attack Speed
@@ -9693,8 +9154,7 @@ Slows Target by +10-25%
 
 > 底材：Matriarchal Spear ｜ 需求等级：51
 
-图片：`items_weapon_spear_maiden_spear`
-
+- **图片**: items_weapon_spear_maiden_spear
 ```
 While stationary, gain 5% dodge and 5% total damage every second, up to 25%
 Stacks decay over time while moving
@@ -9711,8 +9171,7 @@ Elemental Absorb 5-10%
 
 > 底材：Maiden Javelin ｜ 需求等级：17
 
-图片：`items_weapon_javelin_maiden_javelin`
-
+- **图片**: items_weapon_javelin_maiden_javelin
 ```
 +110-150% Enhanced Damage
 Adds 100-300 Cold Damage to Attacks over 6 Seconds
@@ -9729,8 +9188,7 @@ Adds 100-300 Cold Damage to Attacks over 6 Seconds
 
 > 底材：Ceremonial Javelin ｜ 需求等级：42
 
-图片：`items_weapon_javelin_maiden_javelin`
-
+- **图片**: items_weapon_javelin_maiden_javelin
 ```
 +200-300% Enhanced Damage
 2% Chance to Cast Level 30 Splintering Javelin on Striking
@@ -9748,8 +9206,7 @@ Requirements +200%
 
 > 底材：Matriarchal Javelin ｜ 需求等级：62
 
-图片：`items_weapon_javelin_javelin`
-
+- **图片**: items_weapon_javelin_javelin
 ```
 Randomly strikes nearby enemies with lightning bolts that deal
 weapon damage as lightning damage. Touching the electric nova grants
@@ -9767,8 +9224,7 @@ Lightning Absorb +5%
 
 > 底材：Ceremonial Javelin ｜ 需求等级：42
 
-图片：`items_weapon_javelin_maiden_javelin`
-
+- **图片**: items_weapon_javelin_maiden_javelin
 ```
 Adds 200-400 Cold Damage to Attacks
 Adds 200-400 Fire Damage to Attacks
@@ -9788,8 +9244,7 @@ Adds 1-600 Lightning Damage to Attacks
 
 > 底材：Matriarchal Javelin ｜ 需求等级：55
 
-图片：`items_weapon_javelin_maiden_javelin`
-
+- **图片**: items_weapon_javelin_maiden_javelin
 ```
 Spell damage can now crit for 1% more total bonus damage per 100 strength
 All elemental javelins now deal lightning damage and gain 30% total
@@ -9807,8 +9262,7 @@ Adds 1-1500 Lightning Damage to Attacks
 
 > 底材：Ninja To ｜ 需求等级：29
 
-图片：`items_weapon_sword_short_sword`
-
+- **图片**: items_weapon_sword_short_sword
 ```
 Weapon Mastery (Ninja To Variant)
 +75-125% Enhanced Damage
@@ -9824,8 +9278,7 @@ Weapon Mastery (Ninja To Variant)
 
 > 底材：Wakizashi ｜ 需求等级：58
 
-图片：`items_weapon_sword_short_sword`
-
+- **图片**: items_weapon_sword_short_sword
 ```
 100% Chance to Cast Level 40 Cold Wave on Melee Attack
 33% Chance to Cast Level 40 Cold Surge when you Kill an Enemy
@@ -9841,8 +9294,7 @@ Magic Damage Reduced by 20-40
 
 > 底材：Katana ｜ 需求等级：80
 
-图片：`items_weapon_sword_katana`
-
+- **图片**: items_weapon_sword_katana
 ```
 +200-300% Enhanced Damage
 2% Chance to Cast Level 40 Dragon Blade on Striking
@@ -9861,8 +9313,7 @@ Socketed 2-3
 
 > 底材：Tribal Hatchet ｜ 需求等级：20
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +80% Increased Attack Speed
 +200-300 to Attack Rating
@@ -9875,8 +9326,7 @@ Socketed 2-3
 
 > 底材：Highland Hatchet ｜ 需求等级：40
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 +200-300% Enhanced Damage
 15% Chance to Cast Level 2 Time Lapse when Struck
@@ -9894,8 +9344,7 @@ Replenish Life +400-600
 
 > 底材：Arreat's Hatchet ｜ 需求等级：64
 
-图片：`items_weapon_spear_spear`
-
+- **图片**: items_weapon_spear_spear
 ```
 Every hit increases your fire damage, peaking at 5000 maximum fire damage at 50 stacks
 and decaying to 0 at 100 stacks. Cycle can repeat and lasts 2 seconds
@@ -9912,8 +9361,7 @@ and decaying to 0 at 100 stacks. Cycle can repeat and lasts 2 seconds
 
 > 底材：Oak Branch ｜ 需求等级：10
 
-图片：`items_weapon_club_club`
-
+- **图片**: items_weapon_club_club
 ```
 +1-2 to Elemental Skills (Druid Only)
 +25% Faster Run/Walk
@@ -9931,8 +9379,7 @@ and decaying to 0 at 100 stacks. Cycle can repeat and lasts 2 seconds
 
 > 底材：Shaman Wand ｜ 需求等级：25
 
-图片：`items_weapon_club_club`
-
+- **图片**: items_weapon_club_club
 ```
 17% Chance to Cast Level 30 Firestorm when you Kill an Enemy
 17% Chance to Cast Level 30 Flameburst when you Kill an Enemy
@@ -9948,8 +9395,7 @@ All Resists +30-50
 
 > 底材：Shillelagh ｜ 需求等级：55
 
-图片：`items_weapon_club_spirit_of_the_forest`
-
+- **图片**: items_weapon_club_spirit_of_the_forest
 ```
 Level 4-7 Prayer Aura When Equipped
 +1-4 to All Skills
@@ -9968,8 +9414,7 @@ Physical Resist: +10%
 
 > 底材：Ritualistic Dagger ｜ 需求等级：26
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 +80-150% Enhanced Damage
 +1-2 to Necromancer Skill Levels
@@ -9985,8 +9430,7 @@ Physical Resist: +10%
 
 > 底材：Sacrificial Dagger ｜ 需求等级：50
 
-图片：`items_weapon_knife_dagger`
-
+- **图片**: items_weapon_knife_dagger
 ```
 +300-400% Enhanced Damage
 5% Chance to Cast Level 30 Stun on Striking
@@ -10001,8 +9445,7 @@ Physical Resist: +10-20%
 
 > 底材：Ceremonial Dagger ｜ 需求等级：74
 
-图片：`items_weapon_knife_ceremonial_dagger`
-
+- **图片**: items_weapon_knife_ceremonial_dagger
 ```
 Every kill increases your and your nearby allies physical damage by 20%
 and elemental damage by 5% for 5 seconds. Maximum stacks: 10
@@ -10020,8 +9463,7 @@ Physical Resist: +20-30%
 
 > 底材：Wretched Scythe ｜ 需求等级：19
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 +150-180% Enhanced Damage
 +2-4 to Summoning Skills (Necromancer Only)
@@ -10039,8 +9481,7 @@ Physical Resist: +20-30%
 
 > 底材：Soul Hunter ｜ 需求等级：29
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 +80-120% Enhanced Damage
 2% Chance to Cast Level 17 Poison Weapon on Striking
@@ -10057,8 +9498,7 @@ Increase Maximum Mana +25%
 
 > 底材：Dire Scythe ｜ 需求等级：42
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 +150-250% Enhanced Damage
 25% Chance to Cast Level 40 Poison Weapon when you Kill an Enemy
@@ -10076,8 +9516,7 @@ Magic Damage Reduced by 15-30
 
 > 底材：Soul Burner ｜ 需求等级：45
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 Weapon Mastery (Ritualistic Dagger Variant)
 +400% Enhanced Damage
@@ -10094,8 +9533,7 @@ Physical Resist: +50%
 
 > 底材：Demonic Scythe ｜ 需求等级：61
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 33% Chance to Cast Level 30 Bone Wall on Melee Attack
 50% Chance to Cast Level 60 Bone Wave on Melee Attack
@@ -10114,8 +9552,7 @@ Physical Resist: +50%
 
 > 底材：Soul Destroyer ｜ 需求等级：71
 
-图片：`items_weapon_polearm_scythe`
-
+- **图片**: items_weapon_polearm_scythe
 ```
 +4 to Necromancer Skill Levels
 +50% Increased Attack Speed
@@ -10134,8 +9571,7 @@ Increase Maximum Life +50%
 
 > 底材：Blessed Edge ｜ 需求等级：27
 
-图片：`items_weapon_sword_scimitar`
-
+- **图片**: items_weapon_sword_scimitar
 ```
 Adds 100-200 Fire Damage to Attacks
 3% Chance to Cast Level 15 Fire Bolt on Striking
@@ -10151,8 +9587,7 @@ Replenish Life +200-300
 
 > 底材：Divine Blade ｜ 需求等级：55
 
-图片：`items_weapon_sword_scimitar`
-
+- **图片**: items_weapon_sword_scimitar
 ```
 +200-250% Enhanced Damage
 1% Chance to Cast Level 30 Devastating Shock Wave on Striking
@@ -10172,8 +9607,7 @@ Requirements +300%
 
 > 底材：Celestial Blade ｜ 需求等级：76
 
-图片：`items_weapon_sword_scimitar`
-
+- **图片**: items_weapon_sword_scimitar
 ```
 66% Chance to Cast Level 60 Blessed Hammer on Melee Attack
 5% Chance to Cast Level 60 Fist of the Heavens on Melee Attack
@@ -10191,8 +9625,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Mana Blade ｜ 需求等级：31
 
-图片：`items_weapon_sword_mana_blade`
-
+- **图片**: items_weapon_sword_mana_blade
 ```
 +100-500% Enhanced Damage
 1% Chance to Cast Level 20 Time Stop on Striking
@@ -10211,8 +9644,7 @@ Regenerate Mana +80%
 
 > 底材：Energy Blade ｜ 需求等级：52
 
-图片：`items_weapon_knife_blade`
-
+- **图片**: items_weapon_knife_blade
 ```
 10% Chance to Cast Level 50 Telekinesis on Striking
 +1-2 to Sorceress Skill Levels
@@ -10228,8 +9660,7 @@ Regenerate Mana +300-500%
 
 > 底材：Magic Blade ｜ 需求等级：71
 
-图片：`items_weapon_knife_blade`
-
+- **图片**: items_weapon_knife_blade
 ```
 5% Chance to Cast Level 60 Ice Bolt on Striking
 5% Chance to Cast Level 60 Fire Bolt on Striking
@@ -10248,8 +9679,7 @@ Regenerate Mana +300-500%
 
 > 底材：Brass Knuckle ｜ 需求等级：20
 
-图片：`items_weapon_h2h_brass_knuckle`
-
+- **图片**: items_weapon_h2h_brass_knuckle
 ```
 +25-200% Enhanced Damage
 +1 to Masteries (Barbarian Only)
@@ -10267,8 +9697,7 @@ Regenerate Mana +25-50%
 
 > 底材：Tekko ｜ 需求等级：42
 
-图片：`items_weapon_h2h_katar`
-
+- **图片**: items_weapon_h2h_katar
 ```
 +50-100% Enhanced Damage
 20% Chance to Cast Level 45 Magic Brand on Striking
@@ -10284,8 +9713,7 @@ Regenerate Mana +25-50%
 
 > 底材：Raging Knuckle ｜ 需求等级：67
 
-图片：`items_weapon_h2h_thundergods_anger`
-
+- **图片**: items_weapon_h2h_thundergods_anger
 ```
 Adds 1-2000 Lightning Damage to Attacks
 +1-300% Enhanced Damage
@@ -10302,8 +9730,7 @@ Lightning Absorb +1-5%
 
 > 底材：Battering Arm ｜ 需求等级：27
 
-图片：`items_weapon_h2h_katar`
-
+- **图片**: items_weapon_h2h_katar
 ```
 +110-150% Enhanced Damage
 Adds 100-200 Fire Damage to Attacks
@@ -10322,8 +9749,7 @@ Socketed (1)
 
 > 底材：Rock Buster ｜ 需求等级：46
 
-图片：`items_weapon_h2h_katar`
-
+- **图片**: items_weapon_h2h_katar
 ```
 +100-200% Enhanced Damage
 17% Chance to Cast Level 30 Stun on Melee Attack
@@ -10342,8 +9768,7 @@ Requirements +100-200%
 
 > 底材：Wrecking Arm ｜ 需求等级：70
 
-图片：`items_weapon_h2h_katar`
-
+- **图片**: items_weapon_h2h_katar
 ```
 25% Chance to Cast Level 60 Zap when Struck
 5% Chance to Cast Level 60 Zap on Striking
@@ -10361,8 +9786,7 @@ Physical Resist: +15%
 
 > 底材：Shuriken ｜ 需求等级：7
 
-图片：`items_weapon_knife_shuriken`
-
+- **图片**: items_weapon_knife_shuriken
 ```
 17% Chance to Cast Level 10 Warm Up when you Kill an Enemy
 10% Chance to Cast Level 60 Wind Brand on Striking
@@ -10376,8 +9800,7 @@ Physical Resist: +15%
 
 > 底材：Fūma Shuriken ｜ 需求等级：49
 
-图片：`items_weapon_knife_throwing_knife`
-
+- **图片**: items_weapon_knife_throwing_knife
 ```
 Adds 500-600 Cold Damage to Attacks over 6 Seconds
 +100-150% Enhanced Damage
@@ -10393,8 +9816,7 @@ Adds 500-600 Cold Damage to Attacks over 6 Seconds
 
 > 底材：Kagekiri ｜ 需求等级：73
 
-图片：`items_weapon_knife_throwing_knife`
-
+- **图片**: items_weapon_knife_throwing_knife
 ```
 While you throw, shurikens spawn around you
 Performing any other action sends the shurikens towards
@@ -10412,8 +9834,7 @@ Physical Resist: +10-20%
 
 > 底材：Void Blade ｜ 需求等级：15
 
-图片：`items_weapon_sword_warlock_blade`
-
+- **图片**: items_weapon_sword_warlock_blade
 ```
 +50-100% Enhanced Damage
 5% Chance to Cast Level 20 Fire Claws when you Kill an Enemy
@@ -10433,8 +9854,7 @@ Fire Resist +30-40%
 
 > 底材：Nether Sword ｜ 需求等级：58
 
-图片：`items_weapon_sword_warlock_blade`
-
+- **图片**: items_weapon_sword_warlock_blade
 ```
 +100-150% Enhanced Damage
 15% Chance to Cast Level 40 Overwhelm when you Kill an Enemy
@@ -10451,8 +9871,7 @@ Fire Resist +30-40%
 
 > 底材：Abyssal Blade ｜ 需求等级：80
 
-图片：`items_weapon_sword_warlock_blade`
-
+- **图片**: items_weapon_sword_warlock_blade
 ```
 Melee attacks have a 25% chance to make you delirious and make
 you see damned skulls. Each skull picked grants 2% crit damage and 10%
@@ -10475,8 +9894,7 @@ Maximum stacks: 50
 
 > 底材：Cap ｜ 需求等级：4
 
-图片：`items_armor_helmet_war_bonnet`
-
+- **图片**: items_armor_helmet_war_bonnet
 ```
 +1 to Summoning Skills (Druid Only)
 +5 to Minimum Damage to Attacks
@@ -10492,8 +9910,7 @@ Maximum stacks: 50
 
 > 底材：Skull Cap ｜ 需求等级：15
 
-图片：`items_armor_helmet_skull_cap`
-
+- **图片**: items_armor_helmet_skull_cap
 ```
 +20-30% Increased Attack Speed
 +20% Faster Hit Recovery
@@ -10511,8 +9928,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Helm ｜ 需求等级：14
 
-图片：`items_armor_helmet_coif_of_glory`
-
+- **图片**: items_armor_helmet_coif_of_glory
 ```
 +125-150 Defense
 +50 to Life
@@ -10526,8 +9942,7 @@ All Resists +20-40
 
 > 底材：Full Helm ｜ 需求等级：17
 
-图片：`items_armor_helmet_duskdeep`
-
+- **图片**: items_armor_helmet_duskdeep
 ```
 +20-30% Faster Run/Walk
 +10% Dodge Chance
@@ -10542,8 +9957,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Mask ｜ 需求等级：20
 
-图片：`items_armor_helmet_mask`
-
+- **图片**: items_armor_helmet_mask
 ```
 +30% Faster Cast Rate
 +100% Enhanced Defense
@@ -10560,8 +9974,7 @@ Fire Resist +30%
 
 > 底材：Bone Helm ｜ 需求等级：21
 
-图片：`items_armor_helmet_wormskull`
-
+- **图片**: items_armor_helmet_wormskull
 ```
 +1 to All Skills
 +5-10% to Summon Damage
@@ -10576,8 +9989,7 @@ Cold Resist +0.5% (Based on Character Level)
 
 > 底材：Great Helm ｜ 需求等级：27
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 +1 to All Skills
 +3 To Summon Spirit Wolf (Druid Only)
@@ -10593,8 +10005,7 @@ Magic Damage Reduced by 10-15
 
 > 底材：Crown ｜ 需求等级：29
 
-图片：`items_armor_helmet_crown`
-
+- **图片**: items_armor_helmet_crown
 ```
 +10-20% to Summon Damage
 +1-3 To Summon Skeleton King
@@ -10608,8 +10019,7 @@ All Resists +15-25
 
 > 底材：Dwarven Circlet ｜ 需求等级：31
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 Indestructible
 +1 to All Skills
@@ -10625,8 +10035,7 @@ Indestructible
 
 > 底材：War Hat ｜ 需求等级：28
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 +1 to All Skills
 +20-40 to All Attributes
@@ -10638,8 +10047,7 @@ Cannot Be Frozen
 
 > 底材：Sallet ｜ 需求等级：31
 
-图片：`items_armor_helmet_rockstopper`
-
+- **图片**: items_armor_helmet_rockstopper
 ```
 +2 to All Skills
 -5-15% to Enemy Fire Resist
@@ -10654,8 +10062,7 @@ Regenerate Mana +25-50%
 
 > 底材：Casque ｜ 需求等级：35
 
-图片：`items_armor_helmet_eagle_helm`
-
+- **图片**: items_armor_helmet_eagle_helm
 ```
 2% Chance to Cast Level 10 Inner Sight on Striking
 +30% Increased Attack Speed
@@ -10671,8 +10078,7 @@ Increase Maximum Life +10-20%
 
 > 底材：Basinet ｜ 需求等级：38
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 +3-5% Increased Chance of Blocking
 +500% Enhanced Defense
@@ -10688,8 +10094,7 @@ Requirements +100%
 
 > 底材：Death Mask ｜ 需求等级：41
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 Adds 150-200 Cold Damage to Attacks over 8 Seconds
 25% Chance to Cast Level 30 Bone Armor when Struck
@@ -10706,8 +10111,7 @@ Cannot Be Frozen
 
 > 底材：Grim Helm ｜ 需求等级：41
 
-图片：`items_armor_helmet_wormskull`
-
+- **图片**: items_armor_helmet_wormskull
 ```
 1% Chance to Cast Level 15 Static Field on Striking
 25% Chance to Cast Level 40 Lightning Hydra when you Kill an Enemy
@@ -10725,8 +10129,7 @@ Lightning Resist +40-60%
 
 > 底材：Winged Helm ｜ 需求等级：44
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 +1-2 to All Skills
 +30% Faster Hit Recovery
@@ -10741,8 +10144,7 @@ Lightning Resist +40-60%
 
 > 底材：Grand Crown ｜ 需求等级：49
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 +1-2 to All Skills
 +30% Faster Cast Rate
@@ -10759,8 +10161,7 @@ Requirements -40%
 
 > 底材：Dwarven Faceguard ｜ 需求等级：48
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 +1 to All Skills
 +5-10% to Summon Physical and Magic Resists
@@ -10775,8 +10176,7 @@ Requirements -40%
 
 > 底材：Hood ｜ 需求等级：58
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 +2-4 to All Skills
 +300 Defense
@@ -10790,8 +10190,7 @@ All Resists +30-40
 
 > 底材：Fedora ｜ 需求等级：59
 
-图片：`items_armor_helmet_beowulf_mask`
-
+- **图片**: items_armor_helmet_beowulf_mask
 ```
 +50-250% Enhanced Damage
 50% Chance to Cast Level 40 Concentrate when Struck
@@ -10808,8 +10207,7 @@ All Resists +30-40
 
 > 底材：Guardian Helm ｜ 需求等级：60
 
-图片：`items_armor_helmet_coif_of_glory`
-
+- **图片**: items_armor_helmet_coif_of_glory
 ```
 +1 To Iron Golem
 +40 To Clay Golem
@@ -10824,8 +10222,7 @@ Magic Damage Reduced by 20-40
 
 > 底材：Gladiator Helm ｜ 需求等级：61
 
-图片：`items_armor_helmet_visor_of_the_tropics`
-
+- **图片**: items_armor_helmet_visor_of_the_tropics
 ```
 Adds 1500-3000 Poison Damage to Attacks over 10 Seconds
 10% Chance to Cast Level 50 Poison Explosion when you Kill an Enemy
@@ -10843,8 +10240,7 @@ Physical Resist: +10-15%
 
 > 底材：Devil Mask ｜ 需求等级：65
 
-图片：`items_armor_helmet_diablos_horns`
-
+- **图片**: items_armor_helmet_diablos_horns
 ```
 Adds 400-600 Fire Damage to Attacks
 Adds 1-1000 Lightning Damage to Attacks
@@ -10862,8 +10258,7 @@ Slows Target by +33%
 
 > 底材：Demon Skull ｜ 需求等级：69
 
-图片：`items_armor_helmet_deaths_cowl`
-
+- **图片**: items_armor_helmet_deaths_cowl
 ```
 Heal for 50% of maximum life after killing 30 monsters
 3% Chance to Cast Level 50 Decrepify on Striking
@@ -10880,8 +10275,7 @@ Heal for 50% of maximum life after killing 30 monsters
 
 > 底材：Tusk Helm ｜ 需求等级：62
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 Gain 5% enhanced damage and 2% crushing blow and deadly strike for each recent kill
 At 50 stacks, a 150% weapon damage devastating shockwave is released and stacks reset
@@ -10899,8 +10293,7 @@ At 50 stacks, a 150% weapon damage devastating shockwave is released and stacks 
 
 > 底材：Royal Crown ｜ 需求等级：63
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 While below 20% life, gain 300% enhanced damage, 60% cold spell damage,
 30% physical resist and you regenerate for 2% of maximum life per second
@@ -10917,8 +10310,7 @@ Requirements -100%
 
 > 底材：Dwarven Faceplate ｜ 需求等级：73
 
-图片：`items_armor_circlet_bruenors_cranium`
-
+- **图片**: items_armor_circlet_bruenors_cranium
 ```
 +25% Faster Run/Walk
 +200-300% Damage to Demons
@@ -10937,8 +10329,7 @@ Socketed (4)
 
 > 底材：Cap ｜ 需求等级：2
 
-图片：`items_armor_helmet_war_bonnet`
-
+- **图片**: items_armor_helmet_war_bonnet
 ```
 -20% Faster Run/Walk
 +50% Faster Hit Recovery
@@ -10950,8 +10341,7 @@ Socketed (4)
 
 > 底材：Skull Cap ｜ 需求等级：13
 
-图片：`items_armor_helmet_skull_cap`
-
+- **图片**: items_armor_helmet_skull_cap
 ```
 +1 to All Skills
 +10-20% Faster Run/Walk
@@ -10964,8 +10354,7 @@ Socketed (4)
 
 > 底材：Helm ｜ 需求等级：9
 
-图片：`items_armor_helmet_coif_of_glory`
-
+- **图片**: items_armor_helmet_coif_of_glory
 ```
 10% Chance to Cast Level 20 Battle Orders when you Kill an Enemy
 10% Chance to Cast Level 20 Shout when you Kill an Enemy
@@ -10978,8 +10367,7 @@ All Resists +10-30
 
 > 底材：Full Helm ｜ 需求等级：11
 
-图片：`items_armor_helmet_duskdeep`
-
+- **图片**: items_armor_helmet_duskdeep
 ```
 Adds 75-125 Cold Damage to Attacks over 3 Seconds
 +30% Increased Attack Speed
@@ -10992,8 +10380,7 @@ Adds 75-125 Cold Damage to Attacks over 3 Seconds
 
 > 底材：Bone Helm ｜ 需求等级：14
 
-图片：`items_armor_helmet_wormskull`
-
+- **图片**: items_armor_helmet_wormskull
 ```
 Adds 100%-200% Bleed Damage over %.2f seconds
 +1 to All Skills
@@ -11009,8 +10396,7 @@ Poison Resist +30-40%
 
 > 底材：Great Helm ｜ 需求等级：17
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 25% Chance to Cast Level 10 Confuse on Melee Attack
 1% Chance to Cast Level 15 Taunt on Striking
@@ -11025,8 +10411,7 @@ Poison Resist +30-40%
 
 > 底材：Crown ｜ 需求等级：20
 
-图片：`items_armor_helmet_crown`
-
+- **图片**: items_armor_helmet_crown
 ```
 Level 5-10 Might Aura When Equipped
 +2 to Summoning Skills (Necromancer Only)
@@ -11041,8 +10426,7 @@ Requirements +100-150%
 
 > 底材：Mask ｜ 需求等级：14
 
-图片：`items_armor_helmet_mask`
-
+- **图片**: items_armor_helmet_mask
 ```
 +300-400% Damage to Demons
 +300-400% Damage to Undead
@@ -11057,8 +10441,7 @@ All Resists +30-40
 
 > 底材：War Hat ｜ 需求等级：22
 
-图片：`items_armor_helmet_cap_hat`
-
+- **图片**: items_armor_helmet_cap_hat
 ```
 Gain 1 maximum life and mana per 10k gold and 1% to all
 attributes per 100k gold in the stash, up to 2 million gold
@@ -11074,8 +10457,7 @@ Increase Maximum Mana +15-25%
 
 > 底材：Sallet ｜ 需求等级：25
 
-图片：`items_armor_helmet_rockstopper`
-
+- **图片**: items_armor_helmet_rockstopper
 ```
 +50% Faster Hit Recovery
 +500% Enhanced Defense
@@ -11089,8 +10471,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Casque ｜ 需求等级：25
 
-图片：`items_armor_helmet_coif_of_glory`
-
+- **图片**: items_armor_helmet_coif_of_glory
 ```
 +30% Increased Attack Speed
 +30% Faster Hit Recovery
@@ -11107,8 +10488,7 @@ Regenerate Mana +50-100%
 
 > 底材：Basinet ｜ 需求等级：26
 
-图片：`items_armor_helmet_duskdeep`
-
+- **图片**: items_armor_helmet_duskdeep
 ```
 2% Chance to Cast Level 40 Cloak of Shadows on Striking
 +20% to All Speeds
@@ -11126,8 +10506,7 @@ Cannot Be Frozen
 
 > 底材：Winged Helm ｜ 需求等级：30
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 +20-30% Base Run/Walk Speed
 +20-30% Base Attack Speed
@@ -11141,8 +10520,7 @@ Cannot Be Frozen
 
 > 底材：Grand Crown ｜ 需求等级：34
 
-图片：`items_armor_helmet_crown_of_thieves`
-
+- **图片**: items_armor_helmet_crown_of_thieves
 ```
 +50-100% Enhanced Damage
 +10-20% Increased Attack Speed
@@ -11159,8 +10537,7 @@ Reduces all Vendor Prices +5%
 
 > 底材：Death Mask ｜ 需求等级：28
 
-图片：`items_armor_helmet_mask`
-
+- **图片**: items_armor_helmet_mask
 ```
 3% Chance to Cast Level 40 Confuse on Striking
 5% Chance to Cast Level 30 Fire Flash when you Kill an Enemy
@@ -11175,8 +10552,7 @@ Physical Resist: -10%
 
 > 底材：Grim Helm ｜ 需求等级：41
 
-图片：`items_armor_helmet_wormskull`
-
+- **图片**: items_armor_helmet_wormskull
 ```
 +1 to Maximum Curses
 10% Chance to Cast Level 40 Time Stop on Casting a Skill
@@ -11192,8 +10568,7 @@ Cannot Be Frozen
 
 > 底材：Shako ｜ 需求等级：55
 
-图片：`items_armor_helmet_cap_hat`
-
+- **图片**: items_armor_helmet_cap_hat
 ```
 Gain 5% magic find on kill for one second. Stacks indefinitely
 +1-3 to All Skills
@@ -11208,8 +10583,7 @@ Socketed 0-2
 
 > 底材：Spired Helm ｜ 需求等级：58
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Gain 10% total defense bonus and 10% physical
 resist per second while not moving, up to 50%
@@ -11225,8 +10599,7 @@ Replenish Life +800-1000
 
 > 底材：Armet ｜ 需求等级：49
 
-图片：`items_armor_helmet_coif_of_glory`
-
+- **图片**: items_armor_helmet_coif_of_glory
 ```
 You have a 5% chance to gain dodge cap and double
 spell damage for 1 second when struck
@@ -11246,8 +10619,7 @@ Regenerate Mana +100-150%
 
 > 底材：Spired Helm ｜ 需求等级：53
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 While not moving, you gain 10% cold pierce and 40 dexterity per second,
 up to 5 seconds. At maximum stacks, you gain 200% attack and cast speed
@@ -11267,8 +10639,7 @@ Cannot Be Frozen
 
 > 底材：Corona ｜ 需求等级：82
 
-图片：`items_armor_helmet_crown`
-
+- **图片**: items_armor_helmet_crown
 ```
 Gain 2% total bonus damage and 10 normal and magic damage reduction
 Stacks reset upon taking any damage
@@ -11288,8 +10659,7 @@ Requirements +500%
 
 > 底材：Demonhead ｜ 需求等级：66
 
-图片：`items_armor_helmet_mask`
-
+- **图片**: items_armor_helmet_mask
 ```
 You have a 20% chance to gain 1% poison pierce and lose
 2% fire resist for 2 seconds on striking. This effect
@@ -11308,8 +10678,7 @@ Poison Length Reduced by +100%
 
 > 底材：Bone Visage ｜ 需求等级：65
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 You have a 10% chance to crit for 1% bonus total physical
 attack damage for every 50 strength
@@ -11327,8 +10696,7 @@ Requirements +500%
 
 > 底材：Death Mask ｜ 需求等级：50
 
-图片：`items_armor_helmet_helm`
-
+- **图片**: items_armor_helmet_helm
 ```
 +1 to All Skills
 +0-1 to Fire Skills
@@ -11345,8 +10713,7 @@ Requirements +500%
 
 > 底材：Wolf Head ｜ 需求等级：7
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 Adds 50%-100% Bleed Damage over %.2f seconds
 +2 to Shape Shifting Skills (Druid Only)
@@ -11360,8 +10727,7 @@ Adds 50%-100% Bleed Damage over %.2f seconds
 
 > 底材：Hawk Helm ｜ 需求等级：10
 
-图片：`items_armor_pelt_hawk_helm`
-
+- **图片**: items_armor_pelt_hawk_helm
 ```
 +20-40% Chance of Crushing Blow
 +2-4 To Thunderclaws (Druid Only)
@@ -11374,8 +10740,7 @@ Adds 50%-100% Bleed Damage over %.2f seconds
 
 > 底材：Antlers ｜ 需求等级：16
 
-图片：`items_armor_pelt_antlers`
-
+- **图片**: items_armor_pelt_antlers
 ```
 Adds 25-50 Fire Damage to Attacks
 5% Chance to Cast Level 5 Incinerate on Striking
@@ -11390,8 +10755,7 @@ Fire Resist +40-50%
 
 > 底材：Falcon Mask ｜ 需求等级：19
 
-图片：`items_armor_pelt_falcon_mask`
-
+- **图片**: items_armor_pelt_falcon_mask
 ```
 +20% Increased Attack Speed
 +0.375 to Maximum Damage to Attacks (Based on Character Level)
@@ -11406,8 +10770,7 @@ Fire Resist +40-50%
 
 > 底材：Spirit Mask ｜ 需求等级：24
 
-图片：`items_armor_pelt_spirit_mask`
-
+- **图片**: items_armor_pelt_spirit_mask
 ```
 25% Chance to Cast Level 10 Magic Arrow on Melee Attack
 25% Chance to Cast Level 20 Petrify on Striking
@@ -11424,8 +10787,7 @@ Magic Resist +10-20%
 
 > 底材：Alpha Helm ｜ 需求等级：30
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 100% Chance to Cast Level 30 Thrown Axe on Melee Attack
 +15 to Minimum Damage to Attacks
@@ -11441,8 +10803,7 @@ Drain Life -100
 
 > 底材：Griffon Headdress ｜ 需求等级：34
 
-图片：`items_armor_helmet_ravenlord`
-
+- **图片**: items_armor_helmet_ravenlord
 ```
 +2-6 to Maximum Number of Ravens
 -3-1 to Maximum Number of Spirit Wolves
@@ -11459,8 +10820,7 @@ Drain Life -100
 
 > 底材：Hunter's Guise ｜ 需求等级：33
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 5% Chance to Cast Level 20 Absolute Zero when you Kill an Enemy
 -10-15% to Enemy Cold Resist
@@ -11478,8 +10838,7 @@ Cannot Be Frozen
 
 > 底材：Sacred Feathers ｜ 需求等级：40
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 10% Chance to Cast Level 30 Firestorm when you Kill an Enemy
 +1-3 to Fire Skills
@@ -11494,8 +10853,7 @@ Replenish Life +500
 
 > 底材：Totemic Mask ｜ 需求等级：42
 
-图片：`items_armor_pelt_spirit_mask`
-
+- **图片**: items_armor_pelt_spirit_mask
 ```
 +50-100% Enhanced Damage
 +1-2 to Druid Skill Levels
@@ -11513,8 +10871,7 @@ Physical Resist: +10-20%
 
 > 底材：Blood Spirit ｜ 需求等级：46
 
-图片：`items_armor_helmet_necromancers_essence`
-
+- **图片**: items_armor_helmet_necromancers_essence
 ```
 5% Chance to Cast Level 40 Bone Armor when Struck
 Level 10-30 Lower Resist Aura When Equipped
@@ -11530,8 +10887,7 @@ Level 10-30 Lower Resist Aura When Equipped
 
 > 底材：Sun Spirit ｜ 需求等级：55
 
-图片：`items_armor_helmet_mojabi_face`
-
+- **图片**: items_armor_helmet_mojabi_face
 ```
 Frozen Blast now also deals lightning damage
 equal to 25% of the cold damage and stuns for 0.6 seconds.
@@ -11550,8 +10906,7 @@ Lightning Absorb +3-5%
 
 > 底材：Earth Spirit ｜ 需求等级：61
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 Increase Cataclysm's total damage and cooldown by 50%
 Adds 200%-300% Bleed Damage over %.2f seconds
@@ -11568,8 +10923,7 @@ Physical Resist: +10-20%
 
 > 底材：Sky Spirit ｜ 需求等级：66
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 Monsoon now releases 10 icy novas over 3 seconds instead of icy winds
 100% Chance to Cast Level 25 Cold Surge when you Kill an Enemy
@@ -11586,8 +10940,7 @@ Cannot Be Frozen
 
 > 底材：Dream Spirit ｜ 需求等级：70
 
-图片：`items_armor_helmet_beast_of_the_night`
-
+- **图片**: items_armor_helmet_beast_of_the_night
 ```
 1% Chance to Cast Level 50 Firestorm on Striking
 5% Chance to Cast Level 50 Whirlpool on Striking
@@ -11603,8 +10956,7 @@ Damage Reduced by 35-50
 
 > 底材：Totemic Mask ｜ 需求等级：42
 
-图片：`items_armor_pelt_spirit_mask`
-
+- **图片**: items_armor_pelt_spirit_mask
 ```
 Cyclone Armor's bonuses are halved but now grants
 a regenerate mana bonus equal to replenish life
@@ -11621,8 +10973,7 @@ All Resists +40
 
 > 底材：Blood Spirit ｜ 需求等级：50
 
-图片：`items_armor_pelt_wolf_head`
-
+- **图片**: items_armor_pelt_wolf_head
 ```
 Gain 3%-5% Bleed Damage over 1 second for every 1% life steal you have
 and 1% total physical attack damage for every 4% missing life
@@ -11639,8 +10990,7 @@ and 1% total physical attack damage for every 4% missing life
 
 > 底材：Earth Spirit ｜ 需求等级：53
 
-图片：`items_armor_pelt_antlers`
-
+- **图片**: items_armor_pelt_antlers
 ```
 All of your summons grant 1% total damage per 250 of their
 maximum life on death to nearby allies
@@ -11659,8 +11009,7 @@ Increase Maximum Mana +25-35%
 
 > 底材：Sky Spirit ｜ 需求等级：59
 
-图片：`items_armor_pelt_falcon_mask`
-
+- **图片**: items_armor_pelt_falcon_mask
 ```
 Your ravens gain 5% lightning damage, but lose 1% maximum life per second
 Maximum number of wolves is 1
@@ -11680,8 +11029,7 @@ Maximum stacks: 500
 
 > 底材：Jawbone Cap ｜ 需求等级：7
 
-图片：`items_armor_helmet_jawbone_cap`
-
+- **图片**: items_armor_helmet_jawbone_cap
 ```
 +5 to Minimum Damage to Attacks
 +15 to Maximum Damage to Attacks
@@ -11698,8 +11046,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Fanged Helm ｜ 需求等级：10
 
-图片：`items_armor_helmet_fanged_helm`
-
+- **图片**: items_armor_helmet_fanged_helm
 ```
 +100-200 to Attack Rating
 +40-50% Chance of Crushing Blow
@@ -11713,8 +11060,7 @@ Requirements +200%
 
 > 底材：Horned Helm ｜ 需求等级：16
 
-图片：`items_armor_helmet_horned_helm`
-
+- **图片**: items_armor_helmet_horned_helm
 ```
 +10% Base Attack Speed
 +10% Base Run/Walk Speed
@@ -11730,8 +11076,7 @@ Requirements +200%
 
 > 底材：Assault Helmet ｜ 需求等级：19
 
-图片：`items_armor_helmet_assault_helmet`
-
+- **图片**: items_armor_helmet_assault_helmet
 ```
 +30% Faster Run/Walk
 +50% Piercing Attack
@@ -11747,8 +11092,7 @@ Physical Resist: -20%
 
 > 底材：Avenger Guard ｜ 需求等级：22
 
-图片：`items_armor_helmet_avenger_guard`
-
+- **图片**: items_armor_helmet_avenger_guard
 ```
 +1 to All Skills
 +10-20% to All Speeds
@@ -11762,8 +11106,7 @@ Socketed (1)
 
 > 底材：Jawbone Visor ｜ 需求等级：30
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 +50-75% Enhanced Damage
 4% Chance to Cast Level 26 Amplify Damage on Striking
@@ -11780,8 +11123,7 @@ Poison Resist +45-75%
 
 > 底材：Lion Helm ｜ 需求等级：34
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 +1-2 to Warcries (Barbarian Only)
 +60% Faster Run/Walk
@@ -11797,8 +11139,7 @@ Replenish Life +400-500
 
 > 底材：Rage Mask ｜ 需求等级：33
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Adds 150-200 Fire Damage to Attacks
 Adds 1-350 Lightning Damage to Attacks
@@ -11817,8 +11158,7 @@ Fire Resist +30-50%
 
 > 底材：Savage Helmet ｜ 需求等级：36
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Indestructible
 3% Chance to Cast Level 45 Fire Surge on Striking
@@ -11836,8 +11176,7 @@ All Resists +30
 
 > 底材：Slayer Guard ｜ 需求等级：42
 
-图片：`items_armor_helmet_avenger_guard`
-
+- **图片**: items_armor_helmet_avenger_guard
 ```
 10% Chance to Cast Level 45 Overwhelm when Struck
 +2-4 to Combat Skills (Barbarian Only)
@@ -11854,8 +11193,7 @@ Magic Damage Reduced by 20-40
 
 > 底材：Carnage Helm ｜ 需求等级：45
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Nearby enemies lose 5% cold resist every second, up to 50%
 At maximum effect, enemies' base run/walk speed is reduced by 100%
@@ -11872,8 +11210,7 @@ Cold Absorb +4-5%
 
 > 底材：Fury Visor ｜ 需求等级：55
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Gain 1% base movement and attack speed on kill for 2 seconds, up to 50%
 At maximum stacks, your total physical attack damage is increased by 20%
@@ -11891,8 +11228,7 @@ Magic Damage Reduced by 40-50
 
 > 底材：Destroyer Helm ｜ 需求等级：61
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 While stationary or casting, release chain lightning towards nearby enemies
 The aura level determines the base damage of the lightning
@@ -11910,8 +11246,7 @@ Fire Resist +50-75%
 
 > 底材：Conqueror Crown ｜ 需求等级：66
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Death sentries summoned by this helm take synergy bonus damage from your
 lightning skills and their corpse explosion deals physical damage
@@ -11931,8 +11266,7 @@ Cannot Be Frozen
 
 > 底材：Guardian Crown ｜ 需求等级：70
 
-图片：`items_armor_helmet_great_helm`
-
+- **图片**: items_armor_helmet_great_helm
 ```
 Might grants an additional 1% physical damage per 100 life you have
 This item has three times more tinkering points
@@ -11950,8 +11284,7 @@ Requirements +100-200%
 
 > 底材：Slayer Guard ｜ 需求等级：42
 
-图片：`items_armor_helmet_avenger_guard`
-
+- **图片**: items_armor_helmet_avenger_guard
 ```
 Leap Attack hits enemies an additional time
 +2 to Barbarian Skill Levels
@@ -11968,8 +11301,7 @@ Leap Attack hits enemies an additional time
 
 > 底材：Destroyer Helm ｜ 需求等级：48
 
-图片：`items_armor_helmet_horned_helm`
-
+- **图片**: items_armor_helmet_horned_helm
 ```
 Gain 2-4 fire damage to attacks per 1% attack speed and
 10-20 fire damage to attacks per 1% base attack speed
@@ -11987,8 +11319,7 @@ Fire Absorb +5-10%
 
 > 底材：Fury Visor ｜ 需求等级：63
 
-图片：`items_armor_helmet_fanged_helm`
-
+- **图片**: items_armor_helmet_fanged_helm
 ```
 +20-40% Faster Run/Walk
 +10-20% Physical Damage Leeched as Life
@@ -12005,8 +11336,7 @@ Fire Absorb +5-10%
 
 > 底材：Conqueror Crown ｜ 需求等级：61
 
-图片：`items_armor_helmet_assault_helmet`
-
+- **图片**: items_armor_helmet_assault_helmet
 ```
 While casting, magical spheres form around you. Attacking or channeling
 detonates those spheres in a flurry of bolts, dealing 25% weapon damage as magic
@@ -12025,8 +11355,7 @@ detonates those spheres in a flurry of bolts, dealing 25% weapon damage as magic
 
 > 底材：Hachigane ｜ 需求等级：12
 
-图片：`items_armor_circlet_hachigane`
-
+- **图片**: items_armor_circlet_hachigane
 ```
 +20% Faster Hit Recovery
 +6-8% Physical Damage Leeched as Life
@@ -12042,8 +11371,7 @@ Physical Resist: +10%
 
 > 底材：Circlet ｜ 需求等级：30
 
-图片：`items_armor_helmet_diamond_hairband`
-
+- **图片**: items_armor_helmet_diamond_hairband
 ```
 +2 Defense (Based on Character Level)
 +5-10% Increased Effect of Socketed Gems
@@ -12060,8 +11388,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Coronet ｜ 需求等级：40
 
-图片：`items_armor_circlet_coronet`
-
+- **图片**: items_armor_circlet_coronet
 ```
 +1 to All Skills
 +20-30% Faster Cast Rate
@@ -12075,8 +11402,7 @@ Increase Maximum Mana +30-50%
 
 > 底材：Tiara ｜ 需求等级：60
 
-图片：`items_armor_helmet_lunar_charm`
-
+- **图片**: items_armor_helmet_lunar_charm
 ```
 1% Chance to Cast Level 60 Petrify on Striking
 15% Chance to Cast Level 45 Magic Arrow when you Kill an Enemy
@@ -12092,8 +11418,7 @@ Slain Monsters Rest in Peace
 
 > 底材：Diadem ｜ 需求等级：70
 
-图片：`items_armor_helmet_heart_of_jewels`
-
+- **图片**: items_armor_helmet_heart_of_jewels
 ```
 +1 to All Skills
 +20-30 to All Attributes
@@ -12108,8 +11433,7 @@ Socketed (4)
 
 > 底材：Faceguard ｜ 需求等级：35
 
-图片：`items_armor_circlet_faceguard`
-
+- **图片**: items_armor_circlet_faceguard
 ```
 +20% Faster Run/Walk
 +20% Increased Attack Speed
@@ -12125,8 +11449,7 @@ Socketed (4)
 
 > 底材：Diadem ｜ 需求等级：68
 
-图片：`items_armor_circlet_diadem`
-
+- **图片**: items_armor_circlet_diadem
 ```
 Gain up to 2500% lightning spell damage while casting or channeling,
 but lose up to 50% maximum mana per second at max stacks
@@ -12143,8 +11466,7 @@ Increase Maximum Mana +1-50%
 
 > 底材：Tiara ｜ 需求等级：61
 
-图片：`items_armor_circlet_tiara`
-
+- **图片**: items_armor_circlet_tiara
 ```
 +30-40% Faster Hit Recovery
 +300-400 Defense
@@ -12159,8 +11481,7 @@ Curse Duration Reduced by 80-100%
 
 > 底材：Spirit Crown ｜ 需求等级：21
 
-图片：`items_armor_circlet_spirit_crown`
-
+- **图片**: items_armor_circlet_spirit_crown
 ```
 Level 1 Redemption Aura When Equipped
 +25-35% Projectile Speed
@@ -12176,8 +11497,7 @@ Requirements -100%
 
 > 底材：Ethereal Crown ｜ 需求等级：58
 
-图片：`items_armor_circlet_spirit_of_life`
-
+- **图片**: items_armor_circlet_spirit_of_life
 ```
 +1 to All Skills
 +20-40% to Summon Life
@@ -12192,8 +11512,7 @@ Socketed (2)
 
 > 底材：Enchanted Crown ｜ 需求等级：75
 
-图片：`items_armor_helmet_crown`
-
+- **图片**: items_armor_helmet_crown
 ```
 Gain 1% deadly strike damage for every 20 base strength
 If you haven't taken damage in the past 3 seconds, first damage instance
@@ -12212,8 +11531,7 @@ is completely negated and you gain 100% total physical damage bonus
 
 > 底材：Quilted Armor ｜ 需求等级：7
 
-图片：`items_armor_armor_zuez_padding`
-
+- **图片**: items_armor_armor_zuez_padding
 ```
 Adds 1-50 Lightning Damage to Attacks
 +5 to Minimum Damage to Attacks
@@ -12229,8 +11547,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Leather Armor ｜ 需求等级：12
 
-图片：`items_armor_armor_leather_armor`
-
+- **图片**: items_armor_armor_leather_armor
 ```
 +20-30% Faster Run/Walk
 +120% Enhanced Defense
@@ -12245,8 +11562,7 @@ Fire Resist +20-30%
 
 > 底材：Hard Leather Armor ｜ 需求等级：14
 
-图片：`items_armor_armor_hard_leather_armor`
-
+- **图片**: items_armor_armor_hard_leather_armor
 ```
 +20% Increased Attack Speed
 +5-10% Physical Damage Leeched as Life
@@ -12261,8 +11577,7 @@ Fire Resist +20-30%
 
 > 底材：Studded Leather ｜ 需求等级：16
 
-图片：`items_armor_armor_studded_leather`
-
+- **图片**: items_armor_armor_studded_leather
 ```
 +20% Faster Run/Walk
 Replenish Life +200-300
@@ -12277,8 +11592,7 @@ Requirements -100%
 
 > 底材：Ring Mail ｜ 需求等级：14
 
-图片：`items_armor_armor_ring_mail`
-
+- **图片**: items_armor_armor_ring_mail
 ```
 50% Chance to Cast Level 10 Bone Armor when Struck
 15% Chance to Cast Level 10 Fade when Struck
@@ -12297,8 +11611,7 @@ Socketed (2)
 
 > 底材：Scale Mail ｜ 需求等级：15
 
-图片：`items_armor_armor_scale_mail`
-
+- **图片**: items_armor_armor_scale_mail
 ```
 +30% Faster Run/Walk
 Knockback
@@ -12314,8 +11627,7 @@ Cannot Be Frozen
 
 > 底材：Chain Mail ｜ 需求等级：17
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 Adds 1-75 Lightning Damage to Attacks
 Adds 25-50 Fire Damage to Attacks
@@ -12333,8 +11645,7 @@ Fire Resist +30-50%
 
 > 底材：Breast Plate ｜ 需求等级：20
 
-图片：`items_armor_armor_breast_plate`
-
+- **图片**: items_armor_armor_breast_plate
 ```
 +4 Defense (Based on Character Level)
 +6-13% Bonus to Strength
@@ -12353,8 +11664,7 @@ All Resists +30-40
 
 > 底材：Splint Mail ｜ 需求等级：22
 
-图片：`items_armor_armor_splint_mail`
-
+- **图片**: items_armor_armor_splint_mail
 ```
 +1 to All Skills
 +30-40% to All Speeds
@@ -12369,8 +11679,7 @@ Curse Duration Reduced by 30-40%
 
 > 底材：Plate Mail ｜ 需求等级：26
 
-图片：`items_armor_armor_plate_mail`
-
+- **图片**: items_armor_armor_plate_mail
 ```
 17% Chance to Cast Level 10 Fire Surge when you Kill an Enemy
 17% Chance to Cast Level 10 Cold Surge when you Kill an Enemy
@@ -12386,8 +11695,7 @@ Curse Duration Reduced by 30-40%
 
 > 底材：Field Plate ｜ 需求等级：28
 
-图片：`items_armor_armor_ironlord_plate`
-
+- **图片**: items_armor_armor_ironlord_plate
 ```
 -30% Faster Run/Walk
 +300 Defense
@@ -12403,8 +11711,7 @@ Requirements +100%
 
 > 底材：Gothic Plate ｜ 需求等级：29
 
-图片：`items_armor_armor_gothic_plate`
-
+- **图片**: items_armor_armor_gothic_plate
 ```
 100% Chance to Cast Level 30 Arrow when Struck
 Level 5-15 Thorns Aura When Equipped
@@ -12419,8 +11726,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Light Plate ｜ 需求等级：29
 
-图片：`items_armor_armor_frozen_soulbearer`
-
+- **图片**: items_armor_armor_frozen_soulbearer
 ```
 Every 2 seconds, release an icy nova dealing 50%
 weapon damage as cold and freezing for 3 seconds
@@ -12437,8 +11743,7 @@ Cannot Be Frozen
 
 > 底材：Spiked Shoulder ｜ 需求等级：24
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 10% Chance to Cast Level 10 Arrow on Striking
 +0.75% Chance of Crushing Blow (Based on Character Level)
@@ -12451,8 +11756,7 @@ All Resists +10-20
 
 > 底材：Full Plate Mail ｜ 需求等级：28
 
-图片：`items_armor_armor_full_plate_mail`
-
+- **图片**: items_armor_armor_full_plate_mail
 ```
 Adds 1-200 Lightning Damage to Attacks
 +1 to All Skills
@@ -12470,8 +11774,7 @@ All Resists +10-20
 
 > 底材：Elven Chain ｜ 需求等级：30
 
-图片：`items_armor_armor_elven_chain`
-
+- **图片**: items_armor_armor_elven_chain
 ```
 While stationary or channeling, gain 30% physical resist and 300% damage to demons and undead
 +1-2 to Magic Skills
@@ -12487,8 +11790,7 @@ Elemental Absorb 3-5%
 
 > 底材：Ancient Armor ｜ 需求等级：28
 
-图片：`items_armor_armor_ancient_armor`
-
+- **图片**: items_armor_armor_ancient_armor
 ```
 +75% Enhanced Damage
 +1-3 to All Skills
@@ -12503,8 +11805,7 @@ Elemental Absorb 3-5%
 
 > 底材：Ghost Armor ｜ 需求等级：28
 
-图片：`items_armor_armor_robe_white_mage`
-
+- **图片**: items_armor_armor_robe_white_mage
 ```
 Adds 1-500 Lightning Damage to Attacks
 15% Chance to Cast Level 30 Call of the Ancients when you Kill an Enemy
@@ -12523,8 +11824,7 @@ Requirements -100%
 
 > 底材：Serpentskin Armor ｜ 需求等级：29
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +50-100% Enhanced Damage
 +50-100% Bonus to Attack Rating
@@ -12543,8 +11843,7 @@ Requirements +100%
 
 > 底材：Demonhide Armor ｜ 需求等级：31
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 10% Chance to Cast Level 30 Cloak of Shadows when Struck
 +40% Increased Attack Speed
@@ -12561,8 +11860,7 @@ Cannot Be Frozen
 
 > 底材：Trellised Armor ｜ 需求等级：33
 
-图片：`items_armor_armor_palashia_defense`
-
+- **图片**: items_armor_armor_palashia_defense
 ```
 Adds 300-400 Cold Damage to Attacks over 5 Seconds
 100% Chance to Cast Level 10 Petrify when Struck
@@ -12578,8 +11876,7 @@ Cannot Be Frozen
 
 > 底材：Linked Mail ｜ 需求等级：35
 
-图片：`items_armor_armor_robe_of_the_phoenix`
-
+- **图片**: items_armor_armor_robe_of_the_phoenix
 ```
 5% Chance to Cast Level 20 Conflagrate when Struck
 +2-3 to Fire Skills
@@ -12596,8 +11893,7 @@ Damage Reduced by 20-30
 
 > 底材：Tigulated Mail ｜ 需求等级：37
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 Indestructible
 5% Chance to Cast Level 25 Battle Orders when Struck
@@ -12614,8 +11910,7 @@ All Resists +40-60
 
 > 底材：Mesh Armor ｜ 需求等级：38
 
-图片：`items_armor_armor_armor_of_the_wind`
-
+- **图片**: items_armor_armor_armor_of_the_wind
 ```
 50% Chance to Cast Level 15 Wind Surge when Struck
 50% Chance to Cast Level 15 Cold Surge when Struck
@@ -12634,8 +11929,7 @@ Slows Target by +15-25%
 
 > 底材：Cuirass ｜ 需求等级：41
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 100% Chance to Cast Level 60 Poison Surge When you Die
 2% Chance to Cast Level 40 Poison Surge on Striking
@@ -12653,8 +11947,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Russet Armor ｜ 需求等级：42
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 3% Chance to Cast Level 45 Taunt when Struck
 +1-6 to Warcries (Barbarian Only)
@@ -12672,8 +11965,7 @@ Physical Resist: +10-15%
 
 > 底材：Templar Coat ｜ 需求等级：45
 
-图片：`items_armor_armor_splint_mail`
-
+- **图片**: items_armor_armor_splint_mail
 ```
 +2-3 to All Skills
 +30% Faster Hit Recovery
@@ -12688,8 +11980,7 @@ Physical Resist: +20%
 
 > 底材：Sharktooth Armor ｜ 需求等级：48
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 5% Chance to Cast Level 60 Shiver Armor when Struck
 +10-15% Physical Damage Leeched as Mana
@@ -12707,8 +11998,7 @@ Physical Resist: +5-10%
 
 > 底材：Embossed Plate ｜ 需求等级：51
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +100% Enhanced Defense
 +10-300 to Life
@@ -12726,8 +12016,7 @@ Socketed 0-3
 
 > 底材：Mage Plate ｜ 需求等级：51
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +2-3 to All Skills
 +10-20 To Energy Shield
@@ -12743,8 +12032,7 @@ Requirements -40%
 
 > 底材：Thorned Armor ｜ 需求等级：49
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 Gain 50 attacker takes damage and 10 life regen per second when struck
 Maximum stacks: 20
@@ -12761,8 +12049,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Chaos Armor ｜ 需求等级：53
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 25% Chance to Cast Level 40 Fire Surge when you Kill an Enemy
 25% Chance to Cast Level 40 Lightning Surge when you Kill an Enemy
@@ -12781,8 +12068,7 @@ Requirements +150%
 
 > 底材：Drow Adamantite Chain ｜ 需求等级：50
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +30-50% to All Speeds
 +5-10% Dodge Chance
@@ -12798,8 +12084,7 @@ Requirements -100%
 
 > 底材：Ornate Plate ｜ 需求等级：55
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +1-2 to Poison Skills
 -10-15% to Enemy Poison Resist
@@ -12814,8 +12099,7 @@ Requirements +50%
 
 > 底材：Padded Armor ｜ 需求等级：60
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 3% Chance to Cast Level 60 Cloak of Shadows on Striking
 +1 to All Skills
@@ -12836,8 +12120,7 @@ Physical Resist: -30-10%
 
 > 底材：Viper Skin ｜ 需求等级：63
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 After 3 seconds without hitting an enemy, gain 200% total physical attack damage and
 your next hit deals 100% weapon damage per second as poison damage for 3 seconds
@@ -12854,8 +12137,7 @@ Poison Length Reduced by +75%
 
 > 底材：Demon Carapace ｜ 需求等级：64
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 Generate magical zones near you every 2 seconds, lowering enemy magic resist by 15% per
 second for 3 seconds and exploding with magic damage. Upon reaching -50% magic
@@ -12874,8 +12156,7 @@ Magic Resist +10-20%
 
 > 底材：Gemstoned Armor ｜ 需求等级：68
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 Gain 5% experience gained and 20% gold and magic
 find for every socket on your character
@@ -12894,8 +12175,7 @@ Socketed (4)
 
 > 底材：Heavy Mail ｜ 需求等级：72
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +1 to Maximum Curses
 3% Chance to Cast Level 60 Petrify on Striking
@@ -12913,8 +12193,7 @@ Slows Target by +15-25%
 
 > 底材：Dragon Scale ｜ 需求等级：69
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +50% Increased Attack Speed
 +80-150% Bonus to Attack Rating
@@ -12931,8 +12210,7 @@ Cannot Be Frozen
 
 > 底材：Chain Shirt ｜ 需求等级：70
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 100% Chance to Cast Level 30 Fire Surge when you Kill an Enemy
 -10-20% to Enemy Fire Resist
@@ -12948,8 +12226,7 @@ Fire Absorb +4-5%
 
 > 底材：Chest Guard ｜ 需求等级：78
 
-图片：`items_armor_armor_haemosus_adament`
-
+- **图片**: items_armor_armor_haemosus_adament
 ```
 While moving or channeling, release ground shattering novas every
 second that deal 25% weapon damage to nearby enemies
@@ -12966,8 +12243,7 @@ Requirements +500%
 
 > 底材：Demon Fleece ｜ 需求等级：71
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 Enemies you kill explode, dealing 25% weapon damage as fire to nearby enemies
 5% Chance to Cast Level 60 Fire Brand on Striking
@@ -12984,8 +12260,7 @@ Cannot Be Frozen
 
 > 底材：Plated Cuirass ｜ 需求等级：71
 
-图片：`items_armor_armor_blanchwood_vest`
-
+- **图片**: items_armor_armor_blanchwood_vest
 ```
 +1-2 to Fire Skills
 +1-2 to Cold Skills
@@ -13004,8 +12279,7 @@ Poison Length Reduced by +100%
 
 > 底材：Combat Plate ｜ 需求等级：72
 
-图片：`items_armor_armor_aaktas_defense`
-
+- **图片**: items_armor_armor_aaktas_defense
 ```
 Level 10-30 Thorns Aura When Equipped
 +30-50% Faster Run/Walk
@@ -13023,8 +12297,7 @@ Requirements +200%
 
 > 底材：Royal Armor ｜ 需求等级：74
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +100-150% Enhanced Damage
 Level 30-40 Amplify Damage Aura When Equipped
@@ -13042,8 +12315,7 @@ All Resists +30-60
 
 > 底材：Archmage Plate ｜ 需求等级：75
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +1-3 to All Skills
 +1 To Teleport
@@ -13063,8 +12335,7 @@ All Resists +1-40
 
 > 底材：Spiked Armor ｜ 需求等级：71
 
-图片：`items_armor_armor_spiked_armor`
-
+- **图片**: items_armor_armor_spiked_armor
 ```
 100% Chance to Cast Level 10 Time Stop when Struck
 100% Chance to Cast Level 40 Arrow when Struck
@@ -13080,8 +12351,7 @@ Attacker Takes Damage of 25 (Based on Character Level)
 
 > 底材：Ceremonial Armor ｜ 需求等级：75
 
-图片：`items_armor_armor_goldskin`
-
+- **图片**: items_armor_armor_goldskin
 ```
 Every 0.6 seconds while stationary, summon a magical orb for 5 seconds
 which shoots projectiles that deal 25% weapon damage converted to the
@@ -13099,8 +12369,7 @@ Socketed (2)
 
 > 底材：Sylvan Chain ｜ 需求等级：77
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 3% Chance to Cast Level 25 Inner Sight on Striking
 +50-75% Faster Run/Walk
@@ -13118,8 +12387,7 @@ Requirements -100%
 
 > 底材：Archaic Armor ｜ 需求等级：80
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 10% Chance to Cast Level 1 Time Lapse when Struck
 1% Chance to Cast Level 1 Time Lapse on Striking
@@ -13137,8 +12405,7 @@ Cannot Be Frozen
 
 > 底材：Quilted Armor ｜ 需求等级：4
 
-图片：`items_armor_armor_quilted_armor`
-
+- **图片**: items_armor_armor_quilted_armor
 ```
 +50-100 Defense
 +1-75 to All Attributes
@@ -13150,8 +12417,7 @@ Magic Damage Reduced by 10
 
 > 底材：Leather Armor ｜ 需求等级：8
 
-图片：`items_armor_armor_leather_armor`
-
+- **图片**: items_armor_armor_leather_armor
 ```
 Adds 1-150 Lightning Damage to Attacks
 25% Chance to Cast Level 1 Teleport when Struck
@@ -13166,8 +12432,7 @@ Adds 1-150 Lightning Damage to Attacks
 
 > 底材：Hard Leather Armor ｜ 需求等级：9
 
-图片：`items_armor_armor_hard_leather_armor`
-
+- **图片**: items_armor_armor_hard_leather_armor
 ```
 +10-15% Base Run/Walk Speed
 +20-40% Faster Run/Walk
@@ -13184,8 +12449,7 @@ Replenish Life +100
 
 > 底材：Studded Leather ｜ 需求等级：11
 
-图片：`items_armor_armor_studded_leather`
-
+- **图片**: items_armor_armor_studded_leather
 ```
 You have a 20% chance to get 100% deadly strike and
 50% deadly strike damage when struck
@@ -13198,8 +12462,7 @@ You have a 20% chance to get 100% deadly strike and
 
 > 底材：Ring Mail ｜ 需求等级：9
 
-图片：`items_armor_armor_ring_mail`
-
+- **图片**: items_armor_armor_ring_mail
 ```
 -10-15% to Enemy Magic Resist
 +10% Dodge Chance
@@ -13212,8 +12475,7 @@ You have a 20% chance to get 100% deadly strike and
 
 > 底材：Scale Mail ｜ 需求等级：10
 
-图片：`items_armor_armor_scale_mail`
-
+- **图片**: items_armor_armor_scale_mail
 ```
 +2-3 to Cold Skills
 +30% Faster Run/Walk
@@ -13226,8 +12488,7 @@ Cannot Be Frozen
 
 > 底材：Chain Mail ｜ 需求等级：11
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 35% Chance to Cast Level 20 Conduit on Melee Attack
 3% Chance to Cast Level 40 Lightning Surge when you Kill an Enemy
@@ -13241,8 +12502,7 @@ Lightning Resist +50-75%
 
 > 底材：Breast Plate ｜ 需求等级：14
 
-图片：`items_armor_armor_breast_plate`
-
+- **图片**: items_armor_armor_breast_plate
 ```
 +2-3 to Poison Skills
 +50% Faster Hit Recovery
@@ -13258,8 +12518,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Splint Mail ｜ 需求等级：15
 
-图片：`items_armor_armor_splint_mail`
-
+- **图片**: items_armor_armor_splint_mail
 ```
 -10-15% to Enemy Cold Resist
 +10-15% Skill Cooldown Reduction
@@ -13273,8 +12532,7 @@ Cannot Be Frozen
 
 > 底材：Plate Mail ｜ 需求等级：18
 
-图片：`items_armor_armor_plate_mail`
-
+- **图片**: items_armor_armor_plate_mail
 ```
 You can phase through enemies
 100% Chance to Cast Level 15 Pierce Flesh & Bone on Casting a Skill
@@ -13288,8 +12546,7 @@ Damage Reduced by 10-20
 
 > 底材：Field Plate ｜ 需求等级：19
 
-图片：`items_armor_armor_field_plate`
-
+- **图片**: items_armor_armor_field_plate
 ```
 +300% Enhanced Defense
 +50-100 to Strength
@@ -13304,8 +12561,7 @@ Requirements +300%
 
 > 底材：Gothic Plate ｜ 需求等级：20
 
-图片：`items_armor_armor_gothic_plate`
-
+- **图片**: items_armor_armor_gothic_plate
 ```
 +20-40% Faster Hit Recovery
 +200-300 to Attack Rating
@@ -13319,8 +12575,7 @@ Requirements +300%
 
 > 底材：Full Plate Mail ｜ 需求等级：24
 
-图片：`items_armor_armor_goldskin`
-
+- **图片**: items_armor_armor_goldskin
 ```
 +1 to All Skills
 +250% Enhanced Defense
@@ -13334,8 +12589,7 @@ All Resists +30-50
 
 > 底材：Ancient Armor ｜ 需求等级：24
 
-图片：`items_armor_armor_victors_silk`
-
+- **图片**: items_armor_armor_victors_silk
 ```
 25% Chance to Cast Level 25 Taunt when you Kill an Enemy
 +25 To Find Treasure
@@ -13350,8 +12604,7 @@ Physical Resist: +10-20%
 
 > 底材：Light Plate ｜ 需求等级：20
 
-图片：`items_armor_armor_light_plate`
-
+- **图片**: items_armor_armor_light_plate
 ```
 20% Chance to Cast Level 25 Howl on Casting a Skill
 +1-2 to All Skills
@@ -13365,8 +12618,7 @@ All Resists +20-30
 
 > 底材：Ghost Armor ｜ 需求等级：24
 
-图片：`items_armor_armor_quilted_armor`
-
+- **图片**: items_armor_armor_quilted_armor
 ```
 +1 to All Skills
 +40-50% Faster Run/Walk
@@ -13380,8 +12632,7 @@ Cannot Be Frozen
 
 > 底材：Serpentskin Armor ｜ 需求等级：29
 
-图片：`items_armor_armor_leather_armor`
-
+- **图片**: items_armor_armor_leather_armor
 ```
 +1 to All Skills
 +30-50% Faster Cast Rate
@@ -13397,8 +12648,7 @@ All Resists +40-50
 
 > 底材：Demonhide Armor ｜ 需求等级：25
 
-图片：`items_armor_armor_hard_leather_armor`
-
+- **图片**: items_armor_armor_hard_leather_armor
 ```
 Adds 100%-200% Bleed Damage over %.2f seconds
 33% Chance to Cast Level 20 Warm Up when Struck
@@ -13412,8 +12662,7 @@ Damage Reduced by 20-40
 
 > 底材：Trellised Armor ｜ 需求等级：25
 
-图片：`items_armor_armor_ironpelt`
-
+- **图片**: items_armor_armor_ironpelt
 ```
 Level 5-15 Defiance Aura When Equipped
 -10% Faster Run/Walk
@@ -13430,8 +12679,7 @@ Requirements +100-200%
 
 > 底材：Linked Mail ｜ 需求等级：25
 
-图片：`items_armor_armor_ring_mail`
-
+- **图片**: items_armor_armor_ring_mail
 ```
 15% Chance to Cast Level 35 Bone Spirit when you Kill an Enemy
 15% Chance to Cast Level 35 Fist of the Heavens when you Kill an Enemy
@@ -13446,8 +12694,7 @@ Requirements +100-200%
 
 > 底材：Tigulated Mail ｜ 需求等级：25
 
-图片：`items_armor_armor_scale_mail`
-
+- **图片**: items_armor_armor_scale_mail
 ```
 +40-50% Faster Run/Walk
 +40-50% Increased Attack Speed
@@ -13462,8 +12709,7 @@ Requirements +100-200%
 
 > 底材：Mesh Armor ｜ 需求等级：38
 
-图片：`items_armor_armor_chain_mail`
-
+- **图片**: items_armor_armor_chain_mail
 ```
 +100% Faster Hit Recovery
 +100% Faster Block Rate
@@ -13478,8 +12724,7 @@ Requirements +200%
 
 > 底材：Cuirass ｜ 需求等级：34
 
-图片：`items_armor_armor_breast_plate`
-
+- **图片**: items_armor_armor_breast_plate
 ```
 Adds 200%-300% Bleed Damage over %.2f seconds
 Level 20-30 Holy Freeze Aura When Equipped
@@ -13494,8 +12739,7 @@ Cannot Be Frozen
 
 > 底材：Russet Armor ｜ 需求等级：35
 
-图片：`items_armor_armor_splint_mail`
-
+- **图片**: items_armor_armor_splint_mail
 ```
 Indestructible
 +1 to All Skills
@@ -13508,8 +12752,7 @@ Socketed 1-3
 
 > 底材：Templar Coat ｜ 需求等级：38
 
-图片：`items_armor_shield_kite_shield`
-
+- **图片**: items_armor_shield_kite_shield
 ```
 Level 5-10 Resist Fire Aura When Equipped
 Level 5-10 Resist Cold Aura When Equipped
@@ -13522,8 +12765,7 @@ Level 5-10 Resist Lightning Aura When Equipped
 
 > 底材：Sharktooth Armor ｜ 需求等级：33
 
-图片：`items_armor_armor_field_plate`
-
+- **图片**: items_armor_armor_field_plate
 ```
 Adds 1%-50% Bleed Damage over %.2f seconds
 33% Chance to Cast Level 40 Phantom Hatchets when Struck
@@ -13538,8 +12780,7 @@ Damage Reduced by 20-40
 
 > 底材：Embossed Plate ｜ 需求等级：35
 
-图片：`items_armor_armor_gothic_plate`
-
+- **图片**: items_armor_armor_gothic_plate
 ```
 15% Chance to Cast Level 30 Howl on Casting a Skill
 +50% Faster Hit Recovery
@@ -13554,8 +12795,7 @@ Damage Reduced by 20-40
 
 > 底材：Chaos Armor ｜ 需求等级：37
 
-图片：`items_armor_armor_full_plate_mail`
-
+- **图片**: items_armor_armor_full_plate_mail
 ```
 Level 5-20 Divinity Aura When Equipped
 +30% Faster Run/Walk
@@ -13570,8 +12810,7 @@ Socketed (2)
 
 > 底材：Ornate Plate ｜ 需求等级：38
 
-图片：`items_armor_armor_corpsemourn`
-
+- **图片**: items_armor_armor_corpsemourn
 ```
 5% Chance to Cast Level 40 Corpse Explosion on Striking
 15% Chance to Cast Level 50 Weaken when Struck
@@ -13586,8 +12825,7 @@ Requirements +200%
 
 > 底材：Mage Plate ｜ 需求等级：35
 
-图片：`items_armor_armor_light_plate`
-
+- **图片**: items_armor_armor_light_plate
 ```
 +1-3 to All Skills
 +33-50% Bonus to Energy
@@ -13603,8 +12841,7 @@ Requirements -100%
 
 > 底材：Wire Fleece ｜ 需求等级：68
 
-图片：`items_armor_armor_studded_leather`
-
+- **图片**: items_armor_armor_studded_leather
 ```
 Gain 100 attacker takes damage for 2 seconds when struck, up to 2500.
 At maximum stacks, release a 150% weapon damage spear nova that stuns for
@@ -13622,8 +12859,7 @@ Attacker Takes Damage of 800-1200
 
 > 底材：Balrog Skin ｜ 需求等级：76
 
-图片：`items_armor_armor_splint_mail`
-
+- **图片**: items_armor_armor_splint_mail
 ```
 Gain +1 all skills per 500 vitality and
 1 physical and magic damage reduced per 50 vitality
@@ -13639,8 +12875,7 @@ Physical Resist: +10-20%
 
 > 底材：Sacred Armor ｜ 需求等级：67
 
-图片：`items_armor_armor_victors_silk`
-
+- **图片**: items_armor_armor_victors_silk
 ```
 Tyrael's Armor emanates power that cannot be contained
 Certain recipes can unlock that power
@@ -13661,8 +12896,7 @@ Requirements +500%
 
 > 底材：Kraken Shell ｜ 需求等级：52
 
-图片：`items_armor_armor_field_plate`
-
+- **图片**: items_armor_armor_field_plate
 ```
 Every 2 seconds while moving or channeling, release a slow moving shockwave
 that stuns for 1 second and deals 100% weapon damage
@@ -13678,8 +12912,7 @@ Physical Resist: +20-30%
 
 > 底材：Shadow Plate ｜ 需求等级：72
 
-图片：`items_armor_armor_full_plate_mail`
-
+- **图片**: items_armor_armor_full_plate_mail
 ```
 Gain 1% lightning spell damage for every 4% lightning resist over the cap
 Every 5 spell casts, release a devastating lightning nova that
@@ -13698,8 +12931,7 @@ Socketed 1-2
 
 > 底材：Dusk Shroud ｜ 需求等级：60
 
-图片：`items_armor_armor_quilted_armor`
-
+- **图片**: items_armor_armor_quilted_armor
 ```
 While casting, you have a 50% chance to channel your soul, gaining
 up to 225% total spell damage while rapidly draining life and mana
@@ -13719,8 +12951,7 @@ Regenerate Mana +100-150%
 
 > 底材：Sacred Armor ｜ 需求等级：69
 
-图片：`items_armor_armor_victors_silk`
-
+- **图片**: items_armor_armor_victors_silk
 ```
 While not moving, you gain 1% enhanced damage per second per 10 vitality
 and 1 physical and magic damage reduction per second per 50 vitality, up to
@@ -13739,8 +12970,7 @@ Physical Resist: +20-30%
 
 > 底材：Cloak ｜ 需求等级：2
 
-图片：`items_armor_armor_rainbow_cloak`
-
+- **图片**: items_armor_armor_rainbow_cloak
 ```
 +25-100 Defense
 +10-40 to All Attributes
@@ -13755,8 +12985,7 @@ Poison Resist +0.5% (Based on Character Level)
 
 > 底材：Summoner's Cloak ｜ 需求等级：41
 
-图片：`items_armor_armor_victors_silk`
-
+- **图片**: items_armor_armor_victors_silk
 ```
 10% Chance to Cast Level 60 Magic Brand on Striking
 100% Chance to Cast Level 15 Magic Surge when you Kill an Enemy
@@ -13775,8 +13004,7 @@ Requirements -100%
 
 > 底材：Enchanted Cloak ｜ 需求等级：76
 
-图片：`items_armor_armor_victors_silk`
-
+- **图片**: items_armor_armor_victors_silk
 ```
 5% Chance to Cast Level 5 Time Lapse when Struck
 5% Chance to Cast Level 50 Battle Orders when you Kill an Enemy
@@ -13794,8 +13022,7 @@ Level 5-10 Salvation Aura When Equipped
 
 > 底材：Robe ｜ 需求等级：26
 
-图片：`items_armor_armor_robe`
-
+- **图片**: items_armor_armor_robe
 ```
 +2 to Sorceress Skill Levels
 +20% Faster Cast Rate
@@ -13811,8 +13038,7 @@ Poison Length Reduced by +75%
 
 > 底材：Mage Robe ｜ 需求等级：50
 
-图片：`items_armor_armor_mage_robe`
-
+- **图片**: items_armor_armor_mage_robe
 ```
 +1 to All Skills
 +1-2 to Sorceress Skill Levels
@@ -13831,8 +13057,7 @@ Magic Damage Reduced by 1-50
 
 > 底材：Archmage Robe ｜ 需求等级：69
 
-图片：`items_armor_armor_kaijas_gown`
-
+- **图片**: items_armor_armor_kaijas_gown
 ```
 While casting or channeling, you have 50% dodge,
 physical and magic resist and 500% mana regeneration bonus
@@ -13853,8 +13078,7 @@ Magic Damage Reduced by 30-50
 
 > 底材：Buckler ｜ 需求等级：2
 
-图片：`items_armor_shield_pelta_lunata`
-
+- **图片**: items_armor_shield_pelta_lunata
 ```
 +100% Enhanced Defense
 +10-20 to All Attributes
@@ -13868,8 +13092,7 @@ Regenerate Mana +40-60%
 
 > 底材：Small Shield ｜ 需求等级：9
 
-图片：`items_armor_shield_umbral_disk`
-
+- **图片**: items_armor_shield_umbral_disk
 ```
 20% Chance to Cast Level 10 Teleport when Struck
 20% Chance to Cast Level 10 Blade Nova when Struck
@@ -13884,8 +13107,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Large Shield ｜ 需求等级：13
 
-图片：`items_armor_shield_stormguild`
-
+- **图片**: items_armor_shield_stormguild
 ```
 +50-100% Enhanced Damage
 +5% Increased Chance of Blocking
@@ -13900,8 +13122,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Spiked Shield ｜ 需求等级：15
 
-图片：`items_armor_shield_swordback_hold`
-
+- **图片**: items_armor_shield_swordback_hold
 ```
 Adds 100%-150% Bleed Damage over %.2f seconds
 +20-30% Increased Attack Speed
@@ -13918,8 +13139,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Kite Shield ｜ 需求等级：17
 
-图片：`items_armor_shield_steelclash`
-
+- **图片**: items_armor_shield_steelclash
 ```
 +20-30% Faster Block Rate
 +10-20% to Summon Life
@@ -13935,8 +13155,7 @@ Requirements -100%
 
 > 底材：Bone Shield ｜ 需求等级：20
 
-图片：`items_armor_shield_skullbear_soul`
-
+- **图片**: items_armor_shield_skullbear_soul
 ```
 +40% Faster Cast Rate
 +3-5% Increased Chance of Blocking
@@ -13952,8 +13171,7 @@ Socketed (1)
 
 > 底材：Tower Shield ｜ 需求等级：19
 
-图片：`items_armor_shield_bverrit_keep`
-
+- **图片**: items_armor_shield_bverrit_keep
 ```
 33% Chance to Cast Level 10 Fire Surge when you Kill an Enemy
 33% Chance to Cast Level 10 Cold Surge when you Kill an Enemy
@@ -13972,8 +13190,7 @@ Requirements +50%
 
 > 底材：Fortress Shield ｜ 需求等级：28
 
-图片：`items_armor_shield_phrozen_heart`
-
+- **图片**: items_armor_shield_phrozen_heart
 ```
 50% Chance to Cast Level 20 Time Stop when Struck
 100% Chance to Cast Level 30 Warm Up when you Kill an Enemy
@@ -13992,8 +13209,7 @@ Cannot Be Frozen
 
 > 底材：Gothic Shield ｜ 需求等级：26
 
-图片：`items_armor_shield_the_ward`
-
+- **图片**: items_armor_shield_the_ward
 ```
 +1 to All Skills
 +3-6 to Defensive Auras (Paladin Only)
@@ -14010,8 +13226,7 @@ Cannot Be Frozen
 
 > 底材：Defender ｜ 需求等级：28
 
-图片：`items_armor_shield_pelta_lunata`
-
+- **图片**: items_armor_shield_pelta_lunata
 ```
 10% Chance to Cast Level 40 Spike Nova when Struck
 +1 to All Skills
@@ -14027,8 +13242,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Round Shield ｜ 需求等级：31
 
-图片：`items_armor_shield_mosers_blessed_circle`
-
+- **图片**: items_armor_shield_mosers_blessed_circle
 ```
 Adds 200-300 Cold Damage to Attacks over 5 Seconds
 10% Chance to Cast Level 20 Cold Enhanced Arrow on Striking
@@ -14045,8 +13259,7 @@ Cannot Be Frozen
 
 > 底材：Scutum ｜ 需求等级：35
 
-图片：`items_armor_shield_stormchaser`
-
+- **图片**: items_armor_shield_stormchaser
 ```
 100% Chance to Cast Level 10 Fire Surge when Struck
 100% Chance to Cast Level 10 Incinerate when Struck
@@ -14061,8 +13274,7 @@ Fire Resist +60-75%
 
 > 底材：Barbed Shield ｜ 需求等级：35
 
-图片：`items_armor_shield_lance_guard`
-
+- **图片**: items_armor_shield_lance_guard
 ```
 +35-70% Enhanced Damage
 5% Chance to Cast Level 40 Spike Nova when you Kill an Enemy
@@ -14079,8 +13291,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Dragon Shield ｜ 需求等级：38
 
-图片：`items_armor_shield_shield_of_pain`
-
+- **图片**: items_armor_shield_shield_of_pain
 ```
 100% Chance to Cast Level 60 Wind Brand when Struck
 +150% Enhanced Defense
@@ -14094,8 +13305,7 @@ Curse Duration Reduced by 40-50%
 
 > 底材：Grim Shield ｜ 需求等级：41
 
-图片：`items_armor_shield_tortured_souls`
-
+- **图片**: items_armor_shield_tortured_souls
 ```
 +0-2 to All Skills
 +30-40% Faster Cast Rate
@@ -14112,8 +13322,7 @@ Socketed 1-2
 
 > 底材：Pavise ｜ 需求等级：44
 
-图片：`items_armor_shield_ancient_oak`
-
+- **图片**: items_armor_shield_ancient_oak
 ```
 Level 10-15 Defiance Aura When Equipped
 +15-25 to Spirit of Nature (All Classes)
@@ -14130,8 +13339,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Reflection Shield ｜ 需求等级：54
 
-图片：`items_armor_shield_kite_shield`
-
+- **图片**: items_armor_shield_kite_shield
 ```
 10% Chance to Cast Level 30 Fire Enhanced Spike Nova when Struck
 10% Chance to Cast Level 30 Cold Enhanced Spike Nova when Struck
@@ -14147,8 +13355,7 @@ Physical Resist: +10-20%
 
 > 底材：Ancient Shield ｜ 需求等级：50
 
-图片：`items_armor_shield_the_ward`
-
+- **图片**: items_armor_shield_the_ward
 ```
 Indestructible
 +30-50% to All Speeds
@@ -14164,8 +13371,7 @@ Requirements -100%
 
 > 底材：Petrified Buckler ｜ 需求等级：64
 
-图片：`items_armor_shield_pelta_lunata`
-
+- **图片**: items_armor_shield_pelta_lunata
 ```
 1% Chance to Cast Level 5 Time Lapse when Struck
 -10-20% to Enemy Lightning Resist
@@ -14180,8 +13386,7 @@ Requirements -100%
 
 > 底材：Desert Shield ｜ 需求等级：58
 
-图片：`items_armor_shield_mosers_blessed_circle`
-
+- **图片**: items_armor_shield_mosers_blessed_circle
 ```
 +20-40% Faster Block Rate
 +5% Dodge Chance
@@ -14198,8 +13403,7 @@ Reduces all Vendor Prices +5%
 
 > 底材：Giant Buckler ｜ 需求等级：62
 
-图片：`items_armor_shield_cyclop_protector`
-
+- **图片**: items_armor_shield_cyclop_protector
 ```
 While stationary or channeling, enemies close to you lose up to 50% physical
 resist and you gain up to 25% physical resist and 50% crushing blow
@@ -14216,8 +13420,7 @@ The effect caps after 2 seconds
 
 > 底材：Thorned Shield ｜ 需求等级：66
 
-图片：`items_armor_shield_swordback_hold`
-
+- **图片**: items_armor_shield_swordback_hold
 ```
 Your hits reduce enemies' physical resist by 1% and makes them take 5 additional unscalable
 damage per hit but their base movement and attack speed is increased by 1% for 2 seconds
@@ -14237,8 +13440,7 @@ Physical Resist: -30-20%
 
 > 底材：Military Shield ｜ 需求等级：70
 
-图片：`items_armor_shield_steelclash`
-
+- **图片**: items_armor_shield_steelclash
 ```
 Adds 800-1000 Fire Damage to Attacks
 5% Chance to Cast Level 60 Fire Flash on Melee Attack
@@ -14255,8 +13457,7 @@ Requirements +100-200%
 
 > 底材：Demon Shield ｜ 需求等级：68
 
-图片：`items_armor_shield_icon_of_sin`
-
+- **图片**: items_armor_shield_icon_of_sin
 ```
 Meditation also provides 1% Elemental and Poison Pierce per 2 Levels
 +1-2 to All Skills
@@ -14273,8 +13474,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Royal Guard ｜ 需求等级：72
 
-图片：`items_armor_shield_bverrit_keep`
-
+- **图片**: items_armor_shield_bverrit_keep
 ```
 10% Chance to Cast Level 40 Bone Armor when Struck
 +50% Faster Hit Recovery
@@ -14292,8 +13492,7 @@ Physical Resist: +10-20%
 
 > 底材：Ceremonial Shield ｜ 需求等级：75
 
-图片：`items_armor_shield_kite_shield`
-
+- **图片**: items_armor_shield_kite_shield
 ```
 Getting hit by a fatal blow restores you to full life
 and mana and grants you a 1 second invincibility
@@ -14313,8 +13512,7 @@ Level 1 Resist Poison Shrine Aura When Equipped
 
 > 底材：Body Shield ｜ 需求等级：73
 
-图片：`items_armor_shield_the_ward`
-
+- **图片**: items_armor_shield_the_ward
 ```
 Indestructible
 +100% Faster Block Rate
@@ -14333,8 +13531,7 @@ Requirements +300%
 
 > 底材：Buckler ｜ 需求等级：1
 
-图片：`items_armor_shield_pelta_lunata`
-
+- **图片**: items_armor_shield_pelta_lunata
 ```
 20% Chance to Cast Level 3 Magic Arrow on Melee Attack
 20% Chance to Cast Level 3 Magic Arrow on Casting a Skill
@@ -14348,8 +13545,7 @@ Regenerate Mana +50-75%
 
 > 底材：Small Shield ｜ 需求等级：6
 
-图片：`items_armor_shield_umbral_disk`
-
+- **图片**: items_armor_shield_umbral_disk
 ```
 +1 to All Skills
 +20-30% Projectile Speed
@@ -14362,8 +13558,7 @@ Regenerate Mana +50-75%
 
 > 底材：Large Shield ｜ 需求等级：9
 
-图片：`items_armor_shield_stormguild`
-
+- **图片**: items_armor_shield_stormguild
 ```
 Adds 1-150 Lightning Damage to Attacks
 5% Chance to Cast Level 15 Lightning Sentry on Striking
@@ -14379,8 +13574,7 @@ Lightning Resist +50-75%
 
 > 底材：Bone Shield ｜ 需求等级：14
 
-图片：`items_armor_shield_wall_of_the_eyeless`
-
+- **图片**: items_armor_shield_wall_of_the_eyeless
 ```
 50% Chance to Cast Level 20 Bone Spirit when Struck
 +1 to All Skills
@@ -14395,8 +13589,7 @@ Poison Resist +40-50%
 
 > 底材：Spiked Shield ｜ 需求等级：10
 
-图片：`items_armor_shield_swordback_hold`
-
+- **图片**: items_armor_shield_swordback_hold
 ```
 100% Chance to Cast Level 20 Thrown Axe when Struck
 +5-10% Physical Damage Leeched as Life
@@ -14410,8 +13603,7 @@ Attacker Takes Damage of 5 (Based on Character Level)
 
 > 底材：Kite Shield ｜ 需求等级：11
 
-图片：`items_armor_shield_steelclash`
-
+- **图片**: items_armor_shield_steelclash
 ```
 Gain 1-2 Physical Damage to Attacks on melee attack for 5 seconds
 Maximum stacks: 50
@@ -14425,8 +13617,7 @@ Maximum stacks: 50
 
 > 底材：Tower Shield ｜ 需求等级：13
 
-图片：`items_armor_shield_bverrit_keep`
-
+- **图片**: items_armor_shield_bverrit_keep
 ```
 +150% Enhanced Defense
 +100-150 Defense
@@ -14443,8 +13634,7 @@ Fire Resist +30-40%
 
 > 底材：Gothic Shield ｜ 需求等级：18
 
-图片：`items_armor_shield_the_ward`
-
+- **图片**: items_armor_shield_the_ward
 ```
 +5% Increased Chance of Blocking
 +200 Defense
@@ -14459,8 +13649,7 @@ Socketed (2)
 
 > 底材：Defender ｜ 需求等级：25
 
-图片：`items_armor_shield_pelta_lunata`
-
+- **图片**: items_armor_shield_pelta_lunata
 ```
 +1-2 to Sorceress Skill Levels
 +50% Faster Block Rate
@@ -14474,8 +13663,7 @@ Socketed (2)
 
 > 底材：Round Shield ｜ 需求等级：31
 
-图片：`items_armor_shield_mosers_blessed_circle`
-
+- **图片**: items_armor_shield_mosers_blessed_circle
 ```
 +30% Faster Block Rate
 +5-10% Increased Chance of Blocking
@@ -14490,8 +13678,7 @@ All Resists +40-50
 
 > 底材：Scutum ｜ 需求等级：25
 
-图片：`items_armor_shield_stormchaser`
-
+- **图片**: items_armor_shield_stormchaser
 ```
 Gain 50% lightning spell damage while moving
 5% Chance to Cast Level 30 Plasma Rain when Struck
@@ -14505,8 +13692,7 @@ Level 5-15 Resist Lightning Aura When Equipped
 
 > 底材：Dragon Shield ｜ 需求等级：26
 
-图片：`items_armor_shield_steelclash`
-
+- **图片**: items_armor_shield_steelclash
 ```
 +50% Faster Block Rate
 +1-10 to Minimum Fire Damage to Attacks
@@ -14525,8 +13711,7 @@ Socketed (1)
 
 > 底材：Pavise ｜ 需求等级：30
 
-图片：`items_armor_shield_bverrit_keep`
-
+- **图片**: items_armor_shield_bverrit_keep
 ```
 Gain 5% magic spell damage and 2.5% magic resist
 per second while not moving. Maximum stacks: 10
@@ -14543,8 +13728,7 @@ Damage Reduced by 20-30
 
 > 底材：Ancient Shield ｜ 需求等级：35
 
-图片：`items_armor_shield_the_ward`
-
+- **图片**: items_armor_shield_the_ward
 ```
 Gain 5% poison spell damage and 2.5% poison pierce
 per second. Resets on kill. Maximum stacks: 10
@@ -14561,8 +13745,7 @@ Poison Length Reduced by +50%
 
 > 底材：Grim Shield ｜ 需求等级：28
 
-图片：`items_armor_shield_lidless_wall`
-
+- **图片**: items_armor_shield_lidless_wall
 ```
 Gain 5% maximum mana every socket on your character and
 1 to all skills for every 5 sockets on your character
@@ -14579,8 +13762,7 @@ Socketed 1-2
 
 > 底材：Barbed Shield ｜ 需求等级：25
 
-图片：`items_armor_shield_lance_guard`
-
+- **图片**: items_armor_shield_lance_guard
 ```
 Gain 300% enhanced damage and 1000 attacker takes
 damage when struck for 3 seconds
@@ -14596,8 +13778,7 @@ Physical Resist: +10-20%
 
 > 底材：Luna ｜ 需求等级：48
 
-图片：`items_armor_shield_umbral_disk`
-
+- **图片**: items_armor_shield_umbral_disk
 ```
 Gain 1% dodge per 100 dexterity, but lose 1% all maximum resists
 per 750 dexterity and your total defense is reduced by 100%
@@ -14617,8 +13798,7 @@ Increase Maximum Life +20-30%
 
 > 底材：Monarch ｜ 需求等级：65
 
-图片：`items_armor_shield_steelclash`
-
+- **图片**: items_armor_shield_steelclash
 ```
 The chain lightning released by this shield deals 100% weapon damage as
 lightning and bounces an additional time for every hit taken in the past 3 seconds
@@ -14637,8 +13817,7 @@ Physical Resist: +30%
 
 > 底材：Aegis ｜ 需求等级：60
 
-图片：`items_armor_shield_bverrit_keep`
-
+- **图片**: items_armor_shield_bverrit_keep
 ```
 Gain 5 physical and magic damage reduced for 2 seconds
 when you take any damage. Maximum stacks: 50
@@ -14657,8 +13836,7 @@ Physical Resist: +10-20%
 
 > 底材：Ward ｜ 需求等级：54
 
-图片：`items_armor_shield_the_ward`
-
+- **图片**: items_armor_shield_the_ward
 ```
 Gain 75% dodge for 0.2 seconds after taking any damage
 5% Chance to Cast Level 60 Bone Armor on Casting a Skill
@@ -14673,8 +13851,7 @@ Elemental Absorb 1-5%
 
 > 底材：Blade Barrier ｜ 需求等级：56
 
-图片：`items_armor_shield_swordback_hold`
-
+- **图片**: items_armor_shield_swordback_hold
 ```
 You gain 1%-2% bleed damage over 1 second per 50 attacker takes damage stat
 You have a small chance to release a 200% weapon damage
@@ -14691,8 +13868,7 @@ Attacker Takes Damage of 2000-3000
 
 > 底材：Troll Nest ｜ 需求等级：75
 
-图片：`items_armor_shield_wall_of_the_eyeless`
-
+- **图片**: items_armor_shield_wall_of_the_eyeless
 ```
 You have a 5% chance on kill to gain either 100% total physical attack damage,
 75% dodge or 100% total spell damage for 2 seconds
@@ -14711,8 +13887,7 @@ Socketed 1-3
 
 > 底材：Targe ｜ 需求等级：8
 
-图片：`items_armor_shield_targe`
-
+- **图片**: items_armor_shield_targe
 ```
 +1-3% Increased Chance of Blocking
 +2-4 To Prayer (Paladin Only)
@@ -14727,8 +13902,7 @@ Socketed (2)
 
 > 底材：Rondache ｜ 需求等级：10
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 100% Chance to Cast Level 15 Arrow when Struck
 +10 to Minimum Damage to Attacks
@@ -14742,8 +13916,7 @@ Attacker Takes Damage of 100-200
 
 > 底材：Heraldic Shield ｜ 需求等级：16
 
-图片：`items_armor_shield_heraldic_shield`
-
+- **图片**: items_armor_shield_heraldic_shield
 ```
 17% Chance to Cast Level 1 Fire Enhanced Spike Nova on Melee Attack
 50% Chance to Cast Level 10 Fire Surge when Struck
@@ -14759,8 +13932,7 @@ Fire Resist +30-50%
 
 > 底材：Aerin Shield ｜ 需求等级：19
 
-图片：`items_armor_shield_aerin_shield`
-
+- **图片**: items_armor_shield_aerin_shield
 ```
 20% Chance to Cast Level 3 Fist of the Heavens when you Kill an Enemy
 +1-2 to Magic Skills
@@ -14774,8 +13946,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Crown Shield ｜ 需求等级：32
 
-图片：`items_armor_shield_crown_shield`
-
+- **图片**: items_armor_shield_crown_shield
 ```
 +1 to Paladin Skill Levels
 +5-15% to Summon Damage
@@ -14790,8 +13961,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Akaran Targe ｜ 需求等级：30
 
-图片：`items_armor_shield_gorgon_slayer`
-
+- **图片**: items_armor_shield_gorgon_slayer
 ```
 25% Chance to Cast Level 20 Poison Enhanced Spike Nova when you Kill an Enemy
 Level 3-5 Cleansing Aura When Equipped
@@ -14808,8 +13978,7 @@ Poison Length Reduced by +25-50%
 
 > 底材：Akaran Rondache ｜ 需求等级：34
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 10% Chance to Cast Level 30 Spike Nova when Struck
 Knockback
@@ -14827,8 +13996,7 @@ Attacker Takes Damage of 5 (Based on Character Level)
 
 > 底材：Protector Shield ｜ 需求等级：38
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 While not moving, gain 100% enhanced damage, 20 physical damage
 reduction and 10% base attack speed per second, up to 3 seconds
@@ -14845,8 +14013,7 @@ Magic Damage Reduced by 15-25
 
 > 底材：Gilded Shield ｜ 需求等级：42
 
-图片：`items_armor_shield_aerin_shield`
-
+- **图片**: items_armor_shield_aerin_shield
 ```
 25% Chance to Cast Level 35 Fist of the Heavens on Melee Attack
 17% Chance to Cast Level 35 Magic Surge when you Kill an Enemy
@@ -14864,8 +14031,7 @@ Increase Maximum Life +10-20%
 
 > 底材：Royal Shield ｜ 需求等级：42
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 Gain 30% physical resist and 60 magic damage
 reduction while you are below 25% life
@@ -14889,8 +14055,7 @@ Fire Resist +40-50%
 
 > 底材：Sacred Targe ｜ 需求等级：51
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 Your holy auras now have 5% chance to gain 5 times more damage
 1% Chance to Cast Level 5 Time Lapse when Struck
@@ -14907,8 +14072,7 @@ All Resists +40-60
 
 > 底材：Sacred Rondache ｜ 需求等级：56
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 Fist of the Heavens bolts have 100% more travel
 speed and 30% more seek range
@@ -14925,8 +14089,7 @@ speed and 30% more seek range
 
 > 底材：Kurast Shield ｜ 需求等级：59
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 +1-2 to All Skills
 +30-50% Faster Cast Rate
@@ -14944,8 +14107,7 @@ All Resists +40-50
 
 > 底材：Zakarum Shield ｜ 需求等级：65
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 You can only summon one Holy Defender now, but its life and damage is increased by 500%,
 gains curse immunity and can now use a holy bolt nova that deals weapon damage as magic
@@ -14962,8 +14124,7 @@ All Resists +40-50
 
 > 底材：Vortex Shield ｜ 需求等级：70
 
-图片：`items_armor_shield_black_hole`
-
+- **图片**: items_armor_shield_black_hole
 ```
 Halves the periodic damage of Holy Freeze, but makes it
 grant twice the amount of cold damage to attacks.
@@ -14982,8 +14143,7 @@ Cannot Be Frozen
 
 > 底材：Gilded Shield ｜ 需求等级：42
 
-图片：`items_armor_shield_aerin_shield`
-
+- **图片**: items_armor_shield_aerin_shield
 ```
 Your holy auras have a 5% chance to deal damage
 equal to 50% of enemies' current life
@@ -15002,8 +14162,7 @@ equal to 50% of enemies' current life
 
 > 底材：Sacred Rondache ｜ 需求等级：61
 
-图片：`items_armor_shield_rondache`
-
+- **图片**: items_armor_shield_rondache
 ```
 Gain 1% enhanced damage for every 10 current life and
 1% physical and magic resist for every 1% missing life
@@ -15022,8 +14181,7 @@ Socketed (2)
 
 > 底材：Zakarum Shield ｜ 需求等级：64
 
-图片：`items_armor_shield_aerin_shield`
-
+- **图片**: items_armor_shield_aerin_shield
 ```
 Release a path of consuming fires in your wake while
 channeling, dealing 25% weapon damage as fire
@@ -15041,8 +14199,7 @@ Physical Resist: +20-30%
 
 > 底材：Preserved Head ｜ 需求等级：7
 
-图片：`items_armor_voodoo_head_preserved_head`
-
+- **图片**: items_armor_voodoo_head_preserved_head
 ```
 Adds 50%-100% Bleed Damage over %.2f seconds
 -5-10% to Enemy Poison Resist
@@ -15057,8 +14214,7 @@ Adds 50%-100% Bleed Damage over %.2f seconds
 
 > 底材：Zombie Head ｜ 需求等级：10
 
-图片：`items_armor_shield_corpsefire_head`
-
+- **图片**: items_armor_shield_corpsefire_head
 ```
 10% Chance to Cast Level 5 Fire Enhanced Spike Nova when you Kill an Enemy
 10% Chance to Cast Level 5 Cold Enhanced Spike Nova when you Kill an Enemy
@@ -15075,8 +14231,7 @@ Fire Resist +25-35%
 
 > 底材：Unraveller Head ｜ 需求等级：16
 
-图片：`items_armor_shield_radaments_skull`
-
+- **图片**: items_armor_shield_radaments_skull
 ```
 +2 to Poison and Bone Skills (Necromancer Only)
 +5-10% to Summon Damage
@@ -15093,8 +14248,7 @@ Poison Resist +50%
 
 > 底材：Gargoyle Head ｜ 需求等级：19
 
-图片：`items_armor_voodoo_head_gargoyle_head`
-
+- **图片**: items_armor_voodoo_head_gargoyle_head
 ```
 Adds 100-150 Cold Damage to Attacks over 6 Seconds
 50% Chance to Cast Level 5 Cold Flash on Melee Attack
@@ -15112,8 +14266,7 @@ Lightning Resist +30-40%
 
 > 底材：Demon Head ｜ 需求等级：22
 
-图片：`items_armor_voodoo_head_demon_head`
-
+- **图片**: items_armor_voodoo_head_demon_head
 ```
 15% Chance to Cast Level 10 Poison Surge on Striking
 10% Chance to Cast Level 15 Poison Nova when you Kill an Enemy
@@ -15131,8 +14284,7 @@ Damage Reduced by 10-20
 
 > 底材：Mummified Trophy ｜ 需求等级：30
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 100% Chance to Cast Level 10 Hell's Gate on Melee Attack
 +1 to Poison and Bone Skills (Necromancer Only)
@@ -15148,8 +14300,7 @@ All Resists +25
 
 > 底材：Fetish Trophy ｜ 需求等级：34
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 +3 to Poison and Bone Skills (Necromancer Only)
 +40% Faster Run/Walk
@@ -15168,8 +14319,7 @@ Fire Absorb +5%
 
 > 底材：Sexton Trophy ｜ 需求等级：33
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 33% Chance to Cast Level 5 Magic Enhanced Spike Nova on Melee Attack
 +1 to Necromancer Skill Levels
@@ -15184,8 +14334,7 @@ Fire Absorb +5%
 
 > 底材：Cantor Trophy ｜ 需求等级：36
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 +1-2 to Maximum Curses
 +3-5% Increased Chance of Blocking
@@ -15202,8 +14351,7 @@ All Resists +25
 
 > 底材：Hierophant Trophy ｜ 需求等级：42
 
-图片：`items_armor_voodoo_head_demon_head`
-
+- **图片**: items_armor_voodoo_head_demon_head
 ```
 +10-20% Total Multiplier to Summon Damage Stat
 Level 5-10 Fanaticism Aura When Equipped
@@ -15221,8 +14369,7 @@ Physical Resist: -30%
 
 > 底材：Minion Skull ｜ 需求等级：45
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 On death, your raised skeletons and skeleton king explode
 for 500-1000% of their maximum life as physical damage
@@ -15240,8 +14387,7 @@ Increase Maximum Mana +20-30%
 
 > 底材：Hellspawn Skull ｜ 需求等级：55
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 You can only summon 1 dire wolf and 1 spirit wolf,
 but their life and damage is increased by 500%
@@ -15260,8 +14406,7 @@ All Resists +30
 
 > 底材：Overseer Skull ｜ 需求等级：61
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 While casting, you and nearby allies get 300% enhanced damage
 and 50% elemental, magic and poison spell damage
@@ -15279,8 +14424,7 @@ Fire Resist +75%
 
 > 底材：Succubus Skull ｜ 需求等级：66
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 5% Chance to Cast Level 60 Cold Surge when you Kill an Enemy
 +60% Faster Run/Walk
@@ -15297,8 +14441,7 @@ All Resists +40-60
 
 > 底材：Bloodlord Skull ｜ 需求等级：70
 
-图片：`items_armor_helmet_bone_helm`
-
+- **图片**: items_armor_helmet_bone_helm
 ```
 Adds 900%-1000% Bleed Damage over %.2f seconds
 +20 to Minimum Damage to Attacks
@@ -15317,8 +14460,7 @@ Magic Damage Reduced by 50-100
 
 > 底材：Hierophant Trophy ｜ 需求等级：42
 
-图片：`items_armor_voodoo_head_demon_head`
-
+- **图片**: items_armor_voodoo_head_demon_head
 ```
 +1-3 to All Skills
 +10-50% to Summon Life
@@ -15334,8 +14476,7 @@ Magic Damage Reduced by 50-100
 
 > 底材：Bloodlord Skull ｜ 需求等级：51
 
-图片：`items_armor_voodoo_head_demon_head`
-
+- **图片**: items_armor_voodoo_head_demon_head
 ```
 Your spells have a 25% chance to crit for 1% total damage bonus for
 every 100 maximum mana while your current mana is 20% or higher,
@@ -15355,8 +14496,7 @@ Socketed 0-2
 
 > 底材：Succubus Skull ｜ 需求等级：57
 
-图片：`items_armor_voodoo_head_gargoyle_head`
-
+- **图片**: items_armor_voodoo_head_gargoyle_head
 ```
 You incinerate corpses on death
 The fire damage gains synergy bonus damage from your poison
@@ -15376,8 +14516,7 @@ All Resists +40-50
 
 > 底材：Old Book ｜ 需求等级：7
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 Adds 60-80 Cold Damage to Attacks over 2 Seconds
 +20-30% Faster Run/Walk
@@ -15392,8 +14531,7 @@ Cold Resist +40-50%
 
 > 底材：Tome ｜ 需求等级：10
 
-图片：`items_armor_grimoires_tome`
-
+- **图片**: items_armor_grimoires_tome
 ```
 50% Chance to Cast Level 3 Miasma Bolt on Casting a Skill
 25% Chance to Cast Level 3 Bone Armor when you Kill an Enemy
@@ -15407,8 +14545,7 @@ All Resists +15-25
 
 > 底材：Codex ｜ 需求等级：16
 
-图片：`items_armor_grimoires_codex`
-
+- **图片**: items_armor_grimoires_codex
 ```
 25% Chance to Cast Level 10 Sigil: Rancor on Casting a Skill
 100% Chance to Cast Level 3 Fire Surge when Struck
@@ -15423,8 +14560,7 @@ Fire Resist +40-50%
 
 > 底材：Compendium ｜ 需求等级：19
 
-图片：`items_armor_grimoires_compendium`
-
+- **图片**: items_armor_grimoires_compendium
 ```
 10% Chance to Cast Level 25 Thrown Axe on Striking
 +1 to Eldritch Skills (Warlock Only)
@@ -15440,8 +14576,7 @@ Physical Resist: -20%
 
 > 底材：Grimoire ｜ 需求等级：22
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 +1 to Non-Unique Summons Limit
 +1-2 to Demon Skills (Warlock Only)
@@ -15456,8 +14591,7 @@ Physical Resist: -20%
 
 > 底材：Burnt Text ｜ 需求等级：30
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 100% Chance to Cast Level 10 Fire Surge when you Kill an Enemy
 +15-30% to Consume Effect
@@ -15473,8 +14607,7 @@ Cannot Be Frozen
 
 > 底材：Dark Tome ｜ 需求等级：34
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 +1 to Warlock Skills
 +2-3 to Maximum Number of Sigils
@@ -15491,8 +14624,7 @@ Cannot Be Frozen
 
 > 底材：Dark Codex ｜ 需求等级：33
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 17% Chance to Cast Level 25 Magic Surge when you Kill an Enemy
 +20-40% Faster Cast Rate
@@ -15508,8 +14640,7 @@ Regenerate Mana +75%
 
 > 底材：Possessed Compendium ｜ 需求等级：36
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 10% Chance to Cast Level 30 Permafrost on Casting a Skill
 5% Chance to Cast Level 45 Absolute Zero when you Kill an Enemy
@@ -15525,8 +14656,7 @@ Cannot Be Frozen
 
 > 底材：Possessed Grimoire ｜ 需求等级：42
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 15% Chance to Cast Level 20 Fire Surge on Striking
 15% Chance to Cast Level 20 Cold Surge on Striking
@@ -15544,8 +14674,7 @@ Cannot Be Frozen
 
 > 底材：Forgotten Volume ｜ 需求等级：45
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 Your magic damage to attacks can crit
 +10% to All Speeds
@@ -15563,8 +14692,7 @@ Physical Resist: -20-10%
 
 > 底材：Occult Tome ｜ 需求等级：55
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 Hellfire Lance and Flame Wave deal 125% more
 damage for each second they travel
@@ -15582,8 +14710,7 @@ Regenerate Mana +100-125%
 
 > 底材：Occult Codex ｜ 需求等级：61
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 10% Chance to Cast Level 60 Magic Surge when you Kill an Enemy
 +2-4 to Magic Skills
@@ -15601,8 +14728,7 @@ Curse Duration Reduced by 40-50%
 
 > 底材：Blasphemous Compendium ｜ 需求等级：66
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 This book has four times the normal amount of tinkering points
 +1-2 to All Skills
@@ -15619,8 +14745,7 @@ All Resists +20-30
 
 > 底材：Blasphemous Grimoire ｜ 需求等级：70
 
-图片：`items_armor_grimoires_grimoire`
-
+- **图片**: items_armor_grimoires_grimoire
 ```
 Blood Boil deals 10 times more damage but
 instantly kills your demons
@@ -15637,8 +14762,7 @@ instantly kills your demons
 
 > 底材：Burnt Text ｜ 需求等级：52
 
-图片：`items_armor_grimoires_measured_wrath`
-
+- **图片**: items_armor_grimoires_measured_wrath
 ```
 100% Chance to Cast Level 20 Flame Wave when Struck
 +1 to Warlock Skills
@@ -15654,8 +14778,7 @@ Physical Resist: +10-20%
 
 > 底材：Occult Tome ｜ 需求等级：78
 
-图片：`items_armor_grimoires_ars_aldiablolos`
-
+- **图片**: items_armor_grimoires_ars_aldiablolos
 ```
 You can now bind Mephisto. Consuming Mephisto grants a 5% chance
 for your kills to benefit from a 10000% Magic Find bonus
@@ -15676,8 +14799,7 @@ Socketed 1-2
 
 > 底材：Blasphemous Grimoire ｜ 需求等级：80
 
-图片：`items_armor_grimoires_ars_aldiablolos`
-
+- **图片**: items_armor_grimoires_ars_aldiablolos
 ```
 You can bind Diablo. Consuming him gives all fire spells a fixed 2 second
 cooldown, makes Hellfire Lance deal triple damage and fire 3 lances
@@ -15696,8 +14818,7 @@ Replenish Life +800-1200
 
 > 底材：Blasphemous Compendium ｜ 需求等级：73
 
-图片：`items_armor_grimoires_ars_aldiablolos`
-
+- **图片**: items_armor_grimoires_ars_aldiablolos
 ```
 You can bind Baal. Consuming him makes you unable to
 summon demons anymore, but you can bind
@@ -15741,8 +14862,7 @@ Level 10-20 Salvation Aura When Equipped
 
 > 底材：Sash ｜ 需求等级：7
 
-图片：`items_armor_belt_sash_l`
-
+- **图片**: items_armor_belt_sash_l
 ```
 +40-60 Defense
 +5-20 to All Attributes
@@ -15755,8 +14875,7 @@ All Resists +10-30
 
 > 底材：Light Belt ｜ 需求等级：12
 
-图片：`items_armor_belt_light_belt`
-
+- **图片**: items_armor_belt_light_belt
 ```
 5% Chance to Cast Level 20 Howl when Struck
 +10-20 to Minimum Damage to Attacks
@@ -15772,8 +14891,7 @@ Poison Resist +20-40%
 
 > 底材：Belt ｜ 需求等级：20
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 10% Chance to Cast Level 15 Nova when Struck
 +30% Faster Cast Rate
@@ -15790,8 +14908,7 @@ Increase Maximum Mana +0.5% (Based on Character Level)
 
 > 底材：Heavy Belt ｜ 需求等级：27
 
-图片：`items_armor_belt_heavy_belt`
-
+- **图片**: items_armor_belt_heavy_belt
 ```
 +5-15% to Cold Spell Damage
 +5-10% Skill Cooldown Reduction
@@ -15805,8 +14922,7 @@ Cannot Be Frozen
 
 > 底材：Plated Belt ｜ 需求等级：29
 
-图片：`items_armor_belt_girdle_h`
-
+- **图片**: items_armor_belt_girdle_h
 ```
 +1 to All Skills
 +150 Defense
@@ -15820,8 +14936,7 @@ Magic Damage Reduced by 10-15
 
 > 底材：Muscle Wrap ｜ 需求等级：25
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Indestructible
 +3 Defense (Based on Character Level)
@@ -15836,8 +14951,7 @@ Requirements -100%
 
 > 底材：Demonhide Sash ｜ 需求等级：29
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 +5-50% Increased Attack Speed
 +2-20% Physical Damage Leeched as Mana
@@ -15855,8 +14969,7 @@ All Resists +5-50
 
 > 底材：Sharkskin Belt ｜ 需求等级：32
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 +1 to All Skills
 +10-30% Faster Hit Recovery
@@ -15872,8 +14985,7 @@ All Resists +5-50
 
 > 底材：Mesh Belt ｜ 需求等级：36
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Adds 1000 Poison Damage to Attacks over 10.24 Seconds
 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking
@@ -15888,8 +15000,7 @@ Poison Length Reduced by +25-60%
 
 > 底材：Battle Belt ｜ 需求等级：42
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 10% Chance to Cast Level 45 Blade Nova when you Kill an Enemy
 10% Chance to Cast Level 25 Bone Armor when Struck
@@ -15906,8 +15017,7 @@ Knockback
 
 > 底材：War Belt ｜ 需求等级：47
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 5% Chance to Cast Level 1 Time Lapse when Struck
 7% Chance to Cast Level 40 Time Stop on Casting a Skill
@@ -15922,8 +15032,7 @@ Cannot Be Frozen
 
 > 底材：Giant Wrap ｜ 需求等级：57
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Indestructible
 5% Chance to Cast Level 40 Fend when Struck
@@ -15939,8 +15048,7 @@ Damage Reduced by 15-30
 
 > 底材：Hemp Band ｜ 需求等级：59
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Blaze now receives synergy bonuses from all direct damage fire spells
 8% Chance to Cast Level 60 Fire Surge when you Kill an Enemy
@@ -15956,8 +15064,7 @@ Replenish Life +500-1000
 
 > 底材：Rogue Belt ｜ 需求等级：69
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Lose 1% to all maximum resists per 25% physical resist
 This penalty effect does not stack
@@ -15976,8 +15083,7 @@ Curse Duration Reduced by 100%
 
 > 底材：Merchant Belt ｜ 需求等级：64
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 On kill, you have a 1% chance to find an additional crafting material from slain
 enemies while above 50% life or a rare mythical base while below 50% life
@@ -15994,8 +15100,7 @@ enemies while above 50% life or a rare mythical base while below 50% life
 
 > 底材：Military Belt ｜ 需求等级：62
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 When hit, gain 2% total physical attack damage and 5% physical resist
 Stacks reset at 10 and you release a 150% weapon damage
@@ -16013,8 +15118,7 @@ Physical Resist: +10-20%
 
 > 底材：Titan Belt ｜ 需求等级：71
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Gain 1% bonus to strength per 250 vitality
 1% Chance to Cast Level 1 Trophy of Physical Damage when you Kill an Enemy
@@ -16029,8 +15133,7 @@ Requirements +100%
 
 > 底材：Herculean Wrap ｜ 需求等级：73
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 While moving or channeling, release lightning novas that deal 25% weapon damage
 as lightning damage. Each enemy hit further shocks nearby enemies
@@ -16047,8 +15150,7 @@ as lightning damage. Each enemy hit further shocks nearby enemies
 
 > 底材：Sash ｜ 需求等级：4
 
-图片：`items_armor_belt_sash_l`
-
+- **图片**: items_armor_belt_sash_l
 ```
 +1 to Life (Based on Character Level)
 +10% Increased Effect of Socketed Runes
@@ -16064,8 +15166,7 @@ Poison Resist +1% (Based on Character Level)
 
 > 底材：Light Belt ｜ 需求等级：8
 
-图片：`items_armor_belt_light_belt`
-
+- **图片**: items_armor_belt_light_belt
 ```
 +30% Faster Run/Walk
 -10-20% to Enemy Poison Resist
@@ -16078,8 +15179,7 @@ Physical Resist: -25%
 
 > 底材：Belt ｜ 需求等级：14
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 1% Chance to Cast Level 15 Cloak of Shadows on Striking
 5% Chance to Cast Level 15 Sandstorm on Striking
@@ -16094,8 +15194,7 @@ Magic Damage Reduced by 5-20
 
 > 底材：Heavy Belt ｜ 需求等级：18
 
-图片：`items_armor_belt_heavy_belt`
-
+- **图片**: items_armor_belt_heavy_belt
 ```
 +100 Defense
 +10% Total Gold from Monsters
@@ -16109,8 +15208,7 @@ Socketed (2)
 
 > 底材：Plated Belt ｜ 需求等级：20
 
-图片：`items_armor_belt_girdle_h`
-
+- **图片**: items_armor_belt_girdle_h
 ```
 25% Chance to Cast Level 15 Spike Nova when Struck
 8% Chance to Cast Level 30 Fend on Melee Attack
@@ -16123,8 +15221,7 @@ Attacker Takes Damage of 10 (Based on Character Level)
 
 > 底材：Demonhide Sash ｜ 需求等级：29
 
-图片：`items_armor_belt_sash_l`
-
+- **图片**: items_armor_belt_sash_l
 ```
 Gain regen equal to 1% of maximum life for every 20% of missing life
 5% Chance to Cast Level 30 Taunt when Struck
@@ -16140,8 +15237,7 @@ Magic Damage Reduced by 15-20
 
 > 底材：Sharkskin Belt ｜ 需求等级：25
 
-图片：`items_armor_belt_light_belt`
-
+- **图片**: items_armor_belt_light_belt
 ```
 +20-30% Faster Run/Walk
 +100% Piercing Attack
@@ -16157,8 +15253,7 @@ Attacker Takes Damage of 8 (Based on Character Level)
 
 > 底材：Mesh Belt ｜ 需求等级：25
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 +13-20% Bonus to Energy
 Replenish Life +400-500
@@ -16173,8 +15268,7 @@ Regenerate Mana +100-200%
 
 > 底材：Battle Belt ｜ 需求等级：29
 
-图片：`items_armor_belt_heavy_belt`
-
+- **图片**: items_armor_belt_heavy_belt
 ```
 +1-3 to Cold Skills
 -15-20% to Enemy Cold Resist
@@ -16188,8 +15282,7 @@ Cold Absorb +3-5%
 
 > 底材：War Belt ｜ 需求等级：39
 
-图片：`items_armor_belt_girdle_h`
-
+- **图片**: items_armor_belt_girdle_h
 ```
 Gain 2% lightning spell damage per 0.2 seconds while moving
 or channeling, up to 25 stacks. While above 20 stacks,
@@ -16206,8 +15299,7 @@ you have a chance to release stunning lightning novas on hit
 
 > 底材：Spiderweb Sash ｜ 需求等级：64
 
-图片：`items_armor_belt_sash_l`
-
+- **图片**: items_armor_belt_sash_l
 ```
 Your teleport skills have a minimum cooldown of 3 seconds
 +15-25% Total Spell Damage
@@ -16224,8 +15316,7 @@ Regenerate Mana +200-300%
 
 > 底材：Vampirefang Belt ｜ 需求等级：40
 
-图片：`items_armor_belt_light_belt`
-
+- **图片**: items_armor_belt_light_belt
 ```
 You have a 7% chance to conjure a demonic crucifix near the target on striking
 After 3 seconds, the crucifix explodes into shards that deal 200% weapon damage to
@@ -16243,8 +15334,7 @@ Adds 200%-300% Bleed Damage over %.2f seconds
 
 > 底材：Mithril Coil ｜ 需求等级：50
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 Gain 5% enhanced damage and 1% spell damage per 300 replenish life
 +30-40% Faster Run/Walk
@@ -16260,8 +15350,7 @@ Physical Resist: +10-20%
 
 > 底材：Troll Belt ｜ 需求等级：71
 
-图片：`items_armor_belt_belt_m`
-
+- **图片**: items_armor_belt_belt_m
 ```
 You have a 1 in 1000 chance to deal 10 times more total spell damage,
 attack damage or to fully restore your life and mana
@@ -16281,8 +15370,7 @@ All Resists +0-75
 
 > 底材：Boots ｜ 需求等级：5
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 25% Chance to Cast Level 3 Blaze when Struck
 +20-30% Faster Run/Walk
@@ -16297,8 +15385,7 @@ Fire Resist +50%
 
 > 底材：Heavy Boots ｜ 需求等级：9
 
-图片：`items_armor_boot_heavy_boots`
-
+- **图片**: items_armor_boot_heavy_boots
 ```
 Adds 25-50 Cold Damage to Attacks over 2 Seconds
 +20-30% Faster Run/Walk
@@ -16313,8 +15400,7 @@ Cannot Be Frozen
 
 > 底材：Chain Boots ｜ 需求等级：15
 
-图片：`items_armor_boot_chain_boots`
-
+- **图片**: items_armor_boot_chain_boots
 ```
 +30% Faster Run/Walk
 +10-30% Deadly Strike
@@ -16329,8 +15415,7 @@ Lightning Resist +30%
 
 > 底材：Light Plated Boots ｜ 需求等级：22
 
-图片：`items_armor_boot_light_plate_boots`
-
+- **图片**: items_armor_boot_light_plate_boots
 ```
 +40% Faster Run/Walk
 +20-30% Faster Cast Rate
@@ -16345,8 +15430,7 @@ Poison Resist +20-30%
 
 > 底材：Greaves ｜ 需求等级：29
 
-图片：`items_armor_boot_plate_boots`
-
+- **图片**: items_armor_boot_plate_boots
 ```
 +50% Faster Run/Walk
 +1 Defense (Based on Character Level)
@@ -16360,8 +15444,7 @@ All Resists +30
 
 > 底材：Crystal Boots ｜ 需求等级：23
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 +1 to Necromancer Skill Levels
 +1 to Druid Skill Levels
@@ -16379,8 +15462,7 @@ Magic Damage Reduced by 10-15
 
 > 底材：Demonhide Boots ｜ 需求等级：29
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 +80% Faster Run/Walk
 +80% Increased Attack Speed
@@ -16396,8 +15478,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Sharkskin Boots ｜ 需求等级：32
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 Adds 1-500 Lightning Damage to Attacks
 20% Chance to Cast Level 30 Conduit when you Kill an Enemy
@@ -16414,8 +15495,7 @@ Lightning Resist +30-70%
 
 > 底材：Mesh Boots ｜ 需求等级：36
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 Adds 200-250 Cold Damage to Attacks over 8 Seconds
 2% Chance to Cast Level 30 Blizzard on Striking
@@ -16434,8 +15514,7 @@ Cannot Be Frozen
 
 > 底材：Battle Boots ｜ 需求等级：42
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 +30-40% Faster Run/Walk
 +0.5% Chance of Crushing Blow (Based on Character Level)
@@ -16450,8 +15529,7 @@ Cannot Be Frozen
 
 > 底材：War Boots ｜ 需求等级：47
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 +50% Faster Run/Walk
 +100-200 to Attack Rating
@@ -16466,8 +15544,7 @@ Cannot Be Frozen
 
 > 底材：Dimensional Boots ｜ 需求等级：53
 
-图片：`items_armor_boot_crystal_boots`
-
+- **图片**: items_armor_boot_crystal_boots
 ```
 3% Chance to Cast Level 20 Fire Enhanced Arrow on Striking
 3% Chance to Cast Level 20 Cold Enhanced Arrow on Striking
@@ -16485,8 +15562,7 @@ All Resists +10-25
 
 > 底材：Rogue Boots ｜ 需求等级：67
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 +40% Faster Run/Walk
 +20-30% to Magic Spell Damage
@@ -16502,8 +15578,7 @@ Increase Maximum Mana +20-30%
 
 > 底材：Viper Boots ｜ 需求等级：71
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 Gain 5% poison spell damage when striking an enemy while moving or channeling
 Maximum stacks: 20
@@ -16520,8 +15595,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Sepulcher Boots ｜ 需求等级：62
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 You can phase through enemies
 Indestructible
@@ -16539,8 +15613,7 @@ Physical Resist: -20%
 
 > 底材：Gladiator Boots ｜ 需求等级：70
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 If you kill an enemy while moving or channeling, you have a
 1 in 1000 chance to find a rune, charm or coupon jackpot
@@ -16557,8 +15630,7 @@ All Resists +40-50
 
 > 底材：Titan Boots ｜ 需求等级：68
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 While moving or channeling, drain 5% maximum life per second and gain 1% life steal
 per 1% missing life and 1% total physical attack damage per 5% missing life
@@ -16576,8 +15648,7 @@ Requirements +100%
 
 > 底材：Phase Boots ｜ 需求等级：73
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 -3 to Non-Unique Summons Limit
 +3-5% Total Multiplier to Summon Damage Stat
@@ -16593,8 +15664,7 @@ Requirements +100%
 
 > 底材：Boots ｜ 需求等级：3
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 10% Chance to Cast Level 1 Conflagrate when Struck
 +30-40% Faster Run/Walk
@@ -16607,8 +15677,7 @@ Fire Resist +50%
 
 > 底材：Heavy Boots ｜ 需求等级：6
 
-图片：`items_armor_boot_heavy_boots`
-
+- **图片**: items_armor_boot_heavy_boots
 ```
 Adds 100%-200% Bleed Damage over %.2f seconds
 +20-30% Faster Run/Walk
@@ -16622,8 +15691,7 @@ All Resists +20-30
 
 > 底材：Chain Boots ｜ 需求等级：10
 
-图片：`items_armor_boot_chain_boots`
-
+- **图片**: items_armor_boot_chain_boots
 ```
 Adds 40-80 Cold Damage to Attacks over 4 Seconds
 +30% Faster Run/Walk
@@ -16638,8 +15706,7 @@ Cannot Be Frozen
 
 > 底材：Light Plated Boots ｜ 需求等级：19
 
-图片：`items_armor_boot_light_plate_boots`
-
+- **图片**: items_armor_boot_light_plate_boots
 ```
 +33% Chance of Crushing Blow
 +10-20% Deadly Strike Damage
@@ -16652,8 +15719,7 @@ Cannot Be Frozen
 
 > 底材：Greaves ｜ 需求等级：20
 
-图片：`items_armor_boot_plate_boots`
-
+- **图片**: items_armor_boot_plate_boots
 ```
 You can phase through enemies
 +100% Faster Run/Walk
@@ -16666,8 +15732,7 @@ Damage Reduced by -50
 
 > 底材：Demonhide Boots ｜ 需求等级：25
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 While moving, gain 30% fire pierce and 2% life regeneration per second
 100% Chance to Cast Level 10 Fire Surge when you Kill an Enemy
@@ -16680,8 +15745,7 @@ Damage Reduced by 10-20
 
 > 底材：Sharkskin Boots ｜ 需求等级：25
 
-图片：`items_armor_boot_heavy_boots`
-
+- **图片**: items_armor_boot_heavy_boots
 ```
 While moving, gain 50% regenerate mana and 15% base
 movement speed per second. Effect caps after 3 seconds
@@ -16698,8 +15762,7 @@ Replenish Life +400-500
 
 > 底材：Mesh Boots ｜ 需求等级：25
 
-图片：`items_armor_boot_chain_boots`
-
+- **图片**: items_armor_boot_chain_boots
 ```
 While moving or channeling, leave behind a trail of silk that reduces
 enemies' base run/walk speed by 25% and their poison, magic and
@@ -16716,8 +15779,7 @@ physical resists by 5% per second. Effect caps after 4 seconds
 
 > 底材：Battle Boots ｜ 需求等级：35
 
-图片：`items_armor_boot_light_plate_boots`
-
+- **图片**: items_armor_boot_light_plate_boots
 ```
 Gain 1-2 physical damage to attacks and -1% base run/walk speed for
 every 25000 gold you have, up to 2.5 million gold. Enemies you strike
@@ -16734,8 +15796,7 @@ Requirements +150%
 
 > 底材：War Boots ｜ 需求等级：39
 
-图片：`items_armor_boot_plate_boots`
-
+- **图片**: items_armor_boot_plate_boots
 ```
 While moving or channeling, every second, gain 30%-50% bleed damage
 over 1 second, 5% life steal and 1% degen of maximum life
@@ -16752,8 +15813,7 @@ Effect caps after 10 seconds and stacks decay slowly while not moving or channel
 
 > 底材：Myrmidon Greaves ｜ 需求等级：56
 
-图片：`items_armor_boot_plate_boots`
-
+- **图片**: items_armor_boot_plate_boots
 ```
 Gain 1% dodge for every 50% faster run/walk and 1% for every
 10% base run/walk speed bonus, but lose all maximum
@@ -16772,8 +15832,7 @@ Physical Resist: +10-15%
 
 > 底材：Scarabshell Boots ｜ 需求等级：51
 
-图片：`items_armor_boot_heavy_boots`
-
+- **图片**: items_armor_boot_heavy_boots
 ```
 Gain 10 replenish life for every 5 vitality while moving and
 1% dodge for every 200 vitality while not moving
@@ -16793,8 +15852,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Boneweave Boots ｜ 需求等级：59
 
-图片：`items_armor_boot_chain_boots`
-
+- **图片**: items_armor_boot_chain_boots
 ```
 You spawn damned souls that seek nearby enemies while moving
 The souls deal magic damage and gain synergy bonus damage from magic spells
@@ -16814,8 +15872,7 @@ Cannot Be Frozen
 
 > 底材：Mirrored Boots ｜ 需求等级：67
 
-图片：`items_armor_boot_leather_boots`
-
+- **图片**: items_armor_boot_leather_boots
 ```
 You deal magic damage to monsters that you go through
 The effect deals magic damage and gains synergy bonus damage from magic spells
@@ -16837,8 +15894,7 @@ Level 40-80 Wraithstep Aura When Equipped
 
 > 底材：Leather Gloves ｜ 需求等级：5
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +50-150% Bonus to Attack Rating
 +50-150% Extra Gold from Monsters
@@ -16849,8 +15905,7 @@ Level 40-80 Wraithstep Aura When Equipped
 
 > 底材：Heavy Gloves ｜ 需求等级：9
 
-图片：`items_armor_glove_heavy_gloves`
-
+- **图片**: items_armor_glove_heavy_gloves
 ```
 -10% Increased Attack Speed
 +15-30% Chance of Crushing Blow
@@ -16863,8 +15918,7 @@ Level 40-80 Wraithstep Aura When Equipped
 
 > 底材：Chain Gloves ｜ 需求等级：15
 
-图片：`items_armor_glove_bracers_m`
-
+- **图片**: items_armor_glove_bracers_m
 ```
 Adds 25-50 Fire Damage to Attacks
 15% Chance to Cast Level 1 Fire Brand on Striking
@@ -16878,8 +15932,7 @@ Fire Resist +45-60%
 
 > 底材：Light Gauntlets ｜ 需求等级：23
 
-图片：`items_armor_glove_light_gauntlets`
-
+- **图片**: items_armor_glove_light_gauntlets
 ```
 8% Chance to Cast Level 15 Cold Enhanced Arrow on Striking
 +1-2 to Bow and Crossbow Skills (Amazon Only)
@@ -16894,8 +15947,7 @@ Half Freeze Duration
 
 > 底材：Gauntlets ｜ 需求等级：29
 
-图片：`items_armor_glove_gaunlets_h`
-
+- **图片**: items_armor_glove_gaunlets_h
 ```
 Adds 50%-125% Bleed Damage over %.2f seconds
 +20-40% Deadly Strike
@@ -16909,8 +15961,7 @@ Damage Reduced by 2-4
 
 > 底材：Iron Guards ｜ 需求等级：29
 
-图片：`items_armor_glove_iron_guards`
-
+- **图片**: items_armor_glove_iron_guards
 ```
 100% Chance to Cast Level 5 Fire Surge when you Kill an Enemy
 +1 to Fire Skills
@@ -16924,8 +15975,7 @@ Increase Maximum Mana +25%
 
 > 底材：Demonhide Gloves ｜ 需求等级：29
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 10% Chance to Cast Level 20 Poison Enhanced Arrow on Striking
 3% Chance to Cast Level 25 Dim Vision on Striking
@@ -16939,8 +15989,7 @@ Increase Maximum Mana +25%
 
 > 底材：Sharkskin Gloves ｜ 需求等级：32
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +20% Faster Cast Rate
 +15-30% to Magic Spell Damage
@@ -16956,8 +16005,7 @@ All Resists +30
 
 > 底材：Heavy Bracers ｜ 需求等级：36
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 Adds 250-350 Cold Damage to Attacks over 10 Seconds
 5% Chance to Cast Level 30 Glacial Spike on Striking
@@ -16973,8 +16021,7 @@ Cold Resist +25-75%
 
 > 底材：Battle Gauntlets ｜ 需求等级：42
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +1 to Trap Limit
 +1 to All Skills
@@ -16991,8 +16038,7 @@ All Resists +15-30
 
 > 底材：War Gauntlets ｜ 需求等级：47
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +20% Faster Hit Recovery
 +1 to Maximum Damage to Attacks (Based on Character Level)
@@ -17008,8 +16054,7 @@ Slows Target by +15-20%
 
 > 底材：Military Guards ｜ 需求等级：55
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +30% Increased Attack Speed
 +20 to Minimum Damage to Attacks
@@ -17025,8 +16070,7 @@ Physical Resist: +5-10%
 
 > 底材：Spellcaster Gloves ｜ 需求等级：58
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 Every 5 skills cast, trigger a level 60 Time Stop
 +1 to All Skills
@@ -17041,8 +16085,7 @@ Regenerate Mana +80-125%
 
 > 底材：Viper Hands ｜ 需求等级：60
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 Increased attack speed no longer applies. Your hits apply a 5% physical resist
 and 10% movement speed debuff and stun for 2 seconds. Maximum stacks: 10
@@ -17059,8 +16102,7 @@ Requirements +300%
 
 > 底材：Sepulcher Gloves ｜ 需求等级：62
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 Every 5 attacks, your hits freeze the target for 1 second and reduce their cold
 resist by 100%. This freeze is so powerful it can freeze bosses
@@ -17077,8 +16119,7 @@ Slows Target by +10-20%
 
 > 底材：Gladiator Gauntlets ｜ 需求等级：65
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 While below 25% life and stationary or channeling, gain 20%
 total physical attack damage and 20% chance to dodge
@@ -17095,8 +16136,7 @@ Physical Resist: +10-15%
 
 > 底材：Titan Gauntlets ｜ 需求等级：68
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 You gain 1% total physical attack damage on melee attack for 1 second
 based on the amount of monsters near you, up to 25%
@@ -17114,8 +16154,7 @@ Magic Damage Reduced by 30-50
 
 > 底材：Royal Guards ｜ 需求等级：73
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +1-2 to Non-Unique Summons Limit
 -25% Total Multiplier to Summon Damage Stat
@@ -17132,8 +16171,7 @@ Level 10-15 Vigor Aura When Equipped
 
 > 底材：Leather Gloves ｜ 需求等级：3
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 +1-25 to Minimum Damage to Attacks
 +1-50 to Maximum Damage to Attacks
@@ -17146,8 +16184,7 @@ Increase Maximum Life +1-30%
 
 > 底材：Heavy Gloves ｜ 需求等级：6
 
-图片：`items_armor_glove_heavy_gloves`
-
+- **图片**: items_armor_glove_heavy_gloves
 ```
 Adds 80%-120% Bleed Damage over %.2f seconds
 100% Chance to Cast Level 20 Thrown Axe when you Kill an Enemy
@@ -17162,8 +16199,7 @@ Replenish Life +80-120
 
 > 底材：Chain Gloves ｜ 需求等级：13
 
-图片：`items_armor_glove_bracers_m`
-
+- **图片**: items_armor_glove_bracers_m
 ```
 +1-50% Chance of Crushing Blow
 +1-50% Deadly Strike
@@ -17178,8 +16214,7 @@ Replenish Life +80-120
 
 > 底材：Light Gauntlets ｜ 需求等级：20
 
-图片：`items_armor_glove_light_gauntlets`
-
+- **图片**: items_armor_glove_light_gauntlets
 ```
 5% Chance to Cast Level 30 Lower Resist on Casting a Skill
 +1 to All Skills
@@ -17192,8 +16227,7 @@ Increase Maximum Mana +20-30%
 
 > 底材：Gauntlets ｜ 需求等级：25
 
-图片：`items_armor_glove_gaunlets_h`
-
+- **图片**: items_armor_glove_gaunlets_h
 ```
 5% Chance to Cast Level 10 Cold Enhanced Axe on Striking
 2% Chance to Cast Level 15 Frozen Blast on Striking
@@ -17207,8 +16241,7 @@ Requirements +200%
 
 > 底材：Demonhide Gloves ｜ 需求等级：25
 
-图片：`items_armor_glove_gloves_l`
-
+- **图片**: items_armor_glove_gloves_l
 ```
 10% Chance to Cast Level 4 Poison Weapon on Striking
 +20% Increased Attack Speed
@@ -17222,8 +16255,7 @@ Socketed (1)
 
 > 底材：Sharkskin Gloves ｜ 需求等级：25
 
-图片：`items_armor_glove_heavy_gloves`
-
+- **图片**: items_armor_glove_heavy_gloves
 ```
 +30% Faster Cast Rate
 +400-500% Damage to Demons
@@ -17238,8 +16270,7 @@ Slain Monsters Rest in Peace
 
 > 底材：Heavy Bracers ｜ 需求等级：25
 
-图片：`items_armor_glove_bracers_m`
-
+- **图片**: items_armor_glove_bracers_m
 ```
 15% Chance to Cast Level 30 Cyclone Armor when Struck
 15% Chance to Cast Level 30 Bone Armor when Struck
@@ -17255,8 +16286,7 @@ Regenerate Mana +100-150%
 
 > 底材：Battle Gauntlets ｜ 需求等级：29
 
-图片：`items_armor_glove_light_gauntlets`
-
+- **图片**: items_armor_glove_light_gauntlets
 ```
 100% Chance to Cast Level 30 Scorch on Melee Attack
 +1-3 to Fire Skills
@@ -17271,8 +16301,7 @@ Cannot Be Frozen
 
 > 底材：War Gauntlets ｜ 需求等级：32
 
-图片：`items_armor_glove_gaunlets_h`
-
+- **图片**: items_armor_glove_gaunlets_h
 ```
 Adds 800-1000 Fire Damage to Attacks
 1% Chance to Cast Level 40 Rain of Fire on Striking
@@ -17288,8 +16317,7 @@ Requirements +300%
 
 > 底材：Vambraces ｜ 需求等级：59
 
-图片：`items_armor_glove_bracers_m`
-
+- **图片**: items_armor_glove_bracers_m
 ```
 Increases your maximum life by 10 for 2 seconds on striking, up to 500
 Enemies you hit that are below 10% life die instantly
@@ -17306,8 +16334,7 @@ Enemies you hit that are below 10% life die instantly
 
 > 底材：Vampirebone Gloves ｜ 需求等级：60
 
-图片：`items_armor_glove_heavy_gloves`
-
+- **图片**: items_armor_glove_heavy_gloves
 ```
 You have a 25% chance to open blood pools around enemies on melee attack
 Standing in a blood pool grants 20% life steal per second, up to 100%
@@ -17325,8 +16352,7 @@ Adds 100%-150% Bleed Damage over %.2f seconds
 
 > 底材：Ogre Gauntlets ｜ 需求等级：56
 
-图片：`items_armor_glove_gaunlets_h`
-
+- **图片**: items_armor_glove_gaunlets_h
 ```
 You have a 10% chance to crit for 1% more total physical
 attack damage for every 10000 armor you have
@@ -17346,8 +16372,7 @@ Adds 1%-200% Bleed Damage over %.2f seconds
 
 > 底材：Ring ｜ 需求等级：5
 
-图片：`items_misc_ring_ring`
-
+- **图片**: items_misc_ring_ring
 ```
 Slain Monsters Rest in Peace
 +25-50 to Life
@@ -17361,8 +16386,7 @@ Magic Damage Reduced by 5-10
 
 > 底材：Ring ｜ 需求等级：10
 
-图片：`items_misc_ring_dragon_eye`
-
+- **图片**: items_misc_ring_dragon_eye
 ```
 2% Chance to Cast Level 5 Fire Surge on Striking
 2% Chance to Cast Level 5 Cold Surge on Striking
@@ -17378,8 +16402,7 @@ Regenerate Mana +25-75%
 
 > 底材：Ring ｜ 需求等级：20
 
-图片：`items_misc_ring_ring_of_vengeance`
-
+- **图片**: items_misc_ring_ring_of_vengeance
 ```
 +25-50% Piercing Attack
 +15 to Minimum Damage to Attacks
@@ -17395,8 +16418,7 @@ Attacker Takes Damage of 400-800
 
 > 底材：Ring ｜ 需求等级：30
 
-图片：`items_misc_ring_elemental_jewel`
-
+- **图片**: items_misc_ring_elemental_jewel
 ```
 Adds 200-300 Fire Damage to Attacks
 Adds 1-500 Lightning Damage to Attacks
@@ -17412,8 +16434,7 @@ All Resists +30-40
 
 > 底材：Ring ｜ 需求等级：40
 
-图片：`items_misc_ring_iron_thimble`
-
+- **图片**: items_misc_ring_iron_thimble
 ```
 4% Chance to Cast Level 20 Thrown Axe on Striking
 +25-50 to Maximum Damage to Attacks
@@ -17430,8 +16451,7 @@ Damage Reduced by 10-20
 
 > 底材：Ring ｜ 需求等级：50
 
-图片：`items_misc_ring_zodiac_band`
-
+- **图片**: items_misc_ring_zodiac_band
 ```
 +1-3 to All Skills
 +20% Faster Run/Walk
@@ -17446,8 +16466,7 @@ Damage Reduced by 10-20
 
 > 底材：Ring ｜ 需求等级：60
 
-图片：`items_misc_ring_the_one_ring`
-
+- **图片**: items_misc_ring_the_one_ring
 ```
 Level 5-20 Cloak of Shadows Aura When Equipped
 +1-3 to All Skills
@@ -17465,8 +16484,7 @@ Magic Damage Reduced by 1-50
 
 > 底材：Amazonian Loop ｜ 需求等级：45
 
-图片：`items_misc_ring_ama_ring`
-
+- **图片**: items_misc_ring_ama_ring
 ```
 +1 to Amazon Skill Levels
 +20% Increased Attack Speed
@@ -17484,8 +16502,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Amazonian Loop ｜ 需求等级：60
 
-图片：`items_misc_ring_ama_ring`
-
+- **图片**: items_misc_ring_ama_ring
 ```
 5% Chance to Cast Level 45 Fend on Melee Attack
 +2 to Amazon Skill Levels
@@ -17504,8 +16521,7 @@ All Resists +15-20
 
 > 底材：Amazonian Loop ｜ 需求等级：75
 
-图片：`items_misc_ring_ama_ring`
-
+- **图片**: items_misc_ring_ama_ring
 ```
 +50-100% Enhanced Damage
 1% Chance to Cast Level 60 Time Stop on Striking
@@ -17525,8 +16541,7 @@ All Resists +20-25
 
 > 底材：Sorcerer's Band ｜ 需求等级：45
 
-图片：`items_misc_ring_sorceress_ring`
-
+- **图片**: items_misc_ring_sorceress_ring
 ```
 +1 to Sorceress Skill Levels
 +20% Faster Cast Rate
@@ -17544,8 +16559,7 @@ Level 5 Spirit of Nature (5/5 Charges)
 
 > 底材：Sorcerer's Band ｜ 需求等级：60
 
-图片：`items_misc_ring_khelek_ring`
-
+- **图片**: items_misc_ring_khelek_ring
 ```
 +2 to Sorceress Skill Levels
 +20-25% Faster Cast Rate
@@ -17563,8 +16577,7 @@ All Resists +15-20
 
 > 底材：Sorcerer's Band ｜ 需求等级：75
 
-图片：`items_misc_ring_sorceress_ring`
-
+- **图片**: items_misc_ring_sorceress_ring
 ```
 5% Chance to Cast Level 60 Time Stop when you Kill an Enemy
 +2 to Sorceress Skill Levels
@@ -17584,8 +16597,7 @@ All Resists +20-25
 
 > 底材：Necromancer's Stone ｜ 需求等级：45
 
-图片：`items_misc_ring_necro_ring`
-
+- **图片**: items_misc_ring_necro_ring
 ```
 +1 to Necromancer Skill Levels
 +1-10 To Bone Armor (Necromancer Only)
@@ -17603,8 +16615,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Necromancer's Stone ｜ 需求等级：60
 
-图片：`items_misc_ring_necro_ring`
-
+- **图片**: items_misc_ring_necro_ring
 ```
 +2 to Necromancer Skill Levels
 +20% Faster Run/Walk
@@ -17626,8 +16637,7 @@ Physical Resist: +10-15%
 
 > 底材：Necromancer's Stone ｜ 需求等级：75
 
-图片：`items_misc_ring_necro_ring`
-
+- **图片**: items_misc_ring_necro_ring
 ```
 10% Chance to Cast Level 60 Bone Armor when you Kill an Enemy
 +2 to Necromancer Skill Levels
@@ -17647,8 +16657,7 @@ All Resists +20-25
 
 > 底材：Paladic Halo ｜ 需求等级：45
 
-图片：`items_misc_ring_pala_ring`
-
+- **图片**: items_misc_ring_pala_ring
 ```
 +1 to Paladin Skill Levels
 +2% Increased Chance of Blocking
@@ -17666,8 +16675,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Paladic Halo ｜ 需求等级：60
 
-图片：`items_misc_ring_pala_ring`
-
+- **图片**: items_misc_ring_pala_ring
 ```
 +2 to Paladin Skill Levels
 +20% Increased Attack Speed
@@ -17687,8 +16695,7 @@ All Resists +15-30
 
 > 底材：Paladic Halo ｜ 需求等级：75
 
-图片：`items_misc_ring_pala_ring`
-
+- **图片**: items_misc_ring_pala_ring
 ```
 +5% Total Multiplier to Summon Damage Stat
 +50-100% Enhanced Damage
@@ -17708,8 +16715,7 @@ All Resists +20-25
 
 > 底材：Barbaric Hoop ｜ 需求等级：45
 
-图片：`items_misc_ring_barb_ring`
-
+- **图片**: items_misc_ring_barb_ring
 ```
 +1 to Barbarian Skill Levels
 +1-10 To Battle Orders (Barbarian Only)
@@ -17727,8 +16733,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Barbaric Hoop ｜ 需求等级：60
 
-图片：`items_misc_ring_barb_ring`
-
+- **图片**: items_misc_ring_barb_ring
 ```
 +2 to Barbarian Skill Levels
 +30% Faster Run/Walk
@@ -17747,8 +16752,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Barbaric Hoop ｜ 需求等级：75
 
-图片：`items_misc_ring_barb_ring`
-
+- **图片**: items_misc_ring_barb_ring
 ```
 +50-100% Enhanced Damage
 5% Chance to Cast Level 60 Plasma Rain when you Kill an Enemy
@@ -17768,8 +16772,7 @@ All Resists +20-25
 
 > 底材：Druid's Seal ｜ 需求等级：45
 
-图片：`items_misc_ring_druid_ring`
-
+- **图片**: items_misc_ring_druid_ring
 ```
 +1 to Druid Skill Levels
 +1-10 To Lycanthropy (Druid Only)
@@ -17787,8 +16790,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Druid's Seal ｜ 需求等级：60
 
-图片：`items_misc_ring_druid_ring`
-
+- **图片**: items_misc_ring_druid_ring
 ```
 +2 to Druid Skill Levels
 +20% Faster Cast Rate
@@ -17808,8 +16810,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Druid's Seal ｜ 需求等级：75
 
-图片：`items_misc_ring_druid_ring`
-
+- **图片**: items_misc_ring_druid_ring
 ```
 +50-100% Enhanced Damage
 5% Chance to Cast Level 60 Monsoon when you Kill an Enemy
@@ -17829,8 +16830,7 @@ All Resists +20-25
 
 > 底材：Assassin's Spiral ｜ 需求等级：45
 
-图片：`items_misc_ring_assassin_ring`
-
+- **图片**: items_misc_ring_assassin_ring
 ```
 +1 to Assassin Skill Levels
 +20% Faster Hit Recovery
@@ -17848,8 +16848,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Assassin's Spiral ｜ 需求等级：60
 
-图片：`items_misc_ring_assassin_ring`
-
+- **图片**: items_misc_ring_assassin_ring
 ```
 +2 to Assassin Skill Levels
 +20% Increased Attack Speed
@@ -17867,8 +16866,7 @@ Magic Damage Reduced by 15-25
 
 > 底材：Assassin's Spiral ｜ 需求等级：75
 
-图片：`items_misc_ring_assassin_ring`
-
+- **图片**: items_misc_ring_assassin_ring
 ```
 +50-100% Enhanced Damage
 10% Chance to Cast Level 60 Cold Blast when you Kill an Enemy
@@ -17888,8 +16886,7 @@ All Resists +20-25
 
 > 底材：Warlock's Sigil ｜ 需求等级：45
 
-图片：`items_misc_ring_warlock_ring`
-
+- **图片**: items_misc_ring_warlock_ring
 ```
 +1 to Warlock Skills
 +20% Faster Run/Walk
@@ -17907,8 +16904,7 @@ Level 1 Teleport (7/7 Charges)
 
 > 底材：Warlock's Sigil ｜ 需求等级：60
 
-图片：`items_misc_ring_warlock_ring`
-
+- **图片**: items_misc_ring_warlock_ring
 ```
 +2 to Warlock Skills
 +20% Faster Cast Rate
@@ -17927,8 +16923,7 @@ Damage Reduced by 15-25
 
 > 底材：Warlock's Sigil ｜ 需求等级：75
 
-图片：`items_misc_ring_warlock_ring`
-
+- **图片**: items_misc_ring_warlock_ring
 ```
 +50-100% Enhanced Damage
 10% Chance to Cast Level 60 Psychic Ward when you Kill an Enemy
@@ -17948,8 +16943,7 @@ All Resists +20-25
 
 > 底材：Ring ｜ 需求等级：7
 
-图片：`items_misc_ring_nagelring`
-
+- **图片**: items_misc_ring_nagelring
 ```
 Damage Reduced by 20
 Magic Damage Reduced by 20
@@ -17962,8 +16956,7 @@ Socketed (1)
 
 > 底材：Ring ｜ 需求等级：15
 
-图片：`items_misc_ring_manald_heal`
-
+- **图片**: items_misc_ring_manald_heal
 ```
 +50-100 to Life
 Replenish Life +500-1000
@@ -17975,8 +16968,7 @@ Regenerate Mana +200-300%
 
 > 底材：Ring ｜ 需求等级：45
 
-图片：`items_misc_ring_stone_of_jordan`
-
+- **图片**: items_misc_ring_stone_of_jordan
 ```
 +1 to All Skills
 +20-30% Faster Cast Rate
@@ -17991,8 +16983,7 @@ Socketed (1)
 
 > 底材：Ring ｜ 需求等级：45
 
-图片：`items_misc_ring_dwarf_star`
-
+- **图片**: items_misc_ring_dwarf_star
 ```
 Your fire damage to attacks can crit
 Adds 400-500 Fire Damage to Attacks
@@ -18004,8 +16995,7 @@ Adds 400-500 Fire Damage to Attacks
 
 > 底材：Ring ｜ 需求等级：45
 
-图片：`items_misc_ring_raven_frost`
-
+- **图片**: items_misc_ring_raven_frost
 ```
 Your cold damage to attacks can crit
 Adds 400-500 Cold Damage to Attacks over 5 Seconds
@@ -18017,8 +17007,7 @@ Adds 400-500 Cold Damage to Attacks over 5 Seconds
 
 > 底材：Ring ｜ 需求等级：57
 
-图片：`items_misc_ring_ring`
-
+- **图片**: items_misc_ring_ring
 ```
 You have a 15% chance to gain 100% base movement speed
 and phasing for 2 seconds when struck
@@ -18036,8 +17025,7 @@ and phasing for 2 seconds when struck
 
 > 底材：Ring ｜ 需求等级：57
 
-图片：`items_misc_ring_ring`
-
+- **图片**: items_misc_ring_ring
 ```
 +1-2 to All Skills
 Damage Reduced by 40-50
@@ -18064,8 +17052,7 @@ if you wear an enhanced damage opalvein
 
 > 底材：Ring ｜ 需求等级：58
 
-图片：`items_misc_ring_bul_kathos_wedding_band`
-
+- **图片**: items_misc_ring_bul_kathos_wedding_band
 ```
 +1 to All Skills
 +20% Physical Damage Leeched as Life
@@ -18081,8 +17068,7 @@ Magic Damage Reduced by 30
 
 > 底材：Ring ｜ 需求等级：60
 
-图片：`items_misc_ring_carrion_wind`
-
+- **图片**: items_misc_ring_carrion_wind
 ```
 +2-4 to Poison Skills
 -15-25% to Enemy Poison Resist
@@ -18097,8 +17083,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Ring ｜ 需求等级：69
 
-图片：`items_misc_ring_natures_peace`
-
+- **图片**: items_misc_ring_natures_peace
 ```
 +10-20% Total Multiplier to Summon Damage Stat
 -3-2 to Non-Unique Summons Limit
@@ -18115,8 +17100,7 @@ Elemental Absorb 1-3%
 
 > 底材：Ring ｜ 需求等级：76
 
-图片：`items_misc_ring_wisp`
-
+- **图片**: items_misc_ring_wisp
 ```
 Level 1-10 Lightning Damage Aura Aura When Equipped
 +0-3 to Lightning Skills
@@ -18132,8 +17116,7 @@ Lightning Absorb +3-5%
 
 > 底材：Ring ｜ 需求等级：95
 
-图片：`items_misc_ring_constricting_ring`
-
+- **图片**: items_misc_ring_constricting_ring
 ```
 +1 to All Skills
 Drain Life -30
@@ -18150,8 +17133,7 @@ All Resists +100
 
 > 底材：Amulet ｜ 需求等级：5
 
-图片：`items_misc_amulet_amulet1`
-
+- **图片**: items_misc_amulet_amulet1
 ```
 +20-40% Faster Run/Walk
 Replenish Life +50-100
@@ -18165,8 +17147,7 @@ Regenerate Mana +40-80%
 
 > 底材：Amulet ｜ 需求等级：10
 
-图片：`items_misc_amulet_amulet2`
-
+- **图片**: items_misc_amulet_amulet2
 ```
 +1-2 to All Skills
 +15% Faster Run/Walk
@@ -18185,8 +17166,7 @@ Cannot Be Frozen
 
 > 底材：Amulet ｜ 需求等级：20
 
-图片：`items_misc_amulet_amulet3`
-
+- **图片**: items_misc_amulet_amulet3
 ```
 Level 5-10 Might Aura When Equipped
 +30% Faster Run/Walk
@@ -18203,8 +17183,7 @@ Physical Resist: +10-20%
 
 > 底材：Amulet ｜ 需求等级：30
 
-图片：`items_misc_amulet_amulet4`
-
+- **图片**: items_misc_amulet_amulet4
 ```
 1% Chance to Cast Level 10 Time Lapse when Struck
 +10% Dodge Chance
@@ -18219,8 +17198,7 @@ All Resists +40-60
 
 > 底材：Amulet ｜ 需求等级：40
 
-图片：`items_misc_amulet_roaring_thunder`
-
+- **图片**: items_misc_amulet_roaring_thunder
 ```
 3% Chance to Cast Level 60 Lightning Surge when you Kill an Enemy
 +4-5 to Lightning Skills
@@ -18237,8 +17215,7 @@ Attacker Takes Lightning Damage of 75
 
 > 底材：Amulet ｜ 需求等级：50
 
-图片：`items_misc_amulet_amulet`
-
+- **图片**: items_misc_amulet_amulet
 ```
 If your elemental resists are equal, gain elemental
 spell damage equal to 15% of that shared value
@@ -18255,8 +17232,7 @@ spell damage equal to 15% of that shared value
 
 > 底材：Amulet ｜ 需求等级：60
 
-图片：`items_misc_amulet_spellcasters_aide`
-
+- **图片**: items_misc_amulet_spellcasters_aide
 ```
 While casting or channeling, nearby enemies' base run/walk speed
 and physical damage are reduced by 100% and you regenerate 2% of maximum
@@ -18273,8 +17249,7 @@ Physical Resist: +5-10%
 
 > 底材：Amazonian Pin ｜ 需求等级：45
 
-图片：`items_misc_amulet_ama_amulet`
-
+- **图片**: items_misc_amulet_ama_amulet
 ```
 +1 to All Skills
 +0-1 to Bow and Crossbow Skills (Amazon Only)
@@ -18292,8 +17267,7 @@ Physical Resist: +10%
 
 > 底材：Amazonian Pin ｜ 需求等级：60
 
-图片：`items_misc_amulet_ama_amulet`
-
+- **图片**: items_misc_amulet_ama_amulet
 ```
 +50-100% Enhanced Damage
 25% Chance to Cast Level 10 Shout of the Ancients when you Kill an Enemy
@@ -18311,8 +17285,7 @@ Replenish Life +50-150
 
 > 底材：Amazonian Pin ｜ 需求等级：75
 
-图片：`items_misc_amulet_ama_amulet`
-
+- **图片**: items_misc_amulet_ama_amulet
 ```
 1% Chance to Cast Level 60 Fire Flash on Striking
 1% Chance to Cast Level 60 Cold Flash on Striking
@@ -18332,8 +17305,7 @@ All Resists +30-50
 
 > 底材：Sorcerer's Talisman ｜ 需求等级：45
 
-图片：`items_misc_amulet_talisman_fukurokuju`
-
+- **图片**: items_misc_amulet_talisman_fukurokuju
 ```
 +1 to All Skills
 +0-1 to Fire Skills (Sorceress Only)
@@ -18351,8 +17323,7 @@ Physical Resist: +10%
 
 > 底材：Sorcerer's Talisman ｜ 需求等级：60
 
-图片：`items_misc_amulet_sorceress_amulet`
-
+- **图片**: items_misc_amulet_sorceress_amulet
 ```
 +2 to Sorceress Skill Levels
 +30% Faster Cast Rate
@@ -18371,8 +17342,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Sorcerer's Talisman ｜ 需求等级：75
 
-图片：`items_misc_amulet_leather_collar`
-
+- **图片**: items_misc_amulet_leather_collar
 ```
 3% Chance to Cast Level 25 Shackles on Striking
 17% Chance to Cast Level 45 Multiple Shot when you Kill an Enemy
@@ -18393,8 +17363,7 @@ All Resists +30-50
 
 > 底材：Death's Locket ｜ 需求等级：45
 
-图片：`items_misc_amulet_necro_amulet`
-
+- **图片**: items_misc_amulet_necro_amulet
 ```
 +1 to All Skills
 +0-1 to Curses (Necromancer Only)
@@ -18412,8 +17381,7 @@ Physical Resist: +10%
 
 > 底材：Death's Locket ｜ 需求等级：60
 
-图片：`items_misc_amulet_necro_amulet`
-
+- **图片**: items_misc_amulet_necro_amulet
 ```
 10% Chance to Cast Level 30 Cyclone Armor when Struck
 +2 to Necromancer Skill Levels
@@ -18432,8 +17400,7 @@ Physical Resist: +10-20%
 
 > 底材：Death's Locket ｜ 需求等级：75
 
-图片：`items_misc_amulet_cursed_donut`
-
+- **图片**: items_misc_amulet_cursed_donut
 ```
 10% Chance to Cast Level 45 Lothar's Wrath on Melee Attack
 +1 to All Skills
@@ -18453,8 +17420,7 @@ Cannot Be Frozen
 
 > 底材：Holy Pendant ｜ 需求等级：45
 
-图片：`items_misc_amulet_pala_amulet`
-
+- **图片**: items_misc_amulet_pala_amulet
 ```
 +1 to All Skills
 +0-1 to Combat Skills (Paladin Only)
@@ -18472,8 +17438,7 @@ Physical Resist: +10%
 
 > 底材：Holy Pendant ｜ 需求等级：60
 
-图片：`items_misc_amulet_pala_amulet`
-
+- **图片**: items_misc_amulet_pala_amulet
 ```
 2% Chance to Cast Level 50 Poison Nova on Striking
 +1 to Combat Skills (Paladin Only)
@@ -18492,8 +17457,7 @@ Magic Absorb +1-3%
 
 > 底材：Holy Pendant ｜ 需求等级：75
 
-图片：`items_misc_amulet_pala_amulet`
-
+- **图片**: items_misc_amulet_pala_amulet
 ```
 17% Chance to Cast Level 60 Reap Souls on Melee Attack
 +1 to All Skills
@@ -18512,8 +17476,7 @@ All Resists +30-50
 
 > 底材：Totemic Pebble ｜ 需求等级：45
 
-图片：`items_misc_amulet_barb_amulet`
-
+- **图片**: items_misc_amulet_barb_amulet
 ```
 +1 to All Skills
 +0-1 to Combat Skills (Barbarian Only)
@@ -18531,8 +17494,7 @@ Physical Resist: +10%
 
 > 底材：Totemic Pebble ｜ 需求等级：60
 
-图片：`items_misc_amulet_barb_amulet`
-
+- **图片**: items_misc_amulet_barb_amulet
 ```
 +2-3 to Masteries (Barbarian Only)
 +2 to Barbarian Skill Levels
@@ -18551,8 +17513,7 @@ Magic Damage Reduced by 15-25
 
 > 底材：Totemic Pebble ｜ 需求等级：75
 
-图片：`items_misc_amulet_barb_amulet`
-
+- **图片**: items_misc_amulet_barb_amulet
 ```
 5% Chance to Cast Level 1 Trophy of Physical Damage when Struck
 +1 to All Skills
@@ -18572,8 +17533,7 @@ Physical Resist: -30-20%
 
 > 底材：Druidic Necklace ｜ 需求等级：45
 
-图片：`items_misc_amulet_druid_amulet`
-
+- **图片**: items_misc_amulet_druid_amulet
 ```
 +1 to All Skills
 +0-1 to Summoning Skills (Druid Only)
@@ -18591,8 +17551,7 @@ Physical Resist: +10%
 
 > 底材：Druidic Necklace ｜ 需求等级：60
 
-图片：`items_misc_amulet_druid_amulet`
-
+- **图片**: items_misc_amulet_druid_amulet
 ```
 +1 to Summoning Skills (Druid Only)
 +2 to Druid Skill Levels
@@ -18611,8 +17570,7 @@ Physical Resist: +10%
 
 > 底材：Druidic Necklace ｜ 需求等级：75
 
-图片：`items_misc_amulet_druid_amulet`
-
+- **图片**: items_misc_amulet_druid_amulet
 ```
 Doubles Primal Savagery bonuses but reduces duration to 1 second
 8% Chance to Cast Level 45 Primal Savagery when you Kill an Enemy
@@ -18631,8 +17589,7 @@ All Resists +30-50
 
 > 底材：Assassin's Choker ｜ 需求等级：45
 
-图片：`items_misc_amulet_assassin_amulet`
-
+- **图片**: items_misc_amulet_assassin_amulet
 ```
 +1 to All Skills
 +0-1 to Traps (Assassin Only)
@@ -18650,8 +17607,7 @@ Physical Resist: +10%
 
 > 底材：Assassin's Choker ｜ 需求等级：60
 
-图片：`items_misc_amulet_assassin_amulet`
-
+- **图片**: items_misc_amulet_assassin_amulet
 ```
 +50-100% Enhanced Damage
 5% Chance to Cast Level 30 Amplify Damage on Striking
@@ -18669,8 +17625,7 @@ Physical Resist: +10%
 
 > 底材：Assassin's Choker ｜ 需求等级：75
 
-图片：`items_misc_amulet_assassin_amulet`
-
+- **图片**: items_misc_amulet_assassin_amulet
 ```
 5% Chance to Cast Level 40 Absolute Zero when you Kill an Enemy
 +1 to All Skills
@@ -18690,8 +17645,7 @@ Cannot Be Frozen
 
 > 底材：Warlock's Pendant ｜ 需求等级：45
 
-图片：`items_misc_amulet_warlock_amulet`
-
+- **图片**: items_misc_amulet_warlock_amulet
 ```
 +1 to All Skills
 +0-1 to Demon Skills (Warlock Only)
@@ -18709,8 +17663,7 @@ Physical Resist: +10%
 
 > 底材：Warlock's Pendant ｜ 需求等级：60
 
-图片：`items_misc_amulet_warlock_amulet`
-
+- **图片**: items_misc_amulet_warlock_amulet
 ```
 +50-100% Enhanced Damage
 5% Chance to Cast Level 30 Decrepify on Striking
@@ -18728,8 +17681,7 @@ Physical Resist: +10%
 
 > 底材：Warlock's Pendant ｜ 需求等级：75
 
-图片：`items_misc_amulet_warlock_amulet`
-
+- **图片**: items_misc_amulet_warlock_amulet
 ```
 +1 to Non-Unique Summons Limit
 5% Chance to Cast Level 40 Singularity when you Kill an Enemy
@@ -18749,8 +17701,7 @@ All Resists +30-50
 
 > 底材：Amulet ｜ 需求等级：10
 
-图片：`items_misc_amulet_nokozan_relic`
-
+- **图片**: items_misc_amulet_nokozan_relic
 ```
 Adds 40-60 Fire Damage to Attacks
 100% Chance to Cast Level 10 Fire Surge when you Kill an Enemy
@@ -18764,8 +17715,7 @@ Fire Resist +75%
 
 > 底材：Amulet ｜ 需求等级：15
 
-图片：`items_misc_amulet_the_eye_of_etlich`
-
+- **图片**: items_misc_amulet_the_eye_of_etlich
 ```
 +2 to All Skills
 Freezes target +1
@@ -18779,8 +17729,7 @@ Cannot Be Frozen
 
 > 底材：Amulet ｜ 需求等级：25
 
-图片：`items_misc_amulet_the_mahim_oak_curio`
-
+- **图片**: items_misc_amulet_the_mahim_oak_curio
 ```
 +40-50 to All Attributes
 +6-13% Bonus to All Attributes
@@ -18791,8 +17740,7 @@ All Resists +20-40
 
 > 底材：Amulet ｜ 需求等级：47
 
-图片：`items_misc_amulet_saracens_chance`
-
+- **图片**: items_misc_amulet_saracens_chance
 ```
 You have a small chance to be favored by fortune
 +1-10% Dodge Chance
@@ -18808,8 +17756,7 @@ Reduces all Vendor Prices +1-5%
 
 > 底材：Amulet ｜ 需求等级：50
 
-图片：`items_misc_amulet_the_cats_eye`
-
+- **图片**: items_misc_amulet_the_cats_eye
 ```
 +50% Faster Run/Walk
 +30% Increased Attack Speed
@@ -18823,8 +17770,7 @@ Reduces all Vendor Prices +1-5%
 
 > 底材：Amulet ｜ 需求等级：50
 
-图片：`items_misc_amulet_amulet`
-
+- **图片**: items_misc_amulet_amulet
 ```
 20% Chance to Cast Level 40 Fist of the Heavens when you Kill an Enemy
 +1-3 to Magic Skills
@@ -18841,8 +17787,7 @@ Magic Resist +20-30%
 
 > 底材：Amulet ｜ 需求等级：54
 
-图片：`items_misc_amulet_amulet`
-
+- **图片**: items_misc_amulet_amulet
 ```
 You have a 10% chance to deal double spell damage
 25% Chance to Cast Level 60 Miasma Chain on Casting a Skill
@@ -18856,8 +17801,7 @@ You have a 10% chance to deal double spell damage
 
 > 底材：Amulet ｜ 需求等级：60
 
-图片：`items_misc_amulet_atma_scarab`
-
+- **图片**: items_misc_amulet_atma_scarab
 ```
 Adds 300%-400% Bleed Damage over %.2f seconds
 3% Chance to Cast Level 60 Amplify Damage on Striking
@@ -18873,8 +17817,7 @@ Poison Length Reduced by +50-75%
 
 > 底材：Amulet ｜ 需求等级：65
 
-图片：`items_misc_amulet_the_rising_sun`
-
+- **图片**: items_misc_amulet_the_rising_sun
 ```
 Adds 400-500 Fire Damage to Attacks
 +2-4 to Fire Skills
@@ -18888,8 +17831,7 @@ Fire Absorb +4-5%
 
 > 底材：Amulet ｜ 需求等级：65
 
-图片：`items_misc_amulet_highlords_wrath`
-
+- **图片**: items_misc_amulet_highlords_wrath
 ```
 5% Chance to Cast Level 60 Taunt when Struck
 +1-2 to All Skills
@@ -18904,8 +17846,7 @@ Fire Absorb +4-5%
 
 > 底材：Amulet ｜ 需求等级：65
 
-图片：`items_misc_amulet_seraphs_hymn`
-
+- **图片**: items_misc_amulet_seraphs_hymn
 ```
 5% Chance to Cast Level 40 Battle Orders when you Kill an Enemy
 5% Chance to Cast Level 40 Battle Command when you Kill an Enemy
@@ -18922,8 +17863,7 @@ Cannot Be Frozen
 
 > 底材：Amulet ｜ 需求等级：67
 
-图片：`items_misc_amulet_maras_kaleidoscope`
-
+- **图片**: items_misc_amulet_maras_kaleidoscope
 ```
 +2 to All Skills
 +16-23% Bonus to All Attributes
@@ -18935,8 +17875,7 @@ All Resists +40-50
 
 > 底材：Amulet ｜ 需求等级：81
 
-图片：`items_misc_amulet_amulet`
-
+- **图片**: items_misc_amulet_amulet
 ```
 -5 to Non-Unique Summons Limit
 +1-3 to All Skills
@@ -18955,8 +17894,7 @@ Socketed (1)
 
 > 底材：Jewel ｜ 需求等级：40
 
-图片：`items_misc_gem_jindujun`
-
+- **图片**: items_misc_gem_jindujun
 ```
 +30% Faster Run/Walk
 +30% Increased Attack Speed
@@ -18969,8 +17907,7 @@ Socketed (1)
 
 > 底材：Jewel ｜ 需求等级：40
 
-图片：`items_misc_gem_ideal_craft`
-
+- **图片**: items_misc_gem_ideal_craft
 ```
 +40-80% Enhanced Damage
 +15-30% Increased Attack Speed
@@ -18982,8 +17919,7 @@ Requirements -25-15%
 
 > 底材：Jewel ｜ 需求等级：45
 
-图片：`items_misc_gem_bohemian_stone`
-
+- **图片**: items_misc_gem_bohemian_stone
 ```
 Adds 750-1000 Poison Damage to Attacks over 1 Seconds
 2% Chance to Cast Level 40 Poison Surge when you Kill an Enemy
@@ -18995,8 +17931,7 @@ Physical Resist: +1-3%
 
 > 底材：Jewel ｜ 需求等级：45
 
-图片：`items_misc_gem_lady_eboshis_greed`
-
+- **图片**: items_misc_gem_lady_eboshis_greed
 ```
 +5-8% Physical Damage Leeched as Mana
 +5-8% Physical Damage Leeched as Life
@@ -19009,8 +17944,7 @@ All Resists +1-20
 
 > 底材：Jewel ｜ 需求等级：45
 
-图片：`items_misc_gem_nexus_star`
-
+- **图片**: items_misc_gem_nexus_star
 ```
 2% Chance to Cast Level 40 Magic Surge when you Kill an Enemy
 +100 Minimum Magic Damage to Attacks
@@ -19025,8 +17959,7 @@ All Resists +10-30
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_icestorm_shard`
-
+- **图片**: items_misc_gem_icestorm_shard
 ```
 Adds 150-225 Cold Damage to Attacks over 5 Seconds
 2% Chance to Cast Level 40 Cold Surge when you Kill an Enemy
@@ -19038,8 +17971,7 @@ Regenerate Mana +20-30%
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_salamander_stone`
-
+- **图片**: items_misc_gem_salamander_stone
 ```
 Adds 175-225 Fire Damage to Attacks
 2% Chance to Cast Level 40 Fire Surge when you Kill an Enemy
@@ -19051,8 +17983,7 @@ Replenish Life +25-50
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_sescheronyas_spark`
-
+- **图片**: items_misc_gem_sescheronyas_spark
 ```
 Adds 1-400 Lightning Damage to Attacks
 2% Chance to Cast Level 40 Lightning Surge when you Kill an Enemy
@@ -19065,8 +17996,7 @@ Adds 1-400 Lightning Damage to Attacks
 
 > 底材：Jewel ｜ 需求等级：55
 
-图片：`items_misc_gem_smiiiff_stone`
-
+- **图片**: items_misc_gem_smiiiff_stone
 ```
 +0-1 to Amazon Skill Levels
 +0-1 to Assassin Skill Levels
@@ -19083,8 +18013,7 @@ Requirements -10-5%
 
 > 底材：Jewel ｜ 需求等级：55
 
-图片：`items_misc_gem_larias_licentious_lament`
-
+- **图片**: items_misc_gem_larias_licentious_lament
 ```
 +1-20 to All Attributes
 +1-3% Bonus to All Attributes
@@ -19094,8 +18023,7 @@ Requirements -10-5%
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_frozen_apocalypse`
-
+- **图片**: items_misc_gem_frozen_apocalypse
 ```
 +1 to All Skills
 -4-8% to Enemy Cold Resist
@@ -19109,8 +18037,7 @@ Cold Absorb +1-2%
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_infernal_gemstone`
-
+- **图片**: items_misc_gem_infernal_gemstone
 ```
 +1 to All Skills
 -4-8% to Enemy Fire Resist
@@ -19124,8 +18051,7 @@ Fire Absorb +1-2%
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_electrifying_vortex`
-
+- **图片**: items_misc_gem_electrifying_vortex
 ```
 +1 to All Skills
 -4-8% to Enemy Lightning Resist
@@ -19139,8 +18065,7 @@ Lightning Absorb +1-2%
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_intoxicating_crystal`
-
+- **图片**: items_misc_gem_intoxicating_crystal
 ```
 +1 to All Skills
 -4-8% to Enemy Poison Resist
@@ -19155,8 +18080,7 @@ Poison Resist +10-30%
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_celestial_shard`
-
+- **图片**: items_misc_gem_celestial_shard
 ```
 +1 to All Skills
 +175 Minimum Magic Damage to Attacks
@@ -19171,8 +18095,7 @@ Magic Damage Reduced by 10-20
 
 > 底材：Jewel ｜ 需求等级：50
 
-图片：`items_misc_gem_demonic_voidstone`
-
+- **图片**: items_misc_gem_demonic_voidstone
 ```
 +1 to All Skills
 +2-10% Deadly Strike
@@ -19186,8 +18109,7 @@ Physical Resist: +1-5%
 
 > 底材：Jewel ｜ 需求等级：60
 
-图片：`mythical_emberofcreation`
-
+- **图片**: mythical_emberofcreation
 ```
 +1 to Random Class Skill
 ```
@@ -19198,8 +18120,7 @@ Physical Resist: +1-5%
 
 > 底材：Large Charm ｜ 需求等级：40
 
-图片：`items_misc_charm_charm_medium3`
-
+- **图片**: items_misc_charm_charm_medium3
 ```
 +5-10% Increased Attack Speed
 +5-10% Faster Cast Rate
@@ -19214,8 +18135,7 @@ Attacker Takes Lightning Damage of 15-30
 
 > 底材：Large Charm ｜ 需求等级：80
 
-图片：`items_misc_charm_charm_medium3`
-
+- **图片**: items_misc_charm_charm_medium3
 ```
 +0-1 to Amazon Skill Levels
 +0-1 to Assassin Skill Levels
@@ -19233,8 +18153,7 @@ All Resists +10-15
 
 > 底材：Grand Charm ｜ 需求等级：40
 
-图片：`items_misc_charm_charm_large3`
-
+- **图片**: items_misc_charm_charm_large3
 ```
 +1 to All Skills
 +6-12% Faster Cast Rate
@@ -19246,8 +18165,7 @@ Increase Maximum Mana +6-12%
 
 > 底材：Grand Charm ｜ 需求等级：62
 
-图片：`items_misc_charm_charm_large`
-
+- **图片**: items_misc_charm_charm_large
 ```
 +4-8% Increased Quantity of Items Found
 +40-80% Extra Gold from Monsters
@@ -19258,8 +18176,7 @@ Increase Maximum Mana +6-12%
 
 > 底材：Grand Charm ｜ 需求等级：80
 
-图片：`items_misc_charm_charm_large`
-
+- **图片**: items_misc_charm_charm_large
 ```
 +1 to All Skills
 +10-20% Increased Attack Speed
@@ -19276,8 +18193,7 @@ Attacker Takes Damage of 100-150
 
 > 底材：Odd Charm ｜ 需求等级：40
 
-图片：`items_misc_charm_odd_charm`
-
+- **图片**: items_misc_charm_odd_charm
 ```
 +2 to All Skills
 +0.25 to Maximum Damage to Attacks (Based on Character Level)
@@ -19292,8 +18208,7 @@ Drain Life -15
 
 > 底材：Small Charm ｜ 需求等级：40
 
-图片：`items_misc_charm_charm_small3`
-
+- **图片**: items_misc_charm_charm_small3
 ```
 +10-15% Physical Damage Leeched as Mana
 +10-15% Physical Damage Leeched as Life
@@ -19306,8 +18221,7 @@ Regenerate Mana +50-100%
 
 > 底材：Small Charm ｜ 需求等级：80
 
-图片：`items_misc_charm_charm_small`
-
+- **图片**: items_misc_charm_charm_small
 ```
 All Resists +20-30
 Elemental Absorb 1-2%
@@ -19320,8 +18234,7 @@ Poison Length Reduced by +50%
 
 > 底材：Small Charm ｜ 需求等级：85
 
-图片：`items_misc_charm_annihilus`
-
+- **图片**: items_misc_charm_annihilus
 ```
 +1 to All Skills
 +10-20 to All Attributes
@@ -19337,8 +18250,7 @@ All Resists +10-20
 
 > 底材：Arrows ｜ 需求等级：18
 
-图片：`items_misc_quiver_arrows`
-
+- **图片**: items_misc_quiver_arrows
 ```
 +50-100% Enhanced Damage
 +40-50% Faster Run/Walk
@@ -19351,8 +18263,7 @@ Replenish Life +100-200
 
 > 底材：Arrows ｜ 需求等级：28
 
-图片：`items_misc_quiver_arrows`
-
+- **图片**: items_misc_quiver_arrows
 ```
 1% Chance to Cast Level 30 Pierce Flesh & Bone on Striking
 +1 to All Skills
@@ -19368,8 +18279,7 @@ Replenish Life +100-200
 
 > 底材：Arrows ｜ 需求等级：36
 
-图片：`items_misc_quiver_arrows`
-
+- **图片**: items_misc_quiver_arrows
 ```
 +1 to All Skills
 +1-2 to Bow and Crossbow Skills (Amazon Only)
@@ -19382,8 +18292,7 @@ Replenish Life +100-200
 
 > 底材：Arrows ｜ 需求等级：45
 
-图片：`items_misc_quiver_arrows`
-
+- **图片**: items_misc_quiver_arrows
 ```
 Adds 300-400 Cold Damage to Attacks over 10 Seconds
 +1-2 to All Skills
@@ -19399,8 +18308,7 @@ Adds 300-400 Cold Damage to Attacks over 10 Seconds
 
 > 底材：Arrows ｜ 需求等级：54
 
-图片：`items_misc_quiver_arrows`
-
+- **图片**: items_misc_quiver_arrows
 ```
 12% Chance to Cast Level 60 Magic Enhanced Arrow on Striking
 +40-80% Piercing Attack
@@ -19415,8 +18323,7 @@ Adds 300-400 Cold Damage to Attacks over 10 Seconds
 
 > 底材：Arrows ｜ 需求等级：70
 
-图片：`items_weapon_quiver_tanaris_judgement`
-
+- **图片**: items_weapon_quiver_tanaris_judgement
 ```
 10% Chance to Cast Level 50 Lightning Enhanced Arrow on Striking
 5% Chance to Cast Level 40 Judgement when you Kill an Enemy
@@ -19431,8 +18338,7 @@ Adds 300-400 Cold Damage to Attacks over 10 Seconds
 
 > 底材：Arrows ｜ 需求等级：80
 
-图片：`items_weapon_quiver_iris_of_end_times`
-
+- **图片**: items_weapon_quiver_iris_of_end_times
 ```
 You have a 1% chance to attune to an element on striking
 gaining 750-1000 damage in that element for 1 second
@@ -19451,8 +18357,7 @@ Elemental Absorb 3-5%
 
 > 底材：Bolts ｜ 需求等级：18
 
-图片：`items_misc_quiver_bolts`
-
+- **图片**: items_misc_quiver_bolts
 ```
 25% Chance to Cast Level 5 Fire Surge on Striking
 25% Chance to Cast Level 5 Cold Surge on Striking
@@ -19466,8 +18371,7 @@ Elemental Absorb 3-5%
 
 > 底材：Bolts ｜ 需求等级：28
 
-图片：`items_misc_quiver_bolts`
-
+- **图片**: items_misc_quiver_bolts
 ```
 10% Chance to Cast Level 30 Freezing Arrow when you Kill an Enemy
 10% Chance to Cast Level 30 Lightning Arrow when you Kill an Enemy
@@ -19484,8 +18388,7 @@ Elemental Absorb 3-5%
 
 > 底材：Bolts ｜ 需求等级：36
 
-图片：`items_misc_quiver_bolts`
-
+- **图片**: items_misc_quiver_bolts
 ```
 5% Chance to Cast Level 30 Amplify Damage on Striking
 +1 to All Skills
@@ -19501,8 +18404,7 @@ Elemental Absorb 3-5%
 
 > 底材：Bolts ｜ 需求等级：45
 
-图片：`items_misc_quiver_bolts`
-
+- **图片**: items_misc_quiver_bolts
 ```
 Adds 400-500 Fire Damage to Attacks
 17% Chance to Cast Level 40 Fire Surge when you Kill an Enemy
@@ -19518,8 +18420,7 @@ Adds 400-500 Fire Damage to Attacks
 
 > 底材：Bolts ｜ 需求等级：54
 
-图片：`items_misc_quiver_bolts`
-
+- **图片**: items_misc_quiver_bolts
 ```
 10% Chance to Cast Level 50 Lightning Surge on Striking
 +1-3 to Lightning Skills
@@ -19534,8 +18435,7 @@ Adds 400-500 Fire Damage to Attacks
 
 > 底材：Bolts ｜ 需求等级：70
 
-图片：`items_weapon_quiver_daedalus_bolts`
-
+- **图片**: items_weapon_quiver_daedalus_bolts
 ```
 1% Chance to Cast Level 1 Trophy of Physical Damage on Striking
 -25-50% Target Defense
@@ -19550,8 +18450,7 @@ Increase Maximum Life +10-20%
 
 > 底材：Bolts ｜ 需求等级：80
 
-图片：`items_weapon_quiver_rain_of_pain`
-
+- **图片**: items_weapon_quiver_rain_of_pain
 ```
 -30-20% Total Crossbow Damage
 +1 to Maximum Crossbow Bolts

@@ -1,4 +1,4 @@
-# ESR 物品词缀全表（按词缀家族聚合）
+# 物品词缀全表
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `item-affixes` 页
 数据基线: 本机 mod **3.3.04**
@@ -57,7 +57,9 @@
 
 按 Group 编号升序。每个 Group 下按物品等级排序，便于看「哪一档更强」。
 
-### Group 1（6 档 · 21 个部位 · Armor + Other + Weapons）
+### Group 1
+
+> 标题补充：6 档 · 21 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Orb Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -70,7 +72,9 @@
 | of Anima | 1 | 45 | — | 43 | 9 | Damage Reduced by (16 to 20) |
 | of Life Everlasting | 1 | 75 | — | 70 | 5 | Damage Reduced by (21 to 30) |
 
-### Group 2（6 档 · 18 个部位 · Armor + Other）
+### Group 2
+
+> 标题补充：6 档 · 18 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -83,7 +87,9 @@
 | of Nullifying | 1 | 45 | — | 43 | 9 | Magic Damage Reduced by (16 to 20) |
 | of the Anti Mage | 1 | 75 | — | 70 | 5 | Magic Damage Reduced by (21 to 30) |
 
-### Group 3（13 档 · 20 个部位 · Armor + Other + Weapons）
+### Group 3
+
+> 标题补充：13 档 · 20 个部位 · Armor + Other + Weapons
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Crossbow Quiver Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Orb Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -99,11 +105,18 @@
 | of Faith | 1 | 23 | — | 16 | 6 | +(6 to 25) Fire Absorb |
 | of Molasses | 1 | 24 | 48 | 20 | 2 | Slows Target by +(7 to 10)% |
 | of Molasses | 1 | 36 | 60 | 30 | 2 | Slows Target by +(11 to 14)% |
+
+#### Group 3（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Molasses | 1 | 48 | 80 | 40 | 2 | Slows Target by +(15 to 18)% |
 | of Molasses | 1 | 60 | — | 50 | 2 | Slows Target by +(19 to 22)% |
 | of Molasses | 1 | 80 | — | 65 | 1 | Slows Target by +(23 to 25)% |
 
-### Group 4（8 档 · 34 个部位 · Other + Weapons）
+### Group 4
+
+> 标题补充：8 档 · 34 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Quiver Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -118,7 +131,9 @@
 | of Piercing | 1 | 80 | — | 75 | 2 | Ignore Target's Defense |
 | of Impaling | 1 | 85 | — | 78 | 1 | -100% Target Defense |
 
-### Group 5（7 档 · 35 个部位 · Other + Weapons）
+### Group 5
+
+> 标题补充：7 档 · 35 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Large Charm Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Small Charm Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -132,7 +147,9 @@
 | of Puncturing | 1 | 65 | — | 40 | 2 | -(3 to 4)% Target Defense |
 | of Puncturing | 1 | 65 | — | 40 | 2 | -(5 to 6)% Target Defense |
 
-### Group 6（22 档 · 18 个部位 · Armor + Other）
+### Group 6
+
+> 标题补充：22 档 · 18 个部位 · Armor + Other
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Small Charm Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -148,6 +165,11 @@
 | of Thorns | 1 | 21 | 34 | 15 | 4 | Attacker Takes Damage of (51 to 150) |
 | of Malice | 1 | 25 | 52 | 20 | 10 | Attacker Takes Damage of (100 to 200) |
 | of Thorns | 1 | 34 | 57 | 26 | 4 | Attacker Takes Damage of (61 to 70) |
+
+#### Group 6（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Razors | 1 | 34 | 47 | 30 | 10 | Attacker Takes Damage of (400 to 600) |
 | of Thorns | 1 | 34 | 57 | 26 | 4 | Attacker Takes Damage of (100 to 133) |
 | of Thorns | 1 | 34 | 47 | 26 | 4 | Attacker Takes Damage of (151 to 200) |
@@ -158,10 +180,17 @@
 | of Malice | 1 | 52 | — | 45 | 10 | Attacker Takes Damage of (201 to 350) |
 | of Thorns | 1 | 57 | — | 49 | 2 | Attacker Takes Damage of (301 to 500) |
 | of Thorns | 1 | 57 | — | 49 | 2 | Attacker Takes Damage of (201 to 340) |
+
+#### Group 6（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Thorns | 1 | 57 | — | 49 | 2 | Attacker Takes Damage of (121 to 180) |
 | of Malice | 1 | 70 | — | 60 | 5 | Attacker Takes Damage of (351 to 750) |
 
-### Group 7（108 档 · 37 个部位 · Armor + Other + Weapons）
+### Group 7
+
+> 标题补充：108 档 · 37 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Quiver Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Quiver Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Jewel Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -177,6 +206,11 @@
 | of Exploding Arrows | 1 | 12 | 36 | 10 | 2 | 18% Chance to Cast Level 5 Exploding Arrow when you Kill an Enemy |
 | of Pierce Flesh and Bone | 1 | 12 | 36 | 10 | 2 | 3% Chance to Cast Level 10 Pierce Flesh & Bone on Striking |
 | of Lower Resist | 1 | 12 | 36 | 10 | 2 | 3% Chance to Cast Level 10 Lower Resist on Striking |
+
+#### Group 7（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Arrows | 1 | 12 | 36 | 10 | 2 | 5% Chance to Cast Level 5 Cold Enhanced Arrow on Striking |
 | of Magic Arrows | 1 | 12 | 36 | 10 | 2 | 18% Chance to Cast Level 5 Magic Arrow when you Kill an Enemy |
 | of Immolation Arrows | 1 | 12 | 36 | 10 | 2 | 18% Chance to Cast Level 5 Immolation Arrow when you Kill an Enemy |
@@ -187,6 +221,11 @@
 | of Arrows | 1 | 12 | 36 | 10 | 2 | 5% Chance to Cast Level 5 Poison Enhanced Arrow on Striking |
 | of Damage Amplification | 1 | 24 | 48 | 20 | 2 | 3% Chance to Cast Level 15 Amplify Damage on Striking |
 | of Arrows | 1 | 24 | 48 | 20 | 2 | 7% Chance to Cast Level 7 Poison Enhanced Arrow on Striking |
+
+#### Group 7（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Lightning Arrows | 1 | 24 | 48 | 20 | 2 | 21% Chance to Cast Level 15 Lightning Arrow when you Kill an Enemy |
 | of Arrows | 1 | 24 | 48 | 20 | 2 | 7% Chance to Cast Level 7 Lightning Enhanced Arrow on Striking |
 | of Tornado Shot | 1 | 24 | 48 | 20 | 2 | 21% Chance to Cast Level 15 Tornado Shot when you Kill an Enemy |
@@ -197,6 +236,11 @@
 | of Decrepify | 1 | 24 | 48 | 20 | 2 | 3% Chance to Cast Level 15 Decrepify on Striking |
 | of Arrows | 1 | 24 | 48 | 20 | 2 | 7% Chance to Cast Level 7 Fire Enhanced Arrow on Striking |
 | of Exploding Arrows | 1 | 24 | 48 | 20 | 2 | 21% Chance to Cast Level 15 Exploding Arrow when you Kill an Enemy |
+
+#### Group 7（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Lower Resist | 1 | 24 | 48 | 20 | 2 | 3% Chance to Cast Level 15 Lower Resist on Striking |
 | of Magic Arrows | 1 | 24 | 48 | 20 | 2 | 21% Chance to Cast Level 15 Magic Arrow when you Kill an Enemy |
 | of Immolation Arrows | 1 | 24 | 48 | 20 | 2 | 21% Chance to Cast Level 15 Immolation Arrow when you Kill an Enemy |
@@ -207,6 +251,11 @@
 | of Lightning Arrows | 1 | 36 | 60 | 30 | 2 | 24% Chance to Cast Level 25 Lightning Arrow when you Kill an Enemy |
 | of Lower Resist | 1 | 36 | 60 | 30 | 2 | 3% Chance to Cast Level 20 Lower Resist on Striking |
 | of Exploding Arrows | 1 | 36 | 60 | 30 | 2 | 24% Chance to Cast Level 25 Exploding Arrow when you Kill an Enemy |
+
+#### Group 7（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Magic Arrows | 1 | 36 | 60 | 30 | 2 | 24% Chance to Cast Level 25 Magic Arrow when you Kill an Enemy |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 9% Chance to Cast Level 9 Poison Enhanced Arrow on Striking |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 9% Chance to Cast Level 9 Fire Enhanced Arrow on Striking |
@@ -217,6 +266,11 @@
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 9% Chance to Cast Level 9 Magic Enhanced Arrow on Striking |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 9% Chance to Cast Level 9 Lightning Enhanced Arrow on Striking |
 | of Pierce Flesh and Bone | 1 | 36 | 60 | 30 | 2 | 3% Chance to Cast Level 20 Pierce Flesh & Bone on Striking |
+
+#### Group 7（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 9% Chance to Cast Level 9 Cold Enhanced Arrow on Striking |
 | of Tornado Shot | 1 | 36 | 60 | 30 | 2 | 24% Chance to Cast Level 25 Tornado Shot when you Kill an Enemy |
 | of Immolation Arrows | 1 | 36 | 60 | 30 | 2 | 24% Chance to Cast Level 25 Immolation Arrow when you Kill an Enemy |
@@ -227,6 +281,11 @@
 | of Arrows | 1 | 48 | — | 40 | 2 | 11% Chance to Cast Level 11 Magic Enhanced Arrow on Striking |
 | of Arrows | 1 | 48 | — | 40 | 2 | 11% Chance to Cast Level 11 Fire Enhanced Arrow on Striking |
 | of Arrows | 1 | 48 | — | 40 | 2 | 11% Chance to Cast Level 11 Lightning Enhanced Arrow on Striking |
+
+#### Group 7（表7）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Damage Amplification | 1 | 48 | — | 40 | 2 | 3% Chance to Cast Level 25 Amplify Damage on Striking |
 | of Tornado Shot | 1 | 48 | — | 40 | 2 | 27% Chance to Cast Level 30 Tornado Shot when you Kill an Enemy |
 | of Cold Arrows | 1 | 48 | — | 40 | 2 | 27% Chance to Cast Level 30 Cold Arrow when you Kill an Enemy |
@@ -237,6 +296,11 @@
 | of Pierce Flesh and Bone | 1 | 48 | — | 40 | 2 | 3% Chance to Cast Level 25 Pierce Flesh & Bone on Striking |
 | of Lightning Arrows | 1 | 48 | — | 40 | 2 | 27% Chance to Cast Level 30 Lightning Arrow when you Kill an Enemy |
 | of Lower Resist | 1 | 48 | — | 40 | 2 | 3% Chance to Cast Level 25 Lower Resist on Striking |
+
+#### Group 7（表8）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Freezing Arrows | 1 | 48 | — | 40 | 2 | 27% Chance to Cast Level 30 Freezing Arrow when you Kill an Enemy |
 | of Arrows | 1 | 48 | — | 40 | 2 | 11% Chance to Cast Level 11 Arrow on Striking |
 | of Exploding Arrows | 1 | 48 | — | 40 | 2 | 27% Chance to Cast Level 30 Exploding Arrow when you Kill an Enemy |
@@ -247,6 +311,11 @@
 | of Pierce Flesh and Bone | 1 | 60 | — | 50 | 2 | 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking |
 | of Exploding Arrows | 1 | 60 | — | 50 | 2 | 30% Chance to Cast Level 35 Exploding Arrow when you Kill an Enemy |
 | of Immolation Arrows | 1 | 60 | — | 50 | 2 | 30% Chance to Cast Level 35 Immolation Arrow when you Kill an Enemy |
+
+#### Group 7（表9）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Magic Arrows | 1 | 60 | — | 50 | 2 | 30% Chance to Cast Level 35 Magic Arrow when you Kill an Enemy |
 | of Arrows | 1 | 60 | — | 50 | 2 | 13% Chance to Cast Level 13 Poison Enhanced Arrow on Striking |
 | of Damage Amplification | 1 | 60 | — | 50 | 2 | 3% Chance to Cast Level 30 Amplify Damage on Striking |
@@ -257,6 +326,11 @@
 | of Arrows | 1 | 60 | — | 50 | 2 | 13% Chance to Cast Level 13 Fire Enhanced Arrow on Striking |
 | of Freezing Arrows | 1 | 60 | — | 50 | 2 | 30% Chance to Cast Level 35 Freezing Arrow when you Kill an Enemy |
 | of Arrows | 1 | 60 | — | 50 | 2 | 13% Chance to Cast Level 13 Arrow on Striking |
+
+#### Group 7（表10）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Lightning Arrows | 1 | 80 | — | 65 | 1 | 33% Chance to Cast Level 40 Lightning Arrow when you Kill an Enemy |
 | of Immolation Arrows | 1 | 80 | — | 65 | 1 | 33% Chance to Cast Level 40 Immolation Arrow when you Kill an Enemy |
 | of Cold Arrows | 1 | 80 | — | 65 | 1 | 33% Chance to Cast Level 40 Cold Arrow when you Kill an Enemy |
@@ -267,6 +341,11 @@
 | of Arrows | 1 | 80 | — | 65 | 1 | 15% Chance to Cast Level 15 Cold Enhanced Arrow on Striking |
 | of Arrows | 1 | 80 | — | 65 | 1 | 15% Chance to Cast Level 15 Lightning Enhanced Arrow on Striking |
 | of Arrows | 1 | 80 | — | 65 | 1 | 15% Chance to Cast Level 15 Arrow on Striking |
+
+#### Group 7（表11）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Pierce Flesh and Bone | 1 | 80 | — | 65 | 1 | 3% Chance to Cast Level 40 Pierce Flesh & Bone on Striking |
 | of Tornado Shot | 1 | 80 | — | 65 | 1 | 33% Chance to Cast Level 40 Tornado Shot when you Kill an Enemy |
 | of Arrows | 1 | 80 | — | 65 | 1 | 15% Chance to Cast Level 15 Poison Enhanced Arrow on Striking |
@@ -276,7 +355,9 @@
 | of Arrows | 1 | 80 | — | 65 | 1 | 15% Chance to Cast Level 15 Magic Enhanced Arrow on Striking |
 | of Fervor | 1 | 85 | — | 31 | 5 | +(15 to 30)% Increased Attack Speed |
 
-### Group 8（10 档 · 7 个部位 · Armor + Other）
+### Group 8
+
+> 标题补充：10 档 · 7 个部位 · Armor + Other
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Bow Quiver Suffixes` / `Crossbow Quiver Suffixes` / `Grimoire Suffixes` / `Shield Suffixes` / `Voodoo Heads Suffixes`
 
@@ -293,7 +374,9 @@
 | of Repelling | 1 | 65 | — | 50 | 38 | +40% Faster Block Rate<br>+(3 to 5)% Increased Chance of Blocking |
 | of Strength | 1 | 80 | — | 65 | 2 | +(36 to 50) to Strength |
 
-### Group 9（11 档 · 11 个部位 · Armor + Other + Weapons）
+### Group 9
+
+> 标题补充：11 档 · 11 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Crossbow Quiver Suffixes` / `Druid Club Suffixes` / `Necromancer Dagger Suffixes` / `Orb Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -309,9 +392,16 @@
 | of the Wizard | 1 | 48 | — | 36 | 20 | +30% Faster Cast Rate |
 | of Dexterity | 1 | 60 | — | 50 | 4 | +(26 to 35) to Dexterity |
 | of the Wizard | 1 | 65 | — | 54 | 10 | +40% Faster Cast Rate |
+
+#### Group 9（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Dexterity | 1 | 80 | — | 65 | 2 | +(36 to 50) to Dexterity |
 
-### Group 10（59 档 · 49 个部位 · Armor + Other + Weapons）
+### Group 10
+
+> 标题补充：59 档 · 49 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Belt Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Grand Charm Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Jewel Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Large Charm Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Small Charm Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Wand Suffixes`
 
@@ -327,6 +417,11 @@
 | of Fire | 1 | 15 | 34 | 15 | 10 | +(41 to 60) to Minimum Fire Damage to Attacks<br>+(61 to 85) to Maximum Fire Damage to Attacks |
 | of Frost | 1 | 15 | 25 | 6 | 2 | +(10 to 20) to Minimum Cold Damage to Attacks<br>+(21 to 40) to Maximum Cold Damage to Attacks |
 | of Lightning | 1 | 15 | 34 | 15 | 10 | +1 to Minimum Lightning Damage to Attacks<br>+(81 to 180) to Maximum Lightning Damage to Attacks |
+
+#### Group 10（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Icicle | 1 | 15 | 34 | 15 | 10 | +(31 to 50) to Minimum Cold Damage to Attacks<br>+(51 to 75) to Maximum Cold Damage to Attacks |
 | of Frigidity | 1 | 16 | 58 | 12 | 8 | +(10 to 20) to Minimum Cold Damage to Attacks<br>+(21 to 40) to Maximum Cold Damage to Attacks |
 | of Frost | 1 | 18 | 39 | 13 | 2 | +(6 to 13) to Minimum Cold Damage to Attacks<br>+(14 to 26) to Maximum Cold Damage to Attacks |
@@ -337,6 +432,11 @@
 | of Thunder | 1 | 25 | 50 | 27 | 10 | +1 to Minimum Lightning Damage to Attacks<br>+(181 to 360) to Maximum Lightning Damage to Attacks |
 | of the Aether | 1 | 25 | 50 | 27 | 10 | +(86 to 125) Minimum Magic Damage to Attacks<br>+(126 to 190) Maximum Magic Damage to Attacks |
 | of Frost | 1 | 27 | 42 | 20 | 2 | +(4 to 8) to Minimum Cold Damage to Attacks<br>+(9 to 15) to Maximum Cold Damage to Attacks |
+
+#### Group 10（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Storms | 1 | 34 | 70 | 39 | 10 | Adds 1-550 Lightning Damage to Attacks<br>-(5 to 10)% to Enemy Lightning Resist |
 | of the Aether | 1 | 34 | 70 | 39 | 8 | +200 Minimum Magic Damage to Attacks<br>+300 Maximum Magic Damage to Attacks |
 | of Anthrax | 1 | 34 | 70 | 39 | 10 | Adds 640 Poison Damage to Attacks over 4 Seconds<br>-(5 to 10)% to Enemy Poison Resist |
@@ -347,6 +447,11 @@
 | of the Icicle | 1 | 42 | 66 | 34 | 2 | +(9 to 12) to Minimum Cold Damage to Attacks<br>+(16 to 22) to Maximum Cold Damage to Attacks |
 | of the Iceberg | 1 | 50 | — | 51 | 10 | Adds 251-400 Cold Damage to Attacks over 8 Seconds<br>-(11 to 20)% to Enemy Cold Resist |
 | of Thunder | 1 | 50 | — | 40 | 5 | +1 to Minimum Lightning Damage to Attacks<br>+(520 to 550) to Maximum Lightning Damage to Attacks |
+
+#### Group 10（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Glacier | 1 | 50 | 85 | 42 | 1 | +(31 to 50) to Minimum Cold Damage to Attacks<br>+(61 to 100) to Maximum Cold Damage to Attacks |
 | of Arcing | 1 | 50 | — | 51 | 10 | Adds 1-750 Lightning Damage to Attacks<br>-(11 to 20)% to Enemy Lightning Resist |
 | of Wildfire | 1 | 50 | — | 51 | 10 | Adds 300-400 Fire Damage to Attacks<br>-(11 to 20)% to Enemy Fire Resist |
@@ -357,6 +462,11 @@
 | of Pestilence | 1 | 50 | — | 40 | 5 | Adds 1000 Poison Damage to Attacks over 2 Seconds |
 | of Toxin | 1 | 50 | — | 51 | 10 | Adds 1125 Poison Damage to Attacks over 3 Seconds<br>-(11 to 20)% to Enemy Poison Resist |
 | of the Glacier | 1 | 58 | — | 45 | 8 | +(81 to 160) to Minimum Cold Damage to Attacks<br>+(161 to 300) to Maximum Cold Damage to Attacks |
+
+#### Group 10（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Glacier | 1 | 64 | 89 | 56 | 1 | +(21 to 34) to Minimum Cold Damage to Attacks<br>+(41 to 70) to Maximum Cold Damage to Attacks |
 | of the Glacier | 1 | 66 | 91 | 58 | 1 | +(13 to 20) to Minimum Cold Damage to Attacks<br>+(23 to 36) to Maximum Cold Damage to Attacks |
 | of the Aether | 1 | 70 | — | 62 | 4 | +800 Minimum Magic Damage to Attacks<br>+1500 Maximum Magic Damage to Attacks<br>+(26 to 50)% to Magic Spell Damage |
@@ -367,6 +477,11 @@
 | of Winter | 1 | 80 | — | 60 | 1 | Adds 300-500 Cold Damage to Attacks over 6 Seconds<br>-(15 to 25)% to Enemy Cold Resist |
 | of the Aether | 1 | 80 | — | 60 | 2 | +500 Minimum Magic Damage to Attacks<br>+750 Maximum Magic Damage to Attacks<br>+(25 to 35)% to Magic Spell Damage |
 | of Storms | 1 | 80 | — | 60 | 1 | Adds 1-900 Lightning Damage to Attacks<br>-(15 to 25)% to Enemy Lightning Resist |
+
+#### Group 10（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Anthrax | 1 | 80 | — | 60 | 1 | Adds 1500-750 Poison Damage to Attacks over 1 Seconds<br>-(15 to 25)% to Enemy Poison Resist |
 | of Incineration | 1 | 80 | — | 60 | 1 | Adds 300-550 Fire Damage to Attacks<br>-(15 to 25)% to Enemy Fire Resist |
 | of Winter |  | 85 | — | 78 | 1 | +(101 to 200) to Minimum Cold Damage to Attacks<br>+(201 to 400) to Maximum Cold Damage to Attacks |
@@ -377,7 +492,9 @@
 | of Winter | 1 | 91 | — | 83 | 1 | +(21 to 36) to Minimum Cold Damage to Attacks<br>+(37 to 70) to Maximum Cold Damage to Attacks |
 | of Winter |  | 91 | — | 83 | 1 | +(37 to 70) to Minimum Cold Damage to Attacks<br>+(71 to 140) to Maximum Cold Damage to Attacks |
 
-### Group 11（21 档 · 5 个部位 · Other）
+### Group 11
+
+> 标题补充：21 档 · 5 个部位 · Other
 
 适用部位：`Bow Quiver Suffixes` / `Crossbow Quiver Suffixes` / `Grand Charm Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -393,6 +510,11 @@
 | of Fire | 1 | 39 | 64 | 31 | 2 | +(18 to 25) to Minimum Fire Damage to Attacks<br>+(32 to 45) to Maximum Fire Damage to Attacks |
 | of Fire | 1 | 42 | 66 | 34 | 2 | +(14 to 17) to Minimum Fire Damage to Attacks<br>+(21 to 27) to Maximum Fire Damage to Attacks |
 | of Energy | 1 | 48 | 80 | 40 | 4 | +(21 to 35) to Energy |
+
+#### Group 11（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Burning | 1 | 50 | 85 | 42 | 1 | +(36 to 55) to Minimum Fire Damage to Attacks<br>+(66 to 105) to Maximum Fire Damage to Attacks |
 | of Energy | 1 | 60 | — | 50 | 4 | +(36 to 55) to Energy |
 | of Burning | 1 | 64 | 89 | 56 | 1 | +(26 to 39) to Minimum Fire Damage to Attacks<br>+(51 to 80) to Maximum Fire Damage to Attacks |
@@ -403,9 +525,16 @@
 | of Incineration |  | 89 | — | 81 | 1 | +(86 to 155) to Minimum Fire Damage to Attacks<br>+(146 to 275) to Maximum Fire Damage to Attacks |
 | of Incineration | 1 | 89 | — | 81 | 1 | +(45 to 80) to Minimum Fire Damage to Attacks<br>+(86 to 155) to Maximum Fire Damage to Attacks |
 | of Incineration |  | 91 | — | 83 | 1 | +(52 to 85) to Minimum Fire Damage to Attacks<br>+(86 to 155) to Maximum Fire Damage to Attacks |
+
+#### Group 11（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Incineration | 1 | 91 | — | 83 | 1 | +(31 to 46) to Minimum Fire Damage to Attacks<br>+(47 to 80) to Maximum Fire Damage to Attacks |
 
-### Group 12（25 档 · 6 个部位 · Other）
+### Group 12
+
+> 标题补充：25 档 · 6 个部位 · Other
 
 适用部位：`Bow Quiver Suffixes` / `Crossbow Quiver Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -421,6 +550,11 @@
 | of Fire | 1 | 35 | 85 | 31 | 8 | +(26 to 45) to Minimum Fire Damage to Attacks<br>+(46 to 85) to Maximum Fire Damage to Attacks |
 | of Substinence | 1 | 36 | 60 | 30 | 2 | +(31 to 45) to Life |
 | of Lightning | 1 | 39 | 64 | 31 | 2 | +1 to Minimum Lightning Damage to Attacks<br>+(51 to 70) to Maximum Lightning Damage to Attacks |
+
+#### Group 12（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Lightning | 1 | 42 | 66 | 34 | 2 | +1 to Minimum Lightning Damage to Attacks<br>+(36 to 45) to Maximum Lightning Damage to Attacks |
 | of Substinence | 1 | 48 | — | 40 | 2 | +(46 to 60) to Life |
 | of Thunder | 1 | 50 | 85 | 42 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(101 to 160) to Maximum Lightning Damage to Attacks |
@@ -431,13 +565,20 @@
 | of Vita | 1 | 80 | — | 65 | 2 | +(81 to 100) to Life |
 | of Storms | 1 | 85 | — | 78 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(161 to 330) to Maximum Lightning Damage to Attacks |
 | of Storms |  | 85 | — | 78 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(331 to 630) to Maximum Lightning Damage to Attacks |
+
+#### Group 12（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Burning | 1 | 85 | — | 54 | 4 | +(180 to 240) to Minimum Fire Damage to Attacks<br>+(315 to 415) to Maximum Fire Damage to Attacks |
 | of Storms | 1 | 89 | — | 81 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(131 to 235) to Maximum Lightning Damage to Attacks |
 | of Storms |  | 89 | — | 81 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(236 to 420) to Maximum Lightning Damage to Attacks |
 | of Storms |  | 91 | — | 83 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(131 to 250) to Maximum Lightning Damage to Attacks |
 | of Storms | 1 | 91 | — | 83 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(71 to 130) to Maximum Lightning Damage to Attacks |
 
-### Group 13（27 档 · 6 个部位 · Other）
+### Group 13
+
+> 标题补充：27 档 · 6 个部位 · Other
 
 适用部位：`Bow Quiver Suffixes` / `Crossbow Quiver Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -453,6 +594,11 @@
 | of Mauling | 1 | 35 | 45 | 28 | 2 | +(10 to 15)% Chance of Crushing Blow |
 | of Venom | 1 | 39 | 64 | 31 | 2 | Adds 332-679 Poison Damage to Attacks over 4 Seconds |
 | of Venom | 1 | 42 | 66 | 34 | 2 | Adds 171-345 Poison Damage to Attacks over 4 Seconds |
+
+#### Group 13（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Targeting | 1 | 45 | — | 37 | 2 | +(16 to 20)% Deadly Strike |
 | of Mauling | 1 | 45 | — | 37 | 2 | +(16 to 20)% Chance of Crushing Blow |
 | of Pestilence | 1 | 50 | 85 | 42 | 1 | Adds 720-1250 Poison Damage to Attacks over 3 Seconds |
@@ -463,6 +609,11 @@
 | of Pestilence | 1 | 66 | 91 | 58 | 1 | Adds 249-425 Poison Damage to Attacks over 3 Seconds |
 | of Mauling | 1 | 75 | — | 61 | 1 | +(26 to 30)% Chance of Crushing Blow |
 | of Targeting | 1 | 75 | — | 61 | 1 | +(26 to 30)% Deadly Strike |
+
+#### Group 13（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Anthrax | 1 | 85 | — | 78 | 1 | Adds 800-1042 Poison Damage to Attacks over 2 Seconds |
 | of Thunder | 1 | 85 | — | 54 | 4 | +1 to Minimum Lightning Damage to Attacks<br>+(500 to 700) to Maximum Lightning Damage to Attacks |
 | of Anthrax |  | 85 | — | 78 | 1 | Adds 1000-1250 Poison Damage to Attacks over 2 Seconds |
@@ -471,7 +622,9 @@
 | of Anthrax |  | 91 | — | 83 | 1 | Adds 339-422 Poison Damage to Attacks over 2 Seconds |
 | of Anthrax | 1 | 91 | — | 83 | 1 | Adds 272-353 Poison Damage to Attacks over 2 Seconds |
 
-### Group 14（54 档 · 48 个部位 · Armor + Other + Weapons）
+### Group 14
+
+> 标题补充：54 档 · 48 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Any Shield Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Auric Shields Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Bow Quiver Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Crossbow Quiver Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Grimoire Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Jewel Prefixes` / `Jewel Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Voodoo Heads Suffixes`
 
@@ -487,6 +640,11 @@
 | of Sentence | 1 | 12 | 36 | 10 | 2 | -(1 to 3)% to Enemy Lightning Resist |
 | of Sentence | 1 | 12 | 36 | 10 | 2 | -(1 to 3)% to Enemy Fire Resist |
 | of Measure | 1 | 12 | 48 | 15 | 14 | +(3 to 5) to Minimum Damage to Attacks |
+
+#### Group 14（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Sentence | 1 | 12 | 36 | 10 | 2 | -(1 to 3)% to Enemy Poison Resist |
 | Carbuncle | 1 | 12 | 80 | 9 | 10 | +(1 to 10) to Maximum Damage to Attacks |
 | Rusty | 1 | 13 | 66 | 9 | 12 | +(21 to 35)% Enhanced Damage |
@@ -497,6 +655,11 @@
 | of Excellence | 1 | 24 | 60 | 27 | 14 | +(6 to 10) to Minimum Damage to Attacks |
 | Vile | 1 | 25 | 65 | 10 | 2 | +0.25% Enhanced Maximum Damage (Based on Character Level) |
 | of Wrath | 1 | 35 | — | 21 | 10 | +(7 to 20) to Maximum Damage to Attacks |
+
+#### Group 14（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Carmine | 1 | 35 | — | 27 | 10 | +(11 to 20) to Maximum Damage to Attacks |
 | of Bliss | 1 | 35 | — | 8 | 10 | +(6 to 15) to Minimum Damage to Attacks |
 | of Sentence | 1 | 36 | 60 | 30 | 2 | -(7 to 10)% to Enemy Fire Resist |
@@ -507,6 +670,11 @@
 | Vile | 1 | 40 | — | 25 | 2 | +0.5% Enhanced Maximum Damage (Based on Character Level) |
 | Realgar | 1 | 45 | — | 37 | 10 | +(36 to 50)% Enhanced Damage |
 | of Sentence | 1 | 48 | — | 40 | 2 | -(11 to 15)% to Enemy Fire Resist |
+
+#### Group 14（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Sentence | 1 | 48 | — | 40 | 2 | -(11 to 15)% to Enemy Poison Resist |
 | of Sentence | 1 | 48 | — | 40 | 2 | -(11 to 15)% to Enemy Cold Resist |
 | of Performance | 1 | 48 | 76 | 39 | 14 | +(11 to 15) to Minimum Damage to Attacks |
@@ -517,6 +685,11 @@
 | of Sentence | 1 | 60 | — | 50 | 2 | -(16 to 20)% to Enemy Lightning Resist |
 | of Transcendence | 1 | 60 | — | 51 | 14 | +(16 to 25) to Minimum Damage to Attacks |
 | of Sentence | 1 | 60 | — | 50 | 2 | -(16 to 20)% to Enemy Fire Resist |
+
+#### Group 14（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Vile | 1 | 65 | — | 41 | 1 | +0.75% Enhanced Maximum Damage (Based on Character Level) |
 | Ruby | 1 | 66 | — | 58 | 5 | +(51 to 80)% Enhanced Damage |
 | of Carnage |  | 70 | — | 50 | 10 | +(36 to 50) to Maximum Damage to Attacks |
@@ -527,12 +700,19 @@
 | of Steel | 1 | 76 | — | 61 | 14 | +(26 to 35) to Minimum Damage to Attacks |
 | of Sentence | 1 | 80 | — | 65 | 1 | -(21 to 30)% to Enemy Poison Resist |
 | of Sentence | 1 | 80 | — | 65 | 1 | -(21 to 30)% to Enemy Cold Resist |
+
+#### Group 14（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Sentence | 1 | 80 | — | 65 | 1 | -(21 to 30)% to Enemy Fire Resist |
 | of Sentence | 1 | 80 | — | 65 | 1 | -(21 to 30)% to Enemy Lightning Resist |
 | of the Warrior | 1 | 85 | — | 65 | 7 | +(36 to 50) to Minimum Damage to Attacks |
 | Vermillion |  | 92 | — | 65 | 10 | +(36 to 50) to Maximum Damage to Attacks |
 
-### Group 15（39 档 · 50 个部位 · Armor + Other + Weapons）
+### Group 15
+
+> 标题补充：39 档 · 50 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Any Shield Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Auric Shields Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Quiver Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Quiver Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Helm Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Large Charm Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Pelt Suffixes` / `Polearm Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Shuriken Suffixes` / `Small Charm Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Spirit Crown Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Voodoo Heads Suffixes`
 
@@ -548,6 +728,11 @@
 | of Strength | 1 | 12 | 36 | 10 | 4 | +(1 to 2)% Bonus to Strength |
 | of Slaying | 1 | 14 | 48 | 14 | 18 | +(8 to 12) to Maximum Damage to Attacks |
 | of Gore | 1 | 22 | 56 | 22 | 18 | +(13 to 20) to Maximum Damage to Attacks |
+
+#### Group 15（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Craftsmanship | 1 | 23 | 38 | 17 | 2 | +1 to Maximum Damage to Attacks |
 | of Dexterity | 1 | 24 | 48 | 20 | 4 | +(3 to 4)% Bonus to Dexterity |
 | of Energy | 1 | 24 | 48 | 20 | 4 | +(4 to 6)% Bonus to Energy |
@@ -558,6 +743,11 @@
 | of Strength | 1 | 36 | 60 | 30 | 4 | +(5 to 6)% Bonus to Strength |
 | of Energy | 1 | 36 | 60 | 30 | 4 | +(7 to 10)% Bonus to Energy |
 | of Dexterity | 1 | 36 | 60 | 30 | 4 | +(5 to 6)% Bonus to Dexterity |
+
+#### Group 15（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Quality | 1 | 38 | 53 | 30 | 2 | +(2 to 3) to Maximum Damage to Attacks |
 | of Slaughter | 1 | 38 | — | 38 | 18 | +(31 to 40) to Maximum Damage to Attacks |
 | of Butchery | 1 | 46 | — | 46 | 18 | +(41 to 55) to Maximum Damage to Attacks |
@@ -568,6 +758,11 @@
 | of Dexterity | 1 | 48 | — | 40 | 4 | +(7 to 10)% Bonus to Dexterity |
 | of Maiming |  | 50 | — | 42 | 1 | +(8 to 14) to Maximum Damage to Attacks |
 | of Maiming | 1 | 50 | — | 42 | 1 | +(5 to 6) to Maximum Damage to Attacks |
+
+#### Group 15（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Maiming |  | 53 | — | 45 | 1 | +(4 to 7) to Maximum Damage to Attacks |
 | of Maiming | 1 | 53 | — | 45 | 1 | +(3 to 4) to Maximum Damage to Attacks |
 | of Evisceration | 1 | 54 | — | 54 | 18 | +(56 to 80) to Maximum Damage to Attacks |
@@ -578,7 +773,9 @@
 | of Strength | 1 | 80 | — | 65 | 2 | +(14 to 16)% Bonus to Strength |
 | of Energy | 1 | 80 | — | 65 | 2 | +(20 to 33)% Bonus to Energy |
 
-### Group 16（7 档 · 19 个部位 · Armor + Other）
+### Group 16
+
+> 标题补充：7 档 · 19 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -592,7 +789,9 @@
 | of Venom | 1 | 58 | — | 45 | 8 | +2048 to Minimum Poison Damage to Attacks<br>+4096 to Maximum Poison Damage to Attacks |
 | of Pestilence | 1 | 85 | — | 54 | 4 | +3840 to Minimum Poison Damage to Attacks<br>+6144 to Maximum Poison Damage to Attacks |
 
-### Group 17（6 档 · 19 个部位 · Armor + Other）
+### Group 17
+
+> 标题补充：6 档 · 19 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -605,7 +804,9 @@
 | of Daring | 1 | 80 | — | 55 | 5 | +(25 to 40) to Dexterity |
 | of the Snowman | 1 | 85 | — | 65 | 5 | Cannot Be Frozen |
 
-### Group 18（17 档 · 22 个部位 · Armor + Other）
+### Group 18
+
+> 标题补充：17 档 · 22 个部位 · Armor + Other
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Crossbow Quiver Suffixes` / `Gloves Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Small Charm Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -621,6 +822,11 @@
 | of Balance | 1 | 34 | — | 27 | 1 | +(10 to 15)% Faster Hit Recovery |
 | of Steadiness | 1 | 35 | — | 34 | 20 | +40% Faster Hit Recovery |
 | of All Attributes | 1 | 36 | 60 | 30 | 2 | +(1 to 2)% Bonus to All Attributes |
+
+#### Group 18（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Balance | 1 | 37 | — | 30 | 1 | +(5 to 10)% Faster Hit Recovery |
 | of Truth | 1 | 44 | — | 36 | 10 | +15% Faster Hit Recovery |
 | of All Attributes | 1 | 48 | 80 | 40 | 2 | +(3 to 4)% Bonus to All Attributes |
@@ -629,7 +835,9 @@
 | of Truth | 1 | 65 | — | 49 | 10 | +30% Faster Hit Recovery |
 | of All Attributes | 1 | 80 | — | 65 | 1 | +(7 to 10)% Bonus to All Attributes |
 
-### Group 19（16 档 · 8 个部位 · Armor + Other）
+### Group 19
+
+> 标题补充：16 档 · 8 个部位 · Armor + Other
 
 适用部位：`Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Crossbow Quiver Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -645,6 +853,11 @@
 | of Regeneration | 1 | 36 | 60 | 30 | 4 | Replenish Life +(101 to 250) |
 | of Speed | 1 | 37 | — | 29 | 20 | +30% Faster Run/Walk |
 | of Honor | 1 | 47 | — | 35 | 10 | Replenish Life +(100 to 250) |
+
+#### Group 19（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Regeneration | 1 | 48 | 80 | 40 | 4 | Replenish Life +(251 to 400) |
 | of Acceleration |  | 51 | — | 43 | 20 | +40% Faster Run/Walk |
 | of Regeneration | 1 | 60 | — | 50 | 4 | Replenish Life +(401 to 700) |
@@ -652,7 +865,9 @@
 | of Regeneration | 1 | 80 | — | 65 | 2 | Replenish Life +(701 to 1000) |
 | of Honor | 1 | 80 | — | 50 | 5 | Replenish Life +(251 to 500) |
 
-### Group 20（11 档 · 23 个部位 · Armor + Other + Weapons）
+### Group 20
+
+> 标题补充：11 档 · 23 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Crossbow Quiver Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -668,9 +883,16 @@
 | of Vitality | 1 | 59 | — | 45 | 20 | Replenish Life +(251 to 500) |
 | of Anima | 1 | 60 | — | 50 | 4 | Damage Reduced by (13 to 20) |
 | of Life Everlasting | 1 | 80 | — | 65 | 2 | Damage Reduced by (21 to 25) |
+
+#### Group 20（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Immortality | 1 | 80 | — | 61 | 10 | Replenish Life +(501 to 1000) |
 
-### Group 21（20 档 · 6 个部位 · Other）
+### Group 21
+
+> 标题补充：20 档 · 6 个部位 · Other
 
 适用部位：`Bow Quiver Suffixes` / `Crossbow Quiver Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -686,6 +908,11 @@
 | of Greed | 1 | 32 | 73 | 27 | 2 | +(11 to 20)% Extra Gold from Monsters |
 | of Greed | 1 | 34 | 76 | 30 | 2 | +(5 to 10)% Extra Gold from Monsters |
 | of Guarding | 1 | 36 | 60 | 30 | 4 | Magic Damage Reduced by (5 to 7) |
+
+#### Group 21（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Avarice | 1 | 45 | — | 35 | 10 | +(31 to 65)% Extra Gold from Monsters |
 | of Negation | 1 | 48 | 80 | 40 | 4 | Magic Damage Reduced by (8 to 12) |
 | of Nullifying | 1 | 60 | — | 50 | 4 | Magic Damage Reduced by (13 to 20) |
@@ -697,7 +924,9 @@
 | of Greed | 1 | 76 | — | 53 | 2 | +(11 to 15)% Extra Gold from Monsters |
 | of the Anti Mage | 1 | 80 | — | 65 | 2 | Magic Damage Reduced by (21 to 25) |
 
-### Group 22（21 档 · 11 个部位 · Armor + Other）
+### Group 22
+
+> 标题补充：21 档 · 11 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Crossbow Quiver Suffixes` / `Gloves Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Ring Suffixes` / `Small Charm Suffixes`
 
@@ -713,6 +942,11 @@
 | of Fortune | 1 | 32 | 73 | 27 | 2 | +(11 to 17)% Better Chance of Getting Magic Items |
 | of Fortune | 1 | 34 | 76 | 30 | 2 | +(6 to 8)% Better Chance of Getting Magic Items |
 | of Greed | 1 | 35 | — | 32 | 10 | +(61 to 150)% Extra Gold from Monsters |
+
+#### Group 22（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Greed | 1 | 35 | — | 32 | 20 | +(41 to 60)% Extra Gold from Monsters |
 | of the Leech | 1 | 48 | 80 | 40 | 2 | +(2 to 4)% Physical Damage Leeched as Life |
 | of Prosperity | 1 | 50 | — | 37 | 10 | +(25 to 50)% Better Chance of Getting Magic Items |
@@ -723,9 +957,16 @@
 | of Fortune | 1 | 73 | — | 50 | 2 | +(18 to 29)% Better Chance of Getting Magic Items |
 | of Fortune | 1 | 76 | — | 53 | 2 | +(9 to 14)% Better Chance of Getting Magic Items |
 | of Fortune |  | 76 | — | 53 | 2 | +(15 to 25)% Better Chance of Getting Magic Items |
+
+#### Group 22（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Lamprey | 1 | 80 | — | 65 | 1 | +(8 to 10)% Physical Damage Leeched as Life |
 
-### Group 23（14 档 · 8 个部位 · Armor + Other）
+### Group 23
+
+> 标题补充：14 档 · 8 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Crossbow Quiver Suffixes` / `Gloves Suffixes` / `Jewel Suffixes` / `Ring Suffixes`
 
@@ -741,12 +982,19 @@
 | of Knowledge | 1 | 50 | — | 33 | 10 | +(17 to 24) to Energy |
 | of Riches | 1 | 50 | 80 | 48 | 20 | +(21 to 40)% Extra Gold from Monsters<br>+(16 to 30)% Better Chance of Getting Magic Items |
 | of the Wraith | 1 | 60 | — | 50 | 2 | +(5 to 7)% Physical Damage Leeched as Mana |
+
+#### Group 23（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Riches | 1 | 65 | — | 58 | 20 | +(41 to 80)% Extra Gold from Monsters<br>+(31 to 50)% Better Chance of Getting Magic Items |
 | of the Vampire | 1 | 80 | — | 65 | 1 | +(8 to 10)% Physical Damage Leeched as Mana |
 | of Riches | 1 | 80 | — | 63 | 10 | +(81 to 150)% Extra Gold from Monsters<br>+(51 to 100)% Better Chance of Getting Magic Items |
 | of Knowledge | 1 | 80 | — | 55 | 5 | +(25 to 40) to Energy |
 
-### Group 24（33 档 · 54 个部位 · Armor + Other + Weapons）
+### Group 24
+
+> 标题补充：33 档 · 54 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Any Shield Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Auric Shields Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Bow Quiver Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Crossbow Quiver Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Helm Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Large Charm Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Paladin Sword Suffixes` / `Pelt Suffixes` / `Polearm Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Shuriken Suffixes` / `Small Charm Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -762,6 +1010,11 @@
 | of Life | 1 | 20 | 50 | 9 | 4 | +(14 to 20) to Life |
 | of Life | 1 | 25 | 55 | 12 | 5 | +(11 to 14) to Life |
 | of Substinence | 1 | 30 | 60 | 14 | 4 | +(21 to 25) to Life |
+
+#### Group 24（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Substinence | 1 | 32 | — | 24 | 3 | +(11 to 16) to Life |
 | of the Sky | 1 | 36 | 60 | 30 | 2 | +(5 to 10) to All Attributes |
 | of Substinence | 1 | 40 | — | 21 | 5 | +(15 to 18) to Life |
@@ -772,6 +1025,11 @@
 | of the Cheetah | 1 | 50 | — | 41 | 4 | +(10 to 25) to Maximum Damage to Attacks<br>+(3 to 10)% Bonus to Dexterity<br>Requirements +50% |
 | of Weight | 1 | 50 | — | 41 | 4 | +(10 to 25) to Maximum Damage to Attacks<br>+(3 to 10)% Bonus to Strength<br>Requirements +50% |
 | of Simplicity | 1 | 50 | 80 | 18 | 18 | Requirements -50% |
+
+#### Group 24（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Substinence | 1 | 50 | — | 32 | 4 | +(31 to 35) to Life |
 | of Substinence | 1 | 55 | — | 37 | 5 | +(19 to 26) to Life |
 | of Vita | 1 | 60 | — | 43 | 4 | +(36 to 40) to Life |
@@ -782,11 +1040,18 @@
 | of Vita |  | 70 | — | 55 | 4 | +(51 to 60) to Life |
 | of Alleviation | 1 | 80 | — | 25 | 18 | Requirements -75% |
 | of Infinity | 1 | 80 | — | 65 | 1 | +(6 to 20)% Bonus to Energy<br>+(41 to 80) to Energy<br>Requirements +50% |
+
+#### Group 24（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Ancients | 1 | 80 | — | 65 | 1 | +(26 to 40) to Maximum Damage to Attacks<br>+(6 to 20)% Bonus to Strength<br>Requirements +100% |
 | of the Elves | 1 | 80 | — | 65 | 1 | +(26 to 40) to Maximum Damage to Attacks<br>+(6 to 20)% Bonus to Dexterity<br>Requirements +100% |
 | of the Zodiac | 1 | 80 | — | 65 | 1 | +(26 to 35) to All Attributes |
 
-### Group 25（6 档 · 37 个部位 · Other + Weapons）
+### Group 25
+
+> 标题补充：6 档 · 37 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Quiver Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Quiver Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Wand Suffixes`
 
@@ -799,7 +1064,9 @@
 | of Burst of Speed | 1 | 80 | — | 65 | 1 | +30% Increased Attack Speed |
 | of the Bear | 1 | 85 | — | 63 | 2 | Knockback |
 
-### Group 26（13 档 · 21 个部位 · Armor + Other）
+### Group 26
+
+> 标题补充：13 档 · 21 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Quiver Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Crossbow Quiver Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -815,11 +1082,18 @@
 | of the Sun | 1 | 45 | — | 38 | 10 | +(10 to 15) to Light Radius |
 | of Alacrity | 1 | 48 | 80 | 40 | 2 | +10% Faster Run/Walk |
 | of Swiftness | 1 | 60 | — | 50 | 2 | +15% Faster Run/Walk |
+
+#### Group 26（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Spirit | 1 | 70 | — | 51 | 8 | +(36 to 50) to Life |
 | of the Sun | 1 | 75 | — | 60 | 5 | +(16 to 25) to Light Radius |
 | of Burst of Speed | 1 | 80 | — | 65 | 1 | +20% Faster Run/Walk |
 
-### Group 27（10 档 · 20 个部位 · Armor + Other + Weapons）
+### Group 27
+
+> 标题补充：10 档 · 20 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -836,7 +1110,9 @@
 | of the Whale | 1 | 65 | — | 55 | 12 | +(101 to 150) to Life |
 | of the Whale | 1 | 85 | — | 63 | 6 | +(151 to 250) to Life |
 
-### Group 28（6 档 · 40 个部位 · Armor + Other + Weapons）
+### Group 28
+
+> 标题补充：6 档 · 40 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Wand Suffixes`
 
@@ -849,7 +1125,9 @@
 | of the Wraith | 1 | 84 | — | 55 | 4 | +(2 to 3) Mana on Striking<br>+(3 to 5) Life on Striking |
 | of the Vampire | 1 | 96 | — | 60 | 2 | +(4 to 5) Mana on Striking<br>+(6 to 8) Life on Striking |
 
-### Group 30（20 档 · 53 个部位 · Armor + Other + Weapons）
+### Group 30
+
+> 标题补充：20 档 · 53 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Any Shield Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Auric Shields Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Belt Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Helm Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Large Charm Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Pelt Suffixes` / `Polearm Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Shuriken Suffixes` / `Small Charm Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -865,6 +1143,11 @@
 | of Strength | 1 | 14 | 50 | 10 | 5 | +(4 to 5) to Strength |
 | of the Ox | 1 | 26 | 42 | 19 | 18 | +(7 to 10) to Strength |
 | of Strength | 1 | 35 | — | 20 | 3 | +(16 to 20) to Strength |
+
+#### Group 30（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Strength | 1 | 35 | — | 20 | 5 | +(6 to 7) to Strength |
 | of Strength | 1 | 35 | — | 20 | 4 | +(11 to 13) to Strength |
 | of the Giant | 1 | 42 | 58 | 34 | 18 | +(11 to 15) to Strength |
@@ -876,7 +1159,9 @@
 | of Atlus | 1 | 80 | — | 63 | 18 | +(21 to 30) to Strength<br>+(6 to 13)% Bonus to Strength |
 | of Atlus | 1 | 85 | — | 63 | 9 | +(21 to 30) to Strength<br>+(14 to 20)% Bonus to Strength |
 
-### Group 31（26 档 · 27 个部位 · Armor + Other + Weapons）
+### Group 31
+
+> 标题补充：26 档 · 27 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Crossbow Suffixes` / `Gloves Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Small Charm Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -892,6 +1177,11 @@
 | of Dexterity | 1 | 14 | 50 | 10 | 5 | +(4 to 5) to Dexterity |
 | of Dexterity | 1 | 14 | 50 | 10 | 3 | +(11 to 15) to Dexterity |
 | of Virility | 1 | 24 | — | 18 | 10 | +(9 to 16) to Strength |
+
+#### Group 31（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Accuracy | 1 | 26 | 42 | 19 | 18 | +(7 to 10) to Dexterity |
 | of Dexterity | 1 | 35 | — | 20 | 3 | +(16 to 20) to Dexterity |
 | of Dexterity | 1 | 35 | — | 20 | 4 | +(11 to 13) to Dexterity |
@@ -902,6 +1192,11 @@
 | of Dexterity | 1 | 50 | — | 35 | 2 | +(21 to 30) to Dexterity |
 | of Virility | 1 | 50 | — | 33 | 10 | +(17 to 24) to Strength |
 | of Perfection | 1 | 58 | 71 | 50 | 18 | +(16 to 20) to Dexterity |
+
+#### Group 31（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Nirvana | 1 | 71 | — | 63 | 18 | +(21 to 30) to Dexterity |
 | of Enlightenment | 1 | 80 | — | 63 | 18 | +(21 to 30) to Energy<br>+(6 to 13)% Bonus to Energy |
 | of Nirvana | 1 | 80 | — | 63 | 18 | +(21 to 30) to Dexterity<br>+(6 to 13)% Bonus to Dexterity |
@@ -909,7 +1204,9 @@
 | of Nirvana | 1 | 85 | — | 63 | 9 | +(21 to 30) to Dexterity<br>+(14 to 20)% Bonus to Dexterity |
 | of Enlightenment | 1 | 85 | — | 63 | 9 | +(21 to 30) to Energy<br>+(14 to 20)% Bonus to Energy |
 
-### Group 32（14 档 · 13 个部位 · Armor + Other + Weapons）
+### Group 32
+
+> 标题补充：14 档 · 13 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Circlet Suffixes` / `Grand Charm Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Small Charm Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -925,12 +1222,19 @@
 | of the Werewolf | 1 | 54 | — | 45 | 1 | +0.5 to Strength (Based on Character Level) |
 | of Wizardry | 1 | 58 | 71 | 50 | 18 | +(16 to 20) to Energy |
 | of Enlightenment | 1 | 71 | — | 63 | 18 | +(21 to 30) to Energy |
+
+#### Group 32（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Werewolf |  | 72 | — | 60 | 2 | +0.625 to Strength (Based on Character Level) |
 | of the Hero | 1 | 92 | — | 55 | 1 | +(11 to 15) Cold Absorb<br>+(11 to 15) Lightning Absorb<br>+(11 to 15) Fire Absorb |
 | of the Hero | 1 | 92 | — | 55 | 1 | +(7 to 11) Cold Absorb<br>+(7 to 11) Lightning Absorb<br>+(7 to 11) Fire Absorb |
 | of the Hero | 1 | 92 | — | 55 | 1 | +(15 to 20) Cold Absorb<br>+(15 to 20) Lightning Absorb<br>+(15 to 20) Fire Absorb |
 
-### Group 33（25 档 · 20 个部位 · Armor + Other + Weapons）
+### Group 33
+
+> 标题补充：25 档 · 20 个部位 · Armor + Other + Weapons
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Small Charm Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -946,6 +1250,11 @@
 | of Shielding | 1 | 50 | 70 | 35 | 12 | +(1 to 2)% to Maximum Magic Resist<br>+(1 to 2)% to All Maximum Resists<br>All Resists +15 |
 | of the Wererat | 1 | 54 | — | 45 | 1 | +0.5 to Dexterity (Based on Character Level) |
 | of the Collector | 1 | 55 | — | 29 | 2 | +0.5% Extra Gold from Monsters (Based on Character Level) |
+
+#### Group 33（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Rogue | 1 | 55 | — | 29 | 2 | +0.5% Better Chance of Getting Magic Items (Based on Character Level) |
 | of the Collector | 1 | 65 | — | 48 | 2 | +0.25% Extra Gold from Monsters (Based on Character Level) |
 | of the Rogue | 1 | 65 | — | 48 | 2 | +0.25% Better Chance of Getting Magic Items (Based on Character Level) |
@@ -956,13 +1265,20 @@
 | of Shielding | 1 | 80 | — | 60 | 6 | +(2 to 4)% to Maximum Magic Resist<br>+(2 to 4)% to All Maximum Resists<br>All Resists +25 |
 | of the Rogue | 1 | 85 | — | 48 | 1 | +0.375% Better Chance of Getting Magic Items (Based on Character Level) |
 | of the Collector | 1 | 85 | — | 44 | 1 | +0.625% Extra Gold from Monsters (Based on Character Level) |
+
+#### Group 33（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Rogue | 1 | 85 | — | 46 | 1 | +0.5% Better Chance of Getting Magic Items (Based on Character Level) |
 | of the Rogue | 1 | 85 | — | 44 | 1 | +0.625% Better Chance of Getting Magic Items (Based on Character Level) |
 | of the Collector | 1 | 85 | — | 46 | 1 | +0.5% Extra Gold from Monsters (Based on Character Level) |
 | of the Collector | 1 | 85 | — | 48 | 1 | +0.375% Extra Gold from Monsters (Based on Character Level) |
 | of Shielding | 1 | 90 | — | 65 | 3 | +(3 to 5)% to Maximum Magic Resist<br>+(3 to 5)% to All Maximum Resists<br>All Resists +35 |
 
-### Group 34（13 档 · 51 个部位 · Armor + Other + Weapons）
+### Group 34
+
+> 标题补充：13 档 · 51 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Any Shield Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Auric Shields Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Belt Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Grand Charm Suffixes` / `Grimoire Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Helm Suffixes` / `Javelin Suffixes` / `Jewel Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Large Charm Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Pelt Suffixes` / `Polearm Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Small Charm Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -978,11 +1294,18 @@
 | of the Werebear | 1 | 36 | — | 30 | 2 | +0.375 to Vitality (Based on Character Level) |
 | of the Werebear | 1 | 54 | — | 45 | 1 | +0.5 to Vitality (Based on Character Level) |
 | of the Valiant | 1 | 70 | — | 60 | 1 | +(7 to 15)% Chance of Crushing Blow |
+
+#### Group 34（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Werebear |  | 72 | — | 60 | 2 | +0.625 to Vitality (Based on Character Level) |
 | of the Valiant | 1 | 75 | — | 60 | 1 | +(5 to 10)% Chance of Crushing Blow |
 | of the Valiant | 1 | 86 | — | 60 | 1 | +(4 to 6)% Chance of Crushing Blow |
 
-### Group 35（13 档 · 11 个部位 · Armor + Other）
+### Group 35
+
+> 标题补充：13 档 · 11 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Small Charm Suffixes`
 
@@ -998,11 +1321,18 @@
 | of the Weretiger | 1 | 54 | — | 45 | 1 | +0.5 to Energy (Based on Character Level) |
 | of the Wicked | 1 | 70 | — | 60 | 1 | +(7 to 15)% Deadly Strike |
 | of the Weretiger |  | 72 | — | 60 | 2 | +0.625 to Energy (Based on Character Level) |
+
+#### Group 35（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Wicked | 1 | 75 | — | 60 | 1 | +(5 to 10)% Deadly Strike |
 | of the Wicked | 1 | 86 | — | 60 | 1 | +(4 to 6)% Deadly Strike |
 | of the Kraken | 1 | 90 | — | 55 | 2 | +1.5 to Life (Based on Character Level) |
 
-### Group 36（15 档 · 6 个部位 · Armor + Other）
+### Group 36
+
+> 标题补充：15 档 · 6 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Circlet Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -1018,13 +1348,20 @@
 | of the Angel | 1 | 40 | — | 27 | 2 | +0.5 to Life (Based on Character Level) |
 | of the Angel | 1 | 45 | — | 32 | 2 | +0.375 to Life (Based on Character Level) |
 | of the Angel | 1 | 50 | — | 33 | 1 | +0.625 to Life (Based on Character Level) |
+
+#### Group 36（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Angel |  | 60 | — | 43 | 1 | +0.5 to Life (Based on Character Level) |
 | of the Angel |  | 60 | — | 40 | 1 | +0.75 to Life (Based on Character Level) |
 | of the Angel |  | 64 | — | 46 | 1 | +0.25 to Life (Based on Character Level) |
 | of Shielding |  | 70 | — | 50 | 1 | +(1 to 2)% to Maximum Magic Resist<br>+(1 to 2)% to All Maximum Resists<br>All Resists +(15 to 30) |
 | of Memory | 1 | 90 | — | 55 | 2 | +1.5 to Mana (Based on Character Level) |
 
-### Group 37（37 档 · 6 个部位 · Armor + Other）
+### Group 37
+
+> 标题补充：37 档 · 6 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Circlet Suffixes` / `Grand Charm Suffixes` / `Jewel Suffixes` / `Large Charm Suffixes` / `Small Charm Suffixes`
 
@@ -1040,6 +1377,11 @@
 | of Emphasis | 1 | 64 | — | 42 | 4 | +(3 to 5)% to Fire Spell Damage |
 | of Emphasis | 1 | 64 | — | 42 | 4 | +(3 to 5)% to Poison Spell Damage |
 | of Emphasis | 1 | 64 | — | 42 | 4 | +(3 to 5)% to Lightning Spell Damage |
+
+#### Group 37（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Command | 1 | 64 | — | 42 | 4 | +(2 to 4)% to Summon Damage |
 | of Emphasis | 1 | 64 | — | 42 | 4 | +(3 to 5)% to Magic Spell Damage |
 | of Emphasis | 1 | 64 | — | 42 | 4 | +(3 to 5)% to Cold Spell Damage |
@@ -1050,6 +1392,11 @@
 | of Sentence | 1 | 72 | — | 48 | 4 | -(2 to 3)% to Enemy Lightning Resist |
 | of Sentence | 1 | 72 | — | 48 | 4 | -(1 to 2)% to Enemy Magic Resist |
 | of Sentence | 1 | 72 | — | 48 | 4 | -(2 to 3)% to Enemy Fire Resist |
+
+#### Group 37（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Lurker | 1 | 80 | — | 50 | 1 | Replenish Life +(151 to 250) |
 | of Command | 1 | 80 | — | 55 | 2 | +(5 to 8)% to Summon Damage |
 | of Emphasis | 1 | 80 | — | 55 | 2 | +(6 to 10)% to Lightning Spell Damage |
@@ -1060,6 +1407,11 @@
 | of Emphasis | 1 | 80 | — | 55 | 2 | +(6 to 10)% to Cold Spell Damage |
 | of Emphasis | 1 | 80 | — | 55 | 2 | +(6 to 10)% to Fire Spell Damage |
 | of Emphasis | 1 | 80 | — | 55 | 2 | +(6 to 10)% to Magic Spell Damage |
+
+#### Group 37（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Sentence | 1 | 85 | — | 60 | 2 | -(4 to 6)% to Enemy Fire Resist |
 | of Sentence | 1 | 85 | — | 60 | 2 | -(4 to 6)% to Enemy Poison Resist |
 | of Sentence | 1 | 85 | — | 60 | 2 | -(4 to 6)% to Enemy Lightning Resist |
@@ -1068,7 +1420,9 @@
 | of Sentence | 1 | 85 | — | 60 | 2 | -(2 to 3)% to Enemy Magic Resist |
 | of the Elephant | 1 | 90 | — | 55 | 2 | +0.75 to Life (Based on Character Level)<br>+0.75 to Mana (Based on Character Level) |
 
-### Group 38（10 档 · 8 个部位 · Armor + Other）
+### Group 38
+
+> 标题补充：10 档 · 8 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Small Charm Suffixes`
 
@@ -1085,7 +1439,9 @@
 | of Legion | 1 | 85 | — | 60 | 1 | +(1 to 2)% to Summon Damage |
 | of Power | 1 | 90 | — | 55 | 2 | +1 to Strength (Based on Character Level) |
 
-### Group 39（2 档 · 2 个部位 · Armor + Other）
+### Group 39
+
+> 标题补充：2 档 · 2 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Circlet Suffixes`
 
@@ -1094,7 +1450,9 @@
 | of Grace | 1 | 37 | 90 | 1 | 12 | +0.5 to Dexterity (Based on Character Level) |
 | of Grace | 1 | 90 | — | 55 | 2 | +1 to Dexterity (Based on Character Level) |
 
-### Group 40（2 档 · 2 个部位 · Armor + Other）
+### Group 40
+
+> 标题补充：2 档 · 2 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Circlet Suffixes`
 
@@ -1103,7 +1461,9 @@
 | of Grace and Power | 1 | 37 | 90 | 1 | 12 | +0.25 to Strength (Based on Character Level)<br>+0.25 to Dexterity (Based on Character Level) |
 | of Grace and Power | 1 | 90 | — | 55 | 2 | +0.5 to Strength (Based on Character Level)<br>+0.5 to Dexterity (Based on Character Level) |
 
-### Group 41（2 档 · 15 个部位 · Armor + Other）
+### Group 41
+
+> 标题补充：2 档 · 15 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -1112,7 +1472,9 @@
 | of the Yeti | 1 | 25 | 90 | 1 | 12 | Cold Resist +0.5% (Based on Character Level) |
 | of the Yeti | 1 | 90 | — | 55 | 2 | Cold Resist +1% (Based on Character Level) |
 
-### Group 42（6 档 · 18 个部位 · Armor + Other）
+### Group 42
+
+> 标题补充：6 档 · 18 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -1125,7 +1487,9 @@
 | of the Zodiac | 1 | 86 | — | 64 | 2 | +(31 to 40) to All Attributes |
 | of the Phoenix | 1 | 90 | — | 55 | 2 | Fire Resist +1% (Based on Character Level) |
 
-### Group 43（2 档 · 15 个部位 · Armor + Other）
+### Group 43
+
+> 标题补充：2 档 · 15 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -1134,7 +1498,9 @@
 | of the Efreeti | 1 | 25 | 90 | 1 | 12 | Lightning Resist +0.5% (Based on Character Level) |
 | of the Efreeti | 1 | 90 | — | 55 | 2 | Lightning Resist +1% (Based on Character Level) |
 
-### Group 44（2 档 · 15 个部位 · Armor + Other）
+### Group 44
+
+> 标题补充：2 档 · 15 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -1143,7 +1509,9 @@
 | of the Cobra | 1 | 25 | 90 | 1 | 12 | Poison Resist +0.5% (Based on Character Level) |
 | of the Cobra | 1 | 90 | — | 55 | 2 | Poison Resist +1% (Based on Character Level) |
 
-### Group 45（2 档 · 15 个部位 · Armor + Other）
+### Group 45
+
+> 标题补充：2 档 · 15 个部位 · Armor + Other
 
 适用部位：`Amulet Suffixes` / `Any Shield Suffixes` / `Auric Shields Suffixes` / `Body Armor Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Voodoo Heads Suffixes`
 
@@ -1152,7 +1520,9 @@
 | of the Elements | 1 | 50 | 90 | 1 | 12 | Cold Resist +0.25% (Based on Character Level)<br>Lightning Resist +0.25% (Based on Character Level)<br>Fire Resist +0.25% (Based on Character Level) |
 | of the Elements | 1 | 90 | — | 55 | 2 | Cold Resist +0.5% (Based on Character Level)<br>Lightning Resist +0.5% (Based on Character Level)<br>Fire Resist +0.5% (Based on Character Level) |
 
-### Group 46（6 档 · 33 个部位 · Weapons）
+### Group 46
+
+> 标题补充：6 档 · 33 个部位 · Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -1165,7 +1535,9 @@
 | of Exorcism | 1 | 80 | — | 65 | 1 | Attacks Ignore All Resists of Demons<br>+(301 to 350)% Damage to Demons<br>+(400 to 500) to Attack Rating against Demons |
 | of Righteousness | 1 | 80 | — | 65 | 1 | Attacks Ignore All Resists of the Undead<br>+(301 to 350)% Damage to Undead<br>+(400 to 500) to Attack Rating against Undead |
 
-### Group 47（1 档 · 33 个部位 · Weapons）
+### Group 47
+
+> 标题补充：1 档 · 33 个部位 · Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -1173,7 +1545,9 @@
 |---|---|---|---|---|---|---|
 | of the Arctic | 1 | 90 | — | 75 | 14 | Freezes target +1<br>Cannot Be Frozen |
 
-### Group 48（387 档 · 39 个部位 · Armor + Other + Weapons）
+### Group 48
+
+> 标题补充：387 档 · 39 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Wand Suffixes`
 
@@ -1189,6 +1563,11 @@
 | of Axes | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Lightning Enhanced Axe on Striking |
 | of Arrows | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Fire Enhanced Arrow on Striking |
 | of Arrows | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Poison Enhanced Arrow on Striking |
+
+#### Group 48（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Zeal | 1 | 12 | 36 | 10 | 1 | 25% Chance to Cast Level 5 Zeal on Melee Attack |
 | of Volcano | 1 | 12 | 36 | 10 | 1 | 20% Chance to Cast Level 15 Volcano on Melee Attack |
 | of Miasma Bolt | 1 | 12 | 36 | 10 | 1 | 25% Chance to Cast Level 15 Miasma Bolt on Melee Attack |
@@ -1199,6 +1578,11 @@
 | of Frozen Orb | 1 | 12 | 36 | 10 | 1 | 20% Chance to Cast Level 15 Orb of Winter on Melee Attack |
 | of Axes | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Fire Enhanced Axe on Striking |
 | of Fend | 1 | 12 | 36 | 10 | 1 | 25% Chance to Cast Level 5 Fend on Melee Attack |
+
+#### Group 48（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Miasma Chains | 1 | 12 | 36 | 10 | 1 | 25% Chance to Cast Level 15 Miasma Chain on Melee Attack |
 | of Miasma Bolt | 1 | 12 | 36 | 10 | 1 | 5% Chance to Cast Level 15 Miasma Bolt on Casting a Skill |
 | of Thunder Strike | 1 | 12 | 36 | 10 | 1 | 25% Chance to Cast Level 5 Thunder Strike on Melee Attack |
@@ -1209,6 +1593,11 @@
 | of Damage Amplification | 1 | 12 | 36 | 10 | 2 | 3% Chance to Cast Level 10 Amplify Damage on Striking |
 | of Crucify | 1 | 12 | 36 | 10 | 2 | 33% Chance to Cast Level 15 Crucify when you Kill an Enemy |
 | of Arrows | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Magic Enhanced Arrow on Striking |
+
+#### Group 48（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Crucify | 1 | 12 | 36 | 10 | 1 | 25% Chance to Cast Level 5 Crucify on Melee Attack |
 | of Axes | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Cold Enhanced Axe on Striking |
 | of Axes | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Magic Enhanced Axe on Striking |
@@ -1219,6 +1608,11 @@
 | of Spike Nova | 1 | 12 | 36 | 10 | 2 | 3% Chance to Cast Level 5 Spike Nova when you Kill an Enemy |
 | of Monsoon | 1 | 12 | 36 | 10 | 1 | 20% Chance to Cast Level 15 Monsoon on Melee Attack |
 | of Arrows | 1 | 12 | 36 | 10 | 2 | 10% Chance to Cast Level 10 Cold Enhanced Arrow on Striking |
+
+#### Group 48（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Cold Blast | 1 | 12 | 36 | 10 | 2 | 4% Chance to Cast Level 15 Cold Blast on Striking |
 | of Bone Wave | 1 | 12 | 36 | 10 | 1 | 5% Chance to Cast Level 15 Bone Wave on Casting a Skill |
 | of Flame Wave | 1 | 12 | 36 | 10 | 1 | 5% Chance to Cast Level 15 Flame Wave on Casting a Skill |
@@ -1229,6 +1623,11 @@
 | of Pierce Flesh and Bone | 1 | 20 | 80 | 15 | 2 | 3% Chance to Cast Level 10 Pierce Flesh & Bone on Striking |
 | of Branding | 1 | 20 | 80 | 12 | 2 | 4% Chance to Cast Level 1 Cold Brand on Striking |
 | of Branding | 1 | 20 | 80 | 12 | 2 | 4% Chance to Cast Level 1 Lightning Brand on Striking |
+
+#### Group 48（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Damage Amplification | 1 | 20 | 80 | 15 | 2 | 3% Chance to Cast Level 10 Amplify Damage on Striking |
 | of Lower Resist | 1 | 20 | 80 | 15 | 2 | 3% Chance to Cast Level 10 Lower Resist on Striking |
 | of Branding | 1 | 20 | 80 | 12 | 2 | 4% Chance to Cast Level 1 Magic Brand on Striking |
@@ -1239,6 +1638,11 @@
 | of Bone Spear | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 25 Bone Spear on Melee Attack |
 | of Cold Blast | 1 | 24 | 48 | 20 | 2 | 4% Chance to Cast Level 25 Cold Blast on Striking |
 | of Conflagrate | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Conflagrate on Melee Attack |
+
+#### Group 48（表7）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Storm Nexus | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Storm Nexus on Casting a Skill |
 | of Fire Claws | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Fire Claws on Melee Attack |
 | of Orb of Winter | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Orb of Winter on Casting a Skill |
@@ -1249,6 +1653,11 @@
 | of Volcano | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Volcano on Melee Attack |
 | of Zeal | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Zeal on Melee Attack |
 | of Fanatic Swing | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 25 Fanatic Swing on Melee Attack |
+
+#### Group 48（表8）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Frozen Orb | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Orb of Winter on Melee Attack |
 | of Axes | 1 | 24 | 48 | 20 | 2 | 12% Chance to Cast Level 15 Poison Enhanced Axe on Striking |
 | of Lower Resistance | 1 | 24 | 48 | 20 | 2 | 3% Chance to Cast Level 20 Lower Resist on Striking |
@@ -1259,6 +1668,11 @@
 | of Conflagrate | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Conflagrate on Casting a Skill |
 | of Miasma Chains | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 25 Miasma Chain on Melee Attack |
 | of Miasma Bolt | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 25 Miasma Bolt on Melee Attack |
+
+#### Group 48（表9）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Axes | 1 | 24 | 48 | 20 | 2 | 8% Chance to Cast Level 10 Thrown Axe on Striking |
 | of Permafrost | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Permafrost on Melee Attack |
 | of Monsoon | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Monsoon on Melee Attack |
@@ -1269,6 +1683,11 @@
 | of Miasma Chains | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Miasma Chain on Casting a Skill |
 | of Permafrost | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Permafrost on Casting a Skill |
 | of Miasma Bolt | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Miasma Bolt on Casting a Skill |
+
+#### Group 48（表10）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Reap Souls | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Reap Souls on Melee Attack |
 | of Ice Fangs | 1 | 24 | 48 | 20 | 2 | 4% Chance to Cast Level 25 Ice Fangs on Striking |
 | of Cataclysm | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Cataclysm on Melee Attack |
@@ -1279,6 +1698,11 @@
 | of Overwhelm | 1 | 24 | 48 | 20 | 2 | 17% Chance to Cast Level 25 Overwhelm when you Kill an Enemy |
 | of Bone Wave | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 25 Bone Wave on Melee Attack |
 | of Axes | 1 | 24 | 48 | 20 | 2 | 12% Chance to Cast Level 15 Fire Enhanced Axe on Striking |
+
+#### Group 48（表11）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Stun | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Stun on Melee Attack |
 | of Shockwave | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Shock Wave on Melee Attack |
 | of Rain of Fire | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Rain of Fire on Casting a Skill |
@@ -1289,6 +1713,11 @@
 | of Rain of Fire | 1 | 24 | 48 | 20 | 1 | 20% Chance to Cast Level 25 Rain of Fire on Melee Attack |
 | of Axes | 1 | 24 | 48 | 20 | 2 | 12% Chance to Cast Level 15 Magic Enhanced Axe on Striking |
 | of Crucify | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Crucify on Melee Attack |
+
+#### Group 48（表12）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Concentrate | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Concentrate on Melee Attack |
 | of Hellfire Lance | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Hellfire Lance on Casting a Skill |
 | of Bone Wave | 1 | 24 | 48 | 20 | 1 | 5% Chance to Cast Level 25 Bone Wave on Casting a Skill |
@@ -1299,6 +1728,11 @@
 | of Spike Nova | 1 | 24 | 48 | 20 | 2 | 6% Chance to Cast Level 10 Spike Nova when you Kill an Enemy |
 | of Arrows | 1 | 24 | 48 | 20 | 2 | 12% Chance to Cast Level 15 Lightning Enhanced Arrow on Striking |
 | of Dance of Death | 1 | 24 | 48 | 20 | 1 | 25% Chance to Cast Level 15 Dance of Death on Melee Attack |
+
+#### Group 48（表13）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Arrows | 1 | 24 | 48 | 20 | 2 | 12% Chance to Cast Level 15 Arrow on Striking |
 | of Lower Resistance | 1 | 36 | — | 30 | 2 | 3% Chance to Cast Level 30 Lower Resist on Striking |
 | of Concentrate | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Concentrate on Melee Attack |
@@ -1309,6 +1743,11 @@
 | of Bone Spirit | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 35 Bone Spirit on Melee Attack |
 | of Poison Weapon | 1 | 36 | 60 | 30 | 1 | 15% Chance to Cast Level 15 Poison Weapon on Melee Attack |
 | of Overwhelm | 1 | 36 | 60 | 30 | 2 | 17% Chance to Cast Level 30 Overwhelm when you Kill an Enemy |
+
+#### Group 48（表14）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Permafrost | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Permafrost on Casting a Skill |
 | of Fanatic Swing | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 35 Fanatic Swing on Melee Attack |
 | of Shockwave | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Shock Wave on Melee Attack |
@@ -1319,6 +1758,11 @@
 | of Dragon Blade | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Dragon Blade on Melee Attack |
 | of Monsoon | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Monsoon on Casting a Skill |
 | of Spearstorm | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Spearstorm on Melee Attack |
+
+#### Group 48（表15）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Flame Wave | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 35 Flame Wave on Melee Attack |
 | of Miasma Bolt | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Miasma Bolt on Casting a Skill |
 | of Zeal | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Zeal on Melee Attack |
@@ -1329,6 +1773,11 @@
 | of Crucify | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Crucify on Melee Attack |
 | of Apocalypse | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Apocalypse on Casting a Skill |
 | of Bone Spear | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 35 Bone Spear on Melee Attack |
+
+#### Group 48（表16）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Pierce Flesh and Bone | 1 | 36 | — | 30 | 2 | 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking |
 | of Hells Gate | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Hell's Gate on Casting a Skill |
 | of Overwhelm | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Overwhelm on Melee Attack |
@@ -1339,6 +1788,11 @@
 | of Fury | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Fury on Melee Attack |
 | of Spike Nova | 1 | 36 | 60 | 30 | 2 | 9% Chance to Cast Level 15 Spike Nova when you Kill an Enemy |
 | of Orb of Winter | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Orb of Winter on Casting a Skill |
+
+#### Group 48（表17）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Axes | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Fire Enhanced Axe on Striking |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Lightning Enhanced Arrow on Striking |
 | of Cataclysm | 1 | 36 | 60 | 30 | 1 | 20% Chance to Cast Level 35 Cataclysm on Melee Attack |
@@ -1349,6 +1803,11 @@
 | of Seeking Flames | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Seeking Flames on Casting a Skill |
 | of Apocalypse | 1 | 36 | 60 | 30 | 1 | 20% Chance to Cast Level 35 Apocalypse on Melee Attack |
 | of Ice Fangs | 1 | 36 | 60 | 30 | 2 | 4% Chance to Cast Level 35 Ice Fangs on Striking |
+
+#### Group 48（表18）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Rain of Fire | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Rain of Fire on Casting a Skill |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Poison Enhanced Arrow on Striking |
 | of Abyss | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Abyss on Casting a Skill |
@@ -1359,6 +1818,11 @@
 | of Axes | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Magic Enhanced Axe on Striking |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Magic Enhanced Arrow on Striking |
 | of Axes | 1 | 36 | 60 | 30 | 2 | 12% Chance to Cast Level 15 Thrown Axe on Striking |
+
+#### Group 48（表19）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Axes | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Lightning Enhanced Axe on Striking |
 | of Storm Nexus | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Storm Nexus on Casting a Skill |
 | of Arrows | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Cold Enhanced Arrow on Striking |
@@ -1369,6 +1833,11 @@
 | of Crucify | 1 | 36 | 60 | 30 | 2 | 33% Chance to Cast Level 30 Crucify when you Kill an Enemy |
 | of Judgement | 1 | 36 | 60 | 30 | 2 | 15% Chance to Cast Level 30 Judgement when you Kill an Enemy |
 | of Reap Souls | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Reap Souls on Melee Attack |
+
+#### Group 48（表20）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Axes | 1 | 36 | 60 | 30 | 2 | 14% Chance to Cast Level 20 Cold Enhanced Axe on Striking |
 | of Hellfire Lance | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 35 Hellfire Lance on Melee Attack |
 | of Miasma Chains | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 35 Miasma Chain on Melee Attack |
@@ -1379,6 +1848,11 @@
 | of Bone Spear | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Bone Spear on Casting a Skill |
 | of Conflagrate | 1 | 36 | 60 | 30 | 1 | 5% Chance to Cast Level 35 Conflagrate on Casting a Skill |
 | of Rain of Fire | 1 | 36 | 60 | 30 | 1 | 20% Chance to Cast Level 35 Rain of Fire on Melee Attack |
+
+#### Group 48（表21）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Fire Claws | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Fire Claws on Melee Attack |
 | of Berserk | 1 | 36 | 60 | 30 | 1 | 25% Chance to Cast Level 25 Berserk on Melee Attack |
 | of Branding | 1 | 40 | — | 25 | 2 | 6% Chance to Cast Level 10 Magic Brand on Striking |
@@ -1389,6 +1863,11 @@
 | of Flame Wave | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 45 Flame Wave on Melee Attack |
 | of Arrows | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Arrow on Striking |
 | of Charged Claws | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Charged Claws on Melee Attack |
+
+#### Group 48（表22）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Shockwave | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Shock Wave on Melee Attack |
 | of Axes | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Poison Enhanced Axe on Striking |
 | of Abyss | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Abyss on Casting a Skill |
@@ -1399,6 +1878,11 @@
 | of Bone Spear | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 45 Bone Spear on Melee Attack |
 | of Bone Spirit | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Bone Spirit on Casting a Skill |
 | of Monsoon | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Monsoon on Casting a Skill |
+
+#### Group 48（表23）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Arrows | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Poison Enhanced Arrow on Striking |
 | of Concentrate | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Concentrate on Melee Attack |
 | of Axes | 1 | 48 | — | 40 | 2 | 17% Chance to Cast Level 25 Fire Enhanced Axe on Striking |
@@ -1409,6 +1893,11 @@
 | of Overwhelm | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Overwhelm on Melee Attack |
 | of Axes | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Magic Enhanced Axe on Striking |
 | of Cataclysm | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Cataclysm on Casting a Skill |
+
+#### Group 48（表24）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Flame Wave | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Flame Wave on Casting a Skill |
 | of Reap Souls | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Reap Souls on Melee Attack |
 | of Thunder Strike | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Thunder Strike on Melee Attack |
@@ -1419,6 +1908,11 @@
 | of Rain of Fire | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Rain of Fire on Casting a Skill |
 | of Overwhelm | 1 | 48 | — | 40 | 2 | 17% Chance to Cast Level 40 Overwhelm when you Kill an Enemy |
 | of Abyss | 1 | 48 | 80 | 40 | 1 | 20% Chance to Cast Level 45 Abyss on Melee Attack |
+
+#### Group 48（表25）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Dragon Blade | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Dragon Blade on Melee Attack |
 | of Permafrost | 1 | 48 | 80 | 40 | 1 | 20% Chance to Cast Level 45 Permafrost on Melee Attack |
 | of Fanatic Swing | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 45 Fanatic Swing on Melee Attack |
@@ -1429,6 +1923,11 @@
 | of Bone Spear | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Bone Spear on Casting a Skill |
 | of Cold Wave | 1 | 48 | 80 | 40 | 2 | 4% Chance to Cast Level 45 Cold Wave on Striking |
 | of Dance of Death | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Dance of Death on Melee Attack |
+
+#### Group 48（表26）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Fire Claws | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Fire Claws on Melee Attack |
 | of Seeking Flames | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Seeking Flames on Casting a Skill |
 | of Arrows | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Cold Enhanced Arrow on Striking |
@@ -1439,6 +1938,11 @@
 | of Axes | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Cold Enhanced Axe on Striking |
 | of Pierce Flesh and Bone | 1 | 48 | — | 40 | 2 | 3% Chance to Cast Level 40 Pierce Flesh & Bone on Striking |
 | of Arrows | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Lightning Enhanced Arrow on Striking |
+
+#### Group 48（表27）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Vengeance | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Vengeance on Melee Attack |
 | of Crucify | 1 | 48 | — | 40 | 2 | 33% Chance to Cast Level 40 Crucify when you Kill an Enemy |
 | of Miasma Bolt | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Miasma Bolt on Casting a Skill |
@@ -1449,6 +1953,11 @@
 | of Freezing Claws | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Freezing Claws on Melee Attack |
 | of Hellfire Lance | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Hellfire Lance on Casting a Skill |
 | of Arrows | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Magic Enhanced Arrow on Striking |
+
+#### Group 48（表28）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Cataclysm | 1 | 48 | 80 | 40 | 1 | 20% Chance to Cast Level 45 Cataclysm on Melee Attack |
 | of Stun | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 40 Stun on Melee Attack |
 | of Storm Nexus | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Storm Nexus on Casting a Skill |
@@ -1459,6 +1968,11 @@
 | of Conflagrate | 1 | 48 | 80 | 40 | 1 | 5% Chance to Cast Level 45 Conflagrate on Casting a Skill |
 | of Conflagrate | 1 | 48 | 80 | 40 | 1 | 20% Chance to Cast Level 45 Conflagrate on Melee Attack |
 | of Hellfire Lance | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 45 Hellfire Lance on Melee Attack |
+
+#### Group 48（表29）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Miasma Bolt | 1 | 48 | 80 | 40 | 1 | 25% Chance to Cast Level 45 Miasma Bolt on Melee Attack |
 | of Storm Nexus | 1 | 48 | 80 | 40 | 1 | 20% Chance to Cast Level 45 Storm Nexus on Melee Attack |
 | of Judgement | 1 | 48 | 80 | 40 | 1 | 12% Chance to Cast Level 40 Judgement on Melee Attack |
@@ -1469,6 +1983,11 @@
 | of Arrows | 1 | 48 | — | 40 | 2 | 16% Chance to Cast Level 25 Fire Enhanced Arrow on Striking |
 | of Damage Amplification | 1 | 60 | — | 40 | 2 | 3% Chance to Cast Level 30 Amplify Damage on Striking |
 | of Overwhelm | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Overwhelm on Melee Attack |
+
+#### Group 48（表30）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Hells Gate | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Hell's Gate on Casting a Skill |
 | of Seeking Flames | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Seeking Flames on Melee Attack |
 | of Arrows | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 30 Fire Enhanced Arrow on Striking |
@@ -1479,6 +1998,11 @@
 | of Axes | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 30 Lightning Enhanced Axe on Striking |
 | of Poison Weapon | 1 | 60 | — | 50 | 1 | 15% Chance to Cast Level 25 Poison Weapon on Melee Attack |
 | of Monsoon | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Monsoon on Casting a Skill |
+
+#### Group 48（表31）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Ice Fangs | 1 | 60 | — | 50 | 2 | 4% Chance to Cast Level 60 Ice Fangs on Striking |
 | of Zeal | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Zeal on Melee Attack |
 | of Flame Wave | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Flame Wave on Casting a Skill |
@@ -1489,6 +2013,11 @@
 | of Arrows | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 30 Magic Enhanced Arrow on Striking |
 | of Flame Wave | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Flame Wave on Melee Attack |
 | of Storm Nexus | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Storm Nexus on Melee Attack |
+
+#### Group 48（表32）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Dragon Blade | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Dragon Blade on Melee Attack |
 | of Arrows | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 30 Arrow on Striking |
 | of Rain of Fire | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Rain of Fire on Melee Attack |
@@ -1499,6 +2028,11 @@
 | of Abyss | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Abyss on Casting a Skill |
 | of Pierce Flesh and Bone | 1 | 60 | — | 40 | 2 | 3% Chance to Cast Level 30 Pierce Flesh & Bone on Striking |
 | of Miasma Bolt | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Miasma Bolt on Melee Attack |
+
+#### Group 48（表33）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Crucify | 1 | 60 | — | 50 | 1 | 33% Chance to Cast Level 55 Crucify when you Kill an Enemy |
 | of Bone Spear | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Bone Spear on Casting a Skill |
 | of Bone Spirit | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Bone Spirit on Casting a Skill |
@@ -1509,6 +2043,11 @@
 | of Miasma Chains | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Miasma Chain on Melee Attack |
 | of Miasma Bolt | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Miasma Bolt on Casting a Skill |
 | of Damage Amplification | 1 | 60 | — | 50 | 1 | 3% Chance to Cast Level 50 Amplify Damage on Striking |
+
+#### Group 48（表34）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Rain of Fire | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Rain of Fire on Casting a Skill |
 | of Concentrate | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Concentrate on Melee Attack |
 | of Apocalypse | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Apocalypse on Melee Attack |
@@ -1519,6 +2058,11 @@
 | of Conflagrate | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Conflagrate on Casting a Skill |
 | of Permafrost | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Permafrost on Melee Attack |
 | of Storm Nexus | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Storm Nexus on Casting a Skill |
+
+#### Group 48（表35）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Spike Nova | 1 | 60 | — | 50 | 2 | 15% Chance to Cast Level 25 Spike Nova when you Kill an Enemy |
 | of Lower Resistance | 1 | 60 | — | 50 | 1 | 3% Chance to Cast Level 50 Lower Resist on Striking |
 | of Apocalypse | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Apocalypse on Casting a Skill |
@@ -1529,6 +2073,11 @@
 | of Bone Wave | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Bone Wave on Casting a Skill |
 | of Harpoon Ballista | 1 | 60 | — | 50 | 1 | 1% Chance to Cast Level 50 Harpoon Ballista on Striking |
 | of Frozen Orb | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Orb of Winter on Melee Attack |
+
+#### Group 48（表36）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Stun | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Stun on Melee Attack |
 | of Volcano | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Volcano on Casting a Skill |
 | of Pierce Flesh and Bone | 1 | 60 | — | 50 | 1 | 3% Chance to Cast Level 50 Pierce Flesh & Bone on Striking |
@@ -1539,6 +2088,11 @@
 | of Freezing Claws | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Freezing Claws on Melee Attack |
 | of Bone Spear | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Bone Spear on Melee Attack |
 | of Vengeance | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Vengeance on Melee Attack |
+
+#### Group 48（表37）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Hellfire Lance | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Hellfire Lance on Casting a Skill |
 | of Cataclysm | 1 | 60 | — | 50 | 1 | 5% Chance to Cast Level 60 Cataclysm on Casting a Skill |
 | of Volcano | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Volcano on Melee Attack |
@@ -1549,6 +2103,11 @@
 | of Hellfire Lance | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Hellfire Lance on Melee Attack |
 | of Fire Claws | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Fire Claws on Melee Attack |
 | of Axes | 1 | 60 | — | 50 | 2 | 20% Chance to Cast Level 25 Thrown Axe on Striking |
+
+#### Group 48（表38）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Charged Claws | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Charged Claws on Melee Attack |
 | of Thunder Strike | 1 | 60 | — | 50 | 1 | 25% Chance to Cast Level 60 Thunder Strike on Melee Attack |
 | of Monsoon | 1 | 60 | — | 50 | 1 | 20% Chance to Cast Level 60 Monsoon on Melee Attack |
@@ -1559,6 +2118,11 @@
 | of Branding | 1 | 70 | — | 47 | 2 | 8% Chance to Cast Level 25 Lightning Brand on Striking |
 | of Branding | 1 | 70 | — | 47 | 2 | 8% Chance to Cast Level 25 Fire Brand on Striking |
 | of Branding | 1 | 92 | — | 59 | 1 | 10% Chance to Cast Level 40 Cold Brand on Striking |
+
+#### Group 48（表39）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Branding | 1 | 92 | — | 59 | 1 | 10% Chance to Cast Level 40 Magic Brand on Striking |
 | of Branding | 1 | 92 | — | 59 | 1 | 10% Chance to Cast Level 40 Fire Brand on Striking |
 | of Branding | 1 | 92 | — | 59 | 1 | 10% Chance to Cast Level 40 Wind Brand on Striking |
@@ -1567,7 +2131,9 @@
 | of Lower Resist | 1 | 92 | — | 59 | 1 | 3% Chance to Cast Level 50 Lower Resist on Striking |
 | of Damage Amplification | 1 | 92 | — | 59 | 1 | 3% Chance to Cast Level 50 Amplify Damage on Striking |
 
-### Group 50（25 档 · 19 个部位 · Armor + Weapons）
+### Group 50
+
+> 标题补充：25 档 · 19 个部位 · Armor + Weapons
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Cloak Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Helm Suffixes` / `Orb Suffixes` / `Pelt Suffixes` / `Primal Helm Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -1583,6 +2149,11 @@
 | of Shock Armor | 1 | 24 | 48 | 20 | 2 | 15% Chance to Cast Level 25 Shock Armor when Struck |
 | of Shiver Armor | 1 | 24 | 48 | 20 | 2 | 15% Chance to Cast Level 25 Shiver Armor when Struck |
 | of Static Field | 1 | 24 | 48 | 20 | 2 | 15% Chance to Cast Level 25 Static Field when Struck |
+
+#### Group 50（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Hydra Shield | 1 | 36 | 60 | 30 | 2 | 30% Chance to Cast Level 35 Lightning Hydra when Struck |
 | of Shock Armor | 1 | 36 | 60 | 30 | 2 | 15% Chance to Cast Level 35 Shock Armor when Struck |
 | of Static Field | 1 | 36 | 60 | 30 | 2 | 20% Chance to Cast Level 35 Static Field when Struck |
@@ -1593,13 +2164,20 @@
 | of Hydra Shield | 1 | 48 | 80 | 40 | 2 | 40% Chance to Cast Level 45 Lightning Hydra when Struck |
 | of Static Field | 1 | 48 | 80 | 40 | 2 | 25% Chance to Cast Level 45 Static Field when Struck |
 | of Shiver Armor | 1 | 48 | 80 | 40 | 2 | 15% Chance to Cast Level 45 Shiver Armor when Struck |
+
+#### Group 50（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Static Field | 1 | 60 | — | 50 | 1 | 33% Chance to Cast Level 60 Static Field when Struck |
 | of Hydra Shield | 1 | 60 | — | 50 | 2 | 50% Chance to Cast Level 60 Lightning Hydra when Struck |
 | of Shiver Armor | 1 | 60 | — | 50 | 1 | 15% Chance to Cast Level 60 Shiver Armor when Struck |
 | of Shock Armor | 1 | 60 | — | 50 | 1 | 15% Chance to Cast Level 60 Shock Armor when Struck |
 | of Fire Armor | 1 | 60 | — | 50 | 1 | 15% Chance to Cast Level 60 Fire Armor when Struck |
 
-### Group 51（20 档 · 8 个部位 · Armor + Other + Weapons）
+### Group 51
+
+> 标题补充：20 档 · 8 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Belt Suffixes` / `Boots Suffixes` / `Circlet Suffixes` / `Gloves Suffixes` / `Ring Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -1615,6 +2193,11 @@
 | of Fire Armor | 1 | 24 | 48 | 24 | 2 | Level 25 Shiver Armor (30/30 Charges) |
 | of Lower Resistance | 1 | 36 | 60 | 36 | 4 | Level 6 Lower Resist (40/40 Charges) |
 | of Venom | 1 | 36 | 60 | 36 | 2 | Level 25 Venom (30/30 Charges) |
+
+#### Group 51（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Clay Golem Summoning | 1 | 48 | 80 | 48 | 2 | Level 35 Clay Golem (45/45 Charges) |
 | of Battle Orders | 1 | 48 | — | 48 | 2 | Level 10 Battle Orders (45/45 Charges) |
 | of Enchantment | 1 | 48 | — | 48 | 2 | Level 50 Enchant (45/45 Charges) |
@@ -1626,7 +2209,9 @@
 | of Venom | 1 | 60 | — | 60 | 2 | Level 50 Venom (45/45 Charges) |
 | of Lower Resistance | 1 | 60 | — | 60 | 4 | Level 25 Lower Resist (60/60 Charges) |
 
-### Group 52（3 档 · 9 个部位 · Armor）
+### Group 52
+
+> 标题补充：3 档 · 9 个部位 · Armor
 
 适用部位：`Any Shield Suffixes` / `Auric Shields Suffixes` / `Belt Suffixes` / `Body Armor Suffixes` / `Cloak Suffixes` / `Grimoire Suffixes` / `Robe Suffixes` / `Shield Suffixes` / `Voodoo Heads Suffixes`
 
@@ -1636,7 +2221,9 @@
 | of the Tank | 1 | 70 | — | 55 | 16 | +250% Enhanced Defense<br>Physical Resist: +(11 to 17)%<br>Attacker Takes Damage of 6 (Based on Character Level) |
 | of the Tank | 1 | 85 | — | 63 | 8 | +325% Enhanced Defense<br>Physical Resist: +(18 to 25)%<br>Attacker Takes Damage of 24 (Based on Character Level) |
 
-### Group 53（4 档 · 33 个部位 · Weapons）
+### Group 53
+
+> 标题补充：4 档 · 33 个部位 · Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -1647,7 +2234,9 @@
 | of Grand Mastery | 1 | 80 | — | 60 | 16 | +(126 to 150)% Enhanced Damage<br>+20% Increased Attack Speed<br>-50% Target Defense |
 | of Grand Mastery | 1 | 90 | — | 65 | 8 | +(151 to 200)% Enhanced Damage<br>+30% Increased Attack Speed<br>-75% Target Defense |
 
-### Group 54（8 档 · 36 个部位 · Armor + Other + Weapons）
+### Group 54
+
+> 标题补充：8 档 · 36 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -1662,7 +2251,9 @@
 | of the Rainbow | 1 | 70 | — | 55 | 10 | +(401 to 500) to Maximum Fire Damage to Attacks<br>+(401 to 500) to Maximum Lightning Damage to Attacks<br>+(401 to 500) to Maximum Cold Damage to Attacks |
 | of the Rainbow | 1 | 85 | — | 63 | 5 | +(501 to 1000) to Maximum Fire Damage to Attacks<br>+(501 to 1000) to Maximum Lightning Damage to Attacks<br>+(501 to 1000) to Maximum Cold Damage to Attacks |
 
-### Group 55（2 档 · 5 个部位 · Armor + Other + Weapons）
+### Group 55
+
+> 标题补充：2 档 · 5 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Belt Suffixes` / `Ring Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -1671,7 +2262,9 @@
 | of Replenishment | 1 | 75 | — | 40 | 2 | Replenish Life +(150 to 400)<br>Heal Stamina Plus +25% |
 | of Replenishment | 1 | 85 | — | 40 | 1 | Replenish Life +(401 to 800)<br>Heal Stamina Plus +25% |
 
-### Group 56（10 档 · 35 个部位 · Other + Weapons）
+### Group 56
+
+> 标题补充：10 档 · 35 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Blunt Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Paladin Sword Suffixes` / `Polearm Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes`
 
@@ -1688,7 +2281,9 @@
 | of Targeting | 1 | 75 | — | 61 | 4 | +(31 to 40)% Deadly Strike |
 | of Mauling | 1 | 75 | — | 61 | 4 | +(31 to 40)% Chance of Crushing Blow |
 
-### Group 57（4 档 · 5 个部位 · Other + Weapons）
+### Group 57
+
+> 标题补充：4 档 · 5 个部位 · Other + Weapons
 
 适用部位：`Amulet Suffixes` / `Ring Suffixes` / `Scepter Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -1699,7 +2294,9 @@
 | of Sorcery | 1 | 70 | — | 50 | 16 | Regenerate Mana +(51 to 100)% |
 | of Sorcery | 1 | 85 | — | 63 | 8 | Regenerate Mana +(101 to 150)% |
 
-### Group 58（114 档 · 54 个部位 · Armor + Other + Weapons）
+### Group 58
+
+> 标题补充：114 档 · 54 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Amulet Suffixes` / `Any Shield Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Auric Shields Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Belt Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Grimoire Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Helm Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Paladin Sword Suffixes` / `Pelt Suffixes` / `Polearm Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shield Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Voodoo Heads Suffixes` / `Wand Suffixes`
 
@@ -1715,6 +2312,11 @@
 | of Skill Master | 1 | 32 | 94 | 24 | 2 | +(1 to 10) To Blessed Aim |
 | of Skill Master | 1 | 32 | 69 | 24 | 2 | +(1 to 10) To Blessed Aim |
 | of Skill Master | 1 | 32 | — | 24 | 1 | +(1 to 4) To Combat Mastery |
+
+#### Group 58（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 32 | — | 24 | 1 | +(1 to 4) To Precision Mastery |
 | of Skill Master | 1 | 32 | — | 24 | 1 | +(1 to 10) To Bone Armor |
 | of Skill Master | 1 | 32 | — | 24 | 1 | +(1 to 10) To Thunder Strike |
@@ -1725,6 +2327,11 @@
 | of Skill Master | 1 | 32 | — | 24 | 1 | +(8 to 12) To Summon Spirit Wolf<br>+(1 to 4) To Feral Mastery<br>+(1 to 4) To Twin Fangs |
 | of Skill Master | 1 | 40 | 69 | 30 | 2 | +(1 to 15) To Defiance |
 | of Skill Master | 1 | 40 | — | 30 | 1 | +(1 to 15) To Cold Enchant |
+
+#### Group 58（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 40 | — | 30 | 1 | +(1 to 5) To Shout |
 | of Skill Master | 1 | 40 | — | 30 | 1 | +(8 to 12) To Clay Golem<br>+(6 to 8) To Golem Mastery |
 | of Skill Master | 1 | 40 | — | 30 | 1 | +(1 to 10) To Dodge |
@@ -1735,6 +2342,11 @@
 | of Skill Master | 1 | 40 | — | 30 | 1 | +(1 to 15) To Defiance |
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(1 to 10) To Cleansing |
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(1 to 8) To Amplify Damage |
+
+#### Group 58（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 48 | 69 | 36 | 2 | +(1 to 10) To Cleansing |
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(1 to 20) To Holy Fire |
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(8 to 12) To Raise Skeleton<br>+(6 to 8) To Skeleton Mastery |
@@ -1745,6 +2357,11 @@
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(1 to 10) To Zeal |
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(1 to 4) To Weapon Mastery |
 | of Skill Master | 1 | 48 | — | 36 | 1 | +(1 to 10) To Sharpened Focus<br>+(1 to 10) To Inner Sight |
+
+#### Group 58（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 50 | — | 42 | 1 | +(1 to 15) To Thorns |
 | of Skill Master | 1 | 56 | 69 | 42 | 2 | +(1 to 15) To Might |
 | of Skill Master | 1 | 56 | — | 42 | 1 | +(1 to 12) To Magic Arrow |
@@ -1755,6 +2372,11 @@
 | of Skill Master | 1 | 56 | — | 42 | 1 | +(1 to 5) To Battle Orders |
 | of Skill Master | 1 | 56 | 69 | 42 | 2 | +(1 to 10) To Vigor |
 | of Skill Master | 1 | 56 | — | 42 | 1 | +(1 to 8) To Spirit of Nature |
+
+#### Group 58（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 56 | — | 42 | 1 | +(1 to 20) To Holy Freeze |
 | of Skill Master | 1 | 56 | 69 | 42 | 2 | +(1 to 20) To Holy Freeze |
 | of Skill Master | 1 | 56 | — | 42 | 1 | +(1 to 10) To Vengeance |
@@ -1765,6 +2387,11 @@
 | of Skill Master | 1 | 64 | — | 48 | 1 | +(1 to 20) To Holy Shock |
 | of Skill Master | 1 | 64 | — | 48 | 1 | +(1 to 10) To Meditation |
 | of Skill Master | 1 | 64 | 69 | 54 | 1 | +(1 to 15) To Fanaticism |
+
+#### Group 58（表7）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 64 | 69 | 54 | 2 | +(1 to 10) To Salvation |
 | of Skill Master | 1 | 64 | 69 | 48 | 2 | +(1 to 20) To Holy Shock |
 | of Skill Master | 1 | 64 | 69 | 48 | 2 | +(1 to 10) To Meditation |
@@ -1775,6 +2402,11 @@
 | of Skill Master | 1 | 70 | — | 55 | 1 | +(1 to 5) To Resist Cold |
 | of Skill Master | 1 | 70 | — | 55 | 1 | +(1 to 5) To Resist Fire |
 | of Skill Master | 1 | 70 | — | 55 | 1 | +(1 to 5) To Resist Lightning |
+
+#### Group 58（表8）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 4) To Decrepify |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 10) To Physical Mastery |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 10) To Poison Mastery |
@@ -1785,6 +2417,11 @@
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 10) To Lightning Mastery |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 8) To Sigil: Death |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 12) To Tornado Shot |
+
+#### Group 58（表9）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 8) To Sigil: Rancor |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 4) To Fade |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 15) To Natural Resistance |
@@ -1795,6 +2432,11 @@
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(8 to 12) To Raise Skeletal Mage<br>+(6 to 8) To Skeleton Mastery |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 12) To Reap Souls |
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 10) To Berserk |
+
+#### Group 58（表10）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 72 | — | 54 | 1 | +(1 to 8) To Sigil: Lethargy |
 | of Skill Master | 1 | 80 | — | 60 | 1 | +(1 to 5) To Conviction |
 | of Skill Master | 1 | 80 | — | 60 | 1 | +(1 to 5) To Divinity |
@@ -1805,6 +2447,11 @@
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Lightning Warp |
 | of Skill Master | 1 | 96 | — | 60 | 5 | +(10 to 20) To Incinerate |
 | of Skill Master | 1 | 96 | — | 60 | 5 | +(10 to 20) To Plasma Swarm |
+
+#### Group 58（表11）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Iron Salvo |
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Venom Veil |
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Righteous Fire |
@@ -1815,12 +2462,19 @@
 | of Skill Master | 1 | 96 | — | 60 | 5 | +(10 to 20) To Apocalypse |
 | of Skill Master | 1 | 96 | — | 60 | 5 | +(10 to 20) To Prismatic Shot |
 | of Skill Master | 1 | 96 | — | 60 | 5 | +(10 to 20) To Mana Shards |
+
+#### Group 58（表12）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Umbral Flight |
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Rebounding Javelin |
 | of Skill Master | 1 | 96 | — | 60 | 1 | +(10 to 20) To Harpoon Ballista |
 | of Skill Master | 1 | 96 | — | 60 | 5 | +(10 to 20) To Buckshot |
 
-### Group 59（45 档 · 48 个部位 · Armor + Other + Weapons）
+### Group 59
+
+> 标题补充：45 档 · 48 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Amazon Spear Suffixes` / `Assassin 1H Katana Suffixes` / `Assassin 2H Katana Suffixes` / `Axe Suffixes` / `Barbarian Javs Suffixes` / `Belt Suffixes` / `Blunt Suffixes` / `Body Armor Suffixes` / `Boots Suffixes` / `Bow Suffixes` / `Circlet Suffixes` / `Claw Suffixes` / `Cloak Suffixes` / `Club Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Gloves Suffixes` / `Hammer Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Helm Suffixes` / `Javelin Suffixes` / `Knife Suffixes` / `Knuckle Suffixes` / `Mace Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Paladin Sword Suffixes` / `Pelt Suffixes` / `Polearm Suffixes` / `Primal Helm Suffixes` / `Ring Suffixes` / `Robe Suffixes` / `Scepter Suffixes` / `Shuriken Suffixes` / `Sorceress Mana Blade Suffixes` / `Spear Suffixes` / `Spirit Crown Suffixes` / `Staff Suffixes` / `Sword Suffixes` / `Throwing Axe Suffixes` / `Throwing Knife Suffixes` / `Voidblade Suffixes` / `Wand Suffixes`
 
@@ -1836,6 +2490,11 @@
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (5 to 10) Holy Fire Aura When Equipped |
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (5 to 10) Redemption Aura When Equipped |
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (6 to 12) Cleansing Aura When Equipped |
+
+#### Group 59（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (5 to 10) Vigor Aura When Equipped |
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (3 to 10) Resist Fire Aura When Equipped |
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (5 to 10) Concentration Aura When Equipped |
@@ -1846,6 +2505,11 @@
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (3 to 10) Resist Lightning Aura When Equipped |
 | of Aurora | 1 | 70 | — | 60 | 3 | Level (1 to 5) Divinity Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (10 to 20) Cleansing Aura When Equipped |
+
+#### Group 59（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (10 to 20) Might Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (6 to 11) Resist Lightning Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (8 to 15) Holy Fire Aura When Equipped |
@@ -1856,6 +2520,11 @@
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (10 to 15) Vigor Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (10 to 15) Meditation Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (10 to 20) Fanaticism Aura When Equipped |
+
+#### Group 59（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (10 to 20) Redemption Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (5 to 10) Divinity Aura When Equipped |
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (5 to 10) Blessed Aim Aura When Equipped |
@@ -1866,13 +2535,20 @@
 | of Aurora | 1 | 85 | — | 75 | 1 | Level (8 to 15) Holy Shock Aura When Equipped |
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (10 to 15) Defiance Aura When Equipped |
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (15 to 20) Divinity Aura When Equipped |
+
+#### Group 59（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (10 to 15) Cleansing Aura When Equipped |
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (10 to 15) Vigor Aura When Equipped |
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (25 to 30) Fanaticism Aura When Equipped |
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (5 to 10) Blessed Aim Aura When Equipped |
 | of Aurora | 1 | 95 | — | 83 | 1 | Level (10 to 15) Concentration Aura When Equipped |
 
-### Group 62（45 档 · 17 个部位 · Weapons）
+### Group 62
+
+> 标题补充：45 档 · 17 个部位 · Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knuckle Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Sorceress Mana Blade Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -1888,6 +2564,11 @@
 | of Zeus | 1 | 42 | 60 | 42 | 4 | -(4 to 8)% to Enemy Lightning Resist |
 | of the Pyromancer | 1 | 42 | 60 | 42 | 4 | -(4 to 8)% to Enemy Fire Resist |
 | of the Pyromancer | 1 | 48 | 85 | 48 | 4 | -(9 to 15)% to Enemy Fire Resist |
+
+#### Group 62（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Zeus | 1 | 48 | 85 | 48 | 4 | -(6 to 8)% to Enemy Lightning Resist |
 | of the Manticore | 1 | 48 | 85 | 48 | 4 | -(6 to 8)% to Enemy Poison Resist |
 | of Zeus | 1 | 48 | 85 | 48 | 4 | -(9 to 15)% to Enemy Lightning Resist |
@@ -1898,6 +2579,11 @@
 | of the Frost Wyrm | 1 | 48 | 85 | 48 | 4 | -(9 to 15)% to Enemy Cold Resist |
 | of the Manticore | 1 | 60 | — | 72 | 4 | -(9 to 12)% to Enemy Poison Resist |
 | of the Frost Wyrm | 1 | 60 | — | 72 | 4 | -(16 to 25)% to Enemy Cold Resist |
+
+#### Group 62（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Pyromancer | 1 | 60 | — | 72 | 4 | -(16 to 25)% to Enemy Fire Resist |
 | of the Conflux | 1 | 60 | — | 72 | 4 | -(11 to 15)% to Enemy Elemental And Poison Resists |
 | of the Pyromancer | 1 | 60 | — | 72 | 4 | -(9 to 12)% to Enemy Fire Resist |
@@ -1908,6 +2594,11 @@
 | of the Manticore | 1 | 72 | — | 72 | 4 | -(26 to 35)% to Enemy Poison Resist |
 | of the Frost Wyrm | 1 | 72 | — | 72 | 4 | -(26 to 35)% to Enemy Cold Resist |
 | of Zeus | 1 | 72 | — | 72 | 4 | -(13 to 16)% to Enemy Lightning Resist |
+
+#### Group 62（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Conflux | 1 | 72 | — | 72 | 4 | -(16 to 25)% to Enemy Elemental And Poison Resists |
 | of the Frost Wyrm | 1 | 72 | — | 72 | 4 | -(13 to 16)% to Enemy Cold Resist |
 | of Zeus | 1 | 72 | — | 72 | 4 | -(26 to 35)% to Enemy Lightning Resist |
@@ -1918,13 +2609,20 @@
 | of the Pyromancer | 1 | 85 | — | 72 | 2 | -(36 to 50)% to Enemy Fire Resist |
 | of the Manticore | 1 | 85 | — | 72 | 2 | -(17 to 20)% to Enemy Poison Resist |
 | of the Conflux | 1 | 85 | — | 72 | 2 | -(26 to 40)% to Enemy Elemental And Poison Resists |
+
+#### Group 62（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Frost Wyrm | 1 | 85 | — | 72 | 2 | -(36 to 50)% to Enemy Cold Resist |
 | of Zeus | 1 | 85 | — | 72 | 2 | -(17 to 20)% to Enemy Lightning Resist |
 | of the Frost Wyrm | 1 | 85 | — | 72 | 2 | -(17 to 20)% to Enemy Cold Resist |
 | of the Manticore | 1 | 85 | — | 72 | 2 | -(36 to 50)% to Enemy Poison Resist |
 | of the Pyromancer | 1 | 85 | — | 72 | 2 | -(17 to 20)% to Enemy Fire Resist |
 
-### Group 63（75 档 · 18 个部位 · Weapons）
+### Group 63
+
+> 标题补充：75 档 · 18 个部位 · Weapons
 
 适用部位：`Amazon Bow Suffixes` / `Amazon Javelin Suffixes` / `Bow Suffixes` / `Claw Suffixes` / `Crossbow Suffixes` / `Druid Club Suffixes` / `Hand to Hand 1 Suffixes` / `Hand to Hand 2 Suffixes` / `Hand to Hand Suffixes` / `Javelin Suffixes` / `Knuckle Suffixes` / `Necromancer Dagger Suffixes` / `Necromancer Polearm Suffixes` / `Orb Suffixes` / `Scepter Suffixes` / `Sorceress Mana Blade Suffixes` / `Staff Suffixes` / `Wand Suffixes`
 
@@ -1940,6 +2638,11 @@
 | of the Warlock | 1 | 42 | 60 | 42 | 4 | +(5 to 10)% to Magic Spell Damage |
 | of the Beastmaster | 1 | 42 | 60 | 42 | 4 | +(10 to 15)% to Summon Damage |
 | of the Manticore | 1 | 42 | 60 | 42 | 4 | +(5 to 10)% to Poison Spell Damage |
+
+#### Group 63（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Pyromancer | 1 | 42 | 60 | 42 | 4 | +(5 to 10)% to Fire Spell Damage |
 | of the Manticore | 1 | 42 | 60 | 42 | 4 | +(10 to 15)% to Poison Spell Damage |
 | of the Warlock | 1 | 42 | 60 | 42 | 4 | +(10 to 15)% to Magic Spell Damage |
@@ -1950,6 +2653,11 @@
 | of the Pyromancer | 1 | 48 | 72 | 48 | 4 | +(11 to 15)% to Fire Spell Damage |
 | of the Stone Golem | 1 | 48 | 72 | 48 | 4 | +(16 to 25)% to Physical Spell Damage |
 | of the Beastmaster | 1 | 48 | 72 | 48 | 4 | +(11 to 15)% to Summon Damage |
+
+#### Group 63（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Manticore | 1 | 48 | 72 | 48 | 4 | +(11 to 15)% to Poison Spell Damage |
 | of the Frost Wyrm | 1 | 48 | 72 | 48 | 4 | +(16 to 25)% to Cold Spell Damage |
 | of the Pyromancer | 1 | 48 | 72 | 48 | 4 | +(16 to 25)% to Fire Spell Damage |
@@ -1960,6 +2668,11 @@
 | of the Warlock | 1 | 48 | 72 | 48 | 4 | +(11 to 15)% to Magic Spell Damage |
 | of the Frost Wyrm | 1 | 48 | 72 | 48 | 4 | +(11 to 15)% to Cold Spell Damage |
 | of the Beastmaster | 1 | 48 | — | 48 | 4 | +(16 to 25)% to Summon Damage |
+
+#### Group 63（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Manticore | 1 | 60 | — | 72 | 4 | +(26 to 40)% to Poison Spell Damage |
 | of the Catalyst | 1 | 60 | — | 72 | 4 | +(16 to 25)% to Fire Spell Damage<br>+(16 to 25)% to Lightning Spell Damage<br>+(16 to 25)% to Cold Spell Damage<br>+(16 to 25)% to Poison Spell Damage |
 | of the Manticore | 1 | 60 | 85 | 72 | 4 | +(16 to 20)% to Poison Spell Damage |
@@ -1970,6 +2683,11 @@
 | of the Warlock | 1 | 60 | 85 | 72 | 4 | +(16 to 20)% to Magic Spell Damage |
 | of the Frost Wyrm | 1 | 60 | 85 | 72 | 4 | +(16 to 20)% to Cold Spell Damage |
 | of the Frost Wyrm | 1 | 60 | — | 72 | 4 | +(26 to 40)% to Cold Spell Damage |
+
+#### Group 63（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of Zeus | 1 | 60 | 85 | 72 | 4 | +(16 to 20)% to Lightning Spell Damage |
 | of the Stone Golem | 1 | 60 | 85 | 72 | 4 | +(16 to 20)% to Physical Spell Damage |
 | of the Pyromancer | 1 | 60 | 85 | 72 | 4 | +(16 to 20)% to Fire Spell Damage |
@@ -1980,6 +2698,11 @@
 | of the Beastmaster | 1 | 72 | — | 72 | 4 | +(21 to 25)% to Summon Damage |
 | of Zeus | 1 | 72 | — | 72 | 4 | +(41 to 60)% to Lightning Spell Damage |
 | of the Warlock | 1 | 72 | — | 72 | 4 | +(41 to 60)% to Magic Spell Damage |
+
+#### Group 63（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Manticore | 1 | 72 | — | 72 | 4 | +(21 to 25)% to Poison Spell Damage |
 | of the Pyromancer | 1 | 72 | — | 72 | 4 | +(21 to 25)% to Fire Spell Damage |
 | of the Frost Wyrm | 1 | 72 | — | 72 | 4 | +(41 to 60)% to Cold Spell Damage |
@@ -1990,6 +2713,11 @@
 | of the Stone Golem | 1 | 72 | — | 72 | 4 | +(21 to 25)% to Physical Spell Damage |
 | of the Stone Golem | 1 | 72 | — | 72 | 4 | +(41 to 60)% to Physical Spell Damage |
 | of the Catalyst | 1 | 72 | — | 72 | 4 | +(26 to 40)% to Fire Spell Damage<br>+(26 to 40)% to Lightning Spell Damage<br>+(26 to 40)% to Cold Spell Damage<br>+(26 to 40)% to Poison Spell Damage |
+
+#### Group 63（表7）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Pyromancer | 1 | 85 | — | 72 | 2 | +(26 to 30)% to Fire Spell Damage |
 | of the Manticore | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Poison Spell Damage |
 | of the Beastmaster | 1 | 85 | — | 72 | 2 | +(26 to 30)% to Summon Damage |
@@ -2000,13 +2728,20 @@
 | of the Frost Wyrm | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Cold Spell Damage |
 | of the Warlock | 1 | 85 | — | 72 | 2 | +(26 to 30)% to Magic Spell Damage |
 | of the Beastmaster | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Summon Damage |
+
+#### Group 63（表8）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | of the Frost Wyrm | 1 | 85 | — | 72 | 2 | +(26 to 30)% to Cold Spell Damage |
 | of the Pyromancer | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Fire Spell Damage |
 | of the Stone Golem | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Physical Spell Damage |
 | of the Warlock | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Magic Spell Damage |
 | of Zeus | 1 | 85 | — | 72 | 2 | +(61 to 80)% to Lightning Spell Damage |
 
-### Group 65（2 档 · 1 个部位 · Armor）
+### Group 65
+
+> 标题补充：2 档 · 1 个部位 · Armor
 
 适用部位：`Boots Suffixes`
 
@@ -2015,7 +2750,9 @@
 | of Stamina | 1 | 65 | 80 | 57 | 20 | +(20 to 30) to Vitality<br>+(75 to 150) Maximum Stamina |
 | of Endurance | 1 | 80 | — | 65 | 10 | +(31 to 60) to Vitality<br>+(151 to 200) Maximum Stamina |
 
-### Group 101（40 档 · 20 个部位 · Armor + Other）
+### Group 101
+
+> 标题补充：40 档 · 20 个部位 · Armor + Other
 
 适用部位：`Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Spirit Crown Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2031,6 +2768,11 @@
 | Stout | 1 | 7 | 35 | 5 | 2 | +(11 to 20) Defense |
 | Stout | 1 | 7 | 35 | 5 | 3 | +(8 to 15) Defense |
 | Strong | 1 | 9 | 31 | 6 | 28 | +40% Enhanced Defense |
+
+#### Group 101（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Stout | 1 | 12 | 50 | 9 | 2 | +(21 to 30) Defense |
 | Stout | 1 | 12 | 50 | 9 | 3 | +(16 to 22) Defense |
 | Burly | 1 | 12 | 50 | 9 | 5 | +(11 to 15) Defense |
@@ -2041,6 +2783,11 @@
 | Glorious | 1 | 19 | 36 | 14 | 28 | +50% Enhanced Defense |
 | Stalwart | 1 | 22 | 75 | 16 | 5 | +(21 to 25) Defense |
 | Burly | 1 | 22 | 75 | 16 | 2 | +(41 to 50) Defense |
+
+#### Group 101（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Burly | 1 | 22 | 75 | 16 | 3 | +(31 to 37) Defense |
 | Blessed | 1 | 25 | 48 | 18 | 28 | +65% Enhanced Defense |
 | Stalwart | 1 | 27 | 90 | 20 | 5 | +(26 to 30) Defense |
@@ -2051,6 +2798,11 @@
 | Holy | 1 | 36 | 80 | 27 | 28 | +125% Enhanced Defense |
 | Awesome | 1 | 48 | — | 32 | 28 | +200% Enhanced Defense |
 | Stalwart | 1 | 50 | — | 35 | 3 | +(46 to 60) Defense |
+
+#### Group 101（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Stalwart | 1 | 50 | — | 35 | 2 | +(61 to 80) Defense |
 | Stalwart | 1 | 50 | — | 35 | 5 | +(31 to 40) Defense |
 | Godly | 1 | 60 | — | 38 | 14 | +300% Enhanced Defense |
@@ -2062,7 +2814,9 @@
 | Stalwart | 1 | 80 | — | 65 | 2 | +(83 to 112) Defense |
 | Stalwart | 1 | 80 | — | 65 | 1 | +(111 to 150) Defense |
 
-### Group 102（4 档 · 5 个部位 · Armor + Weapons）
+### Group 102
+
+> 标题补充：4 档 · 5 个部位 · Armor + Weapons
 
 适用部位：`Circlet Prefixes` / `Orb Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Wand Prefixes`
 
@@ -2073,7 +2827,9 @@
 | Null | 1 | 40 | — | 29 | 20 | Magic Damage Reduced by (11 to 15) |
 | Antimagic | 1 | 65 | — | 51 | 10 | Magic Damage Reduced by (16 to 30) |
 
-### Group 103（12 档 · 3 个部位 · Other）
+### Group 103
+
+> 标题补充：12 档 · 3 个部位 · Other
 
 适用部位：`Grand Charm Prefixes` / `Large Charm Prefixes` / `Small Charm Prefixes`
 
@@ -2089,10 +2845,17 @@
 | Bloody | 1 | 55 | — | 47 | 2 | +(5 to 6) to Minimum Damage to Attacks |
 | Bloody | 1 | 58 | — | 50 | 2 | +(3 to 4) to Minimum Damage to Attacks |
 | Bloody | 1 | 80 | — | 65 | 1 | +(5 to 7) to Minimum Damage to Attacks |
+
+#### Group 103（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Bloody | 1 | 80 | — | 65 | 1 | +(10 to 15) to Minimum Damage to Attacks |
 | Bloody | 1 | 80 | — | 65 | 1 | +(7 to 10) to Minimum Damage to Attacks |
 
-### Group 104（21 档 · 3 个部位 · Other）
+### Group 104
+
+> 标题补充：21 档 · 3 个部位 · Other
 
 适用部位：`Grand Charm Prefixes` / `Large Charm Prefixes` / `Small Charm Prefixes`
 
@@ -2108,6 +2871,11 @@
 | Forked | 1 | 35 | — | 22 | 3 | +(5 to 6) to Maximum Damage to Attacks |
 | Forked | 1 | 35 | — | 24 | 2 | +(7 to 9) to Maximum Damage to Attacks |
 | Assailant's | 1 | 45 | — | 23 | 2 | +0.125 to Maximum Damage to Attacks (Based on Character Level) |
+
+#### Group 104（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Forked | 1 | 50 | — | 35 | 3 | +(7 to 10) to Maximum Damage to Attacks |
 | Serrated | 1 | 50 | — | 35 | 2 | +(10 to 13) to Maximum Damage to Attacks |
 | Serrated | 1 | 53 | — | 45 | 4 | +(3 to 4) to Maximum Damage to Attacks |
@@ -2118,9 +2886,16 @@
 | Serrated | 1 | 80 | — | 65 | 1 | +(14 to 18) to Maximum Damage to Attacks |
 | Assailant's |  | 85 | — | 48 | 1 | +0.125 to Maximum Damage to Attacks (Based on Character Level) |
 | Assailant's |  | 85 | — | 44 | 1 | +0.375 to Maximum Damage to Attacks (Based on Character Level) |
+
+#### Group 104（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Assailant's |  | 85 | — | 46 | 1 | +0.25 to Maximum Damage to Attacks (Based on Character Level) |
 
-### Group 105（21 档 · 34 个部位 · Armor + Weapons）
+### Group 105
+
+> 标题补充：21 档 · 34 个部位 · Armor + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -2136,6 +2911,11 @@
 | Massive | 1 | 20 | 39 | 15 | 42 | +(51 to 65)% Enhanced Damage |
 | Puncturing | 1 | 21 | 50 | 15 | 10 | Adds 101%-125% Bleed Damage over %.2f seconds |
 | Savage | 1 | 26 | 45 | 19 | 42 | +(66 to 80)% Enhanced Damage |
+
+#### Group 105（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Puncturing | 1 | 30 | 60 | 21 | 10 | Adds 126%-200% Bleed Damage over %.2f seconds |
 | Merciless | 1 | 32 | 51 | 24 | 42 | +(81 to 100)% Enhanced Damage |
 | Ruthless | 1 | 39 | 75 | 33 | 42 | +(101 to 150)% Enhanced Damage |
@@ -2146,9 +2926,16 @@
 | Bloodlust |  | 75 | — | 50 | 14 | +500% Enhanced Damage<br>+25% Chance of Crushing Blow<br>+25% Deadly Strike |
 | Bloodlust | 1 | 90 | — | 60 | 21 | +(301 to 400)% Enhanced Damage |
 | Puncturing | 1 | 96 | — | 69 | 2 | Adds 150%-200% Bleed Damage over %.2f seconds |
+
+#### Group 105（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Puncturing | 1 | 96 | — | 69 | 2 | Adds 401%-500% Bleed Damage over %.2f seconds |
 
-### Group 107（6 档 · 10 个部位 · Armor + Other + Weapons）
+### Group 107
+
+> 标题补充：6 档 · 10 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Grimoire Prefixes` / `Jewel Prefixes` / `Shield Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -2161,7 +2948,9 @@
 | White | 1 | 50 | — | 39 | 18 | +(81 to 150)% Damage Taken Goes To Mana |
 | White | 1 | 90 | — | 60 | 9 | +(151 to 300)% Damage Taken Goes To Mana |
 
-### Group 108（3 档 · 2 个部位 · Armor + Other）
+### Group 108
+
+> 标题补充：3 档 · 2 个部位 · Armor + Other
 
 适用部位：`Boots Prefixes` / `Jewel Prefixes`
 
@@ -2171,7 +2960,9 @@
 | Tireless | 1 | 14 | 50 | 10 | 16 | Heal Stamina Plus +50% |
 | Brown | 1 | 39 | 60 | 31 | 8 | Heal Stamina Plus +(15 to 30)% |
 
-### Group 109（21 档 · 10 个部位 · Armor + Other）
+### Group 109
+
+> 标题补充：21 档 · 10 个部位 · Armor + Other
 
 适用部位：`Amulet Prefixes` / `Belt Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Ring Prefixes` / `Small Charm Prefixes`
 
@@ -2187,6 +2978,11 @@
 | Maroon | 1 | 17 | 35 | 12 | 8 | +(16 to 30) Maximum Stamina |
 | Maroon | 1 | 25 | 50 | 12 | 8 | +(31 to 50) Maximum Stamina |
 | Rugged | 1 | 30 | 80 | 15 | 3 | +(36 to 75) Maximum Stamina |
+
+#### Group 109（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Rugged | 1 | 30 | 80 | 15 | 3 | +(51 to 100) Maximum Stamina |
 | Vigorous | 1 | 30 | 50 | 21 | 16 | +(25 to 75) Maximum Stamina |
 | Rugged | 1 | 30 | 80 | 15 | 3 | +(26 to 50) Maximum Stamina |
@@ -2197,9 +2993,16 @@
 | Rugged | 1 | 50 | — | 35 | 2 | +(51 to 100) Maximum Stamina |
 | Vigorous | 1 | 50 | 90 | 39 | 16 | +(76 to 150) Maximum Stamina |
 | Maroon | 1 | 70 | — | 65 | 4 | +(121 to 200) Maximum Stamina |
+
+#### Group 109（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Vigorous | 1 | 90 | — | 60 | 8 | +(151 to 200) Maximum Stamina |
 
-### Group 110（31 档 · 41 个部位 · Armor + Other + Weapons）
+### Group 110
+
+> 标题补充：31 档 · 41 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Amulet Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Jewel Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Large Charm Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Ring Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Small Charm Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -2215,6 +3018,11 @@
 | Bronze | 1 | 7 | 35 | 5 | 2 | +(11 to 20) to Attack Rating |
 | Bronze | 1 | 7 | 35 | 5 | 5 | +(6 to 10) to Attack Rating |
 | Steel | 1 | 8 | 17 | 6 | 22 | +(41 to 60) to Attack Rating |
+
+#### Group 110（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Tin | 1 | 8 | 50 | 6 | 8 | +0.25 to Maximum Damage to Attacks (Based on Character Level)<br>+(21 to 40) to Attack Rating |
 | Silver | 1 | 12 | 22 | 9 | 22 | +(61 to 80) to Attack Rating |
 | Iron | 1 | 15 | 55 | 10 | 2 | +(21 to 50) to Attack Rating |
@@ -2225,6 +3033,11 @@
 | Silver | 1 | 25 | — | 18 | 8 | +0.375 to Maximum Damage to Attacks (Based on Character Level)<br>+(41 to 60) to Attack Rating |
 | Meteoric | 1 | 30 | 60 | 25 | 22 | +(121 to 150) to Attack Rating |
 | Iron | 1 | 35 | 80 | 20 | 2 | +(51 to 75) to Attack Rating |
+
+#### Group 110（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Iron | 1 | 35 | 80 | 20 | 3 | +(38 to 56) to Attack Rating |
 | Steel | 1 | 35 | 80 | 20 | 5 | +(26 to 37) to Attack Rating |
 | Argent |  | 44 | — | 36 | 4 | +0.5 to Maximum Damage to Attacks (Based on Character Level)<br>+(61 to 120) to Attack Rating |
@@ -2235,9 +3048,16 @@
 | Weird | 1 | 60 | — | 49 | 11 | +(301 to 450) to Attack Rating |
 | Steel | 1 | 80 | — | 65 | 3 | +(76 to 150) to Attack Rating |
 | Steel | 1 | 80 | — | 65 | 1 | +(151 to 300) to Attack Rating |
+
+#### Group 110（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Steel | 1 | 80 | — | 65 | 2 | +(113 to 225) to Attack Rating |
 
-### Group 111（19 档 · 36 个部位 · Other + Weapons）
+### Group 111
+
+> 标题补充：19 档 · 36 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Grand Charm Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Large Charm Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Small Charm Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -2253,6 +3073,11 @@
 | Knight's | 1 | 38 | 63 | 30 | 35 | +(51 to 65)% Enhanced Damage<br>+(81 to 100) to Attack Rating |
 | Lord's | 1 | 47 | 69 | 39 | 35 | +(66 to 80)% Enhanced Damage<br>+(101 to 120) to Attack Rating |
 | Fine | 1 | 51 | 65 | 37 | 4 | +(1 to 2) to Maximum Damage to Attacks<br>+(5 to 10) to Attack Rating |
+
+#### Group 111（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Sharp | 1 | 51 | — | 37 | 3 | +(3 to 5) to Maximum Damage to Attacks<br>+(16 to 35) to Attack Rating |
 | Sharp | 1 | 53 | — | 37 | 1 | +(8 to 10) to Maximum Damage to Attacks<br>+(51 to 75) to Attack Rating |
 | King's | 1 | 56 | 80 | 48 | 35 | +(81 to 100)% Enhanced Damage<br>+(121 to 150) to Attack Rating |
@@ -2263,7 +3088,9 @@
 | Fine | 1 | 80 | — | 63 | 2 | +(4 to 5) to Maximum Damage to Attacks<br>+(26 to 35) to Attack Rating |
 | Grandmaster's | 1 | 90 | — | 61 | 17 | +(201 to 300)% Enhanced Damage<br>+(301 to 400) to Attack Rating |
 
-### Group 112（7 档 · 23 个部位 · Armor + Other + Weapons）
+### Group 112
+
+> 标题补充：7 档 · 23 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Jewel Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Scepter Prefixes` / `Shield Prefixes` / `Sorceress Mana Blade Prefixes` / `Spirit Crown Prefixes` / `Staff Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -2277,7 +3104,9 @@
 | Glowing | 1 | 50 | — | 39 | 14 | +1 to Attack Rating (Based on Character Level)<br>+(13 to 20) to Light Radius |
 | Glowing | 1 | 90 | — | 60 | 7 | +1 to Attack Rating (Based on Character Level)<br>+(21 to 30) to Light Radius |
 
-### Group 114（6 档 · 7 个部位 · Armor + Other + Weapons）
+### Group 114
+
+> 标题补充：6 档 · 7 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Prefixes` / `Circlet Prefixes` / `Jewel Prefixes` / `Ring Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Wand Prefixes`
 
@@ -2290,7 +3119,9 @@
 | Fortuitous | 1 | 50 | — | 39 | 18 | +(41 to 80)% Better Chance of Getting Magic Items |
 | Fortuitous | 1 | 90 | — | 60 | 9 | +(81 to 150)% Better Chance of Getting Magic Items |
 
-### Group 115（29 档 · 25 个部位 · Armor + Other + Weapons）
+### Group 115
+
+> 标题补充：29 档 · 25 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Sorceress Mana Blade Prefixes` / `Spirit Crown Prefixes` / `Staff Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -2306,6 +3137,11 @@
 | Lizard's | 1 | 7 | 40 | 5 | 4 | +(8 to 10) to Mana |
 | Lizard's | 1 | 7 | 40 | 5 | 3 | +(11 to 20) to Mana |
 | Serpent's | 1 | 14 | 24 | 10 | 20 | +(11 to 25) to Mana |
+
+#### Group 115（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Snake's | 1 | 20 | 50 | 14 | 3 | +(21 to 25) to Mana |
 | Snake's | 1 | 20 | 50 | 14 | 6 | +(11 to 12) to Mana |
 | Lizard's | 1 | 20 | 50 | 14 | 4 | +(11 to 14) to Mana |
@@ -2316,6 +3152,11 @@
 | Serpent's | 1 | 35 | 65 | 22 | 6 | +(13 to 15) to Mana |
 | Snake's | 1 | 35 | 65 | 22 | 4 | +(19 to 26) to Mana |
 | Snake's | 1 | 35 | 65 | 22 | 3 | +(26 to 30) to Mana |
+
+#### Group 115（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Great Wyrm's | 1 | 37 | — | 29 | 20 | +(81 to 120) to Mana |
 | Turquoise | 1 | 45 | — | 37 | 5 | +(33 to 64) to Mana |
 | Bahamut's | 1 | 45 | — | 37 | 10 | +(121 to 250) to Mana |
@@ -2326,7 +3167,9 @@
 | Serpent's | 1 | 65 | — | 50 | 2 | +(34 to 40) to Mana |
 | Serpent's | 1 | 65 | — | 50 | 2 | +(41 to 50) to Mana |
 
-### Group 116（21 档 · 12 个部位 · Armor + Other）
+### Group 116
+
+> 标题补充：21 档 · 12 个部位 · Armor + Other
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Circlet Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Ring Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2342,6 +3185,11 @@
 | Rainbow | 1 | 18 | 39 | 13 | 28 | All Resists +(15 to 30) |
 | Scintillating | 1 | 28 | 60 | 21 | 28 | All Resists +(31 to 40) |
 | Scintillating | 1 | 28 | 60 | 21 | 22 | All Resists +(16 to 20) |
+
+#### Group 116（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Shimmering |  | 33 | — | 25 | 2 | All Resists +(7 to 8) |
 | Scintillating | 1 | 34 | — | 26 | 4 | All Resists +(11 to 15) |
 | Shimmering |  | 34 | — | 26 | 2 | All Resists +(9 to 10) |
@@ -2352,9 +3200,16 @@
 | Chromatic | 1 | 50 | — | 42 | 14 | All Resists +(51 to 80) |
 | Shimmering | 1 | 60 | — | 45 | 1 | All Resists +(10 to 12) |
 | Shimmering | 1 | 60 | — | 45 | 1 | All Resists +(4 to 6) |
+
+#### Group 116（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Shimmering | 1 | 60 | — | 45 | 1 | All Resists +(6 to 8) |
 
-### Group 117（24 档 · 22 个部位 · Armor + Other）
+### Group 117
+
+> 标题补充：24 档 · 22 个部位 · Armor + Other
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Spirit Crown Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2370,6 +3225,11 @@
 | Azure | 1 | 5 | 30 | 3 | 18 | Cold Resist +(5 to 10)% |
 | Lapis | 1 | 15 | 60 | 7 | 2 | Cold Resist +(16 to 20)% |
 | Lapis | 1 | 15 | 45 | 9 | 18 | Cold Resist +(11 to 25)% |
+
+#### Group 117（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Lapis | 1 | 15 | 60 | 7 | 2 | Cold Resist +(11 to 15)% |
 | Lapis | 1 | 15 | 60 | 7 | 2 | Cold Resist +(8 to 10)% |
 | Ruby | 1 | 18 | — | 13 | 5 | Fire Resist +(21 to 40)% |
@@ -2380,12 +3240,19 @@
 | Cobalt | 1 | 35 | — | 24 | 18 | Cold Resist +(26 to 40)% |
 | Cobalt | 1 | 35 | — | 22 | 2 | Cold Resist +(21 to 25)% |
 | Cobalt | 1 | 35 | — | 22 | 2 | Cold Resist +(11 to 12)% |
+
+#### Group 117（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Sapphire | 1 | 60 | — | 45 | 1 | Cold Resist +(26 to 30)% |
 | Sapphire | 1 | 60 | — | 45 | 1 | Cold Resist +(13 to 14)% |
 | Sapphire | 1 | 60 | — | 43 | 9 | Cold Resist +(41 to 60)% |
 | Sapphire | 1 | 60 | — | 45 | 1 | Cold Resist +(19 to 22)% |
 
-### Group 118（18 档 · 21 个部位 · Armor + Other）
+### Group 118
+
+> 标题补充：18 档 · 21 个部位 · Armor + Other
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Large Charm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Spirit Crown Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2401,6 +3268,11 @@
 | Russet | 1 | 15 | 45 | 9 | 18 | Fire Resist +(11 to 25)% |
 | Garnet | 1 | 35 | — | 22 | 2 | Fire Resist +(16 to 18)% |
 | Garnet | 1 | 35 | — | 24 | 18 | Fire Resist +(26 to 40)% |
+
+#### Group 118（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Garnet | 1 | 35 | — | 22 | 2 | Fire Resist +(21 to 25)% |
 | Garnet | 1 | 35 | — | 22 | 2 | Fire Resist +(11 to 12)% |
 | Ruby | 1 | 60 | — | 43 | 9 | Fire Resist +(41 to 60)% |
@@ -2410,7 +3282,9 @@
 | Ruby | 1 | 60 | — | 45 | 1 | Fire Resist +(26 to 30)% |
 | Illustrious | 1 | 90 | — | 65 | 4 | Magic Resist +(8 to 15)% |
 
-### Group 119（16 档 · 21 个部位 · Armor + Other）
+### Group 119
+
+> 标题补充：16 档 · 21 个部位 · Armor + Other
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Large Charm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Spirit Crown Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2426,6 +3300,11 @@
 | Ocher | 1 | 15 | 60 | 7 | 2 | Lightning Resist +(8 to 10)% |
 | Coral | 1 | 35 | — | 22 | 2 | Lightning Resist +(16 to 18)% |
 | Coral | 1 | 35 | — | 24 | 18 | Lightning Resist +(26 to 40)% |
+
+#### Group 119（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Coral | 1 | 35 | — | 22 | 2 | Lightning Resist +(11 to 12)% |
 | Coral | 1 | 35 | — | 22 | 2 | Lightning Resist +(21 to 25)% |
 | Amber | 1 | 60 | — | 45 | 1 | Lightning Resist +(26 to 30)% |
@@ -2433,7 +3312,9 @@
 | Amber | 1 | 60 | — | 45 | 1 | Lightning Resist +(13 to 14)% |
 | Amber | 1 | 60 | — | 43 | 9 | Lightning Resist +(41 to 60)% |
 
-### Group 120（16 档 · 21 个部位 · Armor + Other）
+### Group 120
+
+> 标题补充：16 档 · 21 个部位 · Armor + Other
 
 适用部位：`Amulet Prefixes` / `Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Circlet Prefixes` / `Cloak Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Helm Prefixes` / `Large Charm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Small Charm Prefixes` / `Spirit Crown Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2449,6 +3330,11 @@
 | Viridian | 1 | 15 | 60 | 7 | 2 | Poison Resist +(8 to 10)% |
 | Jade | 1 | 35 | — | 22 | 2 | Poison Resist +(16 to 18)% |
 | Jade | 1 | 35 | — | 24 | 18 | Poison Resist +(26 to 40)% |
+
+#### Group 120（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Jade | 1 | 35 | — | 22 | 2 | Poison Resist +(11 to 12)% |
 | Jade | 1 | 35 | — | 22 | 2 | Poison Resist +(21 to 25)% |
 | Emerald | 1 | 60 | — | 43 | 9 | Poison Resist +(41 to 60)% |
@@ -2456,7 +3342,9 @@
 | Emerald | 1 | 60 | — | 45 | 1 | Poison Resist +(13 to 14)% |
 | Emerald | 1 | 60 | — | 45 | 1 | Poison Resist +(26 to 30)% |
 
-### Group 121（6 档 · 39 个部位 · Armor + Other + Weapons）
+### Group 121
+
+> 标题补充：6 档 · 39 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Jewel Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Ring Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Wand Prefixes`
 
@@ -2469,7 +3357,9 @@
 | Champion's | 1 | 50 | 90 | 39 | 6 | +(11 to 20) to Mana after each Kill |
 | Champion's | 1 | 90 | — | 60 | 3 | +(21 to 40) to Mana after each Kill |
 
-### Group 122（6 档 · 52 个部位 · Armor + Weapons）
+### Group 122
+
+> 标题补充：6 档 · 52 个部位 · Armor + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Any Shield Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Auric Shields Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Belt Prefixes` / `Blunt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Cloak Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Gloves Prefixes` / `Grimoire Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Helm Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Paladin Sword Prefixes` / `Pelt Prefixes` / `Polearm Prefixes` / `Primal Helm Prefixes` / `Robe Prefixes` / `Scepter Prefixes` / `Shield Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Spirit Crown Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -2482,7 +3372,9 @@
 | Jeweler's |  | 61 | — | 47 | 16 | Socketed (5) |
 | Jeweler's |  | 72 | — | 57 | 12 | Socketed (6) |
 
-### Group 123（7 档 · 35 个部位 · Armor + Other + Weapons）
+### Group 123
+
+> 标题补充：7 档 · 35 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Jewel Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -2496,7 +3388,9 @@
 | Elysian | 1 | 45 | — | 37 | 7 | +(256 to 500)% Damage to Demons<br>+(256 to 500) to Attack Rating against Demons |
 | Diamond | 1 | 65 | — | 51 | 4 | +(76 to 150)% Damage to Demons<br>+(76 to 150) to Attack Rating against Demons |
 
-### Group 124（5 档 · 34 个部位 · Armor + Weapons）
+### Group 124
+
+> 标题补充：5 档 · 34 个部位 · Armor + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -2508,7 +3402,9 @@
 | Hallowed | 1 | 35 | — | 27 | 14 | +(151 to 250)% Damage to Undead<br>+(151 to 250) to Attack Rating against Undead |
 | Divine | 1 | 45 | — | 37 | 7 | +(256 to 500)% Damage to Undead<br>+(256 to 500) to Attack Rating against Undead |
 
-### Group 125（232 档 · 52 个部位 · Armor + Other + Weapons）
+### Group 125
+
+> 标题补充：232 档 · 52 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Amulet Prefixes` / `Any Shield Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Auric Shields Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Body Armor Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Cloak Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Gloves Prefixes` / `Grand Charm Prefixes` / `Grimoire Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Jewel Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Large Charm Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Pelt Prefixes` / `Polearm Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Scepter Prefixes` / `Shield Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Spirit Crown Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -2524,6 +3420,11 @@
 | Expert's | 1 | 20 | 60 | 15 | 17 | +1 to Combat Skills (Barbarian Only) |
 | Spiritual | 1 | 20 | 60 | 15 | 17 | +1 to Shape Shifting Skills (Druid Only) |
 | Trainer's | 1 | 20 | 60 | 15 | 17 | +1 to Summoning Skills (Druid Only) |
+
+#### Group 125（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Fletcher's | 1 | 20 | 60 | 15 | 17 | +1 to Bow and Crossbow Skills (Amazon Only) |
 | Captain's | 1 | 20 | 60 | 15 | 17 | +1 to Offensive Auras (Paladin Only) |
 | Chilling | 1 | 20 | 60 | 15 | 17 | +1 to Cold Skills (Sorceress Only) |
@@ -2534,6 +3435,11 @@
 | Entrapping | 1 | 20 | 60 | 15 | 17 | +1 to Traps (Assassin Only) |
 | Fanatic | 1 | 20 | 60 | 15 | 17 | +1 to Masteries (Barbarian Only) |
 | Preserver's | 1 | 20 | 60 | 15 | 17 | +1 to Defensive Auras (Paladin Only) |
+
+#### Group 125（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Harpoonist's | 1 | 20 | 60 | 15 | 17 | +1 to Javelin and Spear Skills (Amazon Only) |
 | Sparking | 1 | 20 | 60 | 15 | 17 | +1 to Lightning Skills (Sorceress Only) |
 | Apprentice's | 1 | 20 | 60 | 15 | 17 | +1 to Demon Skills (Warlock Only) |
@@ -2544,6 +3450,11 @@
 | Slayer's | 1 | 30 | 90 | 22 | 22 | +1 to Barbarian Skill Levels |
 | Apprentice's | 1 | 30 | 90 | 22 | 22 | +1 to Warlock Skills |
 | Monk's | 1 | 30 | 90 | 22 | 22 | +1 to Paladin Skill Levels |
+
+#### Group 125（表4）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Magekiller's | 1 | 30 | 90 | 22 | 22 | +1 to Assassin Skill Levels |
 | Angel's | 1 | 30 | 90 | 22 | 22 | +1 to Sorceress Skill Levels |
 | Angel's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Cold Skills (Sorceress Only)<br>+1 to Sorceress Skill Levels |
@@ -2554,6 +3465,11 @@
 | Shaman's | 1 | 36 | 90 | 30 | 16 | +1 to Druid Skill Levels |
 | Monk's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Offensive Auras (Paladin Only)<br>+1 to Paladin Skill Levels |
 | Magekiller's | 1 | 36 | 90 | 30 | 8 | +1 to Assassin Skill Levels |
+
+#### Group 125（表5）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Shaman's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Summoning Skills (Druid Only)<br>+1 to Druid Skill Levels |
 | Magekiller's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Traps (Assassin Only)<br>+1 to Assassin Skill Levels |
 | Shaman's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Shape Shifting Skills (Druid Only)<br>+1 to Druid Skill Levels |
@@ -2564,6 +3480,11 @@
 | Summoner's | 1 | 36 | 90 | 30 | 8 | +1 to Necromancer Skill Levels |
 | Summoner's | 1 | 36 | 90 | 30 | 16 | +1 to Necromancer Skill Levels |
 | Monk's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Defensive Auras (Paladin Only)<br>+1 to Paladin Skill Levels |
+
+#### Group 125（表6）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Angel's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Fire Skills (Sorceress Only)<br>+1 to Sorceress Skill Levels |
 | Angel's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Lightning Skills (Sorceress Only)<br>+1 to Sorceress Skill Levels |
 | Magekiller's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Martial Arts (Assassin Only)<br>+1 to Assassin Skill Levels |
@@ -2574,6 +3495,11 @@
 | Maiden's | 1 | 36 | 90 | 30 | 8 | +1 to Amazon Skill Levels |
 | Apprentice's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Eldritch Skills (Warlock Only)<br>+1 to Warlock Skills |
 | Slayer's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Masteries (Barbarian Only)<br>+1 to Barbarian Skill Levels |
+
+#### Group 125（表7）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Summoner's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Summoning Skills (Necromancer Only)<br>+1 to Necromancer Skill Levels |
 | Shaman's | 1 | 36 | 90 | 30 | 8 | +1 to Druid Skill Levels |
 | Slayer's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Combat Skills (Barbarian Only)<br>+1 to Barbarian Skill Levels |
@@ -2584,6 +3510,11 @@
 | Summoner's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Poison and Bone Skills (Necromancer Only)<br>+1 to Necromancer Skill Levels |
 | Apprentice's | 1 | 36 | 90 | 30 | 8 | +1 to Warlock Skills |
 | Monk's | 1 | 36 | 90 | 30 | 16 | +1 to Paladin Skill Levels |
+
+#### Group 125（表8）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Shaman's | 1 | 36 | — | 30 | 2 | +(1 to 2) to Elemental Skills (Druid Only)<br>+1 to Druid Skill Levels |
 | Apprentice's | 1 | 36 | 90 | 30 | 16 | +1 to Warlock Skills |
 | Skillful | 1 | 38 | — | 1 | 2 | +3 To Random Druid Skill (Druid Only) |
@@ -2594,6 +3525,11 @@
 | Skillful | 1 | 38 | — | 1 | 2 | +3 To Random Sorceress Skill (Sorceress Only) |
 | Skillful | 1 | 38 | — | 1 | 2 | +3 To Random Assassin Skill (Assassin Only) |
 | Skillful | 1 | 38 | — | 1 | 2 | +3 To Random Warlock Skill (Warlock Only) |
+
+#### Group 125（表9）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Death Master's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Chaos Skills (Warlock Only) |
 | Gymnast's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Passive and Magic Skills (Amazon Only) |
 | Hawk Branded | 1 | 40 | — | 30 | 17 | +(2 to 3) to Combat Skills (Paladin Only) |
@@ -2604,6 +3540,11 @@
 | Blazing | 1 | 40 | — | 30 | 17 | +(2 to 3) to Fire Skills (Sorceress Only) |
 | Psychic | 1 | 40 | — | 30 | 17 | +(2 to 3) to Shadow Disciplines (Assassin Only) |
 | Spearmaiden's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Javelin and Spear Skills (Amazon Only) |
+
+#### Group 125（表10）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Trickster's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Traps (Assassin Only) |
 | Bowyer's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Bow and Crossbow Skills (Amazon Only) |
 | Caretaker's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Summoning Skills (Druid Only) |
@@ -2614,6 +3555,11 @@
 | Warder's | 1 | 40 | — | 30 | 17 | +(2 to 3) to Defensive Auras (Paladin Only) |
 | Resonant | 1 | 40 | — | 30 | 17 | +(2 to 3) to Warcries (Barbarian Only) |
 | Noxious | 1 | 40 | — | 30 | 17 | +(2 to 3) to Poison and Bone Skills (Necromancer Only) |
+
+#### Group 125（表11）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Vodoun | 1 | 40 | — | 30 | 17 | +(2 to 3) to Summoning Skills (Necromancer Only) |
 | Raging | 1 | 40 | — | 30 | 17 | +(2 to 3) to Masteries (Barbarian Only) |
 | Blighting | 1 | 40 | — | 30 | 17 | +(2 to 3) to Curses (Necromancer Only) |
@@ -2624,6 +3570,11 @@
 | Necromancer's | 1 | 50 | — | 42 | 15 | +2 to Necromancer Skill Levels |
 | Lion Branded | 1 | 50 | — | 42 | 2 | +1 to Combat Skills (Paladin Only) |
 | Nature's | 1 | 50 | — | 42 | 2 | +1 to Elemental Skills (Druid Only) |
+
+#### Group 125（表12）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Chilling | 1 | 50 | — | 42 | 2 | +1 to Cold Skills (Sorceress Only) |
 | Berserker's | 1 | 50 | — | 42 | 15 | +2 to Barbarian Skill Levels |
 | Valkyrie's | 1 | 50 | — | 42 | 11 | +2 to Amazon Skill Levels |
@@ -2634,6 +3585,11 @@
 | Harpoonist's | 1 | 50 | — | 42 | 2 | +1 to Javelin and Spear Skills (Amazon Only) |
 | Hierophant's | 1 | 50 | — | 42 | 15 | +2 to Druid Skill Levels |
 | Spiritual | 1 | 50 | — | 42 | 2 | +1 to Shape Shifting Skills (Druid Only) |
+
+#### Group 125（表13）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Trainer's | 1 | 50 | — | 42 | 2 | +1 to Summoning Skills (Druid Only) |
 | Priest's | 1 | 50 | — | 42 | 15 | +2 to Paladin Skill Levels |
 | Shogukusha's | 1 | 50 | — | 42 | 2 | +1 to Martial Arts (Assassin Only) |
@@ -2644,6 +3600,11 @@
 | Witch-hunter's | 1 | 50 | — | 42 | 15 | +2 to Assassin Skill Levels |
 | Expert's | 1 | 50 | — | 42 | 2 | +1 to Combat Skills (Barbarian Only) |
 | Death Master's | 1 | 50 | — | 42 | 15 | +2 to Warlock Skills |
+
+#### Group 125（表14）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Hexing | 1 | 50 | — | 42 | 2 | +1 to Curses (Necromancer Only) |
 | Fanatic | 1 | 50 | — | 42 | 2 | +1 to Masteries (Barbarian Only) |
 | Sparking | 1 | 50 | — | 42 | 2 | +1 to Lightning Skills (Sorceress Only) |
@@ -2654,6 +3615,11 @@
 | Lancer's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Javelin and Spear Skills (Amazon Only) |
 | Furious | 1 | 60 | — | 45 | 17 | +(3 to 4) to Masteries (Barbarian Only) |
 | Archer's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Bow and Crossbow Skills (Amazon Only) |
+
+#### Group 125（表15）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Cunning | 1 | 60 | — | 45 | 17 | +(3 to 4) to Traps (Assassin Only) |
 | Death Master's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Chaos Skills (Warlock Only) |
 | Master's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Combat Skills (Barbarian Only) |
@@ -2664,6 +3630,11 @@
 | Marshal's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Offensive Auras (Paladin Only) |
 | Rose Branded | 1 | 60 | — | 45 | 17 | +(3 to 4) to Combat Skills (Paladin Only) |
 | Shadow | 1 | 60 | — | 45 | 17 | +(3 to 4) to Shadow Disciplines (Assassin Only) |
+
+#### Group 125（表16）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Guardian's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Defensive Auras (Paladin Only) |
 | Volcanic | 1 | 60 | — | 45 | 17 | +(3 to 4) to Fire Skills (Sorceress Only) |
 | Communal | 1 | 60 | — | 45 | 17 | +(3 to 4) to Shape Shifting Skills (Druid Only) |
@@ -2674,6 +3645,11 @@
 | Athlete's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Passive and Magic Skills (Amazon Only) |
 | Echoing | 1 | 60 | — | 45 | 17 | +(3 to 4) to Warcries (Barbarian Only) |
 | Kenshi's | 1 | 60 | — | 45 | 17 | +(3 to 4) to Martial Arts (Assassin Only) |
+
+#### Group 125（表17）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Priest's | 1 | 70 | — | 67 | 5 | +2 to Paladin Skill Levels |
 | Necromancer's | 1 | 70 | — | 67 | 5 | +2 to Necromancer Skill Levels |
 | Berserker's | 1 | 70 | — | 67 | 5 | +2 to Barbarian Skill Levels |
@@ -2684,6 +3660,11 @@
 | Valkyrie's | 1 | 70 | — | 67 | 5 | +2 to Amazon Skill Levels |
 | Slayer's | 1 | 72 | — | 48 | 3 | +1 to Barbarian Skill Levels |
 | Magekiller's | 1 | 72 | — | 48 | 3 | +1 to Assassin Skill Levels |
+
+#### Group 125（表18）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Shaman's | 1 | 72 | — | 48 | 3 | +1 to Druid Skill Levels |
 | Monk's | 1 | 72 | — | 48 | 3 | +1 to Paladin Skill Levels |
 | Summoner's | 1 | 72 | — | 48 | 3 | +1 to Necromancer Skill Levels |
@@ -2694,6 +3675,11 @@
 | Priest's | 1 | 90 | — | 42 | 3 | +3 to Paladin Skill Levels |
 | Hierophant's | 1 | 90 | — | 42 | 3 | +3 to Druid Skill Levels |
 | Berserker's | 1 | 90 | — | 75 | 2 | +3 to Barbarian Skill Levels |
+
+#### Group 125（表19）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Priest's | 1 | 90 | — | 67 | 4 | +3 to Paladin Skill Levels |
 | Arch-Angel's | 1 | 90 | — | 67 | 8 | +2 to Sorceress Skill Levels |
 | Witch-hunter's | 1 | 90 | — | 42 | 3 | +3 to Assassin Skill Levels |
@@ -2704,6 +3690,11 @@
 | Valkyrie's | 1 | 90 | — | 42 | 3 | +3 to Amazon Skill Levels |
 | Death Master's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Chaos Skills (Warlock Only)<br>+2 to Warlock Skills |
 | Necromancer's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Poison and Bone Skills (Necromancer Only)<br>+2 to Necromancer Skill Levels |
+
+#### Group 125（表20）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Witch-hunter's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Martial Arts (Assassin Only)<br>+2 to Assassin Skill Levels |
 | Berserker's | 1 | 90 | — | 67 | 8 | +2 to Barbarian Skill Levels |
 | Hierophant's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Shape Shifting Skills (Druid Only)<br>+2 to Druid Skill Levels |
@@ -2714,6 +3705,11 @@
 | Necromancer's | 1 | 90 | — | 42 | 3 | +3 to Necromancer Skill Levels |
 | Hierophant's | 1 | 90 | — | 67 | 8 | +2 to Druid Skill Levels |
 | Arch-Angel's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Cold Skills (Sorceress Only)<br>+2 to Sorceress Skill Levels |
+
+#### Group 125（表21）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Arch-Angel's | 1 | 90 | — | 42 | 3 | +3 to Sorceress Skill Levels |
 | Valkyrie's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Javelin and Spear Skills (Amazon Only)<br>+2 to Amazon Skill Levels |
 | Necromancer's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Curses (Necromancer Only)<br>+2 to Necromancer Skill Levels |
@@ -2724,6 +3720,11 @@
 | Death Master's | 1 | 90 | — | 67 | 4 | +3 to Warlock Skills |
 | Death Master's | 1 | 90 | — | 75 | 2 | +3 to Warlock Skills |
 | Valkyrie's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Bow and Crossbow Skills (Amazon Only)<br>+2 to Amazon Skill Levels |
+
+#### Group 125（表22）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Priest's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Defensive Auras (Paladin Only)<br>+2 to Paladin Skill Levels |
 | Berserker's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Combat Skills (Barbarian Only)<br>+2 to Barbarian Skill Levels |
 | Arch-Angel's | 1 | 90 | — | 67 | 4 | +3 to Sorceress Skill Levels |
@@ -2734,6 +3735,11 @@
 | Arch-Angel's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Fire Skills (Sorceress Only)<br>+2 to Sorceress Skill Levels |
 | Arch-Angel's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Lightning Skills (Sorceress Only)<br>+2 to Sorceress Skill Levels |
 | Berserker's | 1 | 90 | — | 67 | 4 | +3 to Barbarian Skill Levels |
+
+#### Group 125（表23）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Priest's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Combat Skills (Paladin Only)<br>+2 to Paladin Skill Levels |
 | Witch-hunter's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Shadow Disciplines (Assassin Only)<br>+2 to Assassin Skill Levels |
 | Berserker's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Warcries (Barbarian Only)<br>+2 to Barbarian Skill Levels |
@@ -2744,10 +3750,17 @@
 | Necromancer's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Summoning Skills (Necromancer Only)<br>+2 to Necromancer Skill Levels |
 | Witch-hunter's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Traps (Assassin Only)<br>+2 to Assassin Skill Levels |
 | Death Master's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Eldritch Skills (Warlock Only)<br>+2 to Warlock Skills |
+
+#### Group 125（表24）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Hierophant's | 1 | 90 | — | 67 | 1 | +(1 to 2) to Elemental Skills (Druid Only)<br>+2 to Druid Skill Levels |
 | Necromancer's | 1 | 90 | — | 75 | 2 | +3 to Necromancer Skill Levels |
 
-### Group 137（24 档 · 37 个部位 · Armor + Weapons）
+### Group 137
+
+> 标题补充：24 档 · 37 个部位 · Armor + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Wand Prefixes`
 
@@ -2763,6 +3776,11 @@
 | Smoldering | 1 | 25 | 40 | 28 | 20 | +(66 to 95) to Minimum Fire Damage to Attacks<br>+(96 to 132) to Maximum Fire Damage to Attacks |
 | Shivering | 1 | 30 | 60 | 33 | 20 | +(128 to 187) to Minimum Cold Damage to Attacks<br>+(188 to 285) to Maximum Cold Damage to Attacks |
 | Envenomed | 1 | 30 | 60 | 33 | 20 | Adds 525 Poison Damage to Attacks over 4 Seconds |
+
+#### Group 137（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Glowing | 1 | 30 | 60 | 33 | 20 | +1 to Minimum Lightning Damage to Attacks<br>+(271 to 540) to Maximum Lightning Damage to Attacks |
 | Smoldering | 1 | 30 | 60 | 33 | 20 | +(138 to 197) to Minimum Fire Damage to Attacks<br>+(198 to 295) to Maximum Fire Damage to Attacks |
 | Smoking | 1 | 35 | 90 | 38 | 20 | +(296 to 340) to Minimum Fire Damage to Attacks<br>+(341 to 460) to Maximum Fire Damage to Attacks |
@@ -2773,12 +3791,19 @@
 | Arcing | 1 | 45 | — | 48 | 20 | +1 to Minimum Lightning Damage to Attacks<br>+(901 to 1200) to Maximum Lightning Damage to Attacks |
 | Flaming | 1 | 45 | — | 48 | 20 | +(466 to 540) to Minimum Fire Damage to Attacks<br>+(541 to 615) to Maximum Fire Damage to Attacks |
 | Toxic | 1 | 45 | — | 48 | 20 | Adds 2250 Poison Damage to Attacks over 4 Seconds |
+
+#### Group 137（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Hibernal | 1 | 60 | — | 63 | 10 | +(601 to 675) to Minimum Cold Damage to Attacks<br>+(676 to 825) to Maximum Cold Damage to Attacks |
 | Pestilent | 1 | 60 | — | 63 | 10 | Adds 3750 Poison Damage to Attacks over 3 Seconds |
 | Scorching | 1 | 60 | — | 63 | 10 | +(616 to 690) to Minimum Fire Damage to Attacks<br>+(691 to 840) to Maximum Fire Damage to Attacks |
 | Shocking | 1 | 60 | — | 63 | 10 | +1 to Minimum Lightning Damage to Attacks<br>+(1201 to 1650) to Maximum Lightning Damage to Attacks |
 
-### Group 142（2 档 · 1 个部位 · Other）
+### Group 142
+
+> 标题补充：2 档 · 1 个部位 · Other
 
 适用部位：`Jewel Prefixes`
 
@@ -2787,7 +3812,9 @@
 | Pearl | 1 | 8 | 80 | 13 | 8 | +(50 to 75)% Damage to Undead<br>+(50 to 75) to Attack Rating against Undead |
 | Pearl | 1 | 60 | — | 46 | 4 | +(76 to 150)% Damage to Undead<br>+(76 to 150) to Attack Rating against Undead |
 
-### Group 143（5 档 · 12 个部位 · Armor + Other + Weapons）
+### Group 143
+
+> 标题补充：5 档 · 12 个部位 · Armor + Other + Weapons
 
 适用部位：`Any Shield Prefixes` / `Auric Shields Prefixes` / `Body Armor Prefixes` / `Cloak Prefixes` / `Grimoire Prefixes` / `Jewel Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -2799,7 +3826,9 @@
 | Superior | 1 | 45 | — | 27 | 8 | +(16 to 30)% Enhanced Damage<br>+15% Bonus to Attack Rating |
 | Excellent | 1 | 66 | — | 45 | 4 | +(31 to 45)% Enhanced Damage<br>+20% Bonus to Attack Rating |
 
-### Group 144（6 档 · 9 个部位 · Armor + Other）
+### Group 144
+
+> 标题补充：6 档 · 9 个部位 · Armor + Other
 
 适用部位：`Any Shield Prefixes` / `Auric Shields Prefixes` / `Body Armor Prefixes` / `Cloak Prefixes` / `Grimoire Prefixes` / `Jewel Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Voodoo Heads Prefixes`
 
@@ -2812,7 +3841,9 @@
 | Static | 1 | 90 | — | 60 | 4 | Lightning Absorb +(3 to 5)% |
 | Infernal | 1 | 90 | — | 60 | 4 | Cold Absorb +(3 to 5)% |
 
-### Group 145（7 档 · 6 个部位 · Other + Weapons）
+### Group 145
+
+> 标题补充：7 档 · 6 个部位 · Other + Weapons
 
 适用部位：`Amulet Prefixes` / `Jewel Prefixes` / `Ring Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Wand Prefixes`
 
@@ -2826,7 +3857,9 @@
 | Colorful | 1 | 50 | — | 45 | 4 | Adds 86-155 Fire Damage to Attacks<br>Adds 81-150 Cold Damage to Attacks over 6 Seconds<br>Adds 1-250 Lightning Damage to Attacks |
 | Shrewd | 1 | 90 | — | 55 | 9 | Increase Maximum Mana +(17 to 30)% |
 
-### Group 146（6 档 · 8 个部位 · Armor + Other + Weapons）
+### Group 146
+
+> 标题补充：6 档 · 8 个部位 · Armor + Other + Weapons
 
 适用部位：`Belt Prefixes` / `Body Armor Prefixes` / `Cloak Prefixes` / `Jewel Prefixes` / `Robe Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Wand Prefixes`
 
@@ -2839,7 +3872,9 @@
 | Swift | 1 | 38 | — | 25 | 4 | +(15 to 20)% Faster Run/Walk |
 | Vivid | 1 | 90 | — | 55 | 9 | Increase Maximum Life +(17 to 30)% |
 
-### Group 147（16 档 · 14 个部位 · Armor + Other + Weapons）
+### Group 147
+
+> 标题补充：16 档 · 14 个部位 · Armor + Other + Weapons
 
 适用部位：`Amulet Prefixes` / `Circlet Prefixes` / `Druid Club Prefixes` / `Helm Prefixes` / `Jewel Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Sorceress Mana Blade Prefixes` / `Spirit Crown Prefixes` / `Staff Prefixes` / `Wand Prefixes`
 
@@ -2855,6 +3890,11 @@
 | Fascinating | 1 | 50 | 85 | 50 | 18 | Regenerate Mana +50% |
 | Mystic's |  | 65 | — | 50 | 4 | +(41 to 50) to Energy |
 | Thief's | 1 | 65 | — | 50 | 4 | +(31 to 40) to Dexterity |
+
+#### Group 147（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Titan's | 1 | 65 | — | 50 | 4 | +(31 to 40) to Strength |
 | Wizard's | 1 | 65 | — | 50 | 4 | +(31 to 40) to Energy |
 | Exarch's |  | 65 | — | 50 | 4 | +(41 to 50) to Strength |
@@ -2862,7 +3902,9 @@
 | Exhilarating | 1 | 75 | — | 60 | 8 | Regenerate Mana +(51 to 100)% |
 | Overwhelming | 1 | 85 | — | 65 | 4 | Regenerate Mana +(101 to 200)% |
 
-### Group 148（4 档 · 1 个部位 · Other）
+### Group 148
+
+> 标题补充：4 档 · 1 个部位 · Other
 
 适用部位：`Jewel Prefixes`
 
@@ -2873,7 +3915,9 @@
 | Vivid | 1 | 60 | — | 45 | 8 | Increase Maximum Life +(13 to 16)% |
 | Vivid | 1 | 80 | — | 65 | 4 | Increase Maximum Life +(17 to 20)% |
 
-### Group 149（16 档 · 4 个部位 · Other）
+### Group 149
+
+> 标题补充：16 档 · 4 个部位 · Other
 
 适用部位：`Grand Charm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Small Charm Prefixes`
 
@@ -2889,6 +3933,11 @@
 | Fascinating | 1 | 50 | 80 | 35 | 2 | Regenerate Mana +(12 to 15)% |
 | Shrewd | 1 | 60 | — | 45 | 8 | Increase Maximum Mana +(13 to 16)% |
 | Seer's | 1 | 70 | — | 50 | 2 | Regenerate Mana +(11 to 20)% |
+
+#### Group 149（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Seer's | 1 | 70 | — | 50 | 2 | Regenerate Mana +(21 to 40)% |
 | Seer's | 1 | 70 | — | 50 | 2 | Regenerate Mana +(16 to 30)% |
 | Shrewd | 1 | 80 | — | 65 | 4 | Increase Maximum Mana +(17 to 20)% |
@@ -2896,7 +3945,9 @@
 | Seer's | 1 | 80 | — | 65 | 1 | Regenerate Mana +(41 to 60)% |
 | Seer's | 1 | 80 | — | 65 | 1 | Regenerate Mana +(21 to 30)% |
 
-### Group 150（15 档 · 4 个部位 · Other）
+### Group 150
+
+> 标题补充：15 档 · 4 个部位 · Other
 
 适用部位：`Grand Charm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Small Charm Prefixes`
 
@@ -2912,13 +3963,20 @@
 | Guardian's | 1 | 40 | 60 | 25 | 2 | +1 Defense (Based on Character Level) |
 | Guardian's | 1 | 45 | — | 30 | 2 | +0.75 Defense (Based on Character Level) |
 | Crystal | 1 | 50 | — | 35 | 4 | Damage Reduced by (11 to 15) |
+
+#### Group 150（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Guardian's | 1 | 50 | — | 31 | 2 | +1.25 Defense (Based on Character Level) |
 | Guardian's | 1 | 60 | — | 38 | 1 | +1.5 Defense (Based on Character Level) |
 | Guardian's | 1 | 60 | — | 41 | 1 | +1 Defense (Based on Character Level) |
 | Guardian's | 1 | 64 | — | 44 | 1 | +0.5 Defense (Based on Character Level) |
 | Crystal | 1 | 80 | — | 60 | 1 | Damage Reduced by (16 to 25) |
 
-### Group 151（3 档 · 1 个部位 · Other）
+### Group 151
+
+> 标题补充：3 档 · 1 个部位 · Other
 
 适用部位：`Jewel Prefixes`
 
@@ -2928,7 +3986,9 @@
 | Brilliant | 1 | 50 | — | 35 | 4 | Magic Damage Reduced by (11 to 15) |
 | Brilliant | 1 | 80 | — | 60 | 1 | Magic Damage Reduced by (16 to 25) |
 
-### Group 152（18 档 · 5 个部位 · Other）
+### Group 152
+
+> 标题补充：18 档 · 5 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes` / `Grand Charm Prefixes` / `Large Charm Prefixes` / `Small Charm Prefixes`
 
@@ -2944,6 +4004,11 @@
 | Striker's | 1 | 32 | 64 | 24 | 2 | +0.25 to Attack Rating (Based on Character Level) |
 | Burning | 1 | 36 | 60 | 30 | 2 | +(51 to 80) to Minimum Fire Damage to Attacks<br>+(101 to 160) to Maximum Fire Damage to Attacks |
 | Striker's | 1 | 40 | 60 | 29 | 2 | +1.25 to Attack Rating (Based on Character Level) |
+
+#### Group 152（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Striker's | 1 | 45 | — | 34 | 2 | +0.875 to Attack Rating (Based on Character Level) |
 | Burning | 1 | 48 | 80 | 40 | 2 | +(95 to 170) to Minimum Fire Damage to Attacks<br>+(171 to 320) to Maximum Fire Damage to Attacks |
 | Striker's | 1 | 50 | — | 35 | 2 | +1.625 to Attack Rating (Based on Character Level) |
@@ -2953,7 +4018,9 @@
 | Striker's | 1 | 64 | — | 48 | 1 | +0.625 to Attack Rating (Based on Character Level) |
 | Burning | 1 | 80 | — | 65 | 1 | +(321 to 575) to Minimum Fire Damage to Attacks<br>+(631 to 950) to Maximum Fire Damage to Attacks |
 
-### Group 153（23 档 · 6 个部位 · Other）
+### Group 153
+
+> 标题补充：23 档 · 6 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes` / `Grand Charm Prefixes` / `Jewel Prefixes` / `Large Charm Prefixes` / `Small Charm Prefixes`
 
@@ -2969,6 +4036,11 @@
 | Clever | 1 | 30 | 60 | 21 | 2 | +0.25 to Mana (Based on Character Level) |
 | Clever | 1 | 30 | 50 | 20 | 2 | +0.375 to Mana (Based on Character Level) |
 | Clever | 1 | 32 | 64 | 22 | 2 | +0.125 to Mana (Based on Character Level) |
+
+#### Group 153（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Looter's | 1 | 36 | — | 30 | 2 | +0.375% Better Chance of Getting Magic Items (Based on Character Level) |
 | Freezing | 1 | 36 | 60 | 30 | 2 | +(46 to 75) to Minimum Cold Damage to Attacks<br>+(91 to 150) to Maximum Cold Damage to Attacks |
 | Clever | 1 | 40 | 60 | 27 | 2 | +0.5 to Mana (Based on Character Level) |
@@ -2979,11 +4051,18 @@
 | Clever | 1 | 60 | — | 43 | 1 | +0.5 to Mana (Based on Character Level) |
 | Clever | 1 | 60 | — | 40 | 1 | +0.75 to Mana (Based on Character Level) |
 | Freezing | 1 | 60 | — | 50 | 2 | +(151 to 300) to Minimum Cold Damage to Attacks<br>+(301 to 600) to Maximum Cold Damage to Attacks |
+
+#### Group 153（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Clever | 1 | 64 | — | 46 | 1 | +0.25 to Mana (Based on Character Level) |
 | Looter's |  | 72 | — | 60 | 2 | +0.625% Better Chance of Getting Magic Items (Based on Character Level) |
 | Freezing | 1 | 80 | — | 65 | 1 | +(301 to 525) to Minimum Cold Damage to Attacks<br>+(601 to 900) to Maximum Cold Damage to Attacks |
 
-### Group 154（6 档 · 2 个部位 · Other）
+### Group 154
+
+> 标题补充：6 档 · 2 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -2996,7 +4075,9 @@
 | Shocking | 1 | 60 | — | 50 | 2 | +1 to Minimum Lightning Damage to Attacks<br>+(501 to 950) to Maximum Lightning Damage to Attacks |
 | Shocking | 1 | 80 | — | 65 | 1 | +1 to Minimum Lightning Damage to Attacks<br>+(951 to 1500) to Maximum Lightning Damage to Attacks |
 
-### Group 155（24 档 · 46 个部位 · Armor + Other + Weapons）
+### Group 155
+
+> 标题补充：24 档 · 46 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Amulet Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Belt Prefixes` / `Blunt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Bow Prefixes` / `Bow Quiver Prefixes` / `Claw Prefixes` / `Cloak Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Gloves Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Wand Prefixes`
 
@@ -3012,6 +4093,11 @@
 | Strengthening | 1 | 23 | 60 | 20 | 8 | +(16 to 20) to Strength |
 | Thief's | 1 | 23 | 60 | 20 | 8 | +(16 to 20) to Dexterity |
 | Wizard's | 1 | 23 | 60 | 20 | 8 | +(16 to 20) to Energy |
+
+#### Group 155（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Toxic | 1 | 24 | 48 | 20 | 2 | Adds 360-750 Poison Damage to Attacks over 2 Seconds |
 | Assassin's | 1 | 26 | 80 | 24 | 8 | +(21 to 30) to Dexterity |
 | Mystic's | 1 | 26 | 80 | 24 | 8 | +(21 to 30) to Energy |
@@ -3022,12 +4108,19 @@
 | Sharpshooter's | 1 | 45 | — | 38 | 4 | +(31 to 40) to Dexterity |
 | Toxic | 1 | 48 | 80 | 40 | 2 | Adds 1200-1562 Poison Damage to Attacks over 2 Seconds |
 | Genius' | 1 | 60 | — | 50 | 2 | +(41 to 60) to Energy |
+
+#### Group 155（表3）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Hawkeye's | 1 | 60 | — | 50 | 2 | +(41 to 60) to Dexterity |
 | Toxic | 1 | 60 | — | 50 | 2 | Adds 1500-1875 Poison Damage to Attacks over 2 Seconds |
 | Exarch's | 1 | 60 | — | 50 | 2 | +(41 to 60) to Strength |
 | Toxic | 1 | 80 | — | 65 | 1 | Adds 2250-2812 Poison Damage to Attacks over 2 Seconds |
 
-### Group 156（10 档 · 3 个部位 · Armor + Other）
+### Group 156
+
+> 标题补充：10 档 · 3 个部位 · Armor + Other
 
 适用部位：`Boots Prefixes` / `Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -3044,7 +4137,9 @@
 | Fleet | 1 | 80 | — | 60 | 10 | +(40 to 50)% Faster Run/Walk |
 | Colorful | 1 | 80 | — | 65 | 1 | Adds 285-475 Fire Damage to Attacks<br>Adds 262-450 Cold Damage to Attacks over 8 Seconds<br>Adds 1-750 Lightning Damage to Attacks |
 
-### Group 157（10 档 · 9 个部位 · Other + Weapons）
+### Group 157
+
+> 标题补充：10 档 · 9 个部位 · Other + Weapons
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Sorceress Mana Blade Prefixes` / `Staff Prefixes` / `Wand Prefixes`
 
@@ -3061,7 +4156,9 @@
 | ArchMage's | 1 | 80 | — | 60 | 10 | +30% Faster Cast Rate<br>+(21 to 30) to Mana<br>Increase Maximum Mana +(21 to 30)% |
 | Consecrated | 1 | 80 | — | 65 | 1 | +(251 to 300)% Damage to Demons |
 
-### Group 158（10 档 · 54 个部位 · Armor + Other + Weapons）
+### Group 158
+
+> 标题补充：10 档 · 54 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Amulet Prefixes` / `Any Shield Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Auric Shields Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Body Armor Prefixes` / `Bow Prefixes` / `Bow Quiver Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Cloak Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Grimoire Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Helm Prefixes` / `Javelin Prefixes` / `Jewel Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Paladin Sword Prefixes` / `Pelt Prefixes` / `Polearm Prefixes` / `Primal Helm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Scepter Prefixes` / `Shield Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Spirit Crown Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Voodoo Heads Prefixes` / `Wand Prefixes`
 
@@ -3078,7 +4175,9 @@
 | Knowledgeable | 1 | 90 | — | 60 | 1 | +3 to All Skills |
 | Knowledgeable | 1 | 90 | — | 50 | 1 | +2 to All Skills |
 
-### Group 159（6 档 · 2 个部位 · Other）
+### Group 159
+
+> 标题补充：6 档 · 2 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -3091,7 +4190,9 @@
 | Massive | 1 | 60 | — | 50 | 2 | +(81 to 110)% Enhanced Damage |
 | Savage | 1 | 80 | — | 65 | 1 | +(111 to 150)% Enhanced Damage |
 
-### Group 160（4 档 · 2 个部位 · Other）
+### Group 160
+
+> 标题补充：4 档 · 2 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -3102,7 +4203,9 @@
 | Vermillion | 1 | 60 | — | 50 | 2 | +(6 to 15) to Minimum Damage to Attacks |
 | Ruthless | 1 | 80 | — | 65 | 1 | +(16 to 25) to Minimum Damage to Attacks |
 
-### Group 161（5 档 · 32 个部位 · Other + Weapons）
+### Group 161
+
+> 标题补充：5 档 · 32 个部位 · Other + Weapons
 
 适用部位：`Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Quiver Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -3114,7 +4217,9 @@
 | Ruthless | 1 | 80 | — | 65 | 1 | +(25 to 40) to Maximum Damage to Attacks |
 | Blinding |  | 80 | — | 60 | 18 | +100% Increased Attack Speed |
 
-### Group 162（4 档 · 2 个部位 · Other）
+### Group 162
+
+> 标题补充：4 档 · 2 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -3125,7 +4230,9 @@
 | Cobalt | 1 | 36 | — | 30 | 4 | Cold Resist +(21 to 35)% |
 | Sapphire | 1 | 48 | — | 40 | 2 | Cold Resist +(36 to 50)% |
 
-### Group 163（4 档 · 2 个部位 · Other）
+### Group 163
+
+> 标题补充：4 档 · 2 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -3136,7 +4243,9 @@
 | Garnet | 1 | 36 | — | 30 | 4 | Fire Resist +(21 to 35)% |
 | Ruby | 1 | 48 | — | 40 | 2 | Fire Resist +(36 to 50)% |
 
-### Group 164（17 档 · 11 个部位 · Armor + Other）
+### Group 164
+
+> 标题补充：17 档 · 11 个部位 · Armor + Other
 
 适用部位：`Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Bow Quiver Prefixes` / `Cloak Prefixes` / `Crossbow Quiver Prefixes` / `Grimoire Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Voodoo Heads Prefixes`
 
@@ -3152,6 +4261,11 @@
 | Heartless | 1 | 35 | 45 | 33 | 16 | Magic Damage Reduced by (11 to 15) |
 | Soulless | 1 | 35 | 45 | 33 | 16 | Damage Reduced by (11 to 15) |
 | Coral | 1 | 36 | — | 30 | 4 | Lightning Resist +(21 to 35)% |
+
+#### Group 164（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Soulless | 1 | 45 | — | 43 | 8 | Damage Reduced by (16 to 20) |
 | Heartless | 1 | 45 | — | 43 | 8 | Magic Damage Reduced by (16 to 20) |
 | Amber | 1 | 48 | — | 40 | 2 | Lightning Resist +(36 to 50)% |
@@ -3160,7 +4274,9 @@
 | Heartless | 1 | 75 | — | 70 | 4 | Magic Damage Reduced by (21 to 40) |
 | Horrific |  | 75 | — | 1 | 16 | Physical Resist: +(16 to 20)% |
 
-### Group 165（11 档 · 13 个部位 · Armor + Other）
+### Group 165
+
+> 标题补充：11 档 · 13 个部位 · Armor + Other
 
 适用部位：`Any Shield Prefixes` / `Auric Shields Prefixes` / `Belt Prefixes` / `Body Armor Prefixes` / `Boots Prefixes` / `Bow Quiver Prefixes` / `Cloak Prefixes` / `Crossbow Quiver Prefixes` / `Gloves Prefixes` / `Grimoire Prefixes` / `Robe Prefixes` / `Shield Prefixes` / `Voodoo Heads Prefixes`
 
@@ -3176,9 +4292,16 @@
 | Jade | 1 | 36 | — | 30 | 4 | Poison Resist +(21 to 35)% |
 | Paleocene | 1 | 36 | — | 22 | 18 | +3 Defense (Based on Character Level) |
 | Paleocene | 1 | 43 | — | 22 | 9 | +3.5 Defense (Based on Character Level) |
+
+#### Group 165（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Emerald | 1 | 48 | — | 40 | 2 | Poison Resist +(36 to 50)% |
 
-### Group 166（7 档 · 35 个部位 · Other + Weapons）
+### Group 166
+
+> 标题补充：7 档 · 35 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Bow Quiver Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -3192,7 +4315,9 @@
 | Screaming | 1 | 80 | — | 65 | 9 | +3% Enhanced Maximum Damage (Based on Character Level) |
 | Prismatic | 1 | 85 | — | 60 | 1 | +(1 to 2)% to Maximum Magic Resist<br>+(1 to 2)% to All Maximum Resists |
 
-### Group 167（12 档 · 40 个部位 · Armor + Other + Weapons）
+### Group 167
+
+> 标题补充：12 档 · 40 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Bow Quiver Prefixes` / `Circlet Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Helm Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Pelt Prefixes` / `Polearm Prefixes` / `Primal Helm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Spirit Crown Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -3208,10 +4333,17 @@
 | Steel | 1 | 36 | 60 | 30 | 4 | +(76 to 100) to Attack Rating |
 | Silver | 1 | 48 | 80 | 40 | 4 | +(101 to 150) to Attack Rating |
 | Eagleeye | 1 | 50 | — | 37 | 8 | +4 to Attack Rating (Based on Character Level) |
+
+#### Group 167（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Gold | 1 | 60 | — | 50 | 2 | +(151 to 200) to Attack Rating |
 | Platinum | 1 | 80 | — | 65 | 1 | +(201 to 300) to Attack Rating |
 
-### Group 168（9 档 · 35 个部位 · Other + Weapons）
+### Group 168
+
+> 标题补充：9 档 · 35 个部位 · Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Bow Prefixes` / `Bow Quiver Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Crossbow Quiver Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -3227,7 +4359,9 @@
 | Trump | 1 | 80 | — | 65 | 9 | +2.5 to Maximum Damage to Attacks (Based on Character Level)<br>+2 to Attack Rating (Based on Character Level) |
 | Meteoric | 1 | 80 | — | 60 | 2 | +(101 to 150)% Bonus to Attack Rating |
 
-### Group 169（2 档 · 5 个部位 · Armor）
+### Group 169
+
+> 标题补充：2 档 · 5 个部位 · Armor
 
 适用部位：`Circlet Prefixes` / `Helm Prefixes` / `Pelt Prefixes` / `Primal Helm Prefixes` / `Spirit Crown Prefixes`
 
@@ -3236,7 +4370,9 @@
 | Mnemonic | 1 | 25 | 60 | 18 | 16 | +0.5 to Mana (Based on Character Level) |
 | Mnemonic | 1 | 50 | — | 36 | 4 | +2 to Mana (Based on Character Level) |
 
-### Group 172（12 档 · 41 个部位 · Armor + Other + Weapons）
+### Group 172
+
+> 标题补充：12 档 · 41 个部位 · Armor + Other + Weapons
 
 适用部位：`Amazon Bow Prefixes` / `Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Amulet Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Body Armor Prefixes` / `Bow Prefixes` / `Claw Prefixes` / `Cloak Prefixes` / `Club Prefixes` / `Crossbow Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Orb Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Ring Prefixes` / `Robe Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Staff Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes` / `Wand Prefixes`
 
@@ -3252,10 +4388,17 @@
 | Sharpshooter's | 1 | 45 | — | 38 | 8 | +(7 to 13)% Bonus to Dexterity |
 | Titan's | 1 | 45 | — | 38 | 8 | +(7 to 13)% Bonus to Strength |
 | Exarch's | 1 | 60 | — | 50 | 4 | +(14 to 20)% Bonus to Strength |
+
+#### Group 172（表2）
+
+| Name | Rare | Min iLvl | Max iLvl | Req Lvl | Rarity | Stats |
+|---|---|---|---|---|---|---|
 | Genius' | 1 | 60 | — | 50 | 4 | +(14 to 20)% Bonus to Energy |
 | Hawkeye's | 1 | 60 | — | 50 | 4 | +(14 to 20)% Bonus to Dexterity |
 
-### Group 174（4 档 · 2 个部位 · Other）
+### Group 174
+
+> 标题补充：4 档 · 2 个部位 · Other
 
 适用部位：`Amulet Prefixes` / `Ring Prefixes`
 
@@ -3266,7 +4409,9 @@
 | Titan's | 1 | 45 | — | 38 | 4 | +(6 to 9)% Bonus to All Attributes |
 | Exarch's | 1 | 60 | — | 50 | 2 | +(10 to 13)% Bonus to All Attributes |
 
-### Group 175（1 档 · 30 个部位 · Weapons）
+### Group 175
+
+> 标题补充：1 档 · 30 个部位 · Weapons
 
 适用部位：`Amazon Javelin Prefixes` / `Amazon Spear Prefixes` / `Assassin 1H Katana Prefixes` / `Assassin 2H Katana Prefixes` / `Axe Prefixes` / `Barbarian Javs Prefixes` / `Blunt Prefixes` / `Claw Prefixes` / `Club Prefixes` / `Druid Club Prefixes` / `Hammer Prefixes` / `Hand to Hand 1 Prefixes` / `Hand to Hand 2 Prefixes` / `Hand to Hand Prefixes` / `Javelin Prefixes` / `Knife Prefixes` / `Knuckle Prefixes` / `Mace Prefixes` / `Necromancer Dagger Prefixes` / `Necromancer Polearm Prefixes` / `Paladin Sword Prefixes` / `Polearm Prefixes` / `Scepter Prefixes` / `Shuriken Prefixes` / `Sorceress Mana Blade Prefixes` / `Spear Prefixes` / `Sword Prefixes` / `Throwing Axe Prefixes` / `Throwing Knife Prefixes` / `Voidblade Prefixes`
 
@@ -3274,7 +4419,9 @@
 |---|---|---|---|---|---|---|
 | Diablo's | 1 | 90 | — | 75 | 1 | Ethereal (Cannot be Repaired)<br>Indestructible |
 
-### Group 176（4 档 · 2 个部位 · Other）
+### Group 176
+
+> 标题补充：4 档 · 2 个部位 · Other
 
 适用部位：`Bow Quiver Prefixes` / `Crossbow Quiver Prefixes`
 
@@ -3306,6 +4453,11 @@
 | 100 | +1 to All Skills |
 | 25 | -(5 to 10)% Target Defense |
 | 5 | -(11 to 20)% Target Defense |
+
+#### 优质组 1（25 个部位共用，37 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Adds 50%-100% Bleed Damage over %.2f seconds |
 | 5 | Adds 101%-150% Bleed Damage over %.2f seconds |
 | 100 | +(5 to 10)% Deadly Strike |
@@ -3316,6 +4468,11 @@
 | 50 | -(11 to 20)% to Enemy Physical Damage Resist |
 | 1 | +(5 to 10)% Chance of Crushing Blow |
 | 25 | +(11 to 20)% Chance of Crushing Blow |
+
+#### 优质组 1（25 个部位共用，37 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | Slows Target by +(5 to 10)% |
 | 1 | Slows Target by +(11 to 20)% |
 | 100 | +0.5 to Maximum Damage to Attacks (Based on Character Level) |
@@ -3326,6 +4483,11 @@
 | 3 | +1.5% Enhanced Maximum Damage (Based on Character Level) |
 | 25 | +(5 to 25)% to Experience Gained |
 | 5 | Slain Monsters Rest in Peace |
+
+#### 优质组 1（25 个部位共用，37 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 1 | +(5 to 10)% Deadly Strike Damage |
 | 1 | +(11 to 20)% Deadly Strike Damage |
 | 1 | +(21 to 30)% Deadly Strike Damage |
@@ -3350,6 +4512,11 @@
 | 10 | +(9 to 15)% Bonus to All Attributes |
 | 25 | Increase Maximum Mana +(5 to 10)% |
 | 25 | Increase Maximum Mana +(11 to 15)% |
+
+#### 优质组 2（5 个部位共用，53 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 100 | Increase Maximum Mana +(16 to 25)% |
 | 50 | Increase Maximum Life +(5 to 10)% |
 | 100 | Increase Maximum Life +(11 to 15)% |
@@ -3360,6 +4527,11 @@
 | 50 | Elemental Absorb (1 to 2)% |
 | 25 | +(5 to 25)% to Experience Gained |
 | 25 | +(5 to 10)% to Summon Life |
+
+#### 优质组 2（5 个部位共用，53 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | +(11 to 20)% to Summon Life |
 | 25 | +(4 to 8)% to Summon All Resists |
 | 5 | +(9 to 15)% to Summon All Resists |
@@ -3370,6 +4542,11 @@
 | 100 | +(3 to 4)% Increased Chance of Blocking |
 | 100 | +(5 to 8)% Increased Chance of Blocking |
 | 100 | +(5 to 10) to Strength |
+
+#### 优质组 2（5 个部位共用，53 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(11 to 15) to Strength |
 | 100 | +(16 to 25) to Strength |
 | 100 | +(26 to 50) to Strength |
@@ -3380,6 +4557,11 @@
 | 100 | +(5 to 10) to Vitality |
 | 100 | +(11 to 15) to Vitality |
 | 100 | +(16 to 25) to Vitality |
+
+#### 优质组 2（5 个部位共用，53 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(26 to 50) to Vitality |
 | 100 | +(5 to 10) to Energy |
 | 100 | +(11 to 15) to Energy |
@@ -3390,6 +4572,11 @@
 | 100 | +(31 to 50) to Life |
 | 100 | +(51 to 100) to Life |
 | 100 | +(10 to 15) to Mana |
+
+#### 优质组 2（5 个部位共用，53 行）（表6）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(16 to 30) to Mana |
 | 100 | +(31 to 50) to Mana |
 | 100 | +(51 to 100) to Mana |
@@ -3410,6 +4597,11 @@
 | 25 | Increase Maximum Mana +(5 to 10)% |
 | 25 | Increase Maximum Mana +(11 to 15)% |
 | 100 | Increase Maximum Mana +(16 to 25)% |
+
+#### 优质组 3（5 个部位共用，52 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 50 | Increase Maximum Life +(5 to 10)% |
 | 100 | Increase Maximum Life +(11 to 15)% |
 | 25 | Increase Maximum Life +(16 to 25)% |
@@ -3420,6 +4612,11 @@
 | 25 | +(5 to 25)% to Experience Gained |
 | 25 | +(5 to 10)% to Summon Life |
 | 1 | +(4 to 8)% Skill Cooldown Reduction |
+
+#### 优质组 3（5 个部位共用，52 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 1 | +(9 to 15)% Skill Cooldown Reduction |
 | 25 | +(4 to 8)% to Summon All Resists |
 | 5 | +(3 to 7)% to Summon Physical and Magic Resists |
@@ -3430,6 +4627,11 @@
 | 100 | +(5 to 10) to Dexterity |
 | 100 | +(11 to 15) to Dexterity |
 | 100 | +(16 to 25) to Dexterity |
+
+#### 优质组 3（5 个部位共用，52 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(26 to 50) to Dexterity |
 | 100 | +(5 to 10) to Vitality |
 | 100 | +(11 to 15) to Vitality |
@@ -3440,6 +4642,11 @@
 | 100 | +(16 to 25) to Energy |
 | 100 | +(26 to 50) to Energy |
 | 100 | +(1 to 3)% Increased Effect of Socketed Runes |
+
+#### 优质组 3（5 个部位共用，52 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(4 to 6)% Increased Effect of Socketed Runes |
 | 100 | +(7 to 9)% Increased Effect of Socketed Runes |
 | 100 | +(10 to 20)% Increased Effect of Socketed Runes |
@@ -3450,6 +4657,11 @@
 | 100 | +(51 to 100) to Life |
 | 100 | +(10 to 15) to Mana |
 | 100 | +(16 to 30) to Mana |
+
+#### 优质组 3（5 个部位共用，52 行）（表6）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(31 to 50) to Mana |
 | 100 | +(51 to 100) to Mana |
 
@@ -3469,6 +4681,11 @@
 | 10 | +(9 to 15)% Bonus to All Attributes |
 | 25 | Increase Maximum Mana +(5 to 10)% |
 | 25 | Increase Maximum Mana +(11 to 15)% |
+
+#### 优质组 4（3 个部位共用，53 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 100 | Increase Maximum Mana +(16 to 25)% |
 | 50 | Increase Maximum Life +(5 to 10)% |
 | 100 | Increase Maximum Life +(11 to 15)% |
@@ -3479,6 +4696,11 @@
 | 50 | Elemental Absorb (1 to 2)% |
 | 25 | +(5 to 25)% to Experience Gained |
 | 25 | +(5 to 10)% to Summon Life |
+
+#### 优质组 4（3 个部位共用，53 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | +(11 to 20)% to Summon Life |
 | 25 | +(4 to 8)% to Summon All Resists |
 | 5 | +(9 to 15)% to Summon All Resists |
@@ -3489,6 +4711,11 @@
 | 100 | +(16 to 25) to Strength |
 | 100 | +(26 to 50) to Strength |
 | 100 | +(5 to 10) to Dexterity |
+
+#### 优质组 4（3 个部位共用，53 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(11 to 15) to Dexterity |
 | 100 | +(16 to 25) to Dexterity |
 | 100 | +(26 to 50) to Dexterity |
@@ -3499,6 +4726,11 @@
 | 100 | +(5 to 10) to Energy |
 | 100 | +(11 to 15) to Energy |
 | 100 | +(16 to 25) to Energy |
+
+#### 优质组 4（3 个部位共用，53 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(26 to 50) to Energy |
 | 100 | Curse Duration Reduced by (5 to 10)% |
 | 100 | Curse Duration Reduced by (11 to 15)% |
@@ -3509,6 +4741,11 @@
 | 100 | +(31 to 50) to Life |
 | 100 | +(51 to 100) to Life |
 | 100 | +(10 to 15) to Mana |
+
+#### 优质组 4（3 个部位共用，53 行）（表6）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(16 to 30) to Mana |
 | 100 | +(31 to 50) to Mana |
 | 100 | +(51 to 100) to Mana |
@@ -3529,6 +4766,11 @@
 | 100 | +1 to All Skills |
 | 25 | -(5 to 10)% Target Defense |
 | 5 | -(11 to 20)% Target Defense |
+
+#### 优质组 5（3 个部位共用，38 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Adds 50%-100% Bleed Damage over %.2f seconds |
 | 5 | Adds 101%-150% Bleed Damage over %.2f seconds |
 | 100 | +(5 to 10)% Deadly Strike |
@@ -3539,6 +4781,11 @@
 | 50 | -(11 to 20)% to Enemy Physical Damage Resist |
 | 1 | +(5 to 10)% Chance of Crushing Blow |
 | 25 | +(11 to 20)% Chance of Crushing Blow |
+
+#### 优质组 5（3 个部位共用，38 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | Slows Target by +(5 to 10)% |
 | 1 | Slows Target by +(11 to 20)% |
 | 100 | +0.5 to Maximum Damage to Attacks (Based on Character Level) |
@@ -3549,6 +4796,11 @@
 | 3 | +1.5% Enhanced Maximum Damage (Based on Character Level) |
 | 25 | +(5 to 25)% to Experience Gained |
 | 5 | Slain Monsters Rest in Peace |
+
+#### 优质组 5（3 个部位共用，38 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 25 | +1 to Trap Limit |
 | 1 | +(5 to 10)% Deadly Strike Damage |
 | 1 | +(11 to 20)% Deadly Strike Damage |
@@ -3574,6 +4826,11 @@
 | 100 | +1 to All Skills |
 | 25 | -(5 to 10)% Target Defense |
 | 5 | -(11 to 20)% Target Defense |
+
+#### 优质组 6（2 个部位共用，40 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Adds 50%-100% Bleed Damage over %.2f seconds |
 | 5 | Adds 101%-150% Bleed Damage over %.2f seconds |
 | 100 | +(5 to 10)% Deadly Strike |
@@ -3584,6 +4841,11 @@
 | 50 | -(11 to 20)% to Enemy Physical Damage Resist |
 | 1 | +(5 to 10)% Chance of Crushing Blow |
 | 25 | +(11 to 20)% Chance of Crushing Blow |
+
+#### 优质组 6（2 个部位共用，40 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | Slows Target by +(5 to 10)% |
 | 1 | Slows Target by +(11 to 20)% |
 | 100 | +0.5 to Maximum Damage to Attacks (Based on Character Level) |
@@ -3594,6 +4856,11 @@
 | 3 | +1.5% Enhanced Maximum Damage (Based on Character Level) |
 | 25 | +(5 to 25)% to Experience Gained |
 | 5 | Slain Monsters Rest in Peace |
+
+#### 优质组 6（2 个部位共用，40 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 1 | +(5 to 10)% Deadly Strike Damage |
 | 1 | +(11 to 20)% Deadly Strike Damage |
 | 1 | +(21 to 30)% Deadly Strike Damage |
@@ -3621,6 +4888,11 @@
 | 25 | +(4 to 8)% Bonus to All Attributes |
 | 10 | +(9 to 15)% Bonus to All Attributes |
 | 25 | Increase Maximum Mana +(5 to 10)% |
+
+#### 优质组 7（1 个部位共用，49 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Increase Maximum Mana +(11 to 15)% |
 | 100 | Increase Maximum Mana +(16 to 25)% |
 | 50 | Increase Maximum Life +(5 to 10)% |
@@ -3631,6 +4903,11 @@
 | 25 | +(5 to 25)% to Experience Gained |
 | 25 | +(5 to 10)% to Summon Life |
 | 25 | +(4 to 8)% to Summon All Resists |
+
+#### 优质组 7（1 个部位共用，49 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | +(3 to 7)% to Summon Physical and Magic Resists |
 | 100 | +(5 to 10) to Strength |
 | 100 | +(11 to 15) to Strength |
@@ -3641,6 +4918,11 @@
 | 100 | +(16 to 25) to Dexterity |
 | 100 | +(26 to 50) to Dexterity |
 | 100 | +(5 to 10) to Vitality |
+
+#### 优质组 7（1 个部位共用，49 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(11 to 15) to Vitality |
 | 100 | +(16 to 25) to Vitality |
 | 100 | +(26 to 50) to Vitality |
@@ -3651,6 +4933,11 @@
 | 100 | +(2 to 5)% Utility Potion Effectiveness |
 | 100 | +(6 to 10)% Utility Potion Effectiveness |
 | 100 | +(11 to 15)% Utility Potion Effectiveness |
+
+#### 优质组 7（1 个部位共用，49 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(16 to 25)% Utility Potion Effectiveness |
 | 100 | +(10 to 15) to Life |
 | 100 | +(16 to 30) to Life |
@@ -3677,6 +4964,11 @@
 | 25 | +(4 to 8)% Bonus to All Attributes |
 | 10 | +(9 to 15)% Bonus to All Attributes |
 | 25 | Increase Maximum Mana +(5 to 10)% |
+
+#### 优质组 8（1 个部位共用，50 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Increase Maximum Mana +(11 to 15)% |
 | 100 | Increase Maximum Mana +(16 to 25)% |
 | 50 | Increase Maximum Life +(5 to 10)% |
@@ -3687,6 +4979,11 @@
 | 25 | +(5 to 25)% to Experience Gained |
 | 25 | +(5 to 10)% to Summon Life |
 | 25 | +(4 to 8)% to Summon All Resists |
+
+#### 优质组 8（1 个部位共用，50 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | +(3 to 7)% to Summon Physical and Magic Resists |
 | 1 | You can phase through enemies |
 | 100 | +(5 to 10) to Strength |
@@ -3697,6 +4994,11 @@
 | 100 | +(11 to 15) to Dexterity |
 | 100 | +(16 to 25) to Dexterity |
 | 100 | +(26 to 50) to Dexterity |
+
+#### 优质组 8（1 个部位共用，50 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(5 to 10) to Vitality |
 | 100 | +(11 to 15) to Vitality |
 | 100 | +(16 to 25) to Vitality |
@@ -3707,6 +5009,11 @@
 | 100 | +(26 to 50) to Energy |
 | 100 | +(1 to 3)% Total Gold from Monsters |
 | 100 | +(4 to 6)% Total Gold from Monsters |
+
+#### 优质组 8（1 个部位共用，50 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(7 to 9)% Total Gold from Monsters |
 | 100 | +(10 to 20)% Total Gold from Monsters |
 | 100 | +(10 to 15) to Life |
@@ -3734,6 +5041,11 @@
 | 25 | +(4 to 8)% Bonus to All Attributes |
 | 10 | +(9 to 15)% Bonus to All Attributes |
 | 25 | Increase Maximum Mana +(5 to 10)% |
+
+#### 优质组 9（1 个部位共用，55 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Increase Maximum Mana +(11 to 15)% |
 | 100 | Increase Maximum Mana +(16 to 25)% |
 | 50 | Increase Maximum Life +(5 to 10)% |
@@ -3744,6 +5056,11 @@
 | 25 | +(5 to 25)% to Experience Gained |
 | 25 | +(5 to 10)% to Summon Life |
 | 25 | +(4 to 8)% to Summon All Resists |
+
+#### 优质组 9（1 个部位共用，55 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | +(3 to 7)% to Summon Physical and Magic Resists |
 | 25 | +1 Mana on Striking |
 | 5 | +1 Life on Striking |
@@ -3754,6 +5071,11 @@
 | 100 | +(5 to 10) to Strength |
 | 100 | +(11 to 15) to Strength |
 | 100 | +(16 to 25) to Strength |
+
+#### 优质组 9（1 个部位共用，55 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(26 to 50) to Strength |
 | 100 | +(5 to 10) to Dexterity |
 | 100 | +(11 to 15) to Dexterity |
@@ -3764,6 +5086,11 @@
 | 100 | +(16 to 25) to Vitality |
 | 100 | +(26 to 50) to Vitality |
 | 100 | +(5 to 10) to Energy |
+
+#### 优质组 9（1 个部位共用，55 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(11 to 15) to Energy |
 | 100 | +(16 to 25) to Energy |
 | 100 | +(26 to 50) to Energy |
@@ -3774,6 +5101,11 @@
 | 100 | +(10 to 15) to Life |
 | 100 | +(16 to 30) to Life |
 | 100 | +(31 to 50) to Life |
+
+#### 优质组 9（1 个部位共用，55 行）（表6）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(51 to 100) to Life |
 | 100 | +(10 to 15) to Mana |
 | 100 | +(16 to 30) to Mana |
@@ -3796,6 +5128,11 @@
 | 100 | +1 to All Skills |
 | 25 | -(5 to 10)% Target Defense |
 | 5 | -(11 to 20)% Target Defense |
+
+#### 优质组 10（1 个部位共用，43 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 25 | Adds 50%-100% Bleed Damage over %.2f seconds |
 | 5 | Adds 101%-150% Bleed Damage over %.2f seconds |
 | 100 | +(5 to 10)% Deadly Strike |
@@ -3806,6 +5143,11 @@
 | 50 | -(11 to 20)% to Enemy Physical Damage Resist |
 | 1 | +(5 to 10)% Chance of Crushing Blow |
 | 25 | +(11 to 20)% Chance of Crushing Blow |
+
+#### 优质组 10（1 个部位共用，43 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 5 | Slows Target by +(5 to 10)% |
 | 1 | Slows Target by +(11 to 20)% |
 | 100 | +0.5 to Maximum Damage to Attacks (Based on Character Level) |
@@ -3816,6 +5158,11 @@
 | 3 | +1.5% Enhanced Maximum Damage (Based on Character Level) |
 | 25 | +(5 to 25)% to Experience Gained |
 | 5 | Slain Monsters Rest in Peace |
+
+#### 优质组 10（1 个部位共用，43 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 1 | +(5 to 10)% Deadly Strike Damage |
 | 1 | +(11 to 20)% Deadly Strike Damage |
 | 1 | +(21 to 30)% Deadly Strike Damage |
@@ -3826,6 +5173,11 @@
 | 100 | +(20 to 25)% Total Crossbow Damage |
 | 100 | Crossbow Reload Speed Limit Reduced by (4 to 5)% |
 | 100 | +(1 to 3)% Physical Damage Leeched as Mana<br>+(1 to 3)% Physical Damage Leeched as Life |
+
+#### 优质组 10（1 个部位共用，43 行）（表5）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(2 to 4)% Physical Damage Leeched as Mana<br>+(2 to 4)% Physical Damage Leeched as Life |
 | 100 | +(5 to 8)% Physical Damage Leeched as Mana<br>+(5 to 8)% Physical Damage Leeched as Life |
 | 100 | +(9 to 15)% Physical Damage Leeched as Mana<br>+(9 to 15)% Physical Damage Leeched as Life |
@@ -3846,6 +5198,11 @@
 | 3 | +(15 to 35)% to Physical Spell Damage |
 | 25 | +(5 to 25)% to Experience Gained |
 | 5 | Slain Monsters Rest in Peace |
+
+#### 优质组 11（1 个部位共用，34 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(5 to 10) to Strength |
 | 100 | +(11 to 15) to Strength |
 | 100 | +(16 to 25) to Strength |
@@ -3856,6 +5213,11 @@
 | 100 | +(26 to 50) to Dexterity |
 | 100 | +(5 to 10) to Vitality |
 | 100 | +(11 to 15) to Vitality |
+
+#### 优质组 11（1 个部位共用，34 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(16 to 25) to Vitality |
 | 100 | +(26 to 50) to Vitality |
 | 100 | +(5 to 10) to Energy |
@@ -3866,6 +5228,11 @@
 | 100 | +(16 to 30) to Life |
 | 100 | +(31 to 50) to Life |
 | 100 | +(51 to 100) to Life |
+
+#### 优质组 11（1 个部位共用，34 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(10 to 15) to Mana |
 | 100 | +(16 to 30) to Mana |
 | 100 | +(31 to 50) to Mana |
@@ -3887,6 +5254,11 @@
 | 3 | +(15 to 35)% to Poison Spell Damage |
 | 3 | +(15 to 35)% to Magic Spell Damage |
 | 25 | +(5 to 25)% to Experience Gained |
+
+#### 优质组 12（1 个部位共用，35 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 5 | Slain Monsters Rest in Peace |
 | 100 | +(5 to 10) to Strength |
 | 100 | +(11 to 15) to Strength |
@@ -3897,6 +5269,11 @@
 | 100 | +(16 to 25) to Dexterity |
 | 100 | +(26 to 50) to Dexterity |
 | 100 | +(5 to 10) to Vitality |
+
+#### 优质组 12（1 个部位共用，35 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(11 to 15) to Vitality |
 | 100 | +(16 to 25) to Vitality |
 | 100 | +(26 to 50) to Vitality |
@@ -3907,6 +5284,11 @@
 | 100 | +(10 to 15) to Life |
 | 100 | +(16 to 30) to Life |
 | 100 | +(31 to 50) to Life |
+
+#### 优质组 12（1 个部位共用，35 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(51 to 100) to Life |
 | 100 | +(10 to 15) to Mana |
 | 100 | +(16 to 30) to Mana |
@@ -3929,6 +5311,11 @@
 | 3 | +(15 to 35)% to Lightning Spell Damage |
 | 25 | +(5 to 25)% to Experience Gained |
 | 5 | Slain Monsters Rest in Peace |
+
+#### 优质组 13（1 个部位共用，34 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(5 to 10) to Strength |
 | 100 | +(11 to 15) to Strength |
 | 100 | +(16 to 25) to Strength |
@@ -3939,6 +5326,11 @@
 | 100 | +(26 to 50) to Dexterity |
 | 100 | +(5 to 10) to Vitality |
 | 100 | +(11 to 15) to Vitality |
+
+#### 优质组 13（1 个部位共用，34 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(16 to 25) to Vitality |
 | 100 | +(26 to 50) to Vitality |
 | 100 | +(5 to 10) to Energy |
@@ -3949,6 +5341,11 @@
 | 100 | +(16 to 30) to Life |
 | 100 | +(31 to 50) to Life |
 | 100 | +(51 to 100) to Life |
+
+#### 优质组 13（1 个部位共用，34 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(10 to 15) to Mana |
 | 100 | +(16 to 30) to Mana |
 | 100 | +(31 to 50) to Mana |
@@ -3970,6 +5367,11 @@
 | 3 | +(25 to 75)% to Fire Spell Damage |
 | 3 | +(25 to 75)% to Cold Spell Damage |
 | 3 | +(25 to 75)% to Lightning Spell Damage |
+
+#### 优质组 14（1 个部位共用，40 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 3 | +(25 to 75)% to Poison Spell Damage |
 | 3 | +(25 to 75)% to Magic Spell Damage |
 | 3 | +(25 to 75)% to Physical Spell Damage |
@@ -3980,6 +5382,11 @@
 | 100 | +(11 to 15) to Strength |
 | 100 | +(16 to 25) to Strength |
 | 100 | +(26 to 50) to Strength |
+
+#### 优质组 14（1 个部位共用，40 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(5 to 10) to Dexterity |
 | 100 | +(11 to 15) to Dexterity |
 | 100 | +(16 to 25) to Dexterity |
@@ -3990,6 +5397,11 @@
 | 100 | +(26 to 50) to Vitality |
 | 100 | +(5 to 10) to Energy |
 | 100 | +(11 to 15) to Energy |
+
+#### 优质组 14（1 个部位共用，40 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(16 to 25) to Energy |
 | 100 | +(26 to 50) to Energy |
 | 100 | +(10 to 15) to Life |
@@ -4017,6 +5429,11 @@
 | 3 | +(15 to 35)% to Fire Spell Damage |
 | 3 | +(15 to 35)% to Cold Spell Damage |
 | 3 | +(15 to 35)% to Lightning Spell Damage |
+
+#### 优质组 15（1 个部位共用，39 行）（表2）
+
+| Rarity | Stats |
+|---|---|
 | 3 | +(15 to 35)% to Poison Spell Damage |
 | 3 | +(15 to 35)% to Magic Spell Damage |
 | 3 | +(15 to 35)% to Physical Spell Damage |
@@ -4027,6 +5444,11 @@
 | 100 | +(16 to 25) to Strength |
 | 100 | +(26 to 50) to Strength |
 | 100 | +(5 to 10) to Dexterity |
+
+#### 优质组 15（1 个部位共用，39 行）（表3）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(11 to 15) to Dexterity |
 | 100 | +(16 to 25) to Dexterity |
 | 100 | +(26 to 50) to Dexterity |
@@ -4037,6 +5459,11 @@
 | 100 | +(5 to 10) to Energy |
 | 100 | +(11 to 15) to Energy |
 | 100 | +(16 to 25) to Energy |
+
+#### 优质组 15（1 个部位共用，39 行）（表4）
+
+| Rarity | Stats |
+|---|---|
 | 100 | +(26 to 50) to Energy |
 | 100 | +(10 to 15) to Life |
 | 100 | +(16 to 30) to Life |

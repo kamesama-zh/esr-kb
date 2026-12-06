@@ -1,4 +1,4 @@
-# ESR 魔盒配方（官方3.6版） (Cube Recipes (Official 3.6)) 中英对照
+# 魔盒配方
 
 来源: easternsunresurrected.com 官方 3.6 资料库 (简体中文页 + 英文页中英对照)
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
@@ -38,7 +38,9 @@ _Torso means Body Armor. Armor means all kinds of armor._
 - **输入 (Input)**: 任何小型护身符 古代解密者 1-4 瓶任意法力药水（Any Small Charm Ancient Decipherer 1-4 Any Mana Potions）
   **输出 (Output)**: 特殊小型护身符 最大法力增加 -(2/4/8/16)%（Special Small Charm Increases Max Mana by -(2/4/8/16)%）
 
-## 超级/终局地图配方（Uber/Endgame Map Recipes）
+## 超级/终局地图配方
+
+> 标题补充：Uber/Endgame Map Recipes
 
 - **输入 (Input)**: 任何暗金护身符 （尚未升级） 英雄旗帜（Any Unique Charm (Not Upgraded Already) Standard of Heroes）
   **输出 (Output)**: 相同物品 ***已升级*** 给予小幅加成（Same item ***Upgraded*** Applies a small bonus）
@@ -685,7 +687,7 @@ _Set Base Conversion Forging, D-Stoning and other enhancements are inherited. Yo
 - **输入 (Input)**: 套装戒指/护身符 普通宝石（Set Ring/Amulet Normal Gem）
   **输出 (Output)**: 同名的套装物品（Set Item of the Same Name）
 
-## 传统合成（LoD 合成）（Legacy Craft (LoD Craft)）
+## 传统合成（LoD 合成）（Legacy Craft）
 
 LoD 合成配方已大幅强化（也变得更昂贵）。底材没有限制。例如鲜血手套配方可接受所有手套。 （物品等级 = 角色等级 x 60% + 原物品等级 x 60%）
 
@@ -2214,7 +2216,9 @@ _The Secret Recipes require a specific Ancient Scroll to be performed. Ancient S
 
 _CAUTION If you applied D-Stoning before making a Runeword, you need to remove the runes before removing the penalty added by such D-Stoning, or you'll lose the materials for nothing. If you applied D-Stoning after making a Runeword, you don't need to remove the runes. D-Stoning applied after making a Runeword is lost when you remove the runes. The penalty added by that D-Stoning is also removed at that time._
 
-## 泰瑞尔的力量额外恩赐（Tyrael's Might Extra Boon）
+## 泰瑞尔的力量额外恩赐
+
+> 标题补充：Tyrael's Might Extra Boon
 
 泰瑞尔的力量可以通过一个只能执行一次的特殊配方获得额外加成。
 

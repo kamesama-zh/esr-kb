@@ -1,4 +1,4 @@
-# ESR / D2RLoader 全局与模组插件知识库（本机快照）
+# 全局与模组插件知识库
 
 采集时间：2026-12-05 07:35 ｜ 采集方式：`plugin_info.py` 直读 DLL 的 `PluginInfo` + 加载器启动日志的 `[PLUGIN]` 清单 + 各插件 `config/*.toml`
 
@@ -58,6 +58,11 @@
 | `d2rl-item-quality-backgrounds.dll` | Item Quality Backgrounds 1.2.13-overlay · yinyin333333 | 物品品质底色 + 禁止标记 + typeColors | 默认生效；`item-quality-backgrounds.toml` 调色 |
 | `d2rl-niushen-stash-stack-99999-v0.4.1.dll` | Advanced Stash Stack Limit 99999 0.4.1 · 牛神 | 高级仓库堆叠上限提到 99999（离线兼容模组） | 默认生效 |
 | `d2rl-orb-values.dll` | Orb Values 1.0.1 · wild-healer | 血蓝球中间常显数值（无 "Life/Mana" 前缀） | 默认生效；`orb-values.toml` 调样式 |
+
+#### 1.3 其它第三方（表2）
+
+| 文件 | 名称 / 版本 / 作者 | 有什么用 | 怎么用 |
+|---|---|---|---|
 | `d2rl-quickcast-over-hud.dll` | Quickcast over HUD 1.0.0 · wild-healer | 光标压在底栏时仍能快速施法 | 默认生效 |
 | `xinwang-tooltip-probe.dll` | xinwang-tooltip-probe 1.5.23 · 隔壁大王 | 扩充装备面板文字显示上限（长词条不截断） | 默认生效；`xinwang-tooltip-probe.toml` |
 
@@ -96,7 +101,9 @@
 | 关联插件 | `d2rl-celestialrayone-charm-dedup.dll`（CelestialRayOne）负责护符去重/叠加规则，两者常一起用 |
 | 注意 | 它是 mod 级插件 + 自定义数据表，**换 ESR 版本后要同步更新 mpq**，否则表结构不匹配会不生效或报错 |
 
-### 2.3 Loot Filter 掉落过滤器（CelestialRayOne）
+### 2.3 Loot Filter 掉落过滤器
+
+> 标题补充：CelestialRayOne
 
 > 2026-12-06 补充。它不是"一个 DLL + 一份 toml"那么简单，而是**加载器插件 + JSON 规则包 + 官方指南**三件套；发布包 `插件过滤器规则.zip` 只含规则包，不含 DLL。
 
@@ -112,6 +119,9 @@
 | 隐藏规则 | 被隐藏的地面物品没有标签，且鼠标/手柄都无法悬停、指向、拾取；**金币例外**（自动拾取）。只有地面物品会被隐藏。`Show Hidden Items` 或关掉游戏自带过滤器可恢复 |
 
 **本机当前状态（2026-12-06 复核）**
+
+
+#### 2.3 Loot Filter 掉落过滤器（表2）
 
 | 项 | 值 |
 |---|---|

@@ -1,4 +1,4 @@
-# ESR 物品图片索引（代码 → 图片）
+# 物品图片索引
 
 来源: 本机 `esr-wiki-overlay` 插件 `web-base-art.txt`（1074 条底材映射）+ `web-unique-art.txt`（1087 条独特装备映射）
 数据基线: 本机 mod **3.3.04**
@@ -101,6 +101,11 @@
 | `0fc` | Okrist | 精英 | `items_weapon_sword_falchion` | Blade of Ali Baba |
 | `0gd` | Death Blade | 精英 | `items_weapon_sword_great_sword` | The Barbaric Totem |
 | `0gs` | Lithe Blade | 精英 | `items_weapon_sword_giant_sword` | Falcon's Pride |
+
+#### Swords（132）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `0ls` | Arcane Sword | 精英 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `0mn` | Magic Blade | 精英 | `items_weapon_sword_mana_blade` | Infinite Thought |
 | `0nn` | Katana | 精英 | `items_weapon_sword_katana` | Muramasa Sword |
@@ -111,6 +116,11 @@
 | `2hs` | Two-Handed Sword | 普通 | `items_weapon_sword_two_handed_sword` | Darkteflan |
 | `72h` | Legend Sword | 精英 | `items_weapon_sword_two_handed_sword` | Darkteflan |
 | `7b7` | Champion Sword | 精英 | `items_weapon_sword_bastard_sword` | Gonnermouth's Blade |
+
+#### Swords（132）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7bs` | Conquest Sword | 精英 | `items_weapon_sword_broad_sword` | Headstriker |
 | `7cm` | Highland Blade | 精英 | `items_weapon_sword_claymore` | Bing Sz Wang、Devilish Fear、Soulflay |
 | `7cr` | Phase Blade | 精英 | `items_weapon_sword_crystal_sword` | Azurewrath |
@@ -121,6 +131,11 @@
 | `7ls` | Cryptic Sword | 精英 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `7sb` | Elegant Blade | 精英 | `items_weapon_sword_saber` | — |
 | `7sm` | Ataghan | 精英 | `items_weapon_sword_scimitar` | Excalibur、Holy Avenger、Sunblade |
+
+#### Swords（132）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7ss` | Falcata | 精英 | `items_weapon_sword_short_sword` | Bloodletter、Phalzyr's Frenzy、Rixot's Keen、Solistus' Masamune Edge 等 5 件 |
 | `7wd` | Mythical Sword | 精英 | `items_weapon_sword_war_sword` | Culwen's Point、The Atlantean、Tribesman's Focus |
 | `92h` | Espadon | 扩展 | `items_weapon_sword_two_handed_sword` | Darkteflan |
@@ -131,6 +146,11 @@
 | `9cr` | Dimensional Blade | 扩展 | `items_weapon_sword_crystal_sword` | Azurewrath |
 | `9fb` | Zweihander | 扩展 | `items_weapon_sword_flamberge` | Blizzard's Sword、Ripsaw |
 | `9fc` | Tulwar | 扩展 | `items_weapon_sword_falchion` | Blade of Ali Baba |
+
+#### Swords（132）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9gd` | Executioner Sword | 扩展 | `items_weapon_sword_great_sword` | The Barbaric Totem |
 | `9gs` | Tusk Sword | 扩展 | `items_weapon_sword_giant_sword` | Falcon's Pride |
 | `9ls` | Rune Sword | 扩展 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
@@ -141,6 +161,11 @@
 | `9sm` | Cutlass | 扩展 | `items_weapon_sword_scimitar` | Excalibur、Holy Avenger、Sunblade |
 | `9ss` | Gladius | 扩展 | `items_weapon_sword_short_sword` | Bloodletter、Phalzyr's Frenzy、Rixot's Keen、Solistus' Masamune Edge 等 5 件 |
 | `9wd` | Ancient Sword | 扩展 | `items_weapon_sword_war_sword` | Culwen's Point、The Atlantean、Tribesman's Focus |
+
+#### Swords（132）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `abb` | Abyssal Blade | 精英 | `items_weapon_sword_warlock_blade` | Ace in the Hole、Delirium、The Penitent |
 | `bsd` | Broad Sword | 普通 | `items_weapon_sword_broad_sword` | Headstriker |
 | `bsw` | Bastard Sword | 普通 | `items_weapon_sword_bastard_sword` | Gonnermouth's Blade |
@@ -151,6 +176,11 @@
 | `flb` | Flamberge | 普通 | `items_weapon_sword_flamberge` | Blizzard's Sword、Ripsaw |
 | `flc` | Falchion | 普通 | `items_weapon_sword_falchion` | Blade of Ali Baba |
 | `gis` | Giant Sword | 普通 | `items_weapon_sword_giant_sword` | Falcon's Pride |
+
+#### Swords（132）（表7）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `gsd` | Great Sword | 普通 | `items_weapon_sword_great_sword` | The Barbaric Totem |
 | `lsd` | Long Sword | 普通 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `m09` | Mythical Magic Blade | 普通 | `items_weapon_sword_mana_blade` | Infinite Thought |
@@ -161,6 +191,11 @@
 | `m37` | Mythical Katana | 普通 | `items_weapon_sword_katana` | Muramasa Sword |
 | `m46` | Mythical Jeweled Edge | 普通 | `items_weapon_sword_crystal_sword` | Azurewrath |
 | `m61` | Mythical Abyssal Blade | 普通 | `items_weapon_sword_warlock_blade` | Ace in the Hole、Delirium、The Penitent |
+
+#### Swords（132）（表8）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `mnb` | Mana Blade | 普通 | `items_weapon_sword_mana_blade` | Infinite Thought |
 | `nin` | Ninja To (Old) | 普通 | `items_weapon_sword_short_sword` | Bloodletter、Phalzyr's Frenzy、Rixot's Keen、Solistus' Masamune Edge 等 5 件 |
 | `njt` | Ninja To | 普通 | `items_weapon_sword_katana` | Muramasa Sword |
@@ -171,6 +206,11 @@
 | `p29` | Falchion | 普通 | `items_weapon_sword_falchion` | Blade of Ali Baba |
 | `p30` | Crystal Sword | 普通 | `items_weapon_sword_crystal_sword` | Azurewrath |
 | `p31` | Broad Sword | 普通 | `items_weapon_sword_broad_sword` | Headstriker |
+
+#### Swords（132）（表9）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `p32` | Long Sword | 普通 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `p33` | War Sword | 普通 | `items_weapon_sword_war_sword` | Culwen's Point、The Atlantean、Tribesman's Focus |
 | `p34` | Two-Handed Sword | 普通 | `items_weapon_sword_two_handed_sword` | Darkteflan |
@@ -181,6 +221,11 @@
 | `p39` | Great Sword | 普通 | `items_weapon_sword_great_sword` | The Barbaric Totem |
 | `pbe` | Blessed Edge | 普通 | `items_weapon_sword_paladin_sword` | — |
 | `q1a` | Two-Handed Sword | 普通 | `items_weapon_sword_two_handed_sword` | Darkteflan |
+
+#### Swords（132）（表10）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q1b` | Claymore | 普通 | `items_weapon_sword_claymore` | Bing Sz Wang、Devilish Fear、Soulflay |
 | `q1c` | Giant Sword | 普通 | `items_weapon_sword_giant_sword` | Falcon's Pride |
 | `q1d` | Bastard Sword | 普通 | `items_weapon_sword_bastard_sword` | Gonnermouth's Blade |
@@ -191,6 +236,11 @@
 | `q27` | Shamshir | 扩展 | `items_weapon_sword_saber` | — |
 | `q28` | Tulwar | 扩展 | `items_weapon_sword_falchion` | Blade of Ali Baba |
 | `q29` | Dimensional Blade | 扩展 | `items_weapon_sword_crystal_sword` | Azurewrath |
+
+#### Swords（132）（表11）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q2a` | Espadon | 扩展 | `items_weapon_sword_two_handed_sword` | Darkteflan |
 | `q2b` | Dacian Falx | 扩展 | `items_weapon_sword_claymore` | Bing Sz Wang、Devilish Fear、Soulflay |
 | `q2c` | Tusk Sword | 扩展 | `items_weapon_sword_giant_sword` | Falcon's Pride |
@@ -201,6 +251,11 @@
 | `q31` | Rune Sword | 扩展 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `q32` | Ancient Sword | 扩展 | `items_weapon_sword_war_sword` | Culwen's Point、The Atlantean、Tribesman's Focus |
 | `q33` | Espadon | 扩展 | `items_weapon_sword_two_handed_sword` | Darkteflan |
+
+#### Swords（132）（表12）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q34` | Dacian Falx | 扩展 | `items_weapon_sword_claymore` | Bing Sz Wang、Devilish Fear、Soulflay |
 | `q35` | Tusk Sword | 扩展 | `items_weapon_sword_giant_sword` | Falcon's Pride |
 | `q36` | Gothic Sword | 扩展 | `items_weapon_sword_bastard_sword` | Gonnermouth's Blade |
@@ -211,6 +266,11 @@
 | `q3c` | Lithe Blade | 精英 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `q3d` | Dark Sword | 精英 | `items_weapon_sword_long_sword` | Black Death、Blade of Righteousness、Inarius' Fall、Jeldaria's Focus 等 13 件 |
 | `q3e` | Hellfire Sword | 精英 | `items_weapon_sword_flamberge` | Blizzard's Sword、Ripsaw |
+
+#### Swords（132）（表13）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q3f` | Death Blade | 精英 | `items_weapon_sword_great_sword` | The Barbaric Totem |
 | `q4a` | Legend Sword | 精英 | `items_weapon_sword_two_handed_sword` | Darkteflan |
 | `q4b` | Highland Blade | 精英 | `items_weapon_sword_claymore` | Bing Sz Wang、Devilish Fear、Soulflay |
@@ -221,6 +281,11 @@
 | `sbr` | Saber | 普通 | `items_weapon_sword_saber` | — |
 | `scm` | Scimitar | 普通 | `items_weapon_sword_scimitar` | Excalibur、Holy Avenger、Sunblade |
 | `ssd` | Short Sword | 普通 | `items_weapon_sword_short_sword` | Bloodletter、Phalzyr's Frenzy、Rixot's Keen、Solistus' Masamune Edge 等 5 件 |
+
+#### Swords（132）（表14）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `vob` | Voidblade | 普通 | `items_weapon_sword_warlock_blade` | Ace in the Hole、Delirium、The Penitent |
 | `wsd` | War Sword | 普通 | `items_weapon_sword_war_sword` | Culwen's Point、The Atlantean、Tribesman's Focus |
 
@@ -238,6 +303,11 @@
 | `0st` | Ranseur | 精英 | `items_weapon_spear_spetum` | Hone Sundan、Lance of Yaggai、Rogerio's Lance |
 | `0tr` | Grapnel | 精英 | `items_weapon_spear_trident` | Poseidon's Trident |
 | `0ts` | Whale Hunter | 精英 | `items_weapon_javelin_throwing_spear` | Flying Impaler、Gargoyle's Bite |
+
+#### Spears（74）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `0xb` | Mountain Clan Spear | 精英 | `items_weapon_axe_barbarian_taxe` | — |
 | `7br` | Mancatcher | 精英 | `items_weapon_spear_brandistock` | Bloodthief、Forzan's Rage、Viperfork |
 | `7gl` | Ghost Glaive | 精英 | `items_weapon_javelin_glaive` | Free Lance、Wraith Flight |
@@ -248,6 +318,11 @@
 | `7sr` | Hyperion Spear | 精英 | `items_weapon_spear_spear` | Arioc's Needle、Backbiter、Defense of Atlantis、Dragon's Breath 等 19 件 |
 | `7st` | Ghost Spear | 精英 | `items_weapon_spear_spetum` | Hone Sundan、Lance of Yaggai、Rogerio's Lance |
 | `7tr` | Stygian Pike | 精英 | `items_weapon_spear_trident` | Poseidon's Trident |
+
+#### Spears（74）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7ts` | Winged Harpoon | 精英 | `items_weapon_javelin_throwing_spear` | Flying Impaler、Gargoyle's Bite |
 | `9br` | War Fork | 扩展 | `items_weapon_spear_brandistock` | Bloodthief、Forzan's Rage、Viperfork |
 | `9gl` | Spiculum | 扩展 | `items_weapon_javelin_glaive` | Free Lance、Wraith Flight |
@@ -258,6 +333,11 @@
 | `9sr` | War Spear | 扩展 | `items_weapon_spear_spear` | Arioc's Needle、Backbiter、Defense of Atlantis、Dragon's Breath 等 19 件 |
 | `9st` | Yari | 扩展 | `items_weapon_spear_spetum` | Hone Sundan、Lance of Yaggai、Rogerio's Lance |
 | `9tr` | Fuscina | 扩展 | `items_weapon_spear_trident` | Poseidon's Trident |
+
+#### Spears（74）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9ts` | Harpoon | 扩展 | `items_weapon_javelin_throwing_spear` | Flying Impaler、Gargoyle's Bite |
 | `9xb` | Highland Javelin | 扩展 | `items_weapon_axe_barbarian_taxe` | — |
 | `am3` | Maiden Spear | 普通 | `items_weapon_spear_maiden_spear` | Rod of Zerae、Stoneraven |
@@ -268,6 +348,11 @@
 | `ama` | Ceremonial Javelin | 扩展 | `items_weapon_javelin_maiden_javelin` | Fluffy Rabbit's Hare-y Javelin、Thunderstroke、Titan's Revenge |
 | `amd` | Matriarchal Spear | 精英 | `items_weapon_spear_maiden_spear` | Rod of Zerae、Stoneraven |
 | `ame` | Matriarchal Pike | 精英 | `items_weapon_spear_maiden_pike` | Lance of Celestia、Lycander's Flank |
+
+#### Spears（74）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `amf` | MatriarchalJavelin | 精英 | `items_weapon_javelin_maiden_javelin` | Fluffy Rabbit's Hare-y Javelin、Thunderstroke、Titan's Revenge |
 | `brn` | Brandistock | 普通 | `items_weapon_spear_brandistock` | Bloodthief、Forzan's Rage、Viperfork |
 | `bts` | Tribal Spear | 普通 | `items_weapon_axe_barbarian_taxe` | — |
@@ -278,6 +363,11 @@
 | `m32` | Mythical Whale Hunter | 普通 | `items_weapon_javelin_throwing_spear` | Flying Impaler、Gargoyle's Bite |
 | `m33` | Mythical Ancient Shards | 普通 | `items_weapon_javelin_javelin` | Futurebreeze、Gilded Spikes、Hail of Bolts、Johan's Picket 等 12 件 |
 | `m38` | Mythical Arreat's Hatchet | 普通 | `items_weapon_axe_barbarian_taxe` | — |
+
+#### Spears（74）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `m48` | Mythical Impaler | 普通 | `items_weapon_spear_pike` | Spire of Honor、Steel Pillar、The Tannr Gorerod、Uthuala's Crest |
 | `m56` | Mythical Matriarchal Spear | 普通 | `items_weapon_spear_maiden_spear` | Rod of Zerae、Stoneraven |
 | `m57` | Mythical Matriarchal Pike | 普通 | `items_weapon_spear_maiden_pike` | Lance of Celestia、Lycander's Flank |
@@ -288,6 +378,11 @@
 | `p48` | Pike | 普通 | `items_weapon_spear_pike` | Spire of Honor、Steel Pillar、The Tannr Gorerod、Uthuala's Crest |
 | `pik` | Pike | 普通 | `items_weapon_spear_pike` | Spire of Honor、Steel Pillar、The Tannr Gorerod、Uthuala's Crest |
 | `pil` | Pilum | 普通 | `items_weapon_javelin_pilum` | LED |
+
+#### Spears（74）（表7）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q43` | War Spear | 扩展 | `items_weapon_spear_spear` | Arioc's Needle、Backbiter、Defense of Atlantis、Dragon's Breath 等 19 件 |
 | `q44` | Fuscina | 扩展 | `items_weapon_spear_trident` | Poseidon's Trident |
 | `q45` | War Fork | 扩展 | `items_weapon_spear_brandistock` | Bloodthief、Forzan's Rage、Viperfork |
@@ -298,6 +393,11 @@
 | `q81` | Matriarchal Spear | 精英 | `items_weapon_spear_maiden_spear` | Rod of Zerae、Stoneraven |
 | `q82` | MatriarchalJavelin | 精英 | `items_weapon_javelin_maiden_javelin` | Fluffy Rabbit's Hare-y Javelin、Thunderstroke、Titan's Revenge |
 | `spr` | Spear | 普通 | `items_weapon_spear_spear` | Arioc's Needle、Backbiter、Defense of Atlantis、Dragon's Breath 等 19 件 |
+
+#### Spears（74）（表8）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `spt` | Spetum | 普通 | `items_weapon_spear_spetum` | Hone Sundan、Lance of Yaggai、Rogerio's Lance |
 | `ssp` | Short Spear | 普通 | `items_weapon_javelin_short_spear` | Demon's Arch、Ric's Faith |
 | `tri` | Trident | 普通 | `items_weapon_spear_trident` | Poseidon's Trident |
@@ -317,6 +417,11 @@
 | `0la` | Brawn Axe | 精英 | `items_weapon_axe_large_axe` | Axe of Fechmar、Glowblast、Warlord's Trust |
 | `0mp` | Razor Axe | 精英 | `items_weapon_axe_military_pick` | — |
 | `0ta` | Throwing Hatchet | 精英 | `items_weapon_axe_throwing_axe` | Gimmershred、The Lumberjack's Toy、The Scalper |
+
+#### Axes（72）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `0wa` | Viking Axe | 精英 | `items_weapon_axe_war_axe` | Death Cleaver、Guardian Naga、Iceshard、Rakescar |
 | `2ax` | Double Axe | 普通 | `items_weapon_axe_double_axe` | Bladebone、Islestrike、Rune Master、The Skeleton Hunter |
 | `72a` | Ettin Axe | 精英 | `items_weapon_axe_double_axe` | Bladebone、Islestrike、Rune Master、The Skeleton Hunter |
@@ -327,6 +432,11 @@
 | `7ga` | Champion Axe | 精英 | `items_weapon_axe_great_axe` | — |
 | `7gi` | Glorious Axe | 精英 | `items_weapon_axe_giant_axe` | Executioner's Justice、Humongous、The Annihilator |
 | `7ha` | Tomahawk | 精英 | `items_weapon_axe_hand_axe` | Battle Hymn、Dark Knight's Dread、Hephasto's Last Project、Minotaur's Sidearm |
+
+#### Axes（72）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7la` | Feral Axe | 精英 | `items_weapon_axe_large_axe` | Axe of Fechmar、Glowblast、Warlord's Trust |
 | `7mp` | War Spike | 精英 | `items_weapon_axe_military_pick` | — |
 | `7ta` | Flying Axe | 精英 | `items_weapon_axe_throwing_axe` | Gimmershred、The Lumberjack's Toy、The Scalper |
@@ -337,6 +447,11 @@
 | `9b8` | Hurlbat | 扩展 | `items_weapon_axe_balanced_axe` | Lacerator、The Miner |
 | `9ba` | Bearded Axe | 扩展 | `items_weapon_axe_broad_axe` | Ethereal Edge、Goreshovel、Murderous Axe、Spellsteel |
 | `9bt` | Tabar | 扩展 | `items_weapon_axe_battle_axe` | — |
+
+#### Axes（72）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9ga` | Gothic Axe | 扩展 | `items_weapon_axe_great_axe` | — |
 | `9gi` | Ancient Axe | 扩展 | `items_weapon_axe_giant_axe` | Executioner's Justice、Humongous、The Annihilator |
 | `9ha` | Hatchet | 扩展 | `items_weapon_axe_hand_axe` | Battle Hymn、Dark Knight's Dread、Hephasto's Last Project、Minotaur's Sidearm |
@@ -347,6 +462,11 @@
 | `axe` | Axe | 普通 | `items_weapon_axe_axe` | Double Bite、Focus of Unlife、Hacker、Lifebane 等 7 件 |
 | `bal` | Balanced Axe | 普通 | `items_weapon_axe_balanced_axe` | Lacerator、The Miner |
 | `bax` | Broad Axe | 普通 | `items_weapon_axe_broad_axe` | Ethereal Edge、Goreshovel、Murderous Axe、Spellsteel |
+
+#### Axes（72）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `btx` | Battle Axe | 普通 | `items_weapon_axe_battle_axe` | — |
 | `gax` | Great Axe | 普通 | `items_weapon_axe_great_axe` | — |
 | `gix` | Giant Axe | 普通 | `items_weapon_axe_giant_axe` | Executioner's Justice、Humongous、The Annihilator |
@@ -357,6 +477,11 @@
 | `m40` | Mythical Slayer Axe | 普通 | `items_weapon_axe_giant_axe` | Executioner's Justice、Humongous、The Annihilator |
 | `mpi` | Military Pick | 普通 | `items_weapon_axe_military_pick` | — |
 | `p01` | Hand Axe | 普通 | `items_weapon_axe_hand_axe` | Battle Hymn、Dark Knight's Dread、Hephasto's Last Project、Minotaur's Sidearm |
+
+#### Axes（72）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `p02` | Axe | 普通 | `items_weapon_axe_axe` | Double Bite、Focus of Unlife、Hacker、Lifebane 等 7 件 |
 | `p03` | Double Axe | 普通 | `items_weapon_axe_double_axe` | Bladebone、Islestrike、Rune Master、The Skeleton Hunter |
 | `p04` | Military Pick | 普通 | `items_weapon_axe_military_pick` | — |
@@ -367,6 +492,11 @@
 | `p09` | Great Axe | 普通 | `items_weapon_axe_great_axe` | — |
 | `p10` | Giant Axe | 普通 | `items_weapon_axe_giant_axe` | Executioner's Justice、Humongous、The Annihilator |
 | `q00` | Hatchet | 扩展 | `items_weapon_axe_hand_axe` | Battle Hymn、Dark Knight's Dread、Hephasto's Last Project、Minotaur's Sidearm |
+
+#### Axes（72）（表7）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q01` | Cleaver | 扩展 | `items_weapon_axe_axe` | Double Bite、Focus of Unlife、Hacker、Lifebane 等 7 件 |
 | `q02` | Twin Axe | 扩展 | `items_weapon_axe_double_axe` | Bladebone、Islestrike、Rune Master、The Skeleton Hunter |
 | `q03` | Crowbill | 扩展 | `items_weapon_axe_military_pick` | — |
@@ -377,6 +507,11 @@
 | `q08` | Gothic Axe | 扩展 | `items_weapon_axe_great_axe` | — |
 | `q09` | Ancient Axe | 扩展 | `items_weapon_axe_giant_axe` | Executioner's Justice、Humongous、The Annihilator |
 | `q72` | Francisca | 扩展 | `items_weapon_axe_throwing_axe` | Gimmershred、The Lumberjack's Toy、The Scalper |
+
+#### Axes（72）（表8）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `tax` | Throwing Axe | 普通 | `items_weapon_axe_throwing_axe` | Gimmershred、The Lumberjack's Toy、The Scalper |
 | `wax` | War Axe | 普通 | `items_weapon_axe_war_axe` | Death Cleaver、Guardian Naga、Iceshard、Rakescar |
 
@@ -394,6 +529,11 @@
 | `1sb` | Spiderwoven Bow | 精英 | `items_weapon_bow_short_bow` | Bloodraven's Arch、Enigma、Frostarc、Gnat Sting 等 18 件 |
 | `1sw` | Arcane Bow | 精英 | `items_weapon_bow_short_war_bow` | Sparkraven |
 | `6cb` | Great Bow | 精英 | `items_weapon_bow_composite_bow` | — |
+
+#### Bows（65）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `6hb` | Blade Bow | 精英 | `items_weapon_bow_hunters_bow` | Firebrander、Riphook、Witherstring |
 | `6l7` | Crusader Bow | 精英 | `items_weapon_bow_long_battle_bow` | Cliffkiller、Eaglehorn、Quiveraiden、Wizendraw |
 | `6lb` | Shadow Bow | 精英 | `items_weapon_bow_long_bow` | Artemis' Wrath、Bakou's Sharpshooter、Goldfinger、Kashya's Issue 等 8 件 |
@@ -404,6 +544,11 @@
 | `8cb` | Double Bow | 扩展 | `items_weapon_bow_composite_bow` | — |
 | `8hb` | Razor Bow | 扩展 | `items_weapon_bow_hunters_bow` | Firebrander、Riphook、Witherstring |
 | `8l8` | Long Siege Bow | 扩展 | `items_weapon_bow_long_battle_bow` | Cliffkiller、Eaglehorn、Quiveraiden、Wizendraw |
+
+#### Bows（65）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `8lb` | Cedar Bow | 扩展 | `items_weapon_bow_long_bow` | Artemis' Wrath、Bakou's Sharpshooter、Goldfinger、Kashya's Issue 等 8 件 |
 | `8lw` | Gothic Bow | 扩展 | `items_weapon_bow_long_war_bow` | Blastbark、Bow of the Stars、Goldstrike Arch、Windforce |
 | `8s8` | Short Siege Bow | 扩展 | `items_weapon_bow_short_battle_bow` | Ancient Piercer |
@@ -414,6 +559,11 @@
 | `am2` | Reflex Bow | 普通 | `items_weapon_bow_reflex_bow` | Lycander's Aim、Scilla's Nimbleness |
 | `am6` | Ashwood Bow | 扩展 | `items_weapon_bow_stag_bow` | Fuego |
 | `am7` | Ceremonial Bow | 扩展 | `items_weapon_bow_reflex_bow` | Lycander's Aim、Scilla's Nimbleness |
+
+#### Bows（65）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `amb` | Matriarchal Bow | 精英 | `items_weapon_bow_stag_bow` | Fuego |
 | `amc` | Grand Matron Bow | 精英 | `items_weapon_bow_reflex_bow` | Lycander's Aim、Scilla's Nimbleness |
 | `apb` | Precision Bow | 普通 | `items_weapon_bow_pullspite` | Stormstrike |
@@ -424,6 +574,11 @@
 | `lwb` | Long War Bow | 普通 | `items_weapon_bow_long_war_bow` | Blastbark、Bow of the Stars、Goldstrike Arch、Windforce |
 | `m01` | Mythical Marksman Bow | 普通 | `items_weapon_bow_long_battle_bow` | Cliffkiller、Eaglehorn、Quiveraiden、Wizendraw |
 | `m24` | Mythical Shade Bow | 普通 | `items_weapon_bow_long_bow` | Artemis' Wrath、Bakou's Sharpshooter、Goldfinger、Kashya's Issue 等 8 件 |
+
+#### Bows（65）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `m30` | Mythical Ancient Bow | 普通 | `items_weapon_bow_long_war_bow` | Blastbark、Bow of the Stars、Goldstrike Arch、Windforce |
 | `m53` | Mythical Matriarchal Bow | 普通 | `items_weapon_bow_stag_bow` | Fuego |
 | `m54` | Mythical Grand Matron Bow | 普通 | `items_weapon_bow_reflex_bow` | Lycander's Aim、Scilla's Nimbleness |
@@ -434,6 +589,11 @@
 | `p63` | Composite Bow | 普通 | `items_weapon_bow_composite_bow` | — |
 | `p64` | Short Battle Bow | 普通 | `items_weapon_bow_short_battle_bow` | Ancient Piercer |
 | `p65` | Long Battle Bow | 普通 | `items_weapon_bow_long_battle_bow` | Cliffkiller、Eaglehorn、Quiveraiden、Wizendraw |
+
+#### Bows（65）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `p66` | Short War Bow | 普通 | `items_weapon_bow_short_war_bow` | Sparkraven |
 | `p67` | Long War Bow | 普通 | `items_weapon_bow_long_war_bow` | Blastbark、Bow of the Stars、Goldstrike Arch、Windforce |
 | `q59` | Edge Bow | 扩展 | `items_weapon_bow_short_bow` | Bloodraven's Arch、Enigma、Frostarc、Gnat Sting 等 18 件 |
@@ -444,6 +604,11 @@
 | `q64` | Long Siege Bow | 扩展 | `items_weapon_bow_long_battle_bow` | Cliffkiller、Eaglehorn、Quiveraiden、Wizendraw |
 | `q65` | Rune Bow | 扩展 | `items_weapon_bow_short_war_bow` | Sparkraven |
 | `q66` | Gothic Bow | 扩展 | `items_weapon_bow_long_war_bow` | Blastbark、Bow of the Stars、Goldstrike Arch、Windforce |
+
+#### Bows（65）（表7）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q77` | Ceremonial Bow | 扩展 | `items_weapon_bow_reflex_bow` | Lycander's Aim、Scilla's Nimbleness |
 | `q80` | Matriarchal Bow | 精英 | `items_weapon_bow_stag_bow` | Fuego |
 | `sbb` | Short Battle Bow | 普通 | `items_weapon_bow_short_battle_bow` | Ancient Piercer |
@@ -464,6 +629,11 @@
 | `0sp` | Thorned Club | 精英 | `items_weapon_club_spiked_club` | — |
 | `0wh` | Military Hammer | 精英 | `items_weapon_hammer_war_hammer` | Earthshaker、Hammer of Bogardan、Ironstone、Schaefer's Hammer 等 5 件 |
 | `7cl` | Truncheon | 精英 | `items_weapon_club_club` | Rakanishu's Staff、Woodfist's Arm |
+
+#### Maces and hammers（60）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7fl` | Scourge | 精英 | `items_weapon_mace_flail` | Baezil's Vortex、Grimbold's Flail、Horizon's Tornado、Stormlash 等 5 件 |
 | `7gm` | Thunder Maul | 精英 | `items_weapon_hammer_great_maul` | Arreat's Peak、Earth Shifter、Steeldriver、The Cranium Basher |
 | `7m7` | Ogre Maul | 精英 | `items_weapon_hammer_maul` | Bloodtree Stump、Windhammer |
@@ -474,6 +644,11 @@
 | `9cl` | Cudgel | 扩展 | `items_weapon_club_club` | Rakanishu's Staff、Woodfist's Arm |
 | `9fl` | Knout | 扩展 | `items_weapon_mace_flail` | Baezil's Vortex、Grimbold's Flail、Horizon's Tornado、Stormlash 等 5 件 |
 | `9gm` | Martel de Fer | 扩展 | `items_weapon_hammer_great_maul` | Arreat's Peak、Earth Shifter、Steeldriver、The Cranium Basher |
+
+#### Maces and hammers（60）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9m9` | War Club | 扩展 | `items_weapon_hammer_maul` | Bloodtree Stump、Windhammer |
 | `9ma` | Flanged Mace | 扩展 | `items_weapon_mace_mace` | Crushflange、Demonfever、Dreamflange、Sureshrill Frost 等 5 件 |
 | `9mt` | Jagged Star | 扩展 | `items_weapon_mace_morning_star` | — |
@@ -484,6 +659,11 @@
 | `fla` | Flail | 普通 | `items_weapon_mace_flail` | Baezil's Vortex、Grimbold's Flail、Horizon's Tornado、Stormlash 等 5 件 |
 | `gma` | Great Maul | 普通 | `items_weapon_hammer_great_maul` | Arreat's Peak、Earth Shifter、Steeldriver、The Cranium Basher |
 | `hdm` | Horadric Malus | 普通 | `items_weapon_hammer_horadric_malus` | — |
+
+#### Maces and hammers（60）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `hfh` | Hellforge Hammer | 普通 | `items_weapon_hammer_hellforge_hammer` | — |
 | `leg` | Wirt's Leg | 普通 | `items_weapon_club_wirts_leg` | — |
 | `m03` | Mythical Titan's Maul | 普通 | `items_weapon_hammer_great_maul` | Arreat's Peak、Earth Shifter、Steeldriver、The Cranium Basher |
@@ -494,6 +674,11 @@
 | `m45` | Mythical Ancient Maul | 普通 | `items_weapon_hammer_maul` | Bloodtree Stump、Windhammer |
 | `mac` | Mace | 普通 | `items_weapon_mace_mace` | Crushflange、Demonfever、Dreamflange、Sureshrill Frost 等 5 件 |
 | `mau` | Maul | 普通 | `items_weapon_hammer_maul` | Bloodtree Stump、Windhammer |
+
+#### Maces and hammers（60）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `mst` | Morning Star | 普通 | `items_weapon_mace_morning_star` | — |
 | `p15` | Club | 普通 | `items_weapon_club_club` | Rakanishu's Staff、Woodfist's Arm |
 | `p19` | Spiked Club | 普通 | `items_weapon_club_spiked_club` | — |
@@ -504,6 +689,11 @@
 | `p24` | Maul | 普通 | `items_weapon_hammer_maul` | Bloodtree Stump、Windhammer |
 | `p25` | Great Maul | 普通 | `items_weapon_hammer_great_maul` | Arreat's Peak、Earth Shifter、Steeldriver、The Cranium Basher |
 | `q14` | Cudgel | 扩展 | `items_weapon_club_club` | Rakanishu's Staff、Woodfist's Arm |
+
+#### Maces and hammers（60）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q18` | Barbed Club | 扩展 | `items_weapon_club_spiked_club` | — |
 | `q19` | Flanged Mace | 扩展 | `items_weapon_mace_mace` | Crushflange、Demonfever、Dreamflange、Sureshrill Frost 等 5 件 |
 | `q20` | Jagged Star | 扩展 | `items_weapon_mace_morning_star` | — |
@@ -529,6 +719,11 @@
 | `5sc` | Celestial Scepter | 精英 | `items_weapon_scepter_scepter` | Agent of the Light、Demon Slayer、Heaven's Light、Holy Icon 等 13 件 |
 | `7bw` | Lich Wand | 精英 | `items_weapon_wand_bone_wand` | — |
 | `7gw` | Unearthed Wand | 精英 | `items_weapon_wand_grim_wand` | Death's Web、Ume's Lament |
+
+#### Wands and scepters（50）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7qs` | Seraph Rod | 精英 | `items_weapon_scepter_grand_scepter` | Blessed Avenger、Rusthandle、The Fetid Sprinkler |
 | `7sc` | Mighty Scepter | 精英 | `items_weapon_scepter_scepter` | Agent of the Light、Demon Slayer、Heaven's Light、Holy Icon 等 13 件 |
 | `7wn` | Polished Wand | 精英 | `items_weapon_wand_wand` | Rusalka's Femur、Secret of the Ooze、Suicide Branch |
@@ -539,6 +734,11 @@
 | `9gw` | Grave Wand | 扩展 | `items_weapon_wand_grim_wand` | Death's Web、Ume's Lament |
 | `9qs` | Holy Water Sprinkler | 扩展 | `items_weapon_scepter_grand_scepter` | Blessed Avenger、Rusthandle、The Fetid Sprinkler |
 | `9sc` | Rune Scepter | 扩展 | `items_weapon_scepter_scepter` | Agent of the Light、Demon Slayer、Heaven's Light、Holy Icon 等 13 件 |
+
+#### Wands and scepters（50）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9wn` | Burnt Wand | 扩展 | `items_weapon_wand_wand` | Rusalka's Femur、Secret of the Ooze、Suicide Branch |
 | `9ws` | Divine Scepter | 扩展 | `items_weapon_scepter_war_scepter` | Astreon's Iron Ward、Demon Bane、Hand of Blessed Light、Stormeye |
 | `9yw` | Petrified Wand | 扩展 | `items_weapon_wand_yew_wand` | Carin Shard、Maelstrom、Necromonic Tool |
@@ -549,6 +749,11 @@
 | `m04` | Mythical Demonic Wand | 普通 | `items_weapon_wand_grim_wand` | Death's Web、Ume's Lament |
 | `m12` | Mythical Seraphic Scepter | 普通 | `items_weapon_scepter_great_scepter` | Redeemer of the Light |
 | `m17` | Mythical Celestial Scepter | 普通 | `items_weapon_scepter_scepter` | Agent of the Light、Demon Slayer、Heaven's Light、Holy Icon 等 13 件 |
+
+#### Wands and scepters（50）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `m23` | Mythical Sepulcher Wand | 普通 | `items_weapon_wand_yew_wand` | Carin Shard、Maelstrom、Necromonic Tool |
 | `m42` | Mythical Blessed Scepter | 普通 | `items_weapon_scepter_war_scepter` | Astreon's Iron Ward、Demon Bane、Hand of Blessed Light、Stormeye |
 | `p11` | Wand | 普通 | `items_weapon_wand_wand` | Rusalka's Femur、Secret of the Ooze、Suicide Branch |
@@ -559,6 +764,11 @@
 | `p17` | Grand Scepter | 普通 | `items_weapon_scepter_grand_scepter` | Blessed Avenger、Rusthandle、The Fetid Sprinkler |
 | `p18` | War Scepter | 普通 | `items_weapon_scepter_war_scepter` | Astreon's Iron Ward、Demon Bane、Hand of Blessed Light、Stormeye |
 | `q10` | Burnt Wand | 扩展 | `items_weapon_wand_wand` | Rusalka's Femur、Secret of the Ooze、Suicide Branch |
+
+#### Wands and scepters（50）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q11` | Petrified Wand | 扩展 | `items_weapon_wand_yew_wand` | Carin Shard、Maelstrom、Necromonic Tool |
 | `q12` | Tomb Wand | 扩展 | `items_weapon_wand_bone_wand` | — |
 | `q13` | Grave Wand | 扩展 | `items_weapon_wand_grim_wand` | Death's Web、Ume's Lament |
@@ -584,6 +794,11 @@
 | `7bk` | Winged Knife | 精英 | `items_weapon_knife_balanced_knife` | The Surgeon |
 | `7bl` | Legend Spike | 精英 | `items_weapon_knife_blade` | Anguirel、Blade of the Fallen Angel、Ghostflame、Spectral Shard 等 5 件 |
 | `7dg` | Bone Knife | 精英 | `items_weapon_knife_dagger` | Bloodpact Shard、Famine、Gull、Jr Eyes 等 17 件 |
+
+#### Daggers（46）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7di` | Mithral Point | 精英 | `items_weapon_knife_dirk` | Heart Carver、Requier's Skill、The Diggler |
 | `7kr` | Fanged Knife | 精英 | `items_weapon_knife_kriss` | The Golden Spike |
 | `7tk` | Flying Knife | 精英 | `items_weapon_knife_throwing_knife` | Death's Game、Deathbit、Sunset of the Eastern Sun、The Trainee's Shuriken |
@@ -594,6 +809,11 @@
 | `9kr` | Cinquedeas | 扩展 | `items_weapon_knife_kriss` | The Golden Spike |
 | `9rd` | Sacrificial Dagger | 扩展 | `items_weapon_knife_ceremonial_dagger` | The Last Rites |
 | `9tk` | Battle Dart | 扩展 | `items_weapon_knife_throwing_knife` | Death's Game、Deathbit、Sunset of the Eastern Sun、The Trainee's Shuriken |
+
+#### Daggers（46）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `bkf` | Balanced Knife | 普通 | `items_weapon_knife_balanced_knife` | The Surgeon |
 | `bld` | Blade | 普通 | `items_weapon_knife_blade` | Anguirel、Blade of the Fallen Angel、Ghostflame、Spectral Shard 等 5 件 |
 | `d33` | Decoy Gidbinn | 普通 | `items_weapon_knife_decoy_dagger` | — |
@@ -604,6 +824,11 @@
 | `kgk` | Kagekiri | 精英 | `items_weapon_knife_shuriken` | Quick Death |
 | `kri` | Kriss | 普通 | `items_weapon_knife_kriss` | The Golden Spike |
 | `m08` | Mythical Balanced Dagger | 普通 | `items_weapon_knife_balanced_knife` | The Surgeon |
+
+#### Daggers（46）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `m14` | Mythical Ceremonial Dagger | 普通 | `items_weapon_knife_ceremonial_dagger` | The Last Rites |
 | `m27` | Mythical Balanced Dagger | 普通 | `items_weapon_knife_balanced_knife` | The Surgeon |
 | `m39` | Mythical Kagekiri | 普通 | `items_weapon_knife_shuriken` | Quick Death |
@@ -614,6 +839,11 @@
 | `p42` | Kriss | 普通 | `items_weapon_knife_kriss` | The Golden Spike |
 | `p43` | Blade | 普通 | `items_weapon_knife_blade` | Anguirel、Blade of the Fallen Angel、Ghostflame、Spectral Shard 等 5 件 |
 | `q39` | Poignard | 扩展 | `items_weapon_knife_dagger` | Bloodpact Shard、Famine、Gull、Jr Eyes 等 17 件 |
+
+#### Daggers（46）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q40` | Rondel | 扩展 | `items_weapon_knife_dirk` | Heart Carver、Requier's Skill、The Diggler |
 | `q41` | Cinquedeas | 扩展 | `items_weapon_knife_kriss` | The Golden Spike |
 | `q42` | Stilleto | 扩展 | `items_weapon_knife_blade` | Anguirel、Blade of the Fallen Angel、Ghostflame、Spectral Shard 等 5 件 |
@@ -635,6 +865,11 @@
 | `0wc` | Death Reaper | 精英 | `items_weapon_polearm_war_scythe` | Eternal Rest、Grim's Burning Dead、Stormspire、The Grim Reaper |
 | `7h7` | Great Poleaxe | 精英 | `items_weapon_polearm_halberd` | Husoldal Evo、Infidel's Rule、Woestave |
 | `7o7` | Ogre Axe | 精英 | `items_weapon_polearm_bardiche` | Bonehew、Dimoak's Hew、Eron's Bardiche、The Meat Scraper |
+
+#### Polearms（45）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `7pa` | Cryptic Axe | 精英 | `items_weapon_polearm_poleaxe` | Bill of the Crane Shamans、Call of the Guardian、Defender of the Highlands、Eternal Reign 等 16 件 |
 | `7s8` | Thresher | 精英 | `items_weapon_polearm_scythe` | Blade of Corruption、Blade of Oblivion、Blade of the Reaper、Bone Reaver 等 8 件 |
 | `7vo` | Colossus Voulge | 精英 | `items_weapon_polearm_voulge` | Blackleach Blade、Lawful Arm、Steelgoad |
@@ -645,6 +880,11 @@
 | `9pa` | Partizan | 扩展 | `items_weapon_polearm_poleaxe` | Bill of the Crane Shamans、Call of the Guardian、Defender of the Highlands、Eternal Reign 等 16 件 |
 | `9s8` | Battle Scythe | 扩展 | `items_weapon_polearm_scythe` | Blade of Corruption、Blade of Oblivion、Blade of the Reaper、Bone Reaver 等 8 件 |
 | `9sy` | Doom Blade | 扩展 | `items_weapon_polearm_necroscythe2` | — |
+
+#### Polearms（45）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9vo` | Bill | 扩展 | `items_weapon_polearm_voulge` | Blackleach Blade、Lawful Arm、Steelgoad |
 | `9wc` | Grim Scythe | 扩展 | `items_weapon_polearm_war_scythe` | Eternal Rest、Grim's Burning Dead、Stormspire、The Grim Reaper |
 | `bar` | Bardiche | 普通 | `items_weapon_polearm_bardiche` | Bonehew、Dimoak's Hew、Eron's Bardiche、The Meat Scraper |
@@ -655,6 +895,11 @@
 | `nsy` | Wretched Scythe | 普通 | `items_weapon_polearm_necroscythe2` | — |
 | `p49` | Bardiche | 普通 | `items_weapon_polearm_bardiche` | Bonehew、Dimoak's Hew、Eron's Bardiche、The Meat Scraper |
 | `p50` | Voulge | 普通 | `items_weapon_polearm_voulge` | Blackleach Blade、Lawful Arm、Steelgoad |
+
+#### Polearms（45）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `p51` | Scythe | 普通 | `items_weapon_polearm_scythe` | Blade of Corruption、Blade of Oblivion、Blade of the Reaper、Bone Reaver 等 8 件 |
 | `p52` | Poleaxe | 普通 | `items_weapon_polearm_poleaxe` | Bill of the Crane Shamans、Call of the Guardian、Defender of the Highlands、Eternal Reign 等 16 件 |
 | `p53` | Halberd | 普通 | `items_weapon_polearm_halberd` | Husoldal Evo、Infidel's Rule、Woestave |
@@ -665,6 +910,11 @@
 | `q50` | Battle Scythe | 扩展 | `items_weapon_polearm_scythe` | Blade of Corruption、Blade of Oblivion、Blade of the Reaper、Bone Reaver 等 8 件 |
 | `q51` | Partizan | 扩展 | `items_weapon_polearm_poleaxe` | Bill of the Crane Shamans、Call of the Guardian、Defender of the Highlands、Eternal Reign 等 16 件 |
 | `q52` | Bec-de-Corbin | 扩展 | `items_weapon_polearm_halberd` | Husoldal Evo、Infidel's Rule、Woestave |
+
+#### Polearms（45）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q53` | Grim Scythe | 扩展 | `items_weapon_polearm_war_scythe` | Eternal Rest、Grim's Burning Dead、Stormspire、The Grim Reaper |
 | `scy` | Scythe | 普通 | `items_weapon_polearm_scythe` | Blade of Corruption、Blade of Oblivion、Blade of the Reaper、Bone Reaver 等 8 件 |
 | `syn` | Dread Scythe | 普通 | `items_weapon_polearm_necroscythe2` | — |
@@ -685,6 +935,11 @@
 | `6ls` | Stalagmite | 精英 | `items_weapon_staff_long_staff` | Ribcracker、Serpent Lord、The Fradstik |
 | `6ss` | Walking Stick | 精英 | `items_weapon_staff_short_staff` | Bane Ash、Burning Sands、Doomspire、Dragon Staff 等 11 件 |
 | `6ws` | Archon Staff | 精英 | `items_weapon_staff_war_staff` | The Iron Jang Bong、Yoyo's Sanity |
+
+#### Staves（36）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `8bs` | Gothic Staff | 扩展 | `items_weapon_staff_battle_staff` | Morquan's Aura、The Salamander、Warpspear |
 | `8cs` | Cedar Staff | 扩展 | `items_weapon_staff_gnarled_staff` | Phenom's Rule |
 | `8ls` | Quarterstaff | 扩展 | `items_weapon_staff_long_staff` | Ribcracker、Serpent Lord、The Fradstik |
@@ -695,6 +950,11 @@
 | `hst` | Horadric Staff | 普通 | `items_weapon_staff_horadric_staff` | — |
 | `lst` | Long Staff | 普通 | `items_weapon_staff_long_staff` | Ribcracker、Serpent Lord、The Fradstik |
 | `m11` | Mythical Arcane Staff | 普通 | `items_weapon_staff_war_staff` | The Iron Jang Bong、Yoyo's Sanity |
+
+#### Staves（36）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `m29` | Mythical Petrified Staff | 普通 | `items_weapon_staff_gnarled_staff` | Phenom's Rule |
 | `m36` | Mythical Mage Staff | 普通 | `items_weapon_staff_battle_staff` | Morquan's Aura、The Salamander、Warpspear |
 | `m50` | Mythical Mystic Staff | 普通 | `items_weapon_staff_long_staff` | Ribcracker、Serpent Lord、The Fradstik |
@@ -705,6 +965,11 @@
 | `p58` | Battle Staff | 普通 | `items_weapon_staff_battle_staff` | Morquan's Aura、The Salamander、Warpspear |
 | `p59` | War Staff | 普通 | `items_weapon_staff_war_staff` | The Iron Jang Bong、Yoyo's Sanity |
 | `q54` | Jo Staff | 扩展 | `items_weapon_staff_short_staff` | Bane Ash、Burning Sands、Doomspire、Dragon Staff 等 11 件 |
+
+#### Staves（36）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q55` | Quarterstaff | 扩展 | `items_weapon_staff_long_staff` | Ribcracker、Serpent Lord、The Fradstik |
 | `q56` | Cedar Staff | 扩展 | `items_weapon_staff_gnarled_staff` | Phenom's Rule |
 | `q57` | Gothic Staff | 扩展 | `items_weapon_staff_battle_staff` | Morquan's Aura、The Salamander、Warpspear |
@@ -726,6 +991,11 @@
 | `7wb` | Wrist Sword | 精英 | `items_weapon_h2h_katar` | Black Gypsum、Burning Sleeve、Ghoul's Touch、Jade Talon 等 6 件 |
 | `7xf` | War Fist | 精英 | `items_weapon_h2h_hatchet_hands` | Shadow Slice |
 | `9ar` | Quhab | 扩展 | `items_weapon_h2h_katar` | Black Gypsum、Burning Sleeve、Ghoul's Touch、Jade Talon 等 6 件 |
+
+#### Claws（35）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `9cs` | Hand Scythe | 扩展 | `items_weapon_h2h_hatchet_hands` | Shadow Slice |
 | `9kl` | Tekko | 扩展 | `items_weapon_h2h_brass_knuckle` | Manifer of Slugger |
 | `9lw` | Greater Claws | 扩展 | `items_weapon_h2h_claws` | Bartuc's Cut-Throat、Clavo Platino、Diamond Cuff、Doom's Apprentice 等 20 件 |
@@ -736,6 +1006,11 @@
 | `9xf` | Fascia | 扩展 | `items_weapon_h2h_hatchet_hands` | Shadow Slice |
 | `arm` | Battering Arm | 普通 | `items_weapon_h2h_arm` | — |
 | `axf` | Hatchet Hands | 普通 | `items_weapon_h2h_hatchet_hands` | Shadow Slice |
+
+#### Claws（35）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `btl` | Blade Talons | 普通 | `items_weapon_h2h_claws` | Bartuc's Cut-Throat、Clavo Platino、Diamond Cuff、Doom's Apprentice 等 20 件 |
 | `ces` | Cestus | 普通 | `items_weapon_h2h_hatchet_hands` | Shadow Slice |
 | `clw` | Claws | 普通 | `items_weapon_h2h_claws` | Bartuc's Cut-Throat、Clavo Platino、Diamond Cuff、Doom's Apprentice 等 20 件 |
@@ -746,6 +1021,11 @@
 | `m52` | Mythical Wrecking Arm | 普通 | `items_weapon_h2h_arm` | — |
 | `m58` | Mythical Runic Talons | 普通 | `items_weapon_h2h_claws` | Bartuc's Cut-Throat、Clavo Platino、Diamond Cuff、Doom's Apprentice 等 20 件 |
 | `q73` | Greater Talons | 扩展 | `items_weapon_h2h_claws` | Bartuc's Cut-Throat、Clavo Platino、Diamond Cuff、Doom's Apprentice 等 20 件 |
+
+#### Claws（35）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `q74` | Wrist Sword | 精英 | `items_weapon_h2h_katar` | Black Gypsum、Burning Sleeve、Ghoul's Touch、Jade Talon 等 6 件 |
 | `q75` | Battle Cestus | 精英 | `items_weapon_h2h_hatchet_hands` | Shadow Slice |
 | `q76` | Feral Claws | 精英 | `items_weapon_h2h_claws` | Bartuc's Cut-Throat、Clavo Platino、Diamond Cuff、Doom's Apprentice 等 20 件 |
@@ -766,6 +1046,11 @@
 | `6rx` | Demon Crossbow | 精英 | `items_weapon_bow_repeating_crossbow` | — |
 | `8hx` | Balista | 扩展 | `items_weapon_bow_heavy_crossbow` | — |
 | `8lx` | Arbalest | 扩展 | `items_weapon_bow_light_crossbow` | Rapid Frenzy |
+
+#### Crossbows（26）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `8mx` | Siege Crossbow | 扩展 | `items_weapon_bow_crossbow` | Cataclysm、Deadly Hunter、Firespitter、Scope of the Hawk 等 5 件 |
 | `8rx` | Chu-Ko-Nu | 扩展 | `items_weapon_bow_repeating_crossbow` | — |
 | `hxb` | Heavy Crossbow | 普通 | `items_weapon_bow_heavy_crossbow` | — |
@@ -776,6 +1061,11 @@
 | `p68` | Light Crossbow | 普通 | `items_weapon_bow_light_crossbow` | Rapid Frenzy |
 | `p69` | Crossbow | 普通 | `items_weapon_bow_crossbow` | Cataclysm、Deadly Hunter、Firespitter、Scope of the Hawk 等 5 件 |
 | `p70` | Heavy Crossbow | 普通 | `items_weapon_bow_heavy_crossbow` | — |
+
+#### Crossbows（26）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `p71` | Repeating Crossbow | 普通 | `items_weapon_bow_repeating_crossbow` | — |
 | `q67` | Arbalest | 扩展 | `items_weapon_bow_light_crossbow` | Rapid Frenzy |
 | `q68` | Siege Crossbow | 扩展 | `items_weapon_bow_crossbow` | Cataclysm、Deadly Hunter、Firespitter、Scope of the Hawk 等 5 件 |
@@ -797,6 +1087,11 @@
 | `ob7` | Crystalline Globe | 扩展 | `items_weapon_orb_sacred_globe` | Cruel Heart、Eschuta's Temper |
 | `ob8` | Cloudy Sphere | 扩展 | `items_weapon_orb_smoked_sphere` | Hell's Torment |
 | `ob9` | Sparkling Ball | 扩展 | `items_weapon_orb_clasped_orb` | Apocalypse Stone、Auraura's Jewel、Azimuth's Regard、Drannor's Claw 等 9 件 |
+
+#### Orbs（19）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `oba` | Swirling Crystal | 扩展 | `items_weapon_orb_dragon_stone` | Death's Fathom、Orb of the Red Dragon、The Oculus |
 | `obb` | Heavenly Stone | 精英 | `items_weapon_orb_eagle_orb` | Xiao Ji Ji |
 | `obc` | Eldritch Orb | 精英 | `items_weapon_orb_sacred_globe` | Cruel Heart、Eschuta's Temper |
@@ -823,6 +1118,11 @@
 | `2ng` | Ring Mail | 普通 | `items_armor_armor_ring_mail` | Darkglow、Mail of the Shadows、Spirit Forge |
 | `2pl` | Splint Mail | 普通 | `items_armor_armor_splint_mail` | Arkaine's Valor、Iceblink、Krujoy's Mail、Skullder's Ire |
 | `2rs` | Breast Plate | 普通 | `items_armor_armor_breast_plate` | Duriel's Shell、Rasputin's Chestplate、Venom Ward |
+
+#### Armor（99）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `2th` | Gothic Plate | 普通 | `items_armor_armor_gothic_plate` | Atma's Wail、Plate of Spikes、Rattlecage |
 | `2tp` | Light Plate | 普通 | `items_armor_armor_light_plate` | Heavenly Garb、Que-Hegan's Wisdom |
 | `2tu` | Studded Leather | 普通 | `items_armor_armor_studded_leather` | Rathma's Protector、The Gladiator's Bane、Twitchthroe |
@@ -833,6 +1133,11 @@
 | `4ea` | Serpentskin Armor | 扩展 | `items_armor_armor_leather_armor` | Blinkbat's Form、Gecko's Leather、Skin of the Vipermagi |
 | `4hn` | Mesh Armor | 扩展 | `items_armor_armor_chain_mail` | Acero Frio、Ancient Guardian、Armor of the Deep、Armor of the Dragon Mage 等 28 件 |
 | `4la` | Demonhide Armor | 扩展 | `items_armor_armor_hard_leather_armor` | Ragegarb、Skin of the Flayed One、The Centurion |
+
+#### Armor（99）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `4ld` | Sharktooth Armor | 扩展 | `items_armor_armor_field_plate` | Leviathan、Rockfleece、Toothrow |
 | `4lt` | Templar Coat | 扩展 | `items_armor_armor_plate_mail` | Boneflesh、Flashpoint Armor |
 | `4ng` | Linked Mail | 扩展 | `items_armor_armor_ring_mail` | Darkglow、Mail of the Shadows、Spirit Forge |
@@ -843,6 +1148,11 @@
 | `4tu` | Trellised Armor | 扩展 | `items_armor_armor_studded_leather` | Rathma's Protector、The Gladiator's Bane、Twitchthroe |
 | `4ui` | Ghost Armor | 扩展 | `items_armor_armor_quilted_armor` | Greyform、Ormus' Robes、The Spirit Shroud |
 | `4ul` | Chaos Armor | 扩展 | `items_armor_armor_full_plate_mail` | Black Hades、Lightbringer's Revenge、Steel Carapace |
+
+#### Armor（99）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `aar` | Ancient Armor | 普通 | `items_armor_armor_ancient_armor` | Steel of Legends |
 | `br2` | Breast Plate_old | 普通 | `items_armor_armor_breast_plate` | Duriel's Shell、Rasputin's Chestplate、Venom Ward |
 | `brs` | Breast Plate | 普通 | `items_armor_armor_breast_plate` | Duriel's Shell、Rasputin's Chestplate、Venom Ward |
@@ -853,6 +1163,11 @@
 | `gth` | Gothic Plate | 普通 | `items_armor_armor_gothic_plate` | Atma's Wail、Plate of Spikes、Rattlecage |
 | `hla` | Hard Leather Armor | 普通 | `items_armor_armor_hard_leather_armor` | Ragegarb、Skin of the Flayed One、The Centurion |
 | `lea` | Leather Armor | 普通 | `items_armor_armor_leather_armor` | Blinkbat's Form、Gecko's Leather、Skin of the Vipermagi |
+
+#### Armor（99）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ltp` | Light Plate | 普通 | `items_armor_armor_light_plate` | Heavenly Garb、Que-Hegan's Wisdom |
 | `m06` | Mythical Gemstoned Armor | 普通 | `items_armor_armor_studded_leather` | Rathma's Protector、The Gladiator's Bane、Twitchthroe |
 | `m60` | Mythical Light Plate | 普通 | `items_armor_armor_light_plate` | Heavenly Garb、Que-Hegan's Wisdom |
@@ -863,6 +1178,11 @@
 | `shl` | Spiked Shoulder | 普通 | `items_armor_armor_spiked_armor` | Deflective Spikes |
 | `spl` | Splint Mail | 普通 | `items_armor_armor_splint_mail` | Arkaine's Valor、Iceblink、Krujoy's Mail、Skullder's Ire |
 | `stu` | Studded Leather | 普通 | `items_armor_armor_studded_leather` | Rathma's Protector、The Gladiator's Bane、Twitchthroe |
+
+#### Armor（99）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `uar` | Sacred Armor | 精英 | `items_armor_armor_ancient_armor` | Steel of Legends |
 | `ucl` | Loricated Mail | 精英 | `items_armor_armor_scale_mail` | Crow Caw、Fearless Garb、Hawkmail |
 | `uea` | Wyrmhide | 精英 | `items_armor_armor_leather_armor` | Blinkbat's Form、Gecko's Leather、Skin of the Vipermagi |
@@ -873,6 +1193,11 @@
 | `ung` | Diamond Mail | 精英 | `items_armor_armor_ring_mail` | Darkglow、Mail of the Shadows、Spirit Forge |
 | `upl` | Balrog Skin | 精英 | `items_armor_armor_splint_mail` | Arkaine's Valor、Iceblink、Krujoy's Mail、Skullder's Ire |
 | `urs` | Great Hauberk | 精英 | `items_armor_armor_breast_plate` | Duriel's Shell、Rasputin's Chestplate、Venom Ward |
+
+#### Armor（99）（表7）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `uth` | Lacquered Plate | 精英 | `items_armor_armor_gothic_plate` | Atma's Wail、Plate of Spikes、Rattlecage |
 | `utp` | Archon Plate | 精英 | `items_armor_armor_light_plate` | Heavenly Garb、Que-Hegan's Wisdom |
 | `utu` | Wire Fleece | 精英 | `items_armor_armor_studded_leather` | Rathma's Protector、The Gladiator's Bane、Twitchthroe |
@@ -883,6 +1208,11 @@
 | `xea` | Serpentskin Armor | 扩展 | `items_armor_armor_leather_armor` | Blinkbat's Form、Gecko's Leather、Skin of the Vipermagi |
 | `xhh` | Thorned Armor | 扩展 | `items_armor_armor_spiked_armor` | Deflective Spikes |
 | `xhn` | Mesh Armor | 扩展 | `items_armor_armor_chain_mail` | Acero Frio、Ancient Guardian、Armor of the Deep、Armor of the Dragon Mage 等 28 件 |
+
+#### Armor（99）（表8）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `xla` | Demonhide Armor | 扩展 | `items_armor_armor_hard_leather_armor` | Ragegarb、Skin of the Flayed One、The Centurion |
 | `xld` | Sharktooth Armor | 扩展 | `items_armor_armor_field_plate` | Leviathan、Rockfleece、Toothrow |
 | `xlt` | Templar Coat | 扩展 | `items_armor_armor_plate_mail` | Boneflesh、Flashpoint Armor |
@@ -893,6 +1223,11 @@
 | `xth` | Embossed Plate | 扩展 | `items_armor_armor_gothic_plate` | Atma's Wail、Plate of Spikes、Rattlecage |
 | `xtp` | Mage Plate | 扩展 | `items_armor_armor_light_plate` | Heavenly Garb、Que-Hegan's Wisdom |
 | `xtu` | Trellised Armor | 扩展 | `items_armor_armor_studded_leather` | Rathma's Protector、The Gladiator's Bane、Twitchthroe |
+
+#### Armor（99）（表9）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `xui` | Ghost Armor | 扩展 | `items_armor_armor_quilted_armor` | Greyform、Ormus' Robes、The Spirit Shroud |
 | `xul` | Chaos Armor | 扩展 | `items_armor_armor_full_plate_mail` | Black Hades、Lightbringer's Revenge、Steel Carapace |
 | `yar` | Archaic Armor | 精英 | `items_armor_armor_victors_silk` | Lothar's Cape、Shroud of Azalin、Silks of the Victor、Templar's Might 等 5 件 |
@@ -903,6 +1238,11 @@
 | `yla` | Demon Carapace | 精英 | `items_armor_armor_hard_leather_armor` | Ragegarb、Skin of the Flayed One、The Centurion |
 | `yld` | Combat Plate | 精英 | `items_armor_armor_field_plate` | Leviathan、Rockfleece、Toothrow |
 | `ylt` | Plated Cuirass | 精英 | `items_armor_armor_plate_mail` | Boneflesh、Flashpoint Armor |
+
+#### Armor（99）（表10）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ylv` | Sylvan Chain | 精英 | `items_armor_armor_elven_chain` | Corrupted Sanctuary |
 | `yng` | Heavy Mail | 精英 | `items_armor_armor_ring_mail` | Darkglow、Mail of the Shadows、Spirit Forge |
 | `ypl` | Demon Fleece | 精英 | `items_armor_armor_splint_mail` | Arkaine's Valor、Iceblink、Krujoy's Mail、Skullder's Ire |
@@ -927,6 +1267,11 @@
 | `2uc` | Buckler | 普通 | `items_armor_shield_buckler` | — |
 | `4it` | Dragon Shield | 扩展 | `items_armor_shield_kite_shield` | Guardian Angel、Link's Mirror |
 | `4ml` | Round Shield | 扩展 | `items_armor_shield_small_shield` | — |
+
+#### Shield（52）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `4ow` | Pavise | 扩展 | `items_armor_shield_tower_shield` | — |
 | `4pk` | Barbed Shield | 扩展 | `items_armor_shield_spiked_shield` | — |
 | `4rg` | Scutum | 扩展 | `items_armor_shield_large_shield` | — |
@@ -937,6 +1282,11 @@
 | `buc` | Buckler | 普通 | `items_armor_shield_buckler` | — |
 | `fts` | Fortress Shield | 普通 | `items_armor_shield_fortress_shield` | — |
 | `gts` | Gothic Shield | 普通 | `items_armor_shield_gothic_shield` | — |
+
+#### Shield（52）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `kit` | Kite Shield | 普通 | `items_armor_shield_kite_shield` | Guardian Angel、Link's Mirror |
 | `lrg` | Large Shield | 普通 | `items_armor_shield_large_shield` | — |
 | `sml` | Small Shield | 普通 | `items_armor_shield_small_shield` | — |
@@ -947,6 +1297,11 @@
 | `uml` | Luna | 精英 | `items_armor_shield_small_shield` | — |
 | `uow` | Aegis | 精英 | `items_armor_shield_tower_shield` | — |
 | `upk` | Blade Barrier | 精英 | `items_armor_shield_spiked_shield` | — |
+
+#### Shield（52）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `urg` | Hyperion | 精英 | `items_armor_shield_large_shield` | — |
 | `ush` | Troll Nest | 精英 | `items_armor_shield_bone_shield` | — |
 | `uts` | Ward | 精英 | `items_armor_shield_gothic_shield` | — |
@@ -957,6 +1312,11 @@
 | `xow` | Pavise | 扩展 | `items_armor_shield_tower_shield` | — |
 | `xpk` | Barbed Shield | 扩展 | `items_armor_shield_spiked_shield` | — |
 | `xrg` | Scutum | 扩展 | `items_armor_shield_large_shield` | — |
+
+#### Shield（52）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `xsh` | Grim Shield | 扩展 | `items_armor_shield_bone_shield` | — |
 | `xts` | Ancient Shield | 扩展 | `items_armor_shield_gothic_shield` | — |
 | `xuc` | Defender | 扩展 | `items_armor_shield_buckler` | — |
@@ -967,6 +1327,11 @@
 | `ypk` | Thorned Shield | 精英 | `items_armor_shield_spiked_shield` | — |
 | `yrg` | Giant Buckler | 精英 | `items_armor_shield_large_shield` | — |
 | `ysh` | Demon Shield | 精英 | `items_armor_shield_bone_shield` | — |
+
+#### Shield（52）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `yts` | Body Shield | 精英 | `items_armor_shield_gothic_shield` | — |
 | `yuc` | Petrified Buckler | 精英 | `items_armor_shield_buckler` | — |
 
@@ -984,6 +1349,11 @@
 | `2sk` | Mask | 普通 | `items_armor_helmet_mask` | Andariel's Visage、Blackhorn's Face、Fearful Bane、The Face of Horror |
 | `4ap` | War Hat | 扩展 | `items_armor_helmet_cap_hat` | Harlequin Crest、Peasant Crown |
 | `4h9` | Grim Helm | 扩展 | `items_armor_helmet_bone_helm` | Ancient Kaa's Soul、Disturbing Visions、Dracula's Wit、Giant Skull 等 10 件 |
+
+#### Helm（51）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `4hl` | Basinet | 扩展 | `items_armor_helmet_full_helm` | — |
 | `4hm` | Winged Helm | 扩展 | `items_armor_helmet_great_helm` | Adrenaline Rush、Coldfist's Icy Stare、Helm of the Dead King、Howltusk 等 14 件 |
 | `4kp` | Sallet | 扩展 | `items_armor_helmet_skull_cap` | Tarnhelm、Warriors Coif |
@@ -994,6 +1364,11 @@
 | `cap` | Cap/hat | 普通 | `items_armor_helmet_cap_hat` | Harlequin Crest、Peasant Crown |
 | `crn` | Crown | 普通 | `items_armor_helmet_crown` | Arthur's Crown、Crown of Ages、Leoric's Rule、Undead Crown |
 | `dwc` | Dwarven Crown | 普通 | `items_armor_helmet_crown_of_thieves` | Crown of Thieves |
+
+#### Helm（51）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `fhl` | Full Helm | 普通 | `items_armor_helmet_full_helm` | — |
 | `ghm` | Great Helm | 普通 | `items_armor_helmet_great_helm` | Adrenaline Rush、Coldfist's Icy Stare、Helm of the Dead King、Howltusk 等 14 件 |
 | `hlm` | Helm | 普通 | `items_armor_helmet_helm` | Arreat's Faceplate、Burial Mask of Marduuk、Cap of the Blessed、Crown of the Mountain King 等 10 件 |
@@ -1004,6 +1379,11 @@
 | `uhl` | Giant Conch | 精英 | `items_armor_helmet_full_helm` | — |
 | `uhm` | Spired Helm | 精英 | `items_armor_helmet_great_helm` | Adrenaline Rush、Coldfist's Icy Stare、Helm of the Dead King、Howltusk 等 14 件 |
 | `ukp` | Hydraskull | 精英 | `items_armor_helmet_skull_cap` | Tarnhelm、Warriors Coif |
+
+#### Helm（51）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ulm` | Armet | 精英 | `items_armor_helmet_helm` | Arreat's Faceplate、Burial Mask of Marduuk、Cap of the Blessed、Crown of the Mountain King 等 10 件 |
 | `urn` | Corona | 精英 | `items_armor_helmet_crown` | Arthur's Crown、Crown of Ages、Leoric's Rule、Undead Crown |
 | `usk` | Demonhead | 精英 | `items_armor_helmet_mask` | Andariel's Visage、Blackhorn's Face、Fearful Bane、The Face of Horror |
@@ -1014,6 +1394,11 @@
 | `xhm` | Winged Helm | 扩展 | `items_armor_helmet_great_helm` | Adrenaline Rush、Coldfist's Icy Stare、Helm of the Dead King、Howltusk 等 14 件 |
 | `xkp` | Sallet | 扩展 | `items_armor_helmet_skull_cap` | Tarnhelm、Warriors Coif |
 | `xlm` | Casque | 扩展 | `items_armor_helmet_helm` | Arreat's Faceplate、Burial Mask of Marduuk、Cap of the Blessed、Crown of the Mountain King 等 10 件 |
+
+#### Helm（51）（表5）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `xrn` | Grand Crown | 扩展 | `items_armor_helmet_crown` | Arthur's Crown、Crown of Ages、Leoric's Rule、Undead Crown |
 | `xsk` | Death Mask | 扩展 | `items_armor_helmet_mask` | Andariel's Visage、Blackhorn's Face、Fearful Bane、The Face of Horror |
 | `yap` | Hood | 精英 | `items_armor_helmet_cap_hat` | Harlequin Crest、Peasant Crown |
@@ -1024,6 +1409,11 @@
 | `ykp` | Fedora | 精英 | `items_armor_helmet_skull_cap` | Tarnhelm、Warriors Coif |
 | `ylm` | Guardian Helm | 精英 | `items_armor_helmet_helm` | Arreat's Faceplate、Burial Mask of Marduuk、Cap of the Blessed、Crown of the Mountain King 等 10 件 |
 | `yrn` | Royal Crown | 精英 | `items_armor_helmet_crown` | Arthur's Crown、Crown of Ages、Leoric's Rule、Undead Crown |
+
+#### Helm（51）（表6）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ysk` | Devil Mask | 精英 | `items_armor_helmet_mask` | Andariel's Visage、Blackhorn's Face、Fearful Bane、The Face of Horror |
 
 ### Belt（34）
@@ -1040,6 +1430,11 @@
 | `5mb` | Mesh Belt | 扩展 | `items_armor_belt_belt_m` | Band of Constriction、Battlecharge、Blazeband、Circle of the Ancients 等 18 件 |
 | `5tb` | Battle Belt | 扩展 | `items_armor_belt_heavy_belt` | Blustone's Belt、Goldwrap、Snowclash |
 | `5vb` | Sharkskin Belt | 扩展 | `items_armor_belt_light_belt` | Nosferatu's Coil、Raimen's Belt of Fear、Razortail、Snakecord |
+
+#### Belt（34）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ahb` | Girdle | 精英 | `items_armor_belt_girdle_h` | Bladebuckle、Harness of the Gods、Thundergod's Vigor |
 | `alb` | Hemp Band | 精英 | `items_armor_belt_sash_l` | Arachnid Mesh、Imperial Sash、Lenymo、String of Ears |
 | `atb` | Military Belt | 精英 | `items_armor_belt_heavy_belt` | Blustone's Belt、Goldwrap、Snowclash |
@@ -1050,6 +1445,11 @@
 | `m10` | Mythical Hemp Band | 普通 | `items_armor_belt_sash_l` | Arachnid Mesh、Imperial Sash、Lenymo、String of Ears |
 | `mbl` | Belt(M) | 普通 | `items_armor_belt_belt_m` | Band of Constriction、Battlecharge、Blazeband、Circle of the Ancients 等 18 件 |
 | `msb` | Muscle Belt | 普通 | `items_armor_belt_muscle_wrap` | — |
+
+#### Belt（34）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `tbl` | Heavy Belt | 普通 | `items_armor_belt_heavy_belt` | Blustone's Belt、Goldwrap、Snowclash |
 | `uhc` | Colossus Girdle | 精英 | `items_armor_belt_girdle_h` | Bladebuckle、Harness of the Gods、Thundergod's Vigor |
 | `ulc` | Spiderweb Sash | 精英 | `items_armor_belt_sash_l` | Arachnid Mesh、Imperial Sash、Lenymo、String of Ears |
@@ -1060,6 +1460,11 @@
 | `xms` | Titan Brace | 扩展 | `items_armor_belt_muscle_wrap` | — |
 | `yms` | Gladiator Wrap | 精英 | `items_armor_belt_muscle_wrap` | — |
 | `zhb` | War Belt | 扩展 | `items_armor_belt_girdle_h` | Bladebuckle、Harness of the Gods、Thundergod's Vigor |
+
+#### Belt（34）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `zlb` | Demonhide Sash | 扩展 | `items_armor_belt_sash_l` | Arachnid Mesh、Imperial Sash、Lenymo、String of Ears |
 | `zmb` | Mesh Belt | 扩展 | `items_armor_belt_belt_m` | Band of Constriction、Battlecharge、Blazeband、Circle of the Ancients 等 18 件 |
 | `ztb` | Battle Belt | 扩展 | `items_armor_belt_heavy_belt` | Blustone's Belt、Goldwrap、Snowclash |
@@ -1079,6 +1484,11 @@
 | `4mb` | Mesh Boots | 扩展 | `items_armor_boot_chain_boots` | Marrowwalk、Orcish Walkgarb、Silkweave、Treads of Cthon |
 | `4tb` | Battle Boots | 扩展 | `items_armor_boot_light_plate_boots` | Goblin Toe、Vindalay's Sole、War Traveler |
 | `4vb` | Sharkskin Boots | 扩展 | `items_armor_boot_heavy_boots` | Gorefoot、Icelander's Wear、Sandstorm Trek、Waterwalk |
+
+#### Boots（33）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `dbt` | Dimensional Boots | 普通 | `items_armor_boot_crystal_boots` | Wren's Reinforced Tech Boots |
 | `hbt` | Plate Boots | 普通 | `items_armor_boot_plate_boots` | Gore Rider、Lightmaster's Walk、Shadow Dancer、Tearhaunch |
 | `lbt` | Leather Boots | 普通 | `items_armor_boot_leather_boots` | Boots of Aether、Boots of Firewalk、Boots of the Serpent、Boots of the Valiant 等 16 件 |
@@ -1089,6 +1499,11 @@
 | `umb` | Boneweave Boots | 精英 | `items_armor_boot_chain_boots` | Marrowwalk、Orcish Walkgarb、Silkweave、Treads of Cthon |
 | `utb` | Mirrored Boots | 精英 | `items_armor_boot_light_plate_boots` | Goblin Toe、Vindalay's Sole、War Traveler |
 | `uvb` | Scarabshell Boots | 精英 | `items_armor_boot_heavy_boots` | Gorefoot、Icelander's Wear、Sandstorm Trek、Waterwalk |
+
+#### Boots（33）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `vbt` | Heavy Boots | 普通 | `items_armor_boot_heavy_boots` | Gorefoot、Icelander's Wear、Sandstorm Trek、Waterwalk |
 | `xbt` | Mystile Boots | 扩展 | `items_armor_boot_crystal_boots` | Wren's Reinforced Tech Boots |
 | `xhb` | War Boots | 扩展 | `items_armor_boot_plate_boots` | Gore Rider、Lightmaster's Walk、Shadow Dancer、Tearhaunch |
@@ -1099,6 +1514,11 @@
 | `ybt` | Spirit Boots | 精英 | `items_armor_boot_crystal_boots` | Wren's Reinforced Tech Boots |
 | `yhb` | Gladiator Boots | 精英 | `items_armor_boot_plate_boots` | Gore Rider、Lightmaster's Walk、Shadow Dancer、Tearhaunch |
 | `ylb` | Rogue Boots | 精英 | `items_armor_boot_leather_boots` | Boots of Aether、Boots of Firewalk、Boots of the Serpent、Boots of the Valiant 等 16 件 |
+
+#### Boots（33）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ymb` | Sepulcher Boots | 精英 | `items_armor_boot_chain_boots` | Marrowwalk、Orcish Walkgarb、Silkweave、Treads of Cthon |
 | `ytb` | Plated Boots | 精英 | `items_armor_boot_light_plate_boots` | Goblin Toe、Vindalay's Sole、War Traveler |
 | `yvb` | Viper Boots | 精英 | `items_armor_boot_heavy_boots` | Gorefoot、Icelander's Wear、Sandstorm Trek、Waterwalk |
@@ -1117,6 +1537,11 @@
 | `4mg` | Heavy Bracers | 扩展 | `items_armor_glove_bracers_m` | Chance Guards、Ghoulhide、Gloves of Firebrand、Soul Drainer |
 | `4tg` | Battle Gauntlets | 扩展 | `items_armor_glove_light_gauntlets` | Darkflight Hand、Lava Gout、Magefist |
 | `4vg` | Sharkskin Gloves | 扩展 | `items_armor_glove_heavy_gloves` | Bloodfist、Dracul's Grasp、Gravepalm、Hand of Grog |
+
+#### Gloves（33）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `hgl` | Gaunlets(H) | 普通 | `items_armor_glove_gaunlets_h` | Frostburn、Heartrand's Gaunts、Hellmouth、Steelrend |
 | `irg` | Iron Guards | 普通 | `items_armor_glove_iron_guards` | Fireheart's Hand |
 | `lgl` | Gloves(L) | 普通 | `items_armor_glove_gloves_l` | Death's Grip、Gloves of Nor Tiraj、Gloves of the Dark Mage、Greiz's Legion 等 15 件 |
@@ -1127,6 +1552,11 @@
 | `umg` | Vambraces | 精英 | `items_armor_glove_bracers_m` | Chance Guards、Ghoulhide、Gloves of Firebrand、Soul Drainer |
 | `utg` | Crusader Gauntlets | 精英 | `items_armor_glove_light_gauntlets` | Darkflight Hand、Lava Gout、Magefist |
 | `uvg` | Vampirebone Gloves | 精英 | `items_armor_glove_heavy_gloves` | Bloodfist、Dracul's Grasp、Gravepalm、Hand of Grog |
+
+#### Gloves（33）（表3）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `vgl` | Heavy Gloves | 普通 | `items_armor_glove_heavy_gloves` | Bloodfist、Dracul's Grasp、Gravepalm、Hand of Grog |
 | `xhg` | War Gauntlets | 扩展 | `items_armor_glove_gaunlets_h` | Frostburn、Heartrand's Gaunts、Hellmouth、Steelrend |
 | `xig` | Imperial Guards | 扩展 | `items_armor_glove_iron_guards` | Fireheart's Hand |
@@ -1137,6 +1567,11 @@
 | `yhg` | Titan Bracers | 精英 | `items_armor_glove_gaunlets_h` | Frostburn、Heartrand's Gaunts、Hellmouth、Steelrend |
 | `yig` | Royal Guards | 精英 | `items_armor_glove_iron_guards` | Fireheart's Hand |
 | `ylg` | Spellcaster Gloves | 精英 | `items_armor_glove_gloves_l` | Death's Grip、Gloves of Nor Tiraj、Gloves of the Dark Mage、Greiz's Legion 等 15 件 |
+
+#### Gloves（33）（表4）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `ymg` | Sepulcher Gloves | 精英 | `items_armor_glove_bracers_m` | Chance Guards、Ghoulhide、Gloves of Firebrand、Soul Drainer |
 | `ytg` | Gladiator Bracers | 精英 | `items_armor_glove_light_gauntlets` | Darkflight Hand、Lava Gout、Magefist |
 | `yvg` | Viper Hands | 精英 | `items_armor_glove_heavy_gloves` | Bloodfist、Dracul's Grasp、Gravepalm、Hand of Grog |
@@ -1155,6 +1590,11 @@
 | `dr8` | Hunter's Guise | 扩展 | `items_armor_pelt_antlers` | Alizee's Flaming Horns、Spirit Keeper |
 | `dr9` | Sacred Feathers | 扩展 | `items_armor_pelt_falcon_mask` | Ravenlore、Razor Beak |
 | `dra` | Totemic Mask | 扩展 | `items_armor_pelt_spirit_mask` | Jalal's Mane、Starwolf's Facade |
+
+#### Pelt（20）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `drb` | Blood Spirt | 精英 | `items_armor_pelt_wolf_head` | Aire Libre、Cerebus' Bite、Con Dar Warpaint、Fang's Valor 等 7 件 |
 | `drc` | Sun Spirit | 精英 | `items_armor_pelt_hawk_helm` | Shadow Crow |
 | `drd` | Earth Spirit | 精英 | `items_armor_pelt_antlers` | Alizee's Flaming Horns、Spirit Keeper |
@@ -1180,6 +1620,11 @@
 | `wa4` | Compendium | 普通 | `items_armor_grimoires_compendium` | Paper Cuts |
 | `wa5` | Grimoire | 普通 | `items_armor_grimoires_grimoire` | Book of Mirrors、Chains of the Damned、Litany of Scorched Earth、Spark of Death 等 12 件 |
 | `wa6` | Burnt Text | 扩展 | `items_armor_grimoires_oldbook` | — |
+
+#### Grimoire（19）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `wa7` | Dark Tome | 扩展 | `items_armor_grimoires_tome_book` | — |
 | `wa8` | Dark Codex | 扩展 | `items_armor_grimoires_codex` | Searing Rites |
 | `wa9` | Possessed Compendium | 扩展 | `items_armor_grimoires_compendium` | Paper Cuts |
@@ -1204,6 +1649,11 @@
 | `ba8` | Rage Mask | 扩展 | `items_armor_helmet_horned_helm` | Demonhorn's Edge、The Raging Bull |
 | `ba9` | Savage Helmet | 扩展 | `items_armor_helmet_assault_helmet` | Army of One、Halaberd's Reign |
 | `baa` | Slayer Guard | 扩展 | `items_armor_helmet_avenger_guard` | Arreat's Face、The Augmentor |
+
+#### Primal Helm（19）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `bab` | Carnage Helm | 精英 | `items_armor_helmet_jawbone_cap` | Hinge of Sinnew |
 | `bac` | Fury Visor | 精英 | `items_armor_helmet_fanged_helm` | Crusheye、Wolfhowl |
 | `bad` | Destroyer Helm | 精英 | `items_armor_helmet_horned_helm` | Demonhorn's Edge、The Raging Bull |
@@ -1228,6 +1678,11 @@
 | `pa8` | Protector Shield | 扩展 | `items_armor_shield_heraldic_shield` | Diablo's Crest |
 | `pa9` | Guilded Shield | 扩展 | `items_armor_shield_aerin_shield` | Dragonscale、Herald of Zakarum、The Bishop |
 | `paa` | Royal Shield | 扩展 | `items_armor_shield_crown_shield` | King's Blessing |
+
+#### Auric Shields（18）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `pab` | Sacred Targe | 精英 | `items_armor_shield_targe` | Dogma |
 | `pac` | Sacred Rondache | 精英 | `items_armor_shield_rondache` | Alma Negra、Archer's Bane、Faith、Godspeed 等 9 件 |
 | `pad` | Ancient Shield | 精英 | `items_armor_shield_heraldic_shield` | Diablo's Crest |
@@ -1251,6 +1706,11 @@
 | `ne8` | Sexton Trophy | 扩展 | `items_armor_voodoo_head_unraveller_head` | — |
 | `ne9` | Cantor Trophy | 扩展 | `items_armor_voodoo_head_gargoyle_head` | Boneflame、Pitspawn's Gaze |
 | `nea` | Heirophant Trophy | 扩展 | `items_armor_voodoo_head_demon_head` | Andariel's Face、Darkforce Spawn、Homunculus |
+
+#### Voodoo Heads（18）（表2）
+
+| 代码 | 物品名 | 阶级 | 图片 | 该底材上的独特装备 |
+|---|---|---|---|---|
 | `neb` | Minion Skull | 精英 | `items_armor_voodoo_head_preserved_head` | Wirt's Skull |
 | `ned` | Overseer Skull | 精英 | `items_armor_voodoo_head_unraveller_head` | — |
 | `nee` | Succubae Skull | 精英 | `items_armor_voodoo_head_gargoyle_head` | Boneflame、Pitspawn's Gaze |
@@ -1474,6 +1934,11 @@
 | `skz` | Blemished Skull | `items_misc_gem_blemished_skull` |
 | `gpy` | Blemished Topaz | `items_misc_gem_blemished_topaz` |
 | `gcv` | Chipped Amethyst | `items_misc_gem_chipped_amethyst` |
+
+#### 宝石（48 个代码）（表2）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `gcw` | Chipped Diamond | `items_misc_gem_chipped_diamond` |
 | `gcg` | Chipped Emerald | `items_misc_gem_chipped_emerald` |
 | `gck` | Chipped Obsidian | `items_misc_gem_chipped_onyx` |
@@ -1484,6 +1949,11 @@
 | `gsw` | Diamond | `items_misc_gem_diamond` |
 | `gsg` | Emerald | `items_misc_gem_emerald` |
 | `gfv` | Flawed Amethyst | `items_misc_gem_flawed_amethyst` |
+
+#### 宝石（48 个代码）（表3）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `gfw` | Flawed Diamond | `items_misc_gem_flawed_diamond` |
 | `gfg` | Flawed Emerald | `items_misc_gem_flawed_emerald` |
 | `gfk` | Flawed Obsidian | `items_misc_gem_flawed_onyx` |
@@ -1494,6 +1964,11 @@
 | `gzv` | Flawless Amethyst | `items_misc_gem_flawless_amethyst` |
 | `glw` | Flawless Diamond | `items_misc_gem_flawless_diamond` |
 | `glg` | Flawless Emerald | `items_misc_gem_flawless_emerald` |
+
+#### 宝石（48 个代码）（表4）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `gzk` | Flawless Obsidian | `items_misc_gem_flawless_onyx` |
 | `glr` | Flawless Ruby | `items_misc_gem_flawless_ruby` |
 | `skl` | Flawless Skull | `items_misc_gem_flawless_skull` |
@@ -1504,6 +1979,11 @@
 | `gwb` | Perfect Diamond | `items_misc_gem_perfect_diamond` |
 | `ggb` | Perfect Emerald | `items_misc_gem_perfect_emerald` |
 | `gbk` | Perfect Obsidian | `items_misc_gem_perfect_onyx` |
+
+#### 宝石（48 个代码）（表5）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `grb` | Perfect Ruby | `items_misc_gem_perfect_ruby` |
 | `gbb` | Perfect Saphire | `items_misc_gem_perfect_saphire` |
 | `skb` | Perfect Skull | `items_misc_gem_perfect_skull` |
@@ -1530,6 +2010,11 @@
 | `r08` | Ki Rune | `items_misc_rune_ki_rune` |
 | `r09` | Ri Rune | `items_misc_rune_ri_rune` |
 | `r10` | Mi Rune | `items_misc_rune_mi_rune` |
+
+#### 符文（94 个代码）（表2）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r11` | Ya Rune | `items_misc_rune_ya_rune` |
 | `r12` | A Rune | `items_misc_rune_a_rune` |
 | `r13` | Tsu Rune | `items_misc_rune_tsu_rune` |
@@ -1540,6 +2025,11 @@
 | `r18` | E Rune | `items_misc_rune_e_rune` |
 | `r19` | Ko Rune | `items_misc_rune_ko_rune` |
 | `r20` | Ra Rune | `items_misc_rune_ra_rune` |
+
+#### 符文（94 个代码）（表3）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r21` | O Rune | `items_misc_rune_o_rune` |
 | `r22` | Ho Rune | `items_misc_rune_ho_rune` |
 | `r23` | Me Rune | `items_misc_rune_me_rune` |
@@ -1550,6 +2040,11 @@
 | `r28` | Ha Rune | `items_misc_rune_ha_rune` |
 | `r29` | Na Rune | `items_misc_rune_na_rune` |
 | `r30` | Ni Rune | `items_misc_rune_ni_rune` |
+
+#### 符文（94 个代码）（表4）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r31` | Se Rune | `items_misc_rune_se_rune` |
 | `r32` | Fu Rune | `items_misc_rune_fu_rune` |
 | `r33` | Ma Rune | `items_misc_rune_ma_rune` |
@@ -1560,6 +2055,11 @@
 | `r38` | Ro Rune | `items_misc_rune_ro_rune` |
 | `r39` | So Rune | `items_misc_rune_so_rune` |
 | `r40` | Mu Rune | `items_misc_rune_mu_rune` |
+
+#### 符文（94 个代码）（表5）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r41` | Ne Rune | `items_misc_rune_ne_rune` |
 | `r42` | Re Rune | `items_misc_rune_re_rune` |
 | `r43` | Su Rune | `items_misc_rune_su_rune` |
@@ -1570,6 +2070,11 @@
 | `r51` | El Rune | `items_misc_rune_el_rune` |
 | `r52` | Eld Rune | `items_misc_rune_eld_rune` |
 | `r53` | Tir Rune | `items_misc_rune_tir_rune` |
+
+#### 符文（94 个代码）（表6）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r54` | Nef Rune | `items_misc_rune_nef_rune` |
 | `r55` | Eth Rune | `items_misc_rune_eth_rune` |
 | `r56` | Ith Rune | `items_misc_rune_ith_rune` |
@@ -1580,6 +2085,11 @@
 | `r61` | Amn Rune | `items_misc_rune_amn_rune` |
 | `r62` | Sol Rune | `items_misc_rune_sol_rune` |
 | `r63` | Shael Rune | `items_misc_rune_shael_rune` |
+
+#### 符文（94 个代码）（表7）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r64` | Dol Rune | `items_misc_rune_dol_rune` |
 | `r65` | Hel Rune | `items_misc_rune_hel_rune` |
 | `r66` | Io Rune | `items_misc_rune_io_rune` |
@@ -1590,6 +2100,11 @@
 | `r71` | Pul Rune | `items_misc_rune_pul_rune` |
 | `r72` | Um Rune | `items_misc_rune_um_rune` |
 | `r73` | Mal Rune | `items_misc_rune_mal_rune` |
+
+#### 符文（94 个代码）（表8）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r74` | Ist Rune | `items_misc_rune_ist_rune` |
 | `r75` | Gul Rune | `items_misc_rune_gul_rune` |
 | `r76` | Vex Rune | `items_misc_rune_vex_rune` |
@@ -1600,6 +2115,11 @@
 | `r81` | Jah Rune | `items_misc_rune_jah_rune` |
 | `r82` | Cham Rune | `items_misc_rune_cham_rune` |
 | `r83` | Zod Rune | `items_misc_rune_zod_rune` |
+
+#### 符文（94 个代码）（表9）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r84` | Moon Rune | `items_misc_rune_moon_rune` |
 | `r85` | Fire Rune | `items_misc_rune_fire_rune` |
 | `r86` | Water Rune | `items_misc_rune_water_rune` |
@@ -1610,6 +2130,11 @@
 | `r91` | Thunder Rune | `items_misc_rune_thunder_rune` |
 | `r92` | Wind Rune | `items_misc_rune_wind_rune` |
 | `r93` | Dragon Rune | `items_misc_rune_dragon_rune` |
+
+#### 符文（94 个代码）（表10）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `r94` | Life Rune | `items_misc_rune_life_rune` |
 | `r95` | Death Rune | `items_misc_rune_death_rune` |
 | `r96` | Heaven Rune | `items_misc_rune_heaven_rune` |
@@ -1632,6 +2157,11 @@
 | `xl7` | Flawed Enigmatic Cinnabar | —（插件无图） |
 | `xl8` | Flawed Tomb Jade | —（插件无图） |
 | `xl9` | Flawed Solid Mercury | —（插件无图） |
+
+#### 特殊宝石（36 个代码，均无图片）（表2）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `xlx` | Flawed Storm Amber | —（插件无图） |
 | `xly` | Flawed Tainted Tourmarine | —（插件无图） |
 | `xr0` | Chipped Frozen Soul | —（插件无图） |
@@ -1642,6 +2172,11 @@
 | `xr5` | Chipped Bitter Peridot | —（插件无图） |
 | `xr6` | Chipped Pulsing Opal | —（插件无图） |
 | `xr7` | Chipped Enigmatic Cinnabar | —（插件无图） |
+
+#### 特殊宝石（36 个代码，均无图片）（表3）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `xr8` | Chipped Tomb Jade | —（插件无图） |
 | `xr9` | Chipped Solid Mercury | —（插件无图） |
 | `xrx` | Chipped Storm Amber | —（插件无图） |
@@ -1652,6 +2187,11 @@
 | `xt3` | Burning Surphur | —（插件无图） |
 | `xt4` | Dark Azurite | —（插件无图） |
 | `xt5` | Bitter Peridot | —（插件无图） |
+
+#### 特殊宝石（36 个代码，均无图片）（表4）
+
+| 代码 | 名称 | 图片 |
+|---|---|---|
 | `xt6` | Pulsing Opal | —（插件无图） |
 | `xt7` | Enigmatic Cinnabar | —（插件无图） |
 | `xt8` | Tomb Jade | —（插件无图） |
@@ -1675,6 +2215,11 @@
 | Alakashar Rahl | `items_misc_ring_druid_ring` |  | — |
 | Albrieght's Bonemask | `items_armor_helmet_wormskull` | 普通 | — |
 | Alea Jacta Est | `items_weapon_axe_deathspade` | 精英 | Axes |
+
+#### 独特装备名 → 底材代码 反查表（表2）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Alizee's Flaming Horns | `items_armor_pelt_antlers` | 普通 | — |
 | Alma Negra | `items_armor_shield_rondache` | 精英 | — |
 | Ancient Guardian | `items_armor_armor_chain_mail` | 扩展 | — |
@@ -1685,6 +2230,11 @@
 | Andariel's Visage | `items_armor_helmet_mask` | 精英 | — |
 | Anguirel | `items_weapon_knife_blade` | 普通 | Daggers |
 | Annihilus | `items_misc_charm_annihilus` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表3）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Apocalypse Stone | `items_weapon_orb_clasped_orb` | 扩展 | Orbs |
 | Arachnid Mesh | `items_armor_belt_sash_l` | 精英 | — |
 | Arc's Skewer | `items_weapon_mace_bloodrise` | 普通 | Maces and hammers |
@@ -1695,6 +2245,11 @@
 | Arm of the Skeleton | `items_weapon_wand_arm_skeleton` | 精英 | Wands and scepters |
 | Armor of the Deep | `items_armor_armor_chain_mail` | 扩展 | — |
 | Armor of the Dragon Mage | `items_armor_armor_chain_mail` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表4）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Armor of the Wind | `items_armor_armor_armor_of_the_wind` | 扩展 | — |
 | Army of One | `items_armor_helmet_assault_helmet` | 普通 | — |
 | Arreat's Face | `items_armor_helmet_avenger_guard` | 扩展 | — |
@@ -1705,6 +2260,11 @@
 | Ars Dul'Mephistos | `items_armor_grimoires_ars_aldiablolos` | 精英 | — |
 | Ars Tor'Baalos | `items_armor_grimoires_ars_aldiablolos` | 精英 | — |
 | Artemis' Wrath | `items_weapon_bow_long_bow` | 精英 | Bows |
+
+#### 独特装备名 → 底材代码 反查表（表5）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Arthur's Crown | `items_armor_helmet_crown` | 精英 | — |
 | Astreon's Iron Ward | `items_weapon_scepter_war_scepter` | 精英 | Wands and scepters |
 | Athena's Wrath | `items_weapon_polearm_athenas_wrath` | 扩展 | Polearms |
@@ -1715,6 +2275,11 @@
 | Auraura's Jewel | `items_weapon_orb_clasped_orb` | 扩展 | Orbs |
 | Avatar of Nature's Infused Horns | `mythical_avatarofnaturesinfusedhorns` |  | — |
 | Axe of Fechmar | `items_weapon_axe_large_axe` | 普通 | Axes |
+
+#### 独特装备名 → 底材代码 反查表（表6）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Axe of Souls | `items_weapon_axe_axe_of_souls` | 普通 | Axes |
 | Axe of the Elements | `items_weapon_axe_the_gnasher` | 扩展 | Axes |
 | Azimuth's Regard | `items_weapon_orb_clasped_orb` | 扩展 | Orbs |
@@ -1725,6 +2290,11 @@
 | Baezil's Vortex | `items_weapon_mace_flail` | 扩展 | Maces and hammers |
 | Bakou's Sharpshooter | `items_weapon_bow_long_bow` | 普通 | Bows |
 | Band of Constriction | `items_armor_belt_belt_m` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表7）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Bane Ash | `items_weapon_staff_short_staff` | 普通 | Staves |
 | Baranar's Star | `items_weapon_mace_bloodrise` | 精英 | Maces and hammers |
 | Barbaric Devastator | `items_weapon_axe_the_minataur` | 精英 | Axes |
@@ -1735,6 +2305,11 @@
 | Beast of the Night | `items_armor_helmet_beast_of_the_night` | 精英 | — |
 | Beowulf's Mask | `items_armor_helmet_beowulf_mask` | 精英 | — |
 | Biggin's Bonnet | `items_armor_helmet_war_bonnet` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表8）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Bill of the Crane Shamans | `items_weapon_polearm_poleaxe` | 扩展 | Polearms |
 | Bing Sz Wang | `items_weapon_sword_claymore` | 扩展 | Swords |
 | Black Armor | `items_armor_armor_chain_mail` | 扩展 | — |
@@ -1745,6 +2320,11 @@
 | Black Lotus | `items_misc_amulet_warlock_amulet` |  | — |
 | BlackKnight's Holy Signet | `items_misc_amulet_pala_amulet` |  | — |
 | BlackMage's Knucklebone | `items_misc_ring_necro_ring` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表9）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Blackbog's Sharp | `items_weapon_knife_the_jade_tan_do` | 扩展 | Daggers |
 | Blackened Blade of Arkanon | `items_weapon_sword_blacktongue` | 精英 | Swords |
 | Blackhand Key | `items_weapon_wand_blackhand_key` | 扩展 | Wands and scepters |
@@ -1755,6 +2335,11 @@
 | Blade of Ali Baba | `items_weapon_sword_falchion` | 扩展 | Swords |
 | Blade of Corruption | `items_weapon_polearm_scythe` | 精英 | Polearms |
 | Blade of Oblivion | `items_weapon_polearm_scythe` | 普通 | Polearms |
+
+#### 独特装备名 → 底材代码 反查表（表10）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Blade of Righteousness | `items_weapon_sword_long_sword` | 精英 | Swords |
 | Blade of the Fallen Angel | `items_weapon_knife_blade` | 精英 | Swords |
 | Blade of the Reaper | `items_weapon_polearm_scythe` | 扩展 | Polearms |
@@ -1765,6 +2350,11 @@
 | Blazeband | `items_armor_belt_belt_m` | 精英 | — |
 | Blessed Avenger | `items_weapon_scepter_grand_scepter` | 普通 | Wands and scepters |
 | Blinkbat's Form | `items_armor_armor_leather_armor` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表11）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Blizzard's Sword | `items_weapon_sword_flamberge` | 普通 | Swords |
 | Blood Crescent | `items_weapon_sword_blood_crescent` | 普通 | Swords |
 | Blood Raven's Charge | `items_weapon_bow_hellclap` | 精英 | Bows |
@@ -1775,6 +2365,11 @@
 | Bloodpact Shard | `items_weapon_knife_dagger` | 精英 | Daggers |
 | Bloodraven's Arch | `items_weapon_bow_short_bow` | 精英 | Bows |
 | Bloodrise | `items_weapon_mace_bloodrise` | 普通 | Maces and hammers |
+
+#### 独特装备名 → 底材代码 反查表（表12）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Bloodthief | `items_weapon_spear_brandistock` | 普通 | Spears |
 | Bloodtree Stump | `items_weapon_hammer_maul` | 扩展 | Maces and hammers |
 | Blustone's Belt | `items_armor_belt_heavy_belt` | 普通 | — |
@@ -1785,6 +2380,11 @@
 | Bonehew | `items_weapon_polearm_bardiche` | 精英 | Polearms |
 | Bonemash | `items_weapon_mace_bonemash` | 普通 | Maces and hammers |
 | Boneshade | `items_weapon_wand_gravenspine` | 精英 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表13）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Boneslayer Blade | `items_weapon_axe_brainhew` | 扩展 | Axes |
 | Bonesnap | `items_weapon_hammer_bonesob` | 普通 | Maces and hammers |
 | Book of Mirrors | `items_armor_grimoires_grimoire` | 普通 | — |
@@ -1795,6 +2395,11 @@
 | Borgoff's Bolts | `items_misc_quiver_bolts` | 普通 | — |
 | Bow of the Stars | `items_weapon_bow_long_war_bow` | 普通 | Bows |
 | Brainhew | `items_weapon_axe_brainhew` | 普通 | Axes |
+
+#### 独特装备名 → 底材代码 反查表（表14）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Brilliance | `items_armor_armor_chain_mail` | 精英 | — |
 | Bruenor's Cranium | `items_armor_circlet_bruenors_cranium` | 精英 | — |
 | Bul-Kathos' Rage | `items_weapon_hammer_bonesob` | 普通 | Maces and hammers |
@@ -1805,6 +2410,11 @@
 | Burning Sleeve | `items_weapon_h2h_katar` | 普通 | Claws |
 | Butcher's Pupil | `items_weapon_axe_deathspade` | 扩展 | Axes |
 | Butcher's Tenderizer | `items_weapon_mace_bloodrise` | 精英 | Maces and hammers |
+
+#### 独特装备名 → 底材代码 反查表（表15）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Bverrit Keep | `items_armor_shield_bverrit_keep` | 普通 | — |
 | Cactus Petal | `items_misc_ring_necro_ring` |  | — |
 | Caesar's Revenge | `items_weapon_mace_caesar_revenge` | 精英 | Maces and hammers |
@@ -1815,6 +2425,11 @@
 | Carrion Wind | `items_misc_ring_carrion_wind` |  | — |
 | Casca's Deadly Bolts | `items_misc_quiver_bolts` | 普通 | — |
 | Cataclysm | `items_weapon_bow_crossbow` | 扩展 | Crossbows |
+
+#### 独特装备名 → 底材代码 反查表（表16）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Caveman's Fury | `items_weapon_club_caveman_fury` | 精英 | Maces and hammers |
 | Celestial Avenger | `items_weapon_sword_plague_bearer` | 扩展 | Swords |
 | Celestial Shard | `items_misc_gem_celestial_shard` |  | — |
@@ -1825,6 +2440,11 @@
 | Chaos Launcher | `items_weapon_bow_hellcast` | 精英 | Crossbows |
 | Chillcobble | `items_armor_boot_leather_boots` | 扩展 | — |
 | Chromatic Ire | `items_weapon_staff_lazarus_spire` | 扩展 | Staves |
+
+#### 独特装备名 → 底材代码 反查表（表17）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Cinderspark | `items_weapon_wand_cinderspark` | 扩展 | Wands and scepters |
 | Circle of the Ancients | `items_armor_belt_belt_m` | 扩展 | — |
 | Clavo Platino | `items_weapon_h2h_claws` | 精英 | Claws |
@@ -1835,6 +2455,11 @@
 | Coldkill | `items_weapon_axe_the_gnasher` | 扩展 | Axes |
 | Coldsteel Eye | `items_weapon_sword_blood_crescent` | 扩展 | Swords |
 | Collar of the Minotaur | `items_misc_amulet_amulet3` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表18）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Con Dar Warpaint | `items_armor_pelt_wolf_head` | 扩展 | — |
 | Constricting Ring | `items_misc_ring_constricting_ring` |  | — |
 | Corpsefire's Head | `items_armor_shield_corpsefire_head` | 普通 | — |
@@ -1845,6 +2470,11 @@
 | Cranebeak | `items_weapon_axe_mindrend` | 精英 | Axes |
 | Crescent Moon | `items_misc_amulet_amulet` |  | — |
 | Crow Caw | `items_armor_armor_scale_mail` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表19）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Crown of Ages | `items_armor_helmet_crown` | 精英 | — |
 | Crown of Thieves | `items_armor_helmet_crown_of_thieves` | 扩展 | — |
 | Crown of the Mountain King | `items_armor_helmet_helm` | 普通 | — |
@@ -1855,6 +2485,11 @@
 | Cyclop's Protector | `items_armor_shield_cyclop_protector` | 精英 | — |
 | Daedalus' Bolts | `items_weapon_quiver_daedalus_bolts` | 普通 | — |
 | Daeveran's Stone | `items_misc_amulet_necro_amulet` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表20）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Dandelion Petal | `items_misc_ring_druid_ring` |  | — |
 | Dark Clan Crusher | `items_weapon_club_felloak` | 扩展 | Maces and hammers |
 | Dark Knight's Dread | `items_weapon_axe_hand_axe` | 精英 | Axes |
@@ -1865,6 +2500,11 @@
 | Darksight Helm | `items_armor_helmet_duskdeep` | 扩展 | — |
 | Darkteflan | `items_weapon_sword_two_handed_sword` | 普通 | Swords |
 | Darth Maul | `items_weapon_club_darth_maul` | 精英 | Maces and hammers |
+
+#### 独特装备名 → 底材代码 反查表（表21）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Deadly Hunter | `items_weapon_bow_crossbow` | 精英 | Crossbows |
 | Deadly Precision | `items_weapon_bow_doomspittle` | 精英 | Crossbows |
 | Death Cleaver | `items_weapon_axe_war_axe` | 精英 | Axes |
@@ -1875,6 +2515,11 @@
 | Death's Scythe | `items_weapon_polearm_scythe` | 扩展 | Polearms |
 | Death's Web | `items_weapon_wand_grim_wand` | 精英 | Wands and scepters |
 | Deathbit | `items_weapon_knife_throwing_knife` | 扩展 | Daggers |
+
+#### 独特装备名 → 底材代码 反查表（表22）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Deathspade | `items_weapon_axe_deathspade` | 普通 | Axes |
 | Defender of Justice | `items_armor_shield_the_ward` | 普通 | — |
 | Defender of the Highlands | `items_weapon_polearm_poleaxe` | 扩展 | Polearms |
@@ -1885,6 +2530,11 @@
 | Demon Bane | `items_weapon_scepter_war_scepter` | 普通 | Wands and scepters |
 | Demon Limb | `items_weapon_club_stoutnail` | 精英 | Maces and hammers |
 | Demon Machine | `items_weapon_bow_doomspittle` | 扩展 | Crossbows |
+
+#### 独特装备名 → 底材代码 反查表（表23）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Demon Skin | `items_armor_armor_chain_mail` | 扩展 | — |
 | Demon Slayer | `items_weapon_scepter_scepter` | 扩展 | Wands and scepters |
 | Demon's Arch | `items_weapon_javelin_short_spear` | 精英 | Spears |
@@ -1895,6 +2545,11 @@
 | Demonspike Coat | `items_armor_armor_chain_mail` | 扩展 | — |
 | Deviant Cell | `items_misc_charm_odd_charm` |  | — |
 | Devilish Fear | `items_weapon_sword_claymore` | 普通 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表24）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Dfuzzz's Fingerguard | `items_misc_ring_ama_ring` |  | — |
 | Diablo's Crest | `items_armor_shield_heraldic_shield` | 普通 | — |
 | Diablo's Horns | `items_armor_helmet_diablos_horns` | 精英 | — |
@@ -1905,6 +2560,11 @@
 | Djinn Slayer | `items_weapon_sword_blood_crescent` | 精英 | Swords |
 | Dogma | `items_armor_shield_targe` | 普通 | — |
 | Doom's Apprentice | `items_weapon_h2h_claws` | 扩展 | Claws |
+
+#### 独特装备名 → 底材代码 反查表（表25）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Doombringer | `items_weapon_sword_blacktongue` | 精英 | Swords |
 | Doomfletch's Prism | `mythical_doomfletchsprism` |  | — |
 | Doomslinger | `items_weapon_bow_doomspittle` | 普通 | Crossbows |
@@ -1915,6 +2575,11 @@
 | Dragon Eye | `items_misc_ring_dragon_eye` |  | — |
 | Dragon Staff | `items_weapon_staff_short_staff` | 精英 | Staves |
 | Dragon's Breach | `items_armor_shield_steelclash` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表26）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Dragon's Breath | `items_weapon_spear_spear` | 精英 | Spears |
 | Dragonscale | `items_armor_shield_aerin_shield` | 精英 | — |
 | Drannor's Claw | `items_weapon_orb_clasped_orb` | 普通 | Orbs |
@@ -1925,6 +2590,11 @@
 | Duriel's Shell | `items_armor_armor_breast_plate` | 扩展 | — |
 | Duskdeep | `items_armor_helmet_duskdeep` | 普通 | — |
 | Dwarf Star | `items_misc_ring_dwarf_star` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表27）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Dwarven Spirits | `items_armor_helmet_helm` | 扩展 | — |
 | Dweia's Revenge | `items_misc_amulet_assassin_amulet` |  | — |
 | Eaglehorn | `items_weapon_bow_long_battle_bow` | 扩展 | Bows |
@@ -1935,6 +2605,11 @@
 | Elemental Jewel | `items_misc_ring_elemental_jewel` |  | — |
 | Elven Blessing | `items_misc_ring_ama_ring` |  | — |
 | Elzix's Treasure | `items_armor_shield_mosers_blessed_circle` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表28）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Ember of Creation | `mythical_emberofcreation` |  | — |
 | Endlesshail | `items_weapon_bow_piercerib` | 扩展 | Bows |
 | Enigma | `items_weapon_bow_short_bow` | 精英 | Bows |
@@ -1945,6 +2620,11 @@
 | Essence of Trang-Oul | `items_weapon_wand_gravenspine` | 精英 | Wands and scepters |
 | Eternal Hourglass of the Timeless Sands | `mythical_eternalhourglassofthetimelesssands` |  | — |
 | Eternal Reign | `items_weapon_polearm_poleaxe` | 精英 | Polearms |
+
+#### 独特装备名 → 底材代码 反查表（表29）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Eternal Rest | `items_weapon_polearm_war_scythe` | 普通 | Polearms |
 | Ethereal Edge | `items_weapon_axe_broad_axe` | 精英 | Axes |
 | Excalibria | `items_weapon_h2h_claws` | 精英 | Claws |
@@ -1955,6 +2635,11 @@
 | Faith | `items_armor_shield_rondache` | 精英 | — |
 | Falcon's Pride | `items_weapon_sword_giant_sword` | 普通 | Swords |
 | Fallen Star | `items_misc_ring_ring` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表30）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Famine | `items_weapon_knife_dagger` | 精英 | Daggers |
 | Fang's Valor | `items_armor_pelt_wolf_head` | 普通 | — |
 | Fangs of the King Cobra | `items_weapon_h2h_claws` | 扩展 | Claws |
@@ -1965,6 +2650,11 @@
 | Firebrander | `items_weapon_bow_hunters_bow` | 普通 | Bows |
 | Fireheart's Hand | `items_armor_glove_iron_guards` | 普通 | — |
 | Firelizard's Talons | `items_weapon_h2h_claws` | 精英 | Claws |
+
+#### 独特装备名 → 底材代码 反查表（表31）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Firespitter | `items_weapon_bow_crossbow` | 普通 | Crossbows |
 | Flamebellow | `items_weapon_sword_kinemils_awl` | 精英 | Swords |
 | Flashpoint Armor | `items_armor_armor_plate_mail` | 普通 | — |
@@ -1975,6 +2665,11 @@
 | Fluffy Rabbit's Hare-y Javelin | `items_weapon_javelin_maiden_javelin` | 普通 | Spears |
 | Flying Impaler | `items_weapon_javelin_throwing_spear` | 普通 | Spears |
 | Focus of Unlife | `items_weapon_axe_axe` | 精英 | Axes |
+
+#### 独特装备名 → 底材代码 反查表（表32）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Forget-Me-Not Petal | `items_misc_ring_sorceress_ring` |  | — |
 | Forzan's Rage | `items_weapon_spear_brandistock` | 普通 | Spears |
 | Free Lance | `items_weapon_javelin_glaive` | 普通 | Spears |
@@ -1985,6 +2680,11 @@
 | Frostwind | `items_weapon_sword_hellplague` | 精英 | Swords |
 | Frozen Apocalypse | `items_misc_gem_frozen_apocalypse` |  | — |
 | Frozen Soulbearer | `items_armor_armor_frozen_soulbearer` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表33）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Fuego | `items_weapon_bow_stag_bow` | 普通 | Bows |
 | Futurebreeze | `items_weapon_javelin_javelin` | 扩展 | Spears |
 | Gargoyle's Bite | `items_weapon_javelin_throwing_spear` | 精英 | Spears |
@@ -1995,6 +2695,11 @@
 | Ghostflame | `items_weapon_knife_blade` | 精英 | Daggers |
 | Ghoul's Touch | `items_weapon_h2h_katar` | 普通 | Claws |
 | Ghoulhide | `items_armor_glove_bracers_m` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表34）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Giant Skull | `items_armor_helmet_bone_helm` | 精英 | — |
 | Gift of the Sea | `items_weapon_spear_spear` | 扩展 | Spears |
 | Gilded Spikes | `items_weapon_javelin_javelin` | 扩展 | Spears |
@@ -2005,6 +2710,11 @@
 | Gleamscythe | `items_weapon_sword_gleamscythe` | 普通 | Swords |
 | Gloom's Trap | `items_armor_belt_belt_m` | 扩展 | — |
 | Gloves of Firebrand | `items_armor_glove_bracers_m` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表35）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Gloves of Nor Tiraj | `items_armor_glove_gloves_l` | 扩展 | — |
 | Gloves of the Dark Mage | `items_armor_glove_gloves_l` | 精英 | — |
 | Glowblast | `items_weapon_axe_large_axe` | 普通 | Axes |
@@ -2015,6 +2725,11 @@
 | Gold Digger | `items_weapon_axe_mindrend` | 精英 | Axes |
 | Goldark's Strap | `items_armor_belt_belt_m` | 普通 | — |
 | Goldfinger | `items_weapon_bow_long_bow` | 精英 | Bows |
+
+#### 独特装备名 → 底材代码 反查表（表36）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Goldskin | `items_armor_armor_goldskin` | 普通 | — |
 | Goldstrike Arch | `items_weapon_bow_long_war_bow` | 扩展 | Bows |
 | Goldwrap | `items_armor_belt_heavy_belt` | 普通 | — |
@@ -2025,6 +2740,11 @@
 | Goreshovel | `items_weapon_axe_broad_axe` | 普通 | Axes |
 | Gorgon Slayer | `items_armor_shield_gorgon_slayer` | 扩展 | — |
 | Gotterdammerung | `items_armor_helmet_helm` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表37）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Gravenspine | `items_weapon_wand_gravenspine` | 普通 | Wands and scepters |
 | Gravepalm | `items_armor_glove_heavy_gloves` | 扩展 | — |
 | Greiz's Legion | `items_armor_glove_gloves_l` | 精英 | — |
@@ -2035,6 +2755,11 @@
 | Grimbold's Flail | `items_weapon_mace_flail` | 普通 | Maces and hammers |
 | Griswold's Edge | `items_weapon_sword_griswolds_edge` | 普通 | Swords |
 | Griswold's Revenge | `items_weapon_axe_brainhew` | 扩展 | Axes |
+
+#### 独特装备名 → 底材代码 反查表（表38）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Guardian Angel | `items_armor_shield_kite_shield` | 扩展 | — |
 | Guardian Naga | `items_weapon_axe_war_axe` | 扩展 | Axes |
 | Gull | `items_weapon_knife_dagger` | 普通 | Daggers |
@@ -2045,6 +2770,11 @@
 | Halaberd's Reign | `items_armor_helmet_assault_helmet` | 精英 | — |
 | Hammer of Bogardan | `items_weapon_hammer_war_hammer` | 精英 | Maces and hammers |
 | Hand of Blessed Light | `items_weapon_scepter_war_scepter` | 扩展 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表39）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Hand of Grog | `items_armor_glove_heavy_gloves` | 普通 | — |
 | Hands of the Assassin | `items_armor_glove_gloves_l` | 扩展 | — |
 | Harlequin Crest | `items_armor_helmet_cap_hat` | 精英 | — |
@@ -2055,6 +2785,11 @@
 | Head of the Cerberus | `items_armor_helmet_bone_helm` | 精英 | — |
 | Headhunter | `mythical_headhunter` |  | — |
 | Headstriker | `items_weapon_sword_broad_sword` | 扩展 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表40）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Heart Carver | `items_weapon_knife_dirk` | 扩展 | Daggers |
 | Heart of Jewels | `items_armor_helmet_heart_of_jewels` | 精英 | — |
 | Heart of the Moon | `items_armor_boot_leather_boots` | 精英 | — |
@@ -2065,6 +2800,11 @@
 | Heaven's Light | `items_weapon_scepter_scepter` | 精英 | Wands and scepters |
 | Heavenly Garb | `items_armor_armor_light_plate` | 普通 | — |
 | Hell's Torment | `items_weapon_orb_smoked_sphere` | 普通 | Orbs |
+
+#### 独特装备名 → 底材代码 反查表（表41）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Hellcast | `items_weapon_bow_hellcast` | 普通 | Crossbows |
 | Hellclap | `items_weapon_bow_hellclap` | 普通 | Bows |
 | Hellfire Torch | `items_misc_torch_torch` |  | — |
@@ -2075,6 +2815,11 @@
 | Hellrust | `items_armor_armor_chain_mail` | 精英 | — |
 | Hellslayer | `items_weapon_axe_the_chieftan` | 精英 | Axes |
 | Hellwarden's Will | `items_armor_helmet_helm` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表42）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Helm of the Dead King | `items_armor_helmet_great_helm` | 扩展 | — |
 | Hephasto's Last Project | `items_weapon_axe_hand_axe` | 精英 | Axes |
 | Herald of Zakarum | `items_armor_shield_aerin_shield` | 扩展 | — |
@@ -2085,6 +2830,11 @@
 | Hidden Knowledge | `items_armor_grimoires_tome` | 普通 | — |
 | High-General's Pick | `items_weapon_axe_mindrend` | 普通 | Axes |
 | Highlord's Wrath | `items_misc_amulet_highlords_wrath` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表43）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Hijikata's Heart-blood | `items_armor_circlet_hachigane` | 普通 | — |
 | Hinge of Sinnew | `items_armor_helmet_jawbone_cap` | 普通 | — |
 | Holy Avenger | `items_weapon_sword_scimitar` | 精英 | Swords |
@@ -2095,6 +2845,11 @@
 | Horizon's Tornado | `items_weapon_mace_flail` | 精英 | Maces and hammers |
 | Horns of Allesthir | `items_armor_pelt_wolf_head` | 扩展 | — |
 | Hotspur | `items_armor_boot_leather_boots` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表44）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Howltusk | `items_armor_helmet_great_helm` | 普通 | — |
 | Humongous | `items_weapon_axe_giant_axe` | 普通 | Axes |
 | Husoldal Evo | `items_weapon_polearm_halberd` | 扩展 | Polearms |
@@ -2105,6 +2860,11 @@
 | Ichorsting | `items_weapon_bow_ichorsting` | 普通 | Crossbows |
 | Icing Death | `items_weapon_sword_hexfire` | 精英 | Swords |
 | Icon of Sin | `items_armor_shield_icon_of_sin` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表45）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Ideal Craft | `items_misc_gem_ideal_craft` |  | — |
 | Illusionary Pain | `items_weapon_spear_spear` | 扩展 | Spears |
 | Imperial Sash | `items_armor_belt_sash_l` | 普通 | — |
@@ -2115,6 +2875,11 @@
 | Infernal Apocalypse | `items_misc_quiver_bolts` | 普通 | — |
 | Infernal Gemstone | `items_misc_gem_infernal_gemstone` |  | — |
 | Infernostride | `items_armor_boot_leather_boots` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表46）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Infidel's Rule | `items_weapon_polearm_halberd` | 普通 | Polearms |
 | Infinite Thought | `items_weapon_sword_mana_blade` | 普通 | Swords |
 | Inifuss Branch | `items_weapon_club_felloak` | 普通 | Maces and hammers |
@@ -2125,6 +2890,11 @@
 | Iron Fist | `items_armor_glove_gloves_l` | 精英 | — |
 | Iron Pelt | `items_armor_armor_ironpelt` | 扩展 | — |
 | Iron Thimble | `items_misc_ring_iron_thimble` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表47）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Ironlord's Plate | `items_armor_armor_ironlord_plate` | 普通 | — |
 | Ironslice | `items_weapon_sword_gleamscythe` | 普通 | Swords |
 | Ironstone | `items_weapon_hammer_war_hammer` | 普通 | Maces and hammers |
@@ -2135,6 +2905,11 @@
 | Jalal's Mane | `items_armor_pelt_spirit_mask` | 扩展 | — |
 | Jeldaria's Focus | `items_weapon_sword_long_sword` | 扩展 | Swords |
 | Jindujun | `items_misc_gem_jindujun` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表48）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Johan's Picket | `items_weapon_javelin_javelin` | 精英 | Spears |
 | Jr Eyes | `items_weapon_knife_dagger` | 扩展 | Daggers |
 | Judgement | `items_weapon_scepter_scepter` | 精英 | Wands and scepters |
@@ -2145,6 +2920,11 @@
 | Karaniis' Bow of Incandescence | `items_weapon_bow_short_bow` | 精英 | Bows |
 | Karcheus' Ward | `items_armor_shield_mosers_blessed_circle` | 扩展 | — |
 | Kashya's Issue | `items_weapon_bow_long_bow` | 普通 | Bows |
+
+#### 独特装备名 → 底材代码 反查表（表49）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Keeper of the Tides | `items_weapon_polearm_poleaxe` | 精英 | Polearms |
 | Kelpie Snare | `items_weapon_spear_razortine` | 扩展 | Spears |
 | Kenji's Winged Arrows | `items_misc_quiver_arrows` | 普通 | — |
@@ -2155,6 +2935,11 @@
 | Kinemil's Awl | `items_weapon_sword_kinemils_awl` | 普通 | Swords |
 | King's Blessing | `items_armor_shield_crown_shield` | 普通 | — |
 | Kira's Guardian | `items_armor_circlet_tiara` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表50）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Knell Striker | `items_weapon_scepter_scepter` | 普通 | Wands and scepters |
 | Knowledge | `items_armor_helmet_rockstopper` | 扩展 | — |
 | Koth's Cudgel | `items_weapon_club_felloak` | 扩展 | Maces and hammers |
@@ -2165,6 +2950,11 @@
 | Lacerator | `items_weapon_axe_balanced_axe` | 精英 | Axes |
 | Lady Eboshi's Greed | `items_misc_gem_lady_eboshis_greed` |  | — |
 | Lady Raven's Power | `items_armor_shield_pelta_lunata` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表51）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Laertes' Treasure | `items_armor_belt_belt_m` | 精英 | — |
 | Lance Guard | `items_armor_shield_lance_guard` | 扩展 | — |
 | Lance of Celestia | `items_weapon_spear_maiden_pike` | 普通 | Spears |
@@ -2175,6 +2965,11 @@
 | Larzuk's Innovation | `items_armor_helmet_great_helm` | 精英 | — |
 | Lava Gout | `items_armor_glove_light_gauntlets` | 扩展 | — |
 | Lawful Arm | `items_weapon_polearm_voulge` | 普通 | Polearms |
+
+#### 独特装备名 → 底材代码 反查表（表52）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Leadcrow | `items_weapon_bow_leadcrow` | 普通 | Crossbows |
 | Leader of the Light | `items_armor_shield_rondache` | 精英 | — |
 | Leather of Luck | `items_armor_glove_gloves_l` | 普通 | — |
@@ -2185,6 +2980,11 @@
 | Leviathan | `items_armor_armor_field_plate` | 精英 | — |
 | Liberation | `items_weapon_scepter_scepter` | 扩展 | Wands and scepters |
 | Lich King's Essence | `mythical_lichkingsessence` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表53）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Lidless Wall | `items_armor_shield_lidless_wall` | 扩展 | — |
 | Lifebane | `items_weapon_axe_axe` | 扩展 | Axes |
 | Lifecleaver | `items_weapon_axe_the_minataur` | 扩展 | Axes |
@@ -2195,6 +2995,11 @@
 | Lilith's Heart | `items_misc_ring_assassin_ring` |  | — |
 | Lily Petal | `items_misc_ring_ama_ring` |  | — |
 | Link's Mirror | `items_armor_shield_kite_shield` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表54）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Litany of Scorched Earth | `items_armor_grimoires_grimoire` | 精英 | — |
 | Lockheart's Grip | `items_armor_glove_gloves_l` | 扩展 | — |
 | Lord of Carnage | `items_weapon_axe_the_chieftan` | 普通 | Axes |
@@ -2205,6 +3010,11 @@
 | Lunar Charm | `items_armor_helmet_lunar_charm` | 精英 | — |
 | Lux Aeterna, Hope of Dawn | `mythical_luxaeternahopeofdawn` |  | — |
 | Lycander's Aim | `items_weapon_bow_reflex_bow` | 扩展 | Bows |
+
+#### 独特装备名 → 底材代码 反查表（表55）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Lycander's Flank | `items_weapon_spear_maiden_pike` | 扩展 | Spears |
 | Madawc's Frenzy | `items_misc_ring_barb_ring` |  | — |
 | Maelstrom | `items_weapon_wand_yew_wand` | 普通 | Wands and scepters |
@@ -2215,6 +3025,11 @@
 | Magma Spike | `items_weapon_sword_long_sword` | 扩展 | Swords |
 | Magnium | `items_weapon_bow_hellcast` | 扩展 | Crossbows |
 | Maija's Menace | `items_weapon_bow_long_bow` | 精英 | Bows |
+
+#### 独特装备名 → 底材代码 反查表（表56）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Mail of the Shadows | `items_armor_armor_ring_mail` | 普通 | — |
 | Mail of the Sun | `items_armor_armor_chain_mail` | 普通 | — |
 | Malah's Aid | `items_weapon_spear_spear` | 扩展 | Spears |
@@ -2225,6 +3040,11 @@
 | Marrowwalk | `items_armor_boot_chain_boots` | 精英 | — |
 | Master of Puppets | `items_weapon_polearm_scythe` | 普通 | Polearms |
 | Measured Wrath | `items_armor_grimoires_measured_wrath` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表57）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Meat Cleaver | `items_weapon_axe_the_chieftan` | 精英 | Axes |
 | Medusa's Gaze | `items_armor_shield_bverrit_keep` | 精英 | — |
 | Mephisto's Nightmare | `mythical_mephistosnightmare` |  | — |
@@ -2235,6 +3055,11 @@
 | Miller's Hammer | `items_weapon_hammer_millers_hammer` | 精英 | Maces and hammers |
 | Minotaur's Sidearm | `items_weapon_axe_hand_axe` | 扩展 | Axes |
 | Mithril Shield | `items_armor_shield_the_ward` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表58）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Mithril Sword | `items_weapon_sword_long_sword` | 扩展 | Swords |
 | Mitsurugi's Aide | `items_weapon_sword_long_sword` | 精英 | Swords |
 | Mjolnir | `mythical_mjolnir` |  | — |
@@ -2245,6 +3070,11 @@
 | Moonfall | `items_weapon_mace_bloodrise` | 扩展 | Maces and hammers |
 | Mordenkainen's Dagger | `items_weapon_knife_dagger` | 精英 | Daggers |
 | Morgoth's Unbound Madness | `items_misc_amulet_warlock_amulet` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表59）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Morgue | `items_weapon_knife_dagger` | 扩展 | Daggers |
 | Morquan's Aura | `items_weapon_staff_battle_staff` | 普通 | Staves |
 | Moser's Blessed Circle | `items_armor_shield_mosers_blessed_circle` | 扩展 | — |
@@ -2255,6 +3085,11 @@
 | Nagelring | `items_misc_ring_nagelring` |  | — |
 | Natalya's Bloodied Executioner | `mythical_natalyasbloodiedexecutioner` |  | — |
 | Nature's Peace | `items_misc_ring_natures_peace` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表60）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Necromancer's Essense | `items_armor_helmet_necromancers_essence` | 精英 | — |
 | Necromonic Tool | `items_weapon_wand_yew_wand` | 普通 | Wands and scepters |
 | Nexus Star | `items_misc_gem_nexus_star` |  | — |
@@ -2265,6 +3100,11 @@
 | Nokozan Relic | `items_misc_amulet_nokozan_relic` |  | — |
 | Nord's Tenderizer | `items_weapon_club_felloak` | 精英 | Maces and hammers |
 | Nosferatu's Coil | `items_armor_belt_light_belt` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表61）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Numenorean Iron | `items_weapon_sword_griswolds_edge` | 普通 | Swords |
 | Obsidian Helm | `items_armor_helmet_coif_of_glory` | 普通 | — |
 | Olympian's Javelin | `items_weapon_javelin_javelin` | 精英 | Spears |
@@ -2275,6 +3115,11 @@
 | Orb of the Red Dragon | `items_weapon_orb_dragon_stone` | 普通 | Orbs |
 | Orcish Walkgarb | `items_armor_boot_chain_boots` | 普通 | — |
 | Orion | `mythical_orion` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表62）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Ormus' Robes | `items_armor_armor_quilted_armor` | 精英 | — |
 | Orpheus' Pillar of Hope | `mythical_orpheuspillarofhope` |  | — |
 | Oxhorn | `items_weapon_bow_long_bow` | 扩展 | Bows |
@@ -2285,6 +3130,11 @@
 | Peasant Crown | `items_armor_helmet_cap_hat` | 扩展 | — |
 | Pelta Lunata | `items_armor_shield_pelta_lunata` | 普通 | — |
 | Phalzyr's Frenzy | `items_weapon_sword_short_sword` | 普通 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表63）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Phase Visor | `items_armor_helmet_great_helm` | 扩展 | — |
 | Phenom's Rule | `items_weapon_staff_gnarled_staff` | 普通 | Staves |
 | Phoenix Tail | `items_armor_pelt_wolf_head` | 扩展 | — |
@@ -2295,6 +3145,11 @@
 | Plague Bearer | `items_weapon_sword_plague_bearer` | 扩展 | Swords |
 | Plague's Last Arrowhead | `items_misc_amulet_ama_amulet` |  | — |
 | Plaguebearer | `items_weapon_sword_plague_bearer` | 普通 | Bows |
+
+#### 独特装备名 → 底材代码 反查表（表64）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Plate of Spikes | `items_armor_armor_gothic_plate` | 普通 | — |
 | Pluckeye | `items_weapon_bow_short_bow` | 普通 | Bows |
 | Polar Boltcaster | `items_weapon_bow_hellcast` | 普通 | Crossbows |
@@ -2305,6 +3160,11 @@
 | Pus Spitter | `items_weapon_bow_pus_spiter` | 扩展 | Crossbows |
 | Qoto's Bow of Fortuitous Battle | `items_weapon_bow_doomspittle` | 扩展 | Crossbows |
 | Que-Hegan's Wisdom | `items_armor_armor_light_plate` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表65）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Quick Death | `items_weapon_knife_shuriken` | 普通 | Daggers |
 | Quill Giant's Spine | `items_weapon_h2h_claws` | 扩展 | Claws |
 | Quiver of Prince Ashitaka | `items_misc_quiver_arrows` | 普通 | — |
@@ -2315,6 +3175,11 @@
 | Raging Wolf | `items_armor_helmet_great_helm` | 普通 | — |
 | Raiden's Staff | `items_weapon_spear_raiden_staff` | 精英 | Spears |
 | Raimen's Belt of Fear | `items_armor_belt_light_belt` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表66）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Rain of Pain | `items_weapon_quiver_rain_of_pain` | 普通 | — |
 | Rainbow Rocket | `items_weapon_javelin_javelin` | 精英 | Spears |
 | Rainbow's Power | `items_weapon_sword_rainbow_power` | 普通 | Swords |
@@ -2325,6 +3190,11 @@
 | Rapid Frenzy | `items_weapon_bow_light_crossbow` | 普通 | Crossbows |
 | Rasputin's Chestplate | `items_armor_armor_breast_plate` | 普通 | — |
 | Rathma's Blade | `items_weapon_knife_dagger` | 精英 | Daggers |
+
+#### 独特装备名 → 底材代码 反查表（表67）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Rathma's Endlessly Bleeding Spine | `mythical_rathmasendlesslybleedingspine` |  | — |
 | Rathma's Eternal Reign | `mythical_rathmaseternalreign` |  | — |
 | Rathma's Eternal Skull | `mythical_rathmaseternalskull` |  | — |
@@ -2335,6 +3205,11 @@
 | Raven's Cord | `items_weapon_bow_short_bow` | 扩展 | Bows |
 | Raven's Shield | `items_armor_shield_steelclash` | 普通 | — |
 | Ravenlord | `items_armor_helmet_ravenlord` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表68）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Ravenlore | `items_armor_pelt_falcon_mask` | 精英 | — |
 | Razor Beak | `items_armor_pelt_falcon_mask` | 普通 | — |
 | Razor's Edge | `items_weapon_axe_the_gnasher` | 精英 | Axes |
@@ -2345,6 +3220,11 @@
 | Red Death's Madness | `items_armor_helmet_bone_helm` | 扩展 | — |
 | Red Rose Petal | `items_misc_ring_assassin_ring` |  | — |
 | Redeemer of the Light | `items_weapon_scepter_great_scepter` | 普通 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表69）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Redemption | `items_weapon_scepter_scepter` | 扩展 | Wands and scepters |
 | Reins of Power | `items_weapon_sword_long_sword` | 精英 | Swords |
 | Requier's Skill | `items_weapon_knife_dirk` | 普通 | Daggers |
@@ -2355,6 +3235,11 @@
 | Ring of Vengeance | `items_misc_ring_ring_of_vengeance` |  | — |
 | Riphook | `items_weapon_bow_hunters_bow` | 扩展 | Bows |
 | Ripsaw | `items_weapon_sword_flamberge` | 普通 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表70）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Rising Sun | `items_weapon_spear_spear` | 精英 | Spears |
 | Rixot's Keen | `items_weapon_sword_short_sword` | 普通 | Swords |
 | Roaring Thunder | `items_misc_amulet_roaring_thunder` |  | — |
@@ -2365,6 +3250,11 @@
 | Rock of Aadeyen | `items_misc_ring_pala_ring` |  | — |
 | Rockfleece | `items_armor_armor_field_plate` | 普通 | — |
 | Rockstopper | `items_armor_helmet_rockstopper` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表71）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Rod of Zerae | `items_weapon_spear_maiden_spear` | 普通 | Spears |
 | Rogerio's Lance | `items_weapon_spear_spetum` | 普通 | Spears |
 | Rogue's Bow | `items_weapon_bow_piercerib` | 普通 | Bows |
@@ -2375,6 +3265,11 @@
 | Rotting Splinter | `items_weapon_spear_spear` | 精英 | Spears |
 | Royal Circlet | `items_armor_helmet_helm` | 扩展 | — |
 | Royal Grapple | `items_weapon_h2h_scissors_katar` | 普通 | Claws |
+
+#### 独特装备名 → 底材代码 反查表（表72）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Rumour of Pain | `items_armor_belt_belt_m` | 扩展 | — |
 | Rune Master | `items_weapon_axe_double_axe` | 精英 | Axes |
 | Runefusion | `items_armor_glove_gloves_l` | 扩展 | — |
@@ -2385,6 +3280,11 @@
 | Sandstorm Trek | `items_armor_boot_heavy_boots` | 精英 | — |
 | Saracen's Chance | `items_misc_amulet_saracens_chance` |  | — |
 | Savannah's Pride | `items_armor_helmet_great_helm` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表73）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Scarab Demon Carapace | `items_armor_armor_chain_mail` | 扩展 | — |
 | Scepter of the Sorcerer-Kings | `items_weapon_scepter_scepter` | 精英 | Wands and scepters |
 | Schaefer's Hammer | `items_weapon_hammer_war_hammer` | 扩展 | Maces and hammers |
@@ -2395,6 +3295,11 @@
 | Scratch of the Elements | `items_weapon_h2h_claws` | 扩展 | Claws |
 | Searing Rites | `items_armor_grimoires_codex` | 普通 | — |
 | Secret of the Ooze | `items_weapon_wand_wand` | 精英 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表74）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Septic Needle | `items_weapon_javelin_javelin` | 扩展 | Spears |
 | Seraph's Hymn | `items_misc_amulet_seraphs_hymn` |  | — |
 | Serpent Lord | `items_weapon_staff_long_staff` | 普通 | Staves |
@@ -2405,6 +3310,11 @@
 | Shadow Killer | `items_weapon_h2h_shadowkiller` | 精英 | Claws |
 | Shadow Slice | `items_weapon_h2h_hatchet_hands` | 普通 | Claws |
 | Shadowfang | `items_weapon_sword_shadowfang` | 普通 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表75）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Shaftstop | `items_armor_armor_chain_mail` | 扩展 | — |
 | Shenk's Mask | `items_armor_helmet_bone_helm` | 精英 | — |
 | Shiva's Touch | `items_armor_glove_gloves_l` | 扩展 | — |
@@ -2415,6 +3325,11 @@
 | Silvasa's Dress | `items_armor_armor_chain_mail` | 精英 | — |
 | Silver Rule | `items_weapon_hammer_silver_rule` | 普通 | Maces and hammers |
 | Sirian's Infinite Knives | `items_weapon_knife_dagger` | 扩展 | Daggers |
+
+#### 独特装备名 → 底材代码 反查表（表76）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Skewer of Krintiz | `items_weapon_sword_krintizs_skewer` | 普通 | Swords |
 | Skin of the Flayed One | `items_armor_armor_hard_leather_armor` | 扩展 | — |
 | Skin of the Vipermagi | `items_armor_armor_leather_armor` | 扩展 | — |
@@ -2425,6 +3340,11 @@
 | Skullder's Ire | `items_armor_armor_splint_mail` | 扩展 | — |
 | Skystrike | `items_weapon_bow_short_bow` | 扩展 | Bows |
 | Slave Warrior's Edge | `items_weapon_sword_long_sword` | 精英 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表77）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Sleight of Hand | `items_weapon_h2h_claws` | 精英 | Claws |
 | Sling | `items_misc_ring_ring` |  | — |
 | Smaqdoun's Painful Pride | `items_misc_amulet_barb_amulet` |  | — |
@@ -2435,6 +3355,11 @@
 | Solistus' Masamune Edge | `items_weapon_sword_short_sword` | 扩展 | Swords |
 | Something Wicked | `items_misc_charm_charm_medium3` |  | — |
 | Song of the Damned | `items_weapon_wand_blackhand_key` | 精英 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表78）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Soul Drainer | `items_armor_glove_bracers_m` | 精英 | — |
 | Soul Harvest | `items_weapon_polearm_soul_harvest` | 普通 | Polearms |
 | Soul Reaver | `items_weapon_polearm_poleaxe` | 精英 | Polearms |
@@ -2445,6 +3370,11 @@
 | Soulsear | `items_weapon_h2h_claws` | 普通 | Claws |
 | Sparhawk's Spirit | `items_armor_circlet_spirit_crown` | 普通 | — |
 | Spark of Death | `items_armor_grimoires_grimoire` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表79）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Sparking Mail | `items_armor_armor_chain_mail` | 普通 | — |
 | Sparkmonger | `items_weapon_h2h_claws` | 扩展 | Claws |
 | Sparkraven | `items_weapon_bow_short_war_bow` | 普通 | Bows |
@@ -2455,6 +3385,11 @@
 | Spellsteel | `items_weapon_axe_broad_axe` | 扩展 | Axes |
 | Spike Thorn | `items_armor_shield_swordback_hold` | 精英 | — |
 | Spikes of Rajamir | `items_armor_shield_swordback_hold` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表80）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Spikes of the Rhyno | `items_armor_armor_chain_mail` | 普通 | — |
 | Spikewall | `items_armor_shield_lance_guard` | 扩展 | — |
 | Spineripper | `items_weapon_knife_dagger` | 扩展 | Daggers |
@@ -2465,6 +3400,11 @@
 | Spirit Ward | `items_armor_shield_the_ward` | 精英 | — |
 | Spirit of Genghis Khan | `items_armor_helmet_helm` | 精英 | — |
 | Spirit of Life | `items_armor_circlet_spirit_of_life` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表81）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Spirit of the Forest | `items_weapon_club_spirit_of_the_forest` | 精英 | Maces and hammers |
 | Spirits of the Dead | `items_armor_boot_leather_boots` | 精英 | — |
 | Splitskull Shield | `items_armor_helmet_bone_helm` | 精英 | — |
@@ -2475,6 +3415,11 @@
 | Stealskull | `items_armor_helmet_coif_of_glory` | 扩展 | — |
 | Steel Carapace | `items_armor_armor_full_plate_mail` | 精英 | — |
 | Steel Pillar | `items_weapon_spear_pike` | 精英 | Spears |
+
+#### 独特装备名 → 底材代码 反查表（表82）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Steel Shade | `items_armor_helmet_coif_of_glory` | 精英 | — |
 | Steel of Legends | `items_armor_armor_ancient_armor` | 普通 | — |
 | Steelclash | `items_armor_shield_steelclash` | 普通 | — |
@@ -2485,6 +3430,11 @@
 | Sting of the Scorpion King | `items_misc_quiver_arrows` | 普通 | — |
 | Stone Brenner | `items_weapon_sword_long_sword` | 扩展 | Swords |
 | Stone Crusher | `items_weapon_hammer_war_hammer` | 精英 | Maces and hammers |
+
+#### 独特装备名 → 底材代码 反查表（表83）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Stoneraven | `items_weapon_spear_maiden_spear` | 精英 | Spears |
 | Stonewall | `items_armor_shield_the_ward` | 精英 | — |
 | Storm Seeker | `items_weapon_spear_spear` | 精英 | Spears |
@@ -2495,6 +3445,11 @@
 | Stormlash | `items_weapon_mace_flail` | 精英 | Maces and hammers |
 | Stormrider | `items_weapon_axe_stormrider` | 扩展 | Axes |
 | Stormshield | `items_armor_shield_steelclash` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表84）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Stormspike | `items_weapon_knife_stormspike` | 扩展 | Daggers |
 | Stormspire | `items_weapon_polearm_war_scythe` | 精英 | Polearms |
 | Stormstrike | `items_weapon_bow_pullspite` | 普通 | Bows |
@@ -2505,6 +3460,11 @@
 | Sub Sanity | `items_misc_amulet_assassin_amulet` |  | — |
 | Suffocation of Indifference | `items_armor_glove_gloves_l` | 扩展 | — |
 | Suicide Branch | `items_weapon_wand_wand` | 扩展 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表85）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Sultan's Conqueror | `items_weapon_polearm_poleaxe` | 精英 | Polearms |
 | Sunblade | `items_weapon_sword_scimitar` | 普通 | Swords |
 | Sunset of the Eastern Sun | `items_weapon_knife_throwing_knife` | 扩展 | Daggers |
@@ -2515,6 +3475,11 @@
 | Tabula Rasa | `items_armor_grimoires_grimoire` | 精英 | — |
 | Tal Rasha's Final Whisper | `mythical_talrashasfinalwhisper` |  | — |
 | Tal Rasha's Walking Stick | `items_weapon_staff_skullcollector` | 扩展 | Staves |
+
+#### 独特装备名 → 底材代码 反查表（表86）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Talisman of Benzaiten | `items_misc_amulet_ama_amulet` |  | — |
 | Talisman of Bishamonten | `items_misc_amulet_barb_amulet` |  | — |
 | Talisman of Daikokuten | `items_misc_amulet_pala_amulet` |  | — |
@@ -2525,6 +3490,11 @@
 | Talisman of Kisshoten | `items_misc_amulet_assassin_amulet` |  | — |
 | Tanaris' Judgement | `items_weapon_quiver_tanaris_judgement` | 普通 | — |
 | Tarnhelm | `items_armor_helmet_skull_cap` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表87）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Tathamet's Awakening | `mythical_tathametsawakening` |  | — |
 | Tattooed Palm | `items_weapon_h2h_katar` | 扩展 | Claws |
 | Tavern's Blade | `items_weapon_sword_krintizs_skewer` | 普通 | Swords |
@@ -2535,6 +3505,11 @@
 | Terminus Est | `items_weapon_sword_long_sword` | 扩展 | Swords |
 | Tetonic Horns | `items_armor_pelt_wolf_head` | 精英 | — |
 | The Ancients' Blessing | `items_armor_helmet_great_helm` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表88）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Annihilator | `items_weapon_axe_giant_axe` | 普通 | Axes |
 | The Assassin's Stiletto | `items_weapon_knife_dagger` | 精英 | Daggers |
 | The Atlantean | `items_weapon_sword_war_sword` | 扩展 | Swords |
@@ -2545,6 +3520,11 @@
 | The Belt of Zeus | `items_armor_belt_belt_m` | 精英 | — |
 | The Bishop | `items_armor_shield_aerin_shield` | 普通 | — |
 | The Borgov's Skull | `items_armor_helmet_wormskull` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表89）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Butcher's Cleaver | `items_weapon_axe_deathspade` | 扩展 | Axes |
 | The Cat's Eye | `items_misc_amulet_the_cats_eye` |  | — |
 | The Centurion | `items_armor_armor_hard_leather_armor` | 普通 | — |
@@ -2555,6 +3535,11 @@
 | The Deflector | `items_armor_shield_pelta_lunata` | 扩展 | — |
 | The Desert Wind | `items_weapon_sword_gleamscythe` | 扩展 | Swords |
 | The Diamond Hairband | `items_armor_helmet_diamond_hairband` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表90）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Diggler | `items_weapon_knife_dirk` | 普通 | Daggers |
 | The Dragon Chang | `items_weapon_spear_spear` | 普通 | Spears |
 | The Dragoon Shaft | `items_weapon_spear_spear` | 扩展 | Spears |
@@ -2565,6 +3550,11 @@
 | The Face of the Sun | `items_armor_shield_stormchaser` | 扩展 | — |
 | The Fetid Sprinkler | `items_weapon_scepter_grand_scepter` | 扩展 | Wands and scepters |
 | The Fires of Sunlight | `items_weapon_sword_fires_of_sunlight` | 精英 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表91）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Fradstik | `items_weapon_staff_long_staff` | 普通 | Staves |
 | The Freedom of Imprisonment | `items_weapon_h2h_claws` | 精英 | Claws |
 | The Gavel of Pain | `items_weapon_hammer_the_gavel_of_pain` | 扩展 | Maces and hammers |
@@ -2575,6 +3565,11 @@
 | The Grand Sacrifice | `items_armor_grimoires_grimoire` | 精英 | — |
 | The Grandfather | `items_weapon_sword_the_patriarch` | 精英 | Swords |
 | The Green Lantern | `items_weapon_wand_iros_torch` | 普通 | Wands and scepters |
+
+#### 独特装备名 → 底材代码 反查表（表92）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Grim Compass | `items_armor_helmet_bone_helm` | 扩展 | — |
 | The Grim Reaper | `items_weapon_polearm_war_scythe` | 普通 | Polearms |
 | The Grim Reaper's Harvester | `mythical_thegrimreapersharvester` |  | — |
@@ -2585,6 +3580,11 @@
 | The Harp of Souls | `items_weapon_bow_short_bow` | 扩展 | Bows |
 | The Heel of Blood | `items_armor_boot_leather_boots` | 精英 | — |
 | The Horn of Balor | `items_weapon_knife_dagger` | 精英 | Daggers |
+
+#### 独特装备名 → 底材代码 反查表（表93）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Horror | `items_weapon_club_stoutnail` | 普通 | Maces and hammers |
 | The Hurricane | `items_weapon_knife_dagger` | 扩展 | Daggers |
 | The Impaler | `items_weapon_spear_spear` | 扩展 | Spears |
@@ -2595,6 +3595,11 @@
 | The Last Rites | `items_weapon_knife_ceremonial_dagger` | 精英 | Daggers |
 | The Lumberjack's Toy | `items_weapon_axe_throwing_axe` | 普通 | Axes |
 | The Mad Celt's Shining Sparkly | `items_misc_ring_barb_ring` |  | — |
+
+#### 独特装备名 → 底材代码 反查表（表94）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Mahim-Oak Curio | `items_misc_amulet_the_mahim_oak_curio` |  | — |
 | The Meat Scraper | `items_weapon_polearm_bardiche` | 扩展 | Polearms |
 | The Miner | `items_weapon_axe_balanced_axe` | 普通 | Axes |
@@ -2605,6 +3610,11 @@
 | The One Ring | `items_misc_ring_the_one_ring` |  | — |
 | The Opilus Apprentice | `items_weapon_javelin_javelin` | 精英 | Spears |
 | The Patriarch | `items_weapon_sword_the_patriarch` | 普通 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表95）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Penitent | `items_weapon_sword_warlock_blade` | 扩展 | Swords |
 | The Perfect Cell | `items_misc_charm_charm_small3` |  | — |
 | The Protector | `items_weapon_staff_short_staff` | 精英 | Staves |
@@ -2615,6 +3625,11 @@
 | The Rising Sun | `items_misc_amulet_the_rising_sun` | 普通 | Swords |
 | The Salamander | `items_weapon_staff_battle_staff` | 普通 | Staves |
 | The Scalper | `items_weapon_axe_throwing_axe` | 扩展 | Axes |
+
+#### 独特装备名 → 底材代码 反查表（表96）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Secret of Mana | `items_weapon_knife_blade` | 扩展 | Swords |
 | The Seduction of Pain | `items_armor_shield_swordback_hold` | 精英 | — |
 | The Shield of Pain | `items_armor_shield_shield_of_pain` | 扩展 | — |
@@ -2625,6 +3640,11 @@
 | The Staff of Erana | `items_weapon_staff_short_staff` | 扩展 | Staves |
 | The Stone of Jordan | `items_misc_ring_stone_of_jordan` |  | — |
 | The Surgeon | `items_weapon_knife_balanced_knife` | 普通 | Daggers |
+
+#### 独特装备名 → 底材代码 反查表（表97）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Tannr Gorerod | `items_weapon_spear_pike` | 普通 | Spears |
 | The Ties That Bind | `mythical_thetiesthatbind` |  | — |
 | The Tipsy Donut | `items_misc_ring_pala_ring` |  | — |
@@ -2635,6 +3655,11 @@
 | The Vampire | `items_weapon_sword_long_sword` | 扩展 | Swords |
 | The Vile Husk | `items_weapon_sword_kinemils_awl` | 扩展 | Swords |
 | The Wanderer's Guard | `items_armor_helmet_duskdeep` | 普通 | — |
+
+#### 独特装备名 → 底材代码 反查表（表98）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | The Ward | `items_armor_shield_the_ward` | 普通 | — |
 | The Will of Hatred | `items_weapon_polearm_poleaxe` | 扩展 | Polearms |
 | Thor's Hammer | `items_weapon_hammer_mjolnir` | 精英 | Maces and hammers |
@@ -2645,6 +3670,11 @@
 | Thundergod's Anger | `items_weapon_h2h_thundergods_anger` | 精英 | Claws |
 | Thundergod's Vigor | `items_armor_belt_girdle_h` | 扩展 | — |
 | Thunderstroke | `items_weapon_javelin_maiden_javelin` | 精英 | Spears |
+
+#### 独特装备名 → 底材代码 反查表（表99）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Tiamat's Rebuke | `items_armor_shield_steelclash` | 扩展 | — |
 | Timeloop | `items_armor_belt_belt_m` | 扩展 | — |
 | Titan's Revenge | `items_weapon_javelin_maiden_javelin` | 扩展 | Spears |
@@ -2655,6 +3685,11 @@
 | Toothrow | `items_armor_armor_field_plate` | 扩展 | — |
 | Torch of Iro | `items_weapon_wand_iros_torch` | 普通 | Wands and scepters |
 | Tortured Souls | `items_armor_shield_tortured_souls` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表100）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Trang'Oul's Claw | `items_weapon_knife_dagger` | 扩展 | Daggers |
 | Treads of Cthon | `items_armor_boot_chain_boots` | 普通 | — |
 | Treefeller | `items_weapon_axe_deathspade` | 普通 | Axes |
@@ -2665,6 +3700,11 @@
 | Twitchthroe | `items_armor_armor_studded_leather` | 普通 | — |
 | Tyrael's Might | `items_armor_armor_victors_silk` | 精英 | — |
 | Umbar's Blade | `items_weapon_sword_short_sword` | 普通 | Swords |
+
+#### 独特装备名 → 底材代码 反查表（表101）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Umbral Disk | `items_armor_shield_umbral_disk` | 普通 | — |
 | Ume's Lament | `items_weapon_wand_grim_wand` | 普通 | Wands and scepters |
 | Undead Crown | `items_armor_helmet_crown` | 普通 | — |
@@ -2675,6 +3715,11 @@
 | Valhalla's Pendant | `items_misc_amulet_ama_amulet` |  | — |
 | Valkyrie Wing | `items_armor_helmet_great_helm` | 扩展 | — |
 | Vampire Gaze | `items_armor_helmet_wormskull` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表102）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Veil of Steel | `items_armor_helmet_great_helm` | 扩展 | — |
 | Venom Grip | `items_armor_glove_gloves_l` | 扩展 | — |
 | Venom Ward | `items_armor_armor_breast_plate` | 普通 | — |
@@ -2685,6 +3730,11 @@
 | Viperfork | `items_weapon_spear_brandistock` | 精英 | Spears |
 | Visceratuant | `items_armor_shield_pelta_lunata` | 扩展 | — |
 | Visor of the Tropics | `items_armor_helmet_visor_of_the_tropics` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表103）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Viz-Jaq'taar's Invention | `items_weapon_h2h_claws` | 精英 | Claws |
 | Vizjereis' Knowledge | `items_weapon_staff_skullcollector` | 精英 | Staves |
 | Vlad Tepe's Sustenance | `items_misc_charm_charm_small` |  | — |
@@ -2695,6 +3745,11 @@
 | Vorador's Essence | `items_misc_ring_necro_ring` |  | — |
 | Vulcan's Piledriver | `items_weapon_hammer_vulcan_piledriver` | 扩展 | Maces and hammers |
 | Vulcanguard | `items_armor_armor_chain_mail` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表104）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Wall of the Ancient Oak | `items_armor_shield_ancient_oak` | 扩展 | — |
 | Wall of the Crusader | `items_armor_shield_rondache` | 扩展 | — |
 | Wall of the Eyeless | `items_armor_shield_wall_of_the_eyeless` | 普通 | — |
@@ -2705,6 +3760,11 @@
 | Warlord's Trust | `items_weapon_axe_large_axe` | 扩展 | Axes |
 | Warpfist | `items_weapon_h2h_claws` | 扩展 | Claws |
 | Warpspear | `items_weapon_staff_battle_staff` | 扩展 | Staves |
+
+#### 独特装备名 → 底材代码 反查表（表105）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Warriors Coif | `items_armor_helmet_skull_cap` | 普通 | — |
 | Warshrike | `items_weapon_knife_warshrike` | 精英 | Daggers |
 | Waterwalk | `items_armor_boot_heavy_boots` | 扩展 | — |
@@ -2715,6 +3775,11 @@
 | Wilting Petal | `items_misc_ring_warlock_ring` |  | — |
 | Windforce | `items_weapon_bow_long_war_bow` | 精英 | Bows |
 | Windhammer | `items_weapon_hammer_maul` | 精英 | Maces and hammers |
+
+#### 独特装备名 → 底材代码 反查表（表106）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Winged Embrace | `items_armor_helmet_bone_helm` | 精英 | — |
 | Wings of the Fallen Phoenix | `items_weapon_axe_wings_fallen_phoenix` | 精英 | Axes |
 | Wirt's Skull | `items_armor_voodoo_head_preserved_head` | 普通 | — |
@@ -2725,6 +3790,11 @@
 | Wizardspike | `items_weapon_knife_wizardspike` | 扩展 | Daggers |
 | Wizendraw | `items_weapon_bow_long_battle_bow` | 普通 | Bows |
 | Woestave | `items_weapon_polearm_halberd` | 普通 | Polearms |
+
+#### 独特装备名 → 底材代码 反查表（表107）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Wolf Claw | `items_weapon_axe_axe` | 扩展 | Axes |
 | Wolfhowl | `items_armor_helmet_fanged_helm` | 精英 | — |
 | Woodfist's Arm | `items_weapon_club_club` | 普通 | Maces and hammers |
@@ -2735,6 +3805,11 @@
 | Wrath of Asmodeus | `items_weapon_orb_clasped_orb` | 精英 | Orbs |
 | Wren's Reinforced Tech Boots | `items_armor_boot_crystal_boots` | 扩展 | — |
 | Wyrm's Wrap | `items_armor_helmet_great_helm` | 精英 | — |
+
+#### 独特装备名 → 底材代码 反查表（表108）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Xiao Ji Ji | `items_weapon_orb_eagle_orb` | 普通 | Orbs |
 | Yaerius' Celestial Beacon | `mythical_yaeriuscelestialbeacon` |  | — |
 | Yagul's Bloody Rage | `items_misc_amulet_druid_amulet` |  | — |
@@ -2745,6 +3820,11 @@
 | Zakarum Blade | `items_weapon_sword_griswolds_edge` | 扩展 | Swords |
 | Zakarum's Hand | `items_weapon_scepter_scepter` | 扩展 | Wands and scepters |
 | Zan-Esus' Commitment | `items_armor_circlet_coronet` | 扩展 | — |
+
+#### 独特装备名 → 底材代码 反查表（表109）
+
+| 独特装备（英文） | 图片 | 阶级 | 分类 |
+|---|---|---|---|
 | Zann Esu's Raiment | `items_weapon_staff_short_staff` | 普通 | Staves |
 | Zerae's Gift | `items_weapon_bow_short_bow` | 扩展 | Bows |
 | Zerae's Point | `items_weapon_spear_spear` | 扩展 | Spears |
@@ -2770,6 +3850,11 @@
 | `0bl` | Ancient Spike | `weapon_knife_blade` | `weapon_knife_dagger` |
 | `0br` | Dragon Spear | `weapon_spear_brandistock` | `weapon_spear_spear` |
 | `0bs` | Viking Sword | `weapon_sword_broad_sword` | `weapon_sword_long_sword` |
+
+#### 附录：两表图片冲突清单（574 条）（表2）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `0bt` | Split Axe | `weapon_axe_battle_axe` | `weapon_axe_axe` |
 | `0bw` | Callous Wand | `weapon_wand_bone_wand` | `weapon_wand_wand` |
 | `0cm` | Titan's Dagger | `weapon_sword_claymore` | `weapon_sword_long_sword` |
@@ -2780,6 +3865,11 @@
 | `0fl` | Dire Flail | `weapon_mace_flail` | `weapon_mace_mace` |
 | `0ga` | Guillotine Axe | `weapon_axe_great_axe` | `weapon_axe_axe` |
 | `0gd` | Death Blade | `weapon_sword_great_sword` | `weapon_sword_long_sword` |
+
+#### 附录：两表图片冲突清单（574 条）（表3）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `0gi` | Slayer Axe | `weapon_axe_giant_axe` | `weapon_axe_axe` |
 | `0gl` | Ahab Spear | `weapon_javelin_glaive` | `weapon_javelin_javelin` |
 | `0gm` | Titan's Maul | `weapon_hammer_great_maul` | `weapon_hammer_war_hammer` |
@@ -2790,6 +3880,11 @@
 | `0ha` | Barbarian Tomahawk | `weapon_axe_hand_axe` | `weapon_axe_axe` |
 | `0kl` | Raging Knuckle | `weapon_h2h_brass_knuckle` | `weapon_h2h_katar` |
 | `0kr` | Fang Knife | `weapon_knife_kriss` | `weapon_knife_dagger` |
+
+#### 附录：两表图片冲突清单（574 条）（表4）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `0la` | Brawn Axe | `weapon_axe_large_axe` | `weapon_axe_axe` |
 | `0m0` | Ancient Maul | `weapon_hammer_maul` | `weapon_hammer_war_hammer` |
 | `0mn` | Magic Blade | `weapon_sword_mana_blade` | `weapon_knife_blade` |
@@ -2800,6 +3895,11 @@
 | `0pb` | Elven Bow | `weapon_bow_pullspite` | `weapon_bow_long_bow` |
 | `0pi` | Dire Pilum | `weapon_javelin_pilum` | `weapon_javelin_javelin` |
 | `0qs` | Holy Scepter | `weapon_scepter_grand_scepter` | `weapon_scepter_scepter` |
+
+#### 附录：两表图片冲突清单（574 条）（表5）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `0rm` | Wrecking Arm | `weapon_h2h_arm` | `weapon_h2h_katar` |
 | `0s8` | Shadow Scythe | `weapon_polearm_scythe` | `weapon_polearm_poleaxe` |
 | `0s9` | Lissom Spear | `weapon_javelin_short_spear` | `weapon_javelin_javelin` |
@@ -2810,6 +3910,11 @@
 | `0ss` | Gladiator Blade | `weapon_sword_short_sword` | `weapon_sword_long_sword` |
 | `0st` | Ranseur | `weapon_spear_spetum` | `weapon_spear_spear` |
 | `0sy` | Soul Destroyer | `weapon_polearm_necroscythe2` | `weapon_polearm_scythe` |
+
+#### 附录：两表图片冲突清单（574 条）（表6）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `0ta` | Throwing Hatchet | `weapon_axe_throwing_axe` | `weapon_axe_hand_axe` |
 | `0tk` | Throwing Dagger | `weapon_knife_throwing_knife` | `weapon_knife_dagger` |
 | `0tr` | Grapnel | `weapon_spear_trident` | `weapon_spear_spear` |
@@ -2820,6 +3925,11 @@
 | `0wd` | Trojan Sword | `weapon_sword_war_sword` | `weapon_sword_long_sword` |
 | `0ws` | Blessed Scepter | `weapon_scepter_war_scepter` | `weapon_scepter_scepter` |
 | `0xb` | Mountain Clan Spear | `weapon_axe_barbarian_taxe` | `weapon_spear_spear` |
+
+#### 附录：两表图片冲突清单（574 条）（表7）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `0yw` | Sepulcher Wand | `weapon_wand_yew_wand` | `weapon_wand_wand` |
 | `1bs` | Mage Staff | `weapon_staff_battle_staff` | `weapon_staff_short_staff` |
 | `1cb` | Dark Bow | `weapon_bow_composite_bow` | `weapon_bow_short_bow` |
@@ -2830,6 +3940,11 @@
 | `1lb` | Shade Bow | `weapon_bow_long_bow` | `weapon_bow_short_bow` |
 | `1ls` | Mystic Staff | `weapon_staff_long_staff` | `weapon_staff_short_staff` |
 | `1lw` | Ancient Bow | `weapon_bow_long_war_bow` | `weapon_bow_short_bow` |
+
+#### 附录：两表图片冲突清单（574 条）（表8）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `1lx` | Choice Crossbow | `weapon_bow_light_crossbow` | `weapon_bow_crossbow` |
 | `1rx` | Assassin Crossbow | `weapon_bow_repeating_crossbow` | `weapon_bow_crossbow` |
 | `1s8` | Rogue Bow | `weapon_bow_short_battle_bow` | `weapon_bow_short_bow` |
@@ -2840,6 +3955,11 @@
 | `4cl` | Tigulated Mail | `armor_armor_scale_mail` | `armor_armor_chain_mail` |
 | `4ea` | Serpentskin Armor | `armor_armor_leather_armor` | `armor_armor_chain_mail` |
 | `4h9` | Grim Helm | `armor_helmet_bone_helm` | `armor_helmet_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表9）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `4hb` | War Boots | `armor_boot_plate_boots` | `armor_boot_leather_boots` |
 | `4hg` | War Gauntlets | `armor_glove_gaunlets_h` | `armor_glove_gloves_l` |
 | `4hl` | Basinet | `armor_helmet_full_helm` | `armor_helmet_helm` |
@@ -2850,6 +3970,11 @@
 | `4lt` | Templar Coat | `armor_armor_plate_mail` | `armor_armor_chain_mail` |
 | `4mb` | Mesh Boots | `armor_boot_chain_boots` | `armor_boot_leather_boots` |
 | `4mg` | Heavy Bracers | `armor_glove_bracers_m` | `armor_glove_gloves_l` |
+
+#### 附录：两表图片冲突清单（574 条）（表10）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `4ml` | Round Shield | `armor_shield_small_shield` | `armor_shield_kite_shield` |
 | `4ng` | Linked Mail | `armor_armor_ring_mail` | `armor_armor_chain_mail` |
 | `4ow` | Pavise | `armor_shield_tower_shield` | `armor_shield_kite_shield` |
@@ -2860,6 +3985,11 @@
 | `4rs` | Cuirass | `armor_armor_breast_plate` | `armor_armor_chain_mail` |
 | `4sh` | Grim Shield | `armor_shield_bone_shield` | `armor_shield_kite_shield` |
 | `4sk` | Death Mask | `armor_helmet_mask` | `armor_helmet_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表11）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `4tb` | Battle Boots | `armor_boot_light_plate_boots` | `armor_boot_leather_boots` |
 | `4tg` | Battle Gauntlets | `armor_glove_light_gauntlets` | `armor_glove_gloves_l` |
 | `4th` | Embossed Plate | `armor_armor_gothic_plate` | `armor_armor_chain_mail` |
@@ -2870,6 +4000,11 @@
 | `4ui` | Ghost Armor | `armor_armor_quilted_armor` | `armor_armor_chain_mail` |
 | `4ul` | Chaos Armor | `armor_armor_full_plate_mail` | `armor_armor_chain_mail` |
 | `4vb` | Sharkskin Boots | `armor_boot_heavy_boots` | `armor_boot_leather_boots` |
+
+#### 附录：两表图片冲突清单（574 条）（表12）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `4vg` | Sharkskin Gloves | `armor_glove_heavy_gloves` | `armor_glove_gloves_l` |
 | `5hb` | War Belt | `armor_belt_girdle_h` | `armor_belt_belt_m` |
 | `5lb` | Demonhide Sash | `armor_belt_sash_l` | `armor_belt_belt_m` |
@@ -2880,6 +4015,11 @@
 | `6l7` | Crusader Bow | `weapon_bow_long_battle_bow` | `weapon_bow_short_bow` |
 | `6lw` | Hydra Bow | `weapon_bow_long_war_bow` | `weapon_bow_short_bow` |
 | `6rx` | Demon Crossbow | `weapon_bow_repeating_crossbow` | `weapon_bow_crossbow` |
+
+#### 附录：两表图片冲突清单（574 条）（表13）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `6sw` | Ward Bow | `weapon_bow_short_war_bow` | `weapon_bow_short_bow` |
 | `6ws` | Archon Staff | `weapon_staff_war_staff` | `weapon_staff_short_staff` |
 | `72a` | Ettin Axe | `weapon_axe_double_axe` | `weapon_axe_axe` |
@@ -2890,6 +4030,11 @@
 | `7ba` | Silver Edged Axe | `weapon_axe_broad_axe` | `weapon_axe_axe` |
 | `7bk` | Winged Knife | `weapon_knife_balanced_knife` | `weapon_knife_dagger` |
 | `7bl` | Legend Spike | `weapon_knife_blade` | `weapon_knife_dagger` |
+
+#### 附录：两表图片冲突清单（574 条）（表14）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `7br` | Mancatcher | `weapon_spear_brandistock` | `weapon_spear_spear` |
 | `7bt` | Decapitator | `weapon_axe_battle_axe` | `weapon_axe_axe` |
 | `7bw` | Lich Wand | `weapon_wand_bone_wand` | `weapon_wand_wand` |
@@ -2900,6 +4045,11 @@
 | `7ga` | Champion Axe | `weapon_axe_great_axe` | `weapon_axe_axe` |
 | `7gd` | Colossus Blade | `weapon_sword_great_sword` | `weapon_sword_long_sword` |
 | `7gi` | Glorious Axe | `weapon_axe_giant_axe` | `weapon_axe_axe` |
+
+#### 附录：两表图片冲突清单（574 条）（表15）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `7gl` | Ghost Glaive | `weapon_javelin_glaive` | `weapon_javelin_javelin` |
 | `7gm` | Thunder Maul | `weapon_hammer_great_maul` | `weapon_hammer_war_hammer` |
 | `7gs` | Balrog Blade | `weapon_sword_giant_sword` | `weapon_sword_long_sword` |
@@ -2910,6 +4060,11 @@
 | `7mp` | War Spike | `weapon_axe_military_pick` | `weapon_axe_axe` |
 | `7mt` | Devil Star | `weapon_mace_morning_star` | `weapon_mace_mace` |
 | `7o7` | Ogre Axe | `weapon_polearm_bardiche` | `weapon_polearm_poleaxe` |
+
+#### 附录：两表图片冲突清单（574 条）（表16）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `7p7` | War Pike | `weapon_spear_pike` | `weapon_spear_spear` |
 | `7qr` | Scissors Suwayyah | `weapon_h2h_scissors_katar` | `weapon_h2h_claws` |
 | `7s7` | Balrog Spear | `weapon_javelin_short_spear` | `weapon_javelin_javelin` |
@@ -2920,6 +4075,11 @@
 | `7ta` | Flying Axe | `weapon_axe_throwing_axe` | `weapon_axe_hand_axe` |
 | `7ts` | Winged Harpoon | `weapon_javelin_throwing_spear` | `weapon_javelin_javelin` |
 | `7wa` | Berserker Axe | `weapon_axe_war_axe` | `weapon_axe_axe` |
+
+#### 附录：两表图片冲突清单（574 条）（表17）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `7wb` | Wrist Sword | `weapon_h2h_katar` | `weapon_h2h_claws` |
 | `7wc` | Giant Thresher | `weapon_polearm_war_scythe` | `weapon_polearm_poleaxe` |
 | `7ws` | Caduceus | `weapon_scepter_war_scepter` | `weapon_scepter_scepter` |
@@ -2930,6 +4090,11 @@
 | `8cs` | Cedar Staff | `weapon_staff_gnarled_staff` | `weapon_staff_short_staff` |
 | `8hb` | Razor Bow | `weapon_bow_hunters_bow` | `weapon_bow_short_bow` |
 | `8hx` | Balista | `weapon_bow_heavy_crossbow` | `weapon_bow_crossbow` |
+
+#### 附录：两表图片冲突清单（574 条）（表18）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `8l8` | Long Siege Bow | `weapon_bow_long_battle_bow` | `weapon_bow_short_bow` |
 | `8lb` | Cedar Bow | `weapon_bow_long_bow` | `weapon_bow_short_bow` |
 | `8ls` | Quarterstaff | `weapon_staff_long_staff` | `weapon_staff_short_staff` |
@@ -2940,6 +4105,11 @@
 | `8sw` | Rune Bow | `weapon_bow_short_war_bow` | `weapon_bow_short_bow` |
 | `8ws` | Rune Staff | `weapon_staff_war_staff` | `weapon_staff_short_staff` |
 | `92a` | Twin Axe | `weapon_axe_double_axe` | `weapon_axe_axe` |
+
+#### 附录：两表图片冲突清单（574 条）（表19）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `92h` | Espadon | `weapon_sword_two_handed_sword` | `weapon_sword_long_sword` |
 | `9ar` | Quhab | `weapon_h2h_katar` | `weapon_h2h_claws` |
 | `9b7` | Lochaber Axe | `weapon_polearm_bardiche` | `weapon_polearm_poleaxe` |
@@ -2950,6 +4120,11 @@
 | `9bk` | War Dart | `weapon_knife_balanced_knife` | `weapon_knife_dagger` |
 | `9bl` | Stilleto | `weapon_knife_blade` | `weapon_knife_dagger` |
 | `9br` | War Fork | `weapon_spear_brandistock` | `weapon_spear_spear` |
+
+#### 附录：两表图片冲突清单（574 条）（表20）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `9bs` | Battle Sword | `weapon_sword_broad_sword` | `weapon_sword_long_sword` |
 | `9bt` | Tabar | `weapon_axe_battle_axe` | `weapon_axe_axe` |
 | `9bw` | Tomb Wand | `weapon_wand_bone_wand` | `weapon_wand_wand` |
@@ -2960,6 +4135,11 @@
 | `9fb` | Zweihander | `weapon_sword_flamberge` | `weapon_sword_long_sword` |
 | `9fc` | Tulwar | `weapon_sword_falchion` | `weapon_sword_long_sword` |
 | `9fl` | Knout | `weapon_mace_flail` | `weapon_mace_mace` |
+
+#### 附录：两表图片冲突清单（574 条）（表21）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `9ga` | Gothic Axe | `weapon_axe_great_axe` | `weapon_axe_axe` |
 | `9gd` | Executioner Sword | `weapon_sword_great_sword` | `weapon_sword_long_sword` |
 | `9gi` | Ancient Axe | `weapon_axe_giant_axe` | `weapon_axe_axe` |
@@ -2970,6 +4150,11 @@
 | `9gw` | Grave Wand | `weapon_wand_grim_wand` | `weapon_wand_wand` |
 | `9h9` | Bec-de-Corbin | `weapon_polearm_halberd` | `weapon_polearm_poleaxe` |
 | `9ha` | Hatchet | `weapon_axe_hand_axe` | `weapon_axe_axe` |
+
+#### 附录：两表图片冲突清单（574 条）（表22）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `9kl` | Tekko | `weapon_h2h_brass_knuckle` | `weapon_h2h_katar` |
 | `9kr` | Cinquedeas | `weapon_knife_kriss` | `weapon_knife_dagger` |
 | `9la` | Military Axe | `weapon_axe_large_axe` | `weapon_axe_axe` |
@@ -2980,6 +4165,11 @@
 | `9nj` | Wakizashi | `weapon_sword_katana` | `weapon_sword_short_sword` |
 | `9ns` | Dire Scythe | `weapon_polearm_necroscythe2` | `weapon_polearm_scythe` |
 | `9p9` | Lance | `weapon_spear_pike` | `weapon_spear_spear` |
+
+#### 附录：两表图片冲突清单（574 条）（表23）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `9pb` | Tuigan Bow | `weapon_bow_pullspite` | `weapon_bow_long_bow` |
 | `9pi` | Great Pilum | `weapon_javelin_pilum` | `weapon_javelin_javelin` |
 | `9qr` | Scissors Quhab | `weapon_h2h_scissors_katar` | `weapon_h2h_claws` |
@@ -2990,6 +4180,11 @@
 | `9s9` | Simbilan | `weapon_javelin_short_spear` | `weapon_javelin_javelin` |
 | `9sb` | Shamshir | `weapon_sword_saber` | `weapon_sword_long_sword` |
 | `9sh` | Shaman Wand | `weapon_club_druid_club` | `weapon_club_club` |
+
+#### 附录：两表图片冲突清单（574 条）（表24）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `9sm` | Cutlass | `weapon_sword_scimitar` | `weapon_sword_long_sword` |
 | `9sp` | Barbed Club | `weapon_club_spiked_club` | `weapon_club_club` |
 | `9ss` | Gladius | `weapon_sword_short_sword` | `weapon_sword_long_sword` |
@@ -3000,6 +4195,11 @@
 | `9tr` | Fuscina | `weapon_spear_trident` | `weapon_spear_spear` |
 | `9ts` | Harpoon | `weapon_javelin_throwing_spear` | `weapon_javelin_javelin` |
 | `9vo` | Bill | `weapon_polearm_voulge` | `weapon_polearm_poleaxe` |
+
+#### 附录：两表图片冲突清单（574 条）（表25）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `9wa` | Naga | `weapon_axe_war_axe` | `weapon_axe_axe` |
 | `9wb` | Wrist Spike | `weapon_h2h_katar` | `weapon_h2h_claws` |
 | `9wc` | Grim Scythe | `weapon_polearm_war_scythe` | `weapon_polearm_poleaxe` |
@@ -3010,6 +4210,11 @@
 | `9yw` | Petrified Wand | `weapon_wand_yew_wand` | `weapon_wand_wand` |
 | `abb` | Abyssal Blade | `weapon_sword_warlock_blade` | `weapon_sword_short_sword` |
 | `ahb` | Girdle | `armor_belt_girdle_h` | `armor_belt_belt_m` |
+
+#### 附录：两表图片冲突清单（574 条）（表26）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `alb` | Hemp Band | `armor_belt_sash_l` | `armor_belt_belt_m` |
 | `am6` | Ashwood Bow | `weapon_bow_stag_bow` | `weapon_bow_long_bow` |
 | `am7` | Ceremonial Bow | `weapon_bow_reflex_bow` | `weapon_bow_long_bow` |
@@ -3020,6 +4225,11 @@
 | `amc` | Grand Matron Bow | `weapon_bow_reflex_bow` | `weapon_bow_long_bow` |
 | `amd` | Matriarchal Spear | `weapon_spear_maiden_spear` | `weapon_spear_spear` |
 | `ame` | Matriarchal Pike | `weapon_spear_maiden_pike` | `weapon_spear_spear` |
+
+#### 附录：两表图片冲突清单（574 条）（表27）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `amf` | MatriarchalJavelin | `weapon_javelin_maiden_javelin` | `weapon_javelin_javelin` |
 | `apb` | Precision Bow | `weapon_bow_pullspite` | `weapon_bow_long_bow` |
 | `arm` | Battering Arm | `weapon_h2h_arm` | `weapon_h2h_katar` |
@@ -3030,6 +4240,11 @@
 | `ba8` | Rage Mask | `armor_helmet_horned_helm` | `armor_helmet_great_helm` |
 | `ba9` | Savage Helmet | `armor_helmet_assault_helmet` | `armor_helmet_great_helm` |
 | `baa` | Slayer Guard | `armor_helmet_avenger_guard` | `armor_helmet_great_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表28）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `bab` | Carnage Helm | `armor_helmet_jawbone_cap` | `armor_helmet_great_helm` |
 | `bac` | Fury Visor | `armor_helmet_fanged_helm` | `armor_helmet_great_helm` |
 | `bad` | Destroyer Helm | `armor_helmet_horned_helm` | `armor_helmet_great_helm` |
@@ -3040,6 +4255,11 @@
 | `dbt` | Dimensional Boots | `armor_boot_crystal_boots` | `armor_boot_leather_boots` |
 | `dd1` | Mythical Death Blade Frostmourne | `weapon_sword_great_sword` | `weapon_sword_long_sword` |
 | `dr7` | Griffon Headress | `armor_pelt_hawk_helm` | `armor_pelt_wolf_head` |
+
+#### 附录：两表图片冲突清单（574 条）（表29）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `dr8` | Hunter's Guise | `armor_pelt_antlers` | `armor_pelt_wolf_head` |
 | `dr9` | Sacred Feathers | `armor_pelt_falcon_mask` | `armor_pelt_wolf_head` |
 | `dra` | Totemic Mask | `armor_pelt_spirit_mask` | `armor_pelt_wolf_head` |
@@ -3050,6 +4270,11 @@
 | `dwc` | Dwarven Crown | `armor_helmet_crown_of_thieves` | `armor_helmet_helm` |
 | `fsk` | Fuma Shuriken | `weapon_knife_shuriken` | `weapon_knife_throwing_knife` |
 | `kgk` | Kagekiri | `weapon_knife_shuriken` | `weapon_knife_throwing_knife` |
+
+#### 附录：两表图片冲突清单（574 条）（表30）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `m01` | Mythical Marksman Bow | `weapon_bow_long_battle_bow` | `weapon_bow_short_bow` |
 | `m02` | Mythical Odysseus Crossbow | `weapon_bow_heavy_crossbow` | `weapon_bow_crossbow` |
 | `m03` | Mythical Titan's Maul | `weapon_hammer_great_maul` | `weapon_hammer_war_hammer` |
@@ -3060,6 +4285,11 @@
 | `m08` | Mythical Balanced Dagger | `weapon_knife_balanced_knife` | `weapon_knife_dagger` |
 | `m09` | Mythical Magic Blade | `weapon_sword_mana_blade` | `weapon_knife_blade` |
 | `m10` | Mythical Hemp Band | `armor_belt_sash_l` | `armor_belt_belt_m` |
+
+#### 附录：两表图片冲突清单（574 条）（表31）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `m11` | Mythical Arcane Staff | `weapon_staff_war_staff` | `weapon_staff_short_staff` |
 | `m12` | Mythical Seraphic Scepter | `weapon_scepter_great_scepter` | `weapon_scepter_scepter` |
 | `m13` | Mythical Scissors Suwayyah | `weapon_h2h_scissors_katar` | `weapon_h2h_claws` |
@@ -3070,6 +4300,11 @@
 | `m29` | Mythical Petrified Staff | `weapon_staff_gnarled_staff` | `weapon_staff_short_staff` |
 | `m30` | Mythical Ancient Bow | `weapon_bow_long_war_bow` | `weapon_bow_short_bow` |
 | `m31` | Mythical Matriarchal Javelin | `weapon_javelin_maiden_javelin` | `weapon_javelin_javelin` |
+
+#### 附录：两表图片冲突清单（574 条）（表32）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `m32` | Mythical Whale Hunter | `weapon_javelin_throwing_spear` | `weapon_javelin_javelin` |
 | `m34` | Mythical Shillelagh | `weapon_club_druid_club` | `weapon_club_club` |
 | `m35` | Mythical Celestial Blade | `weapon_sword_paladin_sword` | `weapon_sword_scimitar` |
@@ -3080,6 +4315,11 @@
 | `m60` | Mythical Light Plate | `armor_armor_light_plate` | `armor_armor_chain_mail` |
 | `m61` | Mythical Abyssal Blade | `weapon_sword_warlock_blade` | `weapon_sword_short_sword` |
 | `msb` | Muscle Belt | `armor_belt_muscle_wrap` | `armor_belt_belt_m` |
+
+#### 附录：两表图片冲突清单（574 条）（表33）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `ne6` | Mummified Trophy | `armor_voodoo_head_preserved_head` | `armor_helmet_bone_helm` |
 | `ne7` | Fetish Trophy | `armor_voodoo_head_zombie_head` | `armor_helmet_bone_helm` |
 | `ne8` | Sexton Trophy | `armor_voodoo_head_unraveller_head` | `armor_helmet_bone_helm` |
@@ -3090,6 +4330,11 @@
 | `nee` | Succubae Skull | `armor_voodoo_head_gargoyle_head` | `armor_helmet_bone_helm` |
 | `nef` | Bloodlord Skull | `armor_voodoo_head_demon_head` | `armor_helmet_bone_helm` |
 | `neg` | Hellspawn Skull | `armor_voodoo_head_zombie_head` | `armor_helmet_bone_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表34）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `njt` | Ninja To | `weapon_sword_katana` | `weapon_sword_short_sword` |
 | `nrd` | Ritualistic Dagger | `weapon_knife_ceremonial_dagger` | `weapon_knife_dagger` |
 | `nsw` | Nether Sword | `weapon_sword_warlock_blade` | `weapon_sword_short_sword` |
@@ -3100,6 +4345,11 @@
 | `oba` | Swirling Crystal | `weapon_orb_dragon_stone` | `weapon_orb_clasped_orb` |
 | `obb` | Heavenly Stone | `weapon_orb_eagle_orb` | `weapon_orb_clasped_orb` |
 | `obc` | Eldritch Orb | `weapon_orb_sacred_globe` | `weapon_orb_clasped_orb` |
+
+#### 附录：两表图片冲突清单（574 条）（表35）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `obd` | Demon Heart | `weapon_orb_smoked_sphere` | `weapon_orb_clasped_orb` |
 | `obf` | Dimensional Shard | `weapon_orb_dragon_stone` | `weapon_orb_clasped_orb` |
 | `pa6` | Akaran Targe | `armor_shield_targe` | `armor_shield_rondache` |
@@ -3110,6 +4360,11 @@
 | `pad` | Ancient Shield | `armor_shield_heraldic_shield` | `armor_shield_rondache` |
 | `pae` | Zakarum Shield | `armor_shield_aerin_shield` | `armor_shield_rondache` |
 | `paf` | Vortex Shield | `armor_shield_crown_shield` | `armor_shield_rondache` |
+
+#### 附录：两表图片冲突清单（574 条）（表36）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `pbe` | Blessed Edge | `weapon_sword_paladin_sword` | `weapon_sword_scimitar` |
 | `q00` | Hatchet | `weapon_axe_hand_axe` | `weapon_axe_axe` |
 | `q02` | Twin Axe | `weapon_axe_double_axe` | `weapon_axe_axe` |
@@ -3120,6 +4375,11 @@
 | `q07` | Tabar | `weapon_axe_battle_axe` | `weapon_axe_axe` |
 | `q08` | Gothic Axe | `weapon_axe_great_axe` | `weapon_axe_axe` |
 | `q09` | Ancient Axe | `weapon_axe_giant_axe` | `weapon_axe_axe` |
+
+#### 附录：两表图片冲突清单（574 条）（表37）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q11` | Petrified Wand | `weapon_wand_yew_wand` | `weapon_wand_wand` |
 | `q12` | Tomb Wand | `weapon_wand_bone_wand` | `weapon_wand_wand` |
 | `q13` | Grave Wand | `weapon_wand_grim_wand` | `weapon_wand_wand` |
@@ -3130,6 +4390,11 @@
 | `q21` | Knout | `weapon_mace_flail` | `weapon_mace_mace` |
 | `q23` | War Club | `weapon_hammer_maul` | `weapon_hammer_war_hammer` |
 | `q24` | Martel de Fer | `weapon_hammer_great_maul` | `weapon_hammer_war_hammer` |
+
+#### 附录：两表图片冲突清单（574 条）（表38）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q25` | Gladius | `weapon_sword_short_sword` | `weapon_sword_long_sword` |
 | `q26` | Cutlass | `weapon_sword_scimitar` | `weapon_sword_long_sword` |
 | `q27` | Shamshir | `weapon_sword_saber` | `weapon_sword_long_sword` |
@@ -3140,6 +4405,11 @@
 | `q33` | Espadon | `weapon_sword_two_handed_sword` | `weapon_sword_long_sword` |
 | `q34` | Dacian Falx | `weapon_sword_claymore` | `weapon_sword_long_sword` |
 | `q35` | Tusk Sword | `weapon_sword_giant_sword` | `weapon_sword_long_sword` |
+
+#### 附录：两表图片冲突清单（574 条）（表39）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q36` | Gothic Sword | `weapon_sword_bastard_sword` | `weapon_sword_long_sword` |
 | `q37` | Zweihander | `weapon_sword_flamberge` | `weapon_sword_long_sword` |
 | `q38` | Executioner Sword | `weapon_sword_great_sword` | `weapon_sword_long_sword` |
@@ -3150,6 +4420,11 @@
 | `q45` | War Fork | `weapon_spear_brandistock` | `weapon_spear_spear` |
 | `q46` | Yari | `weapon_spear_spetum` | `weapon_spear_spear` |
 | `q47` | Lance | `weapon_spear_pike` | `weapon_spear_spear` |
+
+#### 附录：两表图片冲突清单（574 条）（表40）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q48` | Lochaber Axe | `weapon_polearm_bardiche` | `weapon_polearm_poleaxe` |
 | `q49` | Bill | `weapon_polearm_voulge` | `weapon_polearm_poleaxe` |
 | `q50` | Battle Scythe | `weapon_polearm_scythe` | `weapon_polearm_poleaxe` |
@@ -3160,6 +4435,11 @@
 | `q57` | Gothic Staff | `weapon_staff_battle_staff` | `weapon_staff_short_staff` |
 | `q58` | Rune Staff | `weapon_staff_war_staff` | `weapon_staff_short_staff` |
 | `q60` | Razor Bow | `weapon_bow_hunters_bow` | `weapon_bow_short_bow` |
+
+#### 附录：两表图片冲突清单（574 条）（表41）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q61` | Cedar Bow | `weapon_bow_long_bow` | `weapon_bow_short_bow` |
 | `q62` | Double Bow | `weapon_bow_composite_bow` | `weapon_bow_short_bow` |
 | `q63` | Short Siege Bow | `weapon_bow_short_battle_bow` | `weapon_bow_short_bow` |
@@ -3170,6 +4450,11 @@
 | `q69` | Balista | `weapon_bow_heavy_crossbow` | `weapon_bow_crossbow` |
 | `q70` | Chu-Ko-Nu | `weapon_bow_repeating_crossbow` | `weapon_bow_crossbow` |
 | `q71` | Battle Dart | `weapon_knife_throwing_knife` | `weapon_knife_dagger` |
+
+#### 附录：两表图片冲突清单（574 条）（表42）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q72` | Francisca | `weapon_axe_throwing_axe` | `weapon_axe_hand_axe` |
 | `q74` | Wrist Sword | `weapon_h2h_katar` | `weapon_h2h_claws` |
 | `q75` | Battle Cestus | `weapon_h2h_hatchet_hands` | `weapon_h2h_claws` |
@@ -3180,6 +4465,11 @@
 | `q81` | Matriarchal Spear | `weapon_spear_maiden_spear` | `weapon_spear_spear` |
 | `q82` | MatriarchalJavelin | `weapon_javelin_maiden_javelin` | `weapon_javelin_javelin` |
 | `q83` | Swirling Crystal | `weapon_orb_dragon_stone` | `weapon_orb_clasped_orb` |
+
+#### 附录：两表图片冲突清单（574 条）（表43）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `q84` | Eldritch Orb | `weapon_orb_sacred_globe` | `weapon_orb_clasped_orb` |
 | `q85` | Dimensional Shard | `weapon_orb_dragon_stone` | `weapon_orb_clasped_orb` |
 | `qba` | Slayer Guard | `armor_helmet_avenger_guard` | `armor_helmet_great_helm` |
@@ -3190,6 +4480,11 @@
 | `qdd` | Earth Spirit | `armor_pelt_antlers` | `armor_pelt_wolf_head` |
 | `qde` | Sky Spirit | `armor_pelt_falcon_mask` | `armor_pelt_wolf_head` |
 | `qna` | Heirophant Trophy | `armor_voodoo_head_gargoyle_head` | `armor_helmet_bone_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表44）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `qne` | Succubae Skull | `armor_voodoo_head_demon_head` | `armor_helmet_bone_helm` |
 | `qnf` | Bloodlord Skull | `armor_voodoo_head_demon_head` | `armor_helmet_bone_helm` |
 | `qp9` | Guilded Shield | `armor_shield_aerin_shield` | `armor_shield_rondache` |
@@ -3200,6 +4495,11 @@
 | `syn` | Dread Scythe | `weapon_polearm_necroscythe2` | `weapon_polearm_scythe` |
 | `uap` | Shako | `armor_helmet_cap_hat` | `armor_helmet_helm` |
 | `uar` | Sacred Armor | `armor_armor_ancient_armor` | `armor_armor_chain_mail` |
+
+#### 附录：两表图片冲突清单（574 条）（表45）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `uh9` | Bone Visage | `armor_helmet_bone_helm` | `armor_helmet_helm` |
 | `uhb` | Myrmidon Greaves | `armor_boot_plate_boots` | `armor_boot_leather_boots` |
 | `uhg` | Ogre Gauntlets | `armor_glove_gaunlets_h` | `armor_glove_gloves_l` |
@@ -3210,6 +4510,11 @@
 | `umg` | Vambraces | `armor_glove_bracers_m` | `armor_glove_gloves_l` |
 | `uml` | Luna | `armor_shield_small_shield` | `armor_shield_kite_shield` |
 | `uow` | Aegis | `armor_shield_tower_shield` | `armor_shield_kite_shield` |
+
+#### 附录：两表图片冲突清单（574 条）（表46）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `upk` | Blade Barrier | `armor_shield_spiked_shield` | `armor_shield_kite_shield` |
 | `upl` | Balrog Skin | `armor_armor_splint_mail` | `armor_armor_chain_mail` |
 | `urn` | Corona | `armor_helmet_crown` | `armor_helmet_helm` |
@@ -3220,6 +4525,11 @@
 | `uts` | Ward | `armor_shield_gothic_shield` | `armor_shield_kite_shield` |
 | `utu` | Wire Fleece | `armor_armor_studded_leather` | `armor_armor_chain_mail` |
 | `uui` | Dusk Shroud | `armor_armor_quilted_armor` | `armor_armor_chain_mail` |
+
+#### 附录：两表图片冲突清单（574 条）（表47）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `uul` | Shadow Plate | `armor_armor_full_plate_mail` | `armor_armor_chain_mail` |
 | `uvb` | Scarabshell Boots | `armor_boot_heavy_boots` | `armor_boot_leather_boots` |
 | `uvc` | Vampirefang Belt | `armor_belt_light_belt` | `armor_belt_belt_m` |
@@ -3230,6 +4540,11 @@
 | `w1c` | Blasphemous Compendium | `armor_grimoires_compendium` | `armor_grimoires_grimoire` |
 | `wa1` | Old Book | `armor_grimoires_oldbook` | `armor_grimoires_grimoire` |
 | `wa2` | Tome | `armor_grimoires_tome_book` | `armor_grimoires_tome` |
+
+#### 附录：两表图片冲突清单（574 条）（表48）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `wa6` | Burnt Text | `armor_grimoires_oldbook` | `armor_grimoires_grimoire` |
 | `wa7` | Dark Tome | `armor_grimoires_tome_book` | `armor_grimoires_grimoire` |
 | `wa8` | Dark Codex | `armor_grimoires_codex` | `armor_grimoires_grimoire` |
@@ -3240,6 +4555,11 @@
 | `wae` | Blasphemous Compendium | `armor_grimoires_compendium` | `armor_grimoires_grimoire` |
 | `wrb` | Wrist Blade | `weapon_h2h_katar` | `weapon_h2h_claws` |
 | `xap` | War Hat | `armor_helmet_cap_hat` | `armor_helmet_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表49）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `xar` | Ornate Armor | `armor_armor_ancient_armor` | `armor_armor_chain_mail` |
 | `xbt` | Mystile Boots | `armor_boot_crystal_boots` | `armor_boot_leather_boots` |
 | `xcl` | Tigulated Mail | `armor_armor_scale_mail` | `armor_armor_chain_mail` |
@@ -3250,6 +4570,11 @@
 | `xhb` | War Boots | `armor_boot_plate_boots` | `armor_boot_leather_boots` |
 | `xhg` | War Gauntlets | `armor_glove_gaunlets_h` | `armor_glove_gloves_l` |
 | `xhh` | Thorned Armor | `armor_armor_spiked_armor` | `armor_armor_chain_mail` |
+
+#### 附录：两表图片冲突清单（574 条）（表50）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `xhl` | Basinet | `armor_helmet_full_helm` | `armor_helmet_helm` |
 | `xhm` | Winged Helm | `armor_helmet_great_helm` | `armor_helmet_helm` |
 | `xht` | Ethereal Crown | `armor_circlet_spirit_crown` | `armor_helmet_crown` |
@@ -3260,6 +4585,11 @@
 | `xlk` | Summoner's Cloak | `armor_armor_cloak` | `armor_armor_victors_silk` |
 | `xlt` | Templar Coat | `armor_armor_plate_mail` | `armor_armor_chain_mail` |
 | `xlv` | Drow Adamantite Chain | `armor_armor_elven_chain` | `armor_armor_chain_mail` |
+
+#### 附录：两表图片冲突清单（574 条）（表51）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `xmb` | Mesh Boots | `armor_boot_chain_boots` | `armor_boot_leather_boots` |
 | `xmg` | Heavy Bracers | `armor_glove_bracers_m` | `armor_glove_gloves_l` |
 | `xml` | Round Shield | `armor_shield_small_shield` | `armor_shield_kite_shield` |
@@ -3270,6 +4600,11 @@
 | `xpl` | Russet Armor | `armor_armor_splint_mail` | `armor_armor_chain_mail` |
 | `xrb` | Mage Robe | `armor_armor_robe` | `armor_armor_mage_robe` |
 | `xrg` | Scutum | `armor_shield_large_shield` | `armor_shield_kite_shield` |
+
+#### 附录：两表图片冲突清单（574 条）（表52）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `xrn` | Grand Crown | `armor_helmet_crown` | `armor_helmet_helm` |
 | `xrs` | Cuirass | `armor_armor_breast_plate` | `armor_armor_chain_mail` |
 | `xsh` | Grim Shield | `armor_shield_bone_shield` | `armor_shield_kite_shield` |
@@ -3280,6 +4615,11 @@
 | `xtp` | Mage Plate | `armor_armor_light_plate` | `armor_armor_chain_mail` |
 | `xts` | Ancient Shield | `armor_shield_gothic_shield` | `armor_shield_kite_shield` |
 | `xtu` | Trellised Armor | `armor_armor_studded_leather` | `armor_armor_chain_mail` |
+
+#### 附录：两表图片冲突清单（574 条）（表53）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `xuc` | Defender | `armor_shield_buckler` | `armor_shield_kite_shield` |
 | `xui` | Ghost Armor | `armor_armor_quilted_armor` | `armor_armor_chain_mail` |
 | `xul` | Chaos Armor | `armor_armor_full_plate_mail` | `armor_armor_chain_mail` |
@@ -3290,6 +4630,11 @@
 | `ybt` | Spirit Boots | `armor_boot_crystal_boots` | `armor_boot_leather_boots` |
 | `ycl` | Dragon Scale | `armor_armor_scale_mail` | `armor_armor_chain_mail` |
 | `ydw` | Dwarven Battle Helm | `armor_helmet_crown_of_thieves` | `armor_helmet_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表54）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `yea` | Viper Skin | `armor_armor_leather_armor` | `armor_armor_chain_mail` |
 | `yft` | Ceremonial Shield | `armor_shield_fortress_shield` | `armor_shield_kite_shield` |
 | `yh9` | Demon Skull | `armor_helmet_bone_helm` | `armor_helmet_helm` |
@@ -3300,6 +4645,11 @@
 | `yht` | Enchanted Crown | `armor_circlet_spirit_crown` | `armor_helmet_crown` |
 | `yig` | Royal Guards | `armor_glove_iron_guards` | `armor_glove_gloves_l` |
 | `ykp` | Fedora | `armor_helmet_skull_cap` | `armor_helmet_helm` |
+
+#### 附录：两表图片冲突清单（574 条）（表55）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `yla` | Demon Carapace | `armor_armor_hard_leather_armor` | `armor_armor_chain_mail` |
 | `yld` | Combat Plate | `armor_armor_field_plate` | `armor_armor_chain_mail` |
 | `ylk` | Enchanted Cloak | `armor_armor_cloak` | `armor_armor_victors_silk` |
@@ -3310,6 +4660,11 @@
 | `yml` | Desert Shield | `armor_shield_small_shield` | `armor_shield_kite_shield` |
 | `yms` | Gladiator Wrap | `armor_belt_muscle_wrap` | `armor_belt_belt_m` |
 | `yng` | Heavy Mail | `armor_armor_ring_mail` | `armor_armor_chain_mail` |
+
+#### 附录：两表图片冲突清单（574 条）（表56）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `yow` | Royal Guard | `armor_shield_tower_shield` | `armor_shield_kite_shield` |
 | `ypk` | Thorned Shield | `armor_shield_spiked_shield` | `armor_shield_kite_shield` |
 | `ypl` | Demon Fleece | `armor_armor_splint_mail` | `armor_armor_chain_mail` |
@@ -3320,6 +4675,11 @@
 | `ysh` | Demon Shield | `armor_shield_bone_shield` | `armor_shield_kite_shield` |
 | `ysk` | Devil Mask | `armor_helmet_mask` | `armor_helmet_helm` |
 | `ytb` | Plated Boots | `armor_boot_light_plate_boots` | `armor_boot_leather_boots` |
+
+#### 附录：两表图片冲突清单（574 条）（表57）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `ytg` | Gladiator Bracers | `armor_glove_light_gauntlets` | `armor_glove_gloves_l` |
 | `yth` | Royal Armor | `armor_armor_gothic_plate` | `armor_armor_chain_mail` |
 | `ytp` | Archmage Plate | `armor_armor_light_plate` | `armor_armor_chain_mail` |
@@ -3330,6 +4690,11 @@
 | `yul` | Ceremonial Armor | `armor_armor_full_plate_mail` | `armor_armor_chain_mail` |
 | `yvb` | Viper Boots | `armor_boot_heavy_boots` | `armor_boot_leather_boots` |
 | `yvg` | Viper Hands | `armor_glove_heavy_gloves` | `armor_glove_gloves_l` |
+
+#### 附录：两表图片冲突清单（574 条）（表58）
+
+| 代码 | 物品名 | base 表（正文采用） | unique 表 |
+|---|---|---|---|
 | `zhb` | War Belt | `armor_belt_girdle_h` | `armor_belt_belt_m` |
 | `zlb` | Demonhide Sash | `armor_belt_sash_l` | `armor_belt_belt_m` |
 | `ztb` | Battle Belt | `armor_belt_heavy_belt` | `armor_belt_belt_m` |

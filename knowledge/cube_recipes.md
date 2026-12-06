@@ -1,4 +1,4 @@
-# ESR 盒子公式 (Cube Recipes) 中英对照
+# 盒子公式
 
 来源: https://easternsunresurrected.com/zhCN/Eastern%20Sun%20Resurrected%20Cube%20Recipes.html
 更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
@@ -43,7 +43,9 @@ _Torso means Body Armor. Armor means all kinds of armor._
 - **输入 (Input)**: 任意小型咒符 古代解密者 1-4 任意法力药水（Any Small Charm Ancient Decipherer 1-4 Any Mana Potions）
   **输出 (Output)**: 特殊小型咒符 减少最大法力值 -(2/4/8/16)%（Special Small Charm Increases Max Mana by -(2/4/8/16)%）
 
-## 超级/终局地图配方（Uber/Endgame Map Recipes）
+## 超级/终局地图配方
+
+> 标题补充：Uber/Endgame Map Recipes
 
 - **输入 (Input)**: 迪亚布罗的燃烧之角 巴尔的燃烧之眼 墨菲斯托的燃烧之脑（Diablo's Enhanced Horn Baal's Enhanced Eye Mephisto's Enhanced Brain）
   **输出 (Output)**: 地狱火炬（Hellfire Torch）
@@ -695,7 +697,7 @@ _Set Reroll_
 - **输入 (Input)**: 套装 戒指/护身符 普通宝石（Set Ring/Amulet Normal Gem）
   **输出 (Output)**: 套装 (相同名称)（Set Item of the Same Name）
 
-## 传承手工 (LoD 手工)（Legacy Craft (LoD Craft)）
+## 传承手工 (LoD 手工)（Legacy Craft）
 
 LoD 制作配方已大幅改进（并且也变得更加昂贵）。基本物品不受限制。例如，血手套配方适用于所有手套。
 
@@ -2329,7 +2331,9 @@ _Secret Recipe 50_
 
 _CAUTION If you applied D-Stoning before making a Runeword, you need to remove the runes before removing the penalty added by such D-Stoning, or you'll lose the materials for nothing. If you applied D-Stoning after making a Runeword, you don't need to remove the runes. D-Stoning applied after making a Runeword is lost when you remove the runes. The penalty added by that D-Stoning is also removed at that time._
 
-## 泰瑞尔之力额外恩惠（Tyrael's Might Extra Boon）
+## 泰瑞尔之力额外恩惠
+
+> 标题补充：Tyrael's Might Extra Boon
 
 泰瑞尔之力可以通过一个独特的一次性配方获得额外加成。
 

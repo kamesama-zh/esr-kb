@@ -1,4 +1,4 @@
-# ESR 特殊制作全表：腐化 / 祝福 / 圣化 / 英雄之旗
+# 特殊制作全表：腐化 祝福
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `corruption` 页（Special Craft）
 数据基线: 本机 mod **3.3.04**

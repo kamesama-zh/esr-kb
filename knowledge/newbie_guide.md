@@ -1,4 +1,4 @@
-# ESR 入门须知（游戏内 Wiki 新手引导）
+# 入门须知
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `welcome` / `ias-calculator` 两页
 数据基线: 本机 mod **3.3.04**

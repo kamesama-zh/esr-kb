@@ -1,4 +1,4 @@
-# ESR 物品底材属性表（图文）
+# 物品底材属性表
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `item-bases` 页（护甲 316 + 武器 506）
 数据基线: 本机 mod **3.3.04**
@@ -30,6 +30,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | WSM | 武器速度修正（Weapon Speed Modifier，越负越快） |
 | Hands | 单手/双手（`1H` 表示可单手持用） |
 | Two-Handed | **双手持用时的伤害**。ESR 特色：很多剑既能单手持用也能双手持用，两种握法伤害不同——
+
+#### 字段说明（表2）
+
+| 字段 | 含义 |
+| --- | --- | --- |
 |  | `Damage` 列是单手持用伤害，`双手` 列是双手持用伤害，不要混淆 |
 | Automod | 自动词缀（如 Tinkering Points） |
 | Block% | 格挡率（盾牌） |
@@ -51,6 +56,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Breast Plate | `brs` | `items_armor_armor_breast_plate` | 普通 | 95-113 | 0 | 1 | 18 | 0 | 30 | 4 | 2 | 57 |
 | Splint Mail | `spl` | `items_armor_armor_splint_mail` | 普通 | 114-136 | 0 | 2 | 20 | 0 | 51 | 5 | 2 | 60 |
 | Plate Mail | `plt` | `items_armor_armor_plate_mail` | 普通 | 152-178 | 0 | 3 | 24 | 0 | 65 | 6 | 2 | 63 |
+
+#### Armor（69 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Field Plate | `fld` | `items_armor_armor_field_plate` | 普通 | 179-207 | 0 | 2 | 27 | 0 | 55 | 5 | 2 | 63 |
 | Gothic Plate | `gth` | `items_armor_armor_gothic_plate` | 普通 | 208-238 | 0 | 2 | 29 | 0 | 70 | 5 | 2 | 66 |
 | Full Plate Mail | `ful` | `items_armor_armor_full_plate_mail` | 普通 | 272-306 | 0 | 3 | 31 | 0 | 80 | 6 | 2 | 70 |
@@ -61,6 +71,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Light Plate | `2tp` | `items_armor_armor_light_plate` | 普通 | 127-151 | 0 | 1 | 30 | 0 | 41 | 4 | 2 | 60 |
 | Ghost Armor | `xui` | `items_armor_armor_quilted_armor` | 扩展 | 155-171 | 0 | 0 | 29 | 22 | 38 | 4 | 2 | 54 |
 | Serpentskin Armor | `xea` | `items_armor_armor_leather_armor` | 扩展 | 172-190 | 0 | 0 | 31 | 24 | 43 | 4 | 2 | 55 |
+
+#### Armor（69 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Demonhide Armor | `xla` | `items_armor_armor_hard_leather_armor` | 扩展 | 191-211 | 0 | 0 | 32 | 25 | 50 | 4 | 2 | 56 |
 | Trellised Armor | `xtu` | `items_armor_armor_studded_leather` | 扩展 | 212-234 | 0 | 0 | 35 | 25 | 61 | 4 | 2 | 57 |
 | Linked Mail | `xng` | `items_armor_armor_ring_mail` | 扩展 | 235-259 | 0 | 2 | 37 | 25 | 74 | 5 | 2 | 59 |
@@ -71,6 +86,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Templar Coat | `xlt` | `items_armor_armor_plate_mail` | 扩展 | 369-407 | 0 | 3 | 49 | 25 | 118 | 6 | 2 | 67 |
 | Sharktooth Armor | `xld` | `items_armor_armor_field_plate` | 扩展 | 408-448 | 0 | 2 | 52 | 25 | 103 | 5 | 2 | 66 |
 | Embossed Plate | `xth` | `items_armor_armor_gothic_plate` | 扩展 | 449-491 | 0 | 2 | 54 | 25 | 125 | 5 | 2 | 69 |
+
+#### Armor（69 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Chaos Armor | `xul` | `items_armor_armor_full_plate_mail` | 扩展 | 507-553 | 0 | 3 | 56 | 25 | 140 | 6 | 2 | 72 |
 | Ornate Plate | `xar` | `items_armor_armor_ancient_armor` | 扩展 | 563-613 | 0 | 2 | 58 | 25 | 170 | 5 | 2 | 76 |
 | Mage Plate | `xtp` | `items_armor_armor_light_plate` | 扩展 | 332-368 | 0 | 1 | 55 | 25 | 55 | 4 | 2 | 60 |
@@ -81,6 +101,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Demon Carapace | `yla` | `items_armor_armor_hard_leather_armor` | 精英 | 593-601 | 0 | 0 | 59 | 51 | 100 | 4 | 2 | 60 |
 | Gemstoned Armor | `ytu` | `items_armor_armor_studded_leather` | 精英 | 602-611 | 0 | 0 | 61 | 53 | 80 | 4 | 2 | 58 |
 | Heavy Mail | `yng` | `items_armor_armor_ring_mail` | 精英 | 612-622 | 0 | 2 | 63 | 54 | 95 | 5 | 2 | 60 |
+
+#### Armor（69 件）（表5）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Dragon Scale | `ycl` | `items_armor_armor_scale_mail` | 精英 | 623-634 | 0 | 3 | 64 | 55 | 110 | 6 | 2 | 62 |
 | Chain Shirt | `yhn` | `items_armor_armor_chain_mail` | 精英 | 635-647 | 0 | 2 | 65 | 47 | 115 | 5 | 2 | 63 |
 | Chest Guard | `yrs` | `items_armor_armor_breast_plate` | 精英 | 648-661 | 0 | 1 | 68 | 56 | 85 | 4 | 2 | 60 |
@@ -91,6 +116,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Ceremonial Armor | `yul` | `items_armor_armor_full_plate_mail` | 精英 | 767-787 | 0 | 3 | 81 | 64 | 175 | 6 | 2 | 73 |
 | Archaic Armor | `yar` | `items_armor_armor_victors_silk` | 精英 | 810-832 | 0 | 2 | 83 | 66 | 215 | 5 | 2 | 78 |
 | Archmage Plate | `ytp` | `items_armor_armor_light_plate` | 精英 | 682-692 | 0 | 1 | 80 | 63 | 110 | 4 | 2 | 64 |
+
+#### Armor（69 件）（表6）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Spiked Armor | `yhh` | `items_armor_armor_spiked_armor` | 精英 | 747-766 | 0 | 0 | 82 | 58 | 100 | 4 | 2 | — |
 | Sylvan Chain | `ylv` | `items_armor_armor_elven_chain` | 精英 | 788-809 | 0 | 1 | 83 | 66 | 150 | 3 | 2 | 71 |
 | Dusk Shroud | `uui` | `items_armor_armor_quilted_armor` | 精英 | 573-584 | 0 | 0 | 57 | 49 | 80 | 4 | 2 | 58 |
@@ -101,6 +131,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Loricated Mail | `ucl` | `items_armor_armor_scale_mail` | 精英 | 623-634 | 0 | 3 | 64 | 55 | 110 | 6 | 2 | 62 |
 | Boneweave | `uhn` | `items_armor_armor_chain_mail` | 精英 | 635-647 | 0 | 2 | 65 | 47 | 115 | 5 | 2 | 63 |
 | Great Hauberk | `urs` | `items_armor_armor_breast_plate` | 精英 | 648-661 | 0 | 1 | 68 | 56 | 85 | 4 | 2 | 60 |
+
+#### Armor（69 件）（表7）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Balrog Skin | `upl` | `items_armor_armor_splint_mail` | 精英 | 662-681 | 0 | 2 | 70 | 57 | 125 | 5 | 2 | 65 |
 | Hellforge Plate | `ult` | `items_armor_armor_plate_mail` | 精英 | 693-709 | 0 | 3 | 74 | 59 | 150 | 6 | 2 | 68 |
 | Kraken Shell | `uld` | `items_armor_armor_field_plate` | 精英 | 710-727 | 0 | 2 | 77 | 61 | 130 | 5 | 2 | 67 |
@@ -127,6 +162,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Spiked Shield | `spk` | `items_armor_shield_spiked_shield` | 普通 | 22-37 | 1 | 0 | 11 | 0 | 30 | 2 | 2 | 50 |
 | Fortress Shield | `fts` | `items_armor_shield_fortress_shield` | 普通 | 48-72 | 2 | 1 | 31 | 0 | 80 | 4 | 2 | 61 |
 | Large Shield | `2rg` | `items_armor_shield_large_shield` | 普通 | 18-27 | 2 | 1 | 11 | 0 | 25 | 3 | 2 | 48 |
+
+#### Shield（39 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Kite Shield | `2it` | `items_armor_shield_kite_shield` | 普通 | 30-45 | 1 | 1 | 15 | 0 | 47 | 4 | 2 | 53 |
 | Spiked Shield | `sp2` | `items_armor_shield_spiked_shield` | 普通 | 22-37 | 2 | 0 | 11 | 0 | 30 | 2 | 2 | 50 |
 | Defender | `xuc` | `items_armor_shield_buckler` | 扩展 | 60-75 | 1 | 0 | 29 | 22 | 38 | 3 | 2 | 68 |
@@ -137,6 +177,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Ancient Shield | `xts` | `items_armor_shield_gothic_shield` | 扩展 | 165-204 | 2 | 5 | 53 | 25 | 110 | 4 | 2 | 91 |
 | Grim Shield | `xsh` | `items_armor_shield_bone_shield` | 扩展 | 135-165 | 2 | 0 | 44 | 25 | 58 | 2 | 2 | 79 |
 | Barbed Shield | `xpk` | `items_armor_shield_spiked_shield` | 扩展 | 105-129 | 1 | 0 | 36 | 25 | 65 | 3 | 2 | 77 |
+
+#### Shield（39 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Reflection Shield | `xft` | `items_armor_shield_fortress_shield` | 扩展 | 37-75 | 3 | 1 | 56 | 25 | 50 | 4 | 2 | 68 |
 | Ancient Shield | `4ts` | `items_armor_shield_gothic_shield` | 扩展 | 165-204 | 2 | 1 | 53 | 25 | 110 | 4 | 2 | 91 |
 | Petrified Buckler | `yuc` | `items_armor_shield_buckler` | 精英 | 120-147 | 2 | 0 | 57 | 43 | 80 | 4 | 2 | 88 |
@@ -147,6 +192,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Body Shield | `yts` | `items_armor_shield_gothic_shield` | 精英 | 208-252 | 2 | 1 | 78 | 63 | 140 | 4 | 2 | 116 |
 | Demon Shield | `ysh` | `items_armor_shield_bone_shield` | 精英 | 182-221 | 4 | 0 | 69 | 57 | 120 | 3 | 2 | 107 |
 | Thorned Shield | `ypk` | `items_armor_shield_spiked_shield` | 精英 | 154-187 | 4 | 0 | 61 | 51 | 85 | 4 | 2 | 94 |
+
+#### Shield（39 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ceremonial Shield | `yft` | `items_armor_shield_fortress_shield` | 精英 | 195-236 | 4 | 1 | 81 | 65 | 100 | 4 | 2 | 104 |
 | Heater | `uuc` | `items_armor_shield_buckler` | 精英 | 120-147 | 2 | 0 | 57 | 43 | 80 | 4 | 2 | 88 |
 | Luna | `uml` | `items_armor_shield_small_shield` | 精英 | 135-165 | 3 | 0 | 59 | 45 | 110 | 4 | 2 | 97 |
@@ -173,6 +223,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Bone Helm | `bhm` | `items_armor_helmet_bone_helm` | 普通 | 42-60 | 0 | 0 | 22 | 0 | 25 | 2 | 1 | 47 |
 | Dwarven Circlet | `dwc` | `items_armor_helmet_crown_of_thieves` | 普通 | 40-58 | 0 | 0 | 33 | 0 | 48 | 2 | 1 | 50 |
 | War Hat | `xap` | `items_armor_helmet_cap_hat` | 扩展 | 52-67 | 0 | 0 | 29 | 22 | 20 | 3 | 1 | 46 |
+
+#### Helm（37 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sallet | `xkp` | `items_armor_helmet_skull_cap` | 扩展 | 60-78 | 0 | 0 | 32 | 25 | 43 | 3 | 1 | 49 |
 | Casque | `xlm` | `items_armor_helmet_helm` | 扩展 | 67-88 | 0 | 0 | 37 | 25 | 59 | 3 | 1 | 52 |
 | Basinet | `xhl` | `items_armor_helmet_full_helm` | 扩展 | 82-106 | 0 | 0 | 40 | 25 | 82 | 3 | 1 | 56 |
@@ -183,6 +238,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Dwarven Faceguard | `xdw` | `items_armor_helmet_crown_of_thieves` | 扩展 | 96-127 | 0 | 0 | 58 | 25 | 100 | 3 | 1 | 60 |
 | Winged Helm | `4hm` | `items_armor_helmet_great_helm` | 扩展 | 105-138 | 0 | 1 | 48 | 25 | 92 | 4 | 1 | 60 |
 | Grand Crown | `4rn` | `items_armor_helmet_crown` | 扩展 | 112-148 | 0 | 1 | 52 | 25 | 103 | 4 | 1 | 62 |
+
+#### Helm（37 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hood | `yap` | `items_armor_helmet_cap_hat` | 精英 | 130-166 | 0 | 0 | 57 | 43 | 40 | 4 | 1 | 51 |
 | Fedora | `ykp` | `items_armor_helmet_skull_cap` | 精英 | 150-190 | 0 | 0 | 59 | 47 | 90 | 4 | 1 | 57 |
 | Guardian Helm | `ylm` | `items_armor_helmet_helm` | 精英 | 170-214 | 0 | 0 | 63 | 51 | 105 | 4 | 1 | 59 |
@@ -193,6 +253,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Demon Skull | `yh9` | `items_armor_helmet_bone_helm` | 精英 | 200-244 | 0 | 0 | 72 | 63 | 120 | 3 | 1 | 63 |
 | Dwarven Faceplate | `ydw` | `items_armor_helmet_crown_of_thieves` | 精英 | 155-189 | 0 | 0 | 83 | 60 | 128 | 4 | 1 | 60 |
 | Shako | `uap` | `items_armor_helmet_cap_hat` | 精英 | 130-166 | 0 | 0 | 57 | 43 | 40 | 4 | 1 | 51 |
+
+#### Helm（37 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hydraskull | `ukp` | `items_armor_helmet_skull_cap` | 精英 | 150-190 | 0 | 0 | 59 | 47 | 90 | 4 | 1 | 57 |
 | Armet | `ulm` | `items_armor_helmet_helm` | 精英 | 170-214 | 0 | 0 | 63 | 51 | 120 | 4 | 1 | 61 |
 | Giant Conch | `uhl` | `items_armor_helmet_full_helm` | 精英 | 189-232 | 0 | 0 | 65 | 52 | 105 | 4 | 1 | 60 |
@@ -217,6 +282,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Heavy Boots | `2vb` | `items_armor_boot_heavy_boots` | 普通 | 8-16 | 0 | 0 | 7 | 0 | 18 | 2 | 1 | 36 |
 | Chain Boots | `2mb` | `items_armor_boot_chain_boots` | 普通 | 12-24 | 0 | 0 | 12 | 0 | 30 | 2 | 1 | 40 |
 | Light Plated Boots | `2tb` | `items_armor_boot_light_plate_boots` | 普通 | 16-32 | 0 | 0 | 20 | 0 | 50 | 2 | 1 | 44 |
+
+#### Boots（28 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Greaves | `2hb` | `items_armor_boot_plate_boots` | 普通 | 20-40 | 0 | 0 | 26 | 0 | 70 | 2 | 1 | 48 |
 | Demonhide Boots | `xlb` | `items_armor_boot_leather_boots` | 扩展 | 65-85 | 0 | 0 | 31 | 24 | 20 | 2 | 1 | 34 |
 | Sharkskin Boots | `xvb` | `items_armor_boot_heavy_boots` | 扩展 | 76-100 | 0 | 0 | 34 | 25 | 47 | 2 | 1 | 38 |
@@ -227,6 +297,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Rogue Boots | `ylb` | `items_armor_boot_leather_boots` | 精英 | 138-174 | 0 | 0 | 59 | 45 | 40 | 2 | 1 | 35 |
 | Viper Boots | `yvb` | `items_armor_boot_heavy_boots` | 精英 | 150-190 | 0 | 0 | 61 | 49 | 95 | 2 | 1 | 42 |
 | Sepulcher Boots | `ymb` | `items_armor_boot_chain_boots` | 精英 | 162-206 | 0 | 0 | 64 | 54 | 85 | 2 | 1 | 42 |
+
+#### Boots（28 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Gladiator Boots | `ytb` | `items_armor_boot_light_plate_boots` | 精英 | 174-222 | 0 | 0 | 70 | 58 | 120 | 2 | 1 | 46 |
 | Titan Boots | `yhb` | `items_armor_boot_plate_boots` | 精英 | 186-238 | 0 | 0 | 76 | 61 | 160 | 2 | 1 | 50 |
 | Phase Boots | `ybt` | `items_armor_boot_crystal_boots` | 精英 | 198-254 | 0 | 1 | 80 | 65 | 140 | 2 | 1 | — |
@@ -252,6 +327,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Sharkskin Belt | `zvb` | `items_armor_belt_light_belt` | 扩展 | 84-108 | 0 | 0 | 34 | 25 | 20 | 2 | 2 | 36 |
 | Mesh Belt | `zmb` | `items_armor_belt_belt_m` | 扩展 | 93-121 | 0 | 0 | 38 | 25 | 58 | 2 | 2 | 41 |
 | Battle Belt | `ztb` | `items_armor_belt_heavy_belt` | 扩展 | 102-134 | 0 | 0 | 45 | 25 | 88 | 2 | 2 | 46 |
+
+#### Belt（24 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | War Belt | `zhb` | `items_armor_belt_girdle_h` | 扩展 | 111-147 | 0 | 0 | 51 | 25 | 110 | 2 | 2 | 49 |
 | Giant Wrap | `xms` | `items_armor_belt_muscle_wrap` | 扩展 | 120-160 | 0 | 1 | 55 | 25 | 100 | 2 | 2 | 49 |
 | Hemp Band | `alb` | `items_armor_belt_sash_l` | 精英 | 160-196 | 0 | 0 | 59 | 46 | 40 | 2 | 2 | 35 |
@@ -262,6 +342,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Herculean Wrap | `yms` | `items_armor_belt_muscle_wrap` | 精英 | 200-256 | 0 | 1 | 80 | 62 | 125 | 2 | 2 | 50 |
 | Spiderweb Sash | `ulc` | `items_armor_belt_sash_l` | 精英 | 160-196 | 0 | 0 | 59 | 46 | 40 | 2 | 2 | 35 |
 | Vampirefang Belt | `uvc` | `items_armor_belt_light_belt` | 精英 | 170-210 | 0 | 0 | 61 | 51 | 40 | 2 | 2 | 36 |
+
+#### Belt（24 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mithril Coil | `umc` | `items_armor_belt_belt_m` | 精英 | 170-214 | 0 | 0 | 64 | 56 | 120 | 2 | 2 | 46 |
 | Troll Belt | `utc` | `items_armor_belt_heavy_belt` | 精英 | 180-228 | 0 | 0 | 70 | 59 | 110 | 2 | 2 | 46 |
 | Colossus Girdle | `uhc` | `items_armor_belt_girdle_h` | 精英 | 190-242 | 0 | 0 | 76 | 62 | 140 | 2 | 2 | 50 |
@@ -283,6 +368,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Sharkskin Gloves | `xvg` | `items_armor_glove_heavy_gloves` | 扩展 | 76-100 | 0 | 0 | 34 | 25 | 20 | 2 | 0 | 35 |
 | Heavy Bracers | `xmg` | `items_armor_glove_bracers_m` | 扩展 | 85-113 | 0 | 0 | 38 | 25 | 58 | 2 | 0 | 39 |
 | Battle Gauntlets | `xtg` | `items_armor_glove_light_gauntlets` | 扩展 | 94-126 | 0 | 0 | 45 | 25 | 88 | 2 | 0 | 43 |
+
+#### Gloves（23 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | War Gauntlets | `xhg` | `items_armor_glove_gaunlets_h` | 扩展 | 103-139 | 0 | 0 | 51 | 25 | 110 | 2 | 0 | 46 |
 | Military Guards | `xig` | `items_armor_glove_iron_guards` | 扩展 | 112-152 | 0 | 1 | 55 | 25 | 125 | 2 | 0 | 48 |
 | Spellcaster Gloves | `ylg` | `items_armor_glove_gloves_l` | 精英 | 130-166 | 0 | 0 | 59 | 42 | 40 | 2 | 0 | 35 |
@@ -293,6 +383,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Royal Guards | `yig` | `items_armor_glove_iron_guards` | 精英 | 180-236 | 0 | 1 | 80 | 64 | 160 | 2 | 0 | 50 |
 | Bramble Mitts | `ulg` | `items_armor_glove_gloves_l` | 精英 | 130-166 | 0 | 0 | 59 | 42 | 40 | 2 | 0 | 35 |
 | Vampirebone Gloves | `uvg` | `items_armor_glove_heavy_gloves` | 精英 | 140-180 | 0 | 0 | 61 | 47 | 40 | 2 | 0 | 36 |
+
+#### Gloves（23 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Vambraces | `umg` | `items_armor_glove_bracers_m` | 精英 | 150-194 | 0 | 0 | 64 | 51 | 120 | 2 | 0 | 44 |
 | Crusader Gauntlets | `utg` | `items_armor_glove_light_gauntlets` | 精英 | 160-208 | 0 | 0 | 70 | 56 | 110 | 2 | 0 | 44 |
 | Ogre Gauntlets | `uhg` | `items_armor_glove_gaunlets_h` | 精英 | 170-222 | 0 | 0 | 76 | 60 | 140 | 2 | 0 | 48 |
@@ -313,6 +408,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Cantor Trophy | `ne9` | `items_armor_voodoo_head_gargoyle_head` | 扩展 | 90-126 | 2 | 0 | 45 | 36 | 50 | 4 | 2 | 74 |
 | Hierophant Trophy | `nea` | `items_armor_voodoo_head_demon_head` | 扩展 | 97-139 | 2 | 0 | 49 | 40 | 58 | 4 | 2 | 76 |
 | Fetish Trophy | `ne7` | `items_armor_voodoo_head_zombie_head` | 扩展 | 75-99 | 1 | 0 | 34 | 29 | 41 | 4 | 2 | 70 |
+
+#### Voodoo Heads（18 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Minion Skull | `neb` | `items_armor_voodoo_head_preserved_head` | 精英 | 135-165 | 2 | 0 | 58 | 44 | 77 | 4 | 2 | 89 |
 | Overseer Skull | `ned` | `items_armor_voodoo_head_unraveller_head` | 精英 | 165-207 | 3 | 0 | 66 | 49 | 91 | 4 | 2 | 98 |
 | Succubus Skull | `nee` | `items_armor_voodoo_head_gargoyle_head` | 精英 | 180-228 | 3 | 0 | 70 | 60 | 95 | 4 | 2 | 102 |
@@ -338,6 +438,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Totemic Mask | `dra` | `items_armor_pelt_spirit_mask` | 扩展 | 105-147 | 0 | 0 | 49 | 41 | 65 | 4 | 1 | 57 |
 | Alpha Helm | `dr6` | `items_armor_pelt_wolf_head` | 扩展 | 75-93 | 0 | 0 | 31 | 26 | 44 | 4 | 1 | 51 |
 | Griffon Headdress | `dr7` | `items_armor_pelt_hawk_helm` | 扩展 | 82-106 | 0 | 0 | 34 | 30 | 50 | 4 | 1 | 52 |
+
+#### Pelt（16 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Earth Spirit | `drd` | `items_armor_pelt_antlers` | 精英 | 180-222 | 0 | 0 | 66 | 57 | 104 | 4 | 1 | 60 |
 | Sky Spirit | `dre` | `items_armor_pelt_falcon_mask` | 精英 | 195-243 | 0 | 0 | 70 | 62 | 113 | 4 | 1 | 62 |
 | Dream Spirit | `drf` | `items_armor_pelt_spirit_mask` | 精英 | 210-264 | 0 | 0 | 74 | 66 | 118 | 4 | 1 | 63 |
@@ -361,6 +466,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Gilded Shield | `pa9` | `items_armor_shield_aerin_shield` | 扩展 | 151-175 | 3 | 1 | 45 | 38 | 89 | 4 | 2 | 85 |
 | Royal Shield | `paa` | `items_armor_shield_crown_shield` | 扩展 | 176-204 | 4 | 0 | 49 | 41 | 114 | 4 | 2 | 92 |
 | Akaran Rondache | `pa7` | `items_armor_shield_rondache` | 扩展 | 113-129 | 2 | 0 | 34 | 30 | 59 | 4 | 2 | 76 |
+
+#### Auric Shields（15 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Sacred Targe | `pab` | `items_armor_shield_targe` | 精英 | 125-145 | 2 | 0 | 58 | 47 | 86 | 4 | 2 | 89 |
 | Kurast Shield | `pad` | `items_armor_shield_heraldic_shield` | 精英 | 171-199 | 3 | 1 | 66 | 55 | 124 | 4 | 2 | 105 |
 | Zakarum Shield | `pae` | `items_armor_shield_aerin_shield` | 精英 | 200-232 | 3 | 1 | 70 | 61 | 142 | 4 | 2 | 114 |
@@ -383,6 +493,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Possessed Grimoire | `waa` | `items_armor_grimoires_grimoire` | 扩展 | 58-70 | 12 | 0 | 54 | 40 | 58 | 4 | 2 | 70 |
 | Burnt Text | `wa6` | `items_armor_grimoires_oldbook` | 扩展 | 38-48 | 3 | 0 | 33 | 24 | 38 | 4 | 2 | 65 |
 | Dark Tome | `wa7` | `items_armor_grimoires_tome_book` | 扩展 | 41-52 | 5 | 0 | 39 | 29 | 41 | 4 | 2 | 66 |
+
+#### Grimoire（15 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Occult Codex | `wad` | `items_armor_grimoires_codex` | 精英 | 98-142 | 8 | 0 | 66 | 50 | 91 | 4 | 2 | 88 |
 | Blasphemous Compendium | `wae` | `items_armor_grimoires_compendium` | 精英 | 100-146 | 10 | 0 | 81 | 60 | 95 | 4 | 2 | 89 |
 | Blasphemous Grimoire | `waf` | `items_armor_grimoires_grimoire` | 精英 | 103-148 | 12 | 0 | 85 | 65 | 106 | 4 | 2 | 92 |
@@ -405,6 +520,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Slayer Guard | `baa` | `items_armor_helmet_avenger_guard` | 扩展 | 136-172 | 0 | 0 | 49 | 40 | 118 | 4 | 1 | 65 |
 | Jawbone Visor | `ba6` | `items_armor_helmet_jawbone_cap` | 扩展 | 67-85 | 0 | 0 | 31 | 25 | 58 | 4 | 1 | 52 |
 | Lion Helm | `ba7` | `items_armor_helmet_fanged_helm` | 扩展 | 87-110 | 0 | 0 | 34 | 29 | 73 | 4 | 1 | 55 |
+
+#### Primal Helm（15 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 防御 | 格挡% | 跑速 | Qlvl | 需求等级 | 需求力量 | 孔数 | 宝石类型 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Destroyer Helm | `bad` | `items_armor_helmet_horned_helm` | 精英 | 182-221 | 0 | 0 | 66 | 54 | 151 | 4 | 1 | 64 |
 | Conqueror Crown | `bae` | `items_armor_helmet_assault_helmet` | 精英 | 202-245 | 0 | 0 | 70 | 60 | 174 | 4 | 1 | 67 |
 | Guardian Crown | `baf` | `items_armor_helmet_avenger_guard` | 精英 | 221-267 | 0 | 0 | 74 | 65 | 196 | 4 | 1 | 70 |
@@ -474,6 +594,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | War Sword | `wsd` | `items_weapon_sword_war_sword` | 普通 | 8 to 20 | 14.0 Avg | 27 | 0 | 71 | 45 | 3 | 0 | 100/0 | — | 1H | — | 2 | 60 |
 | Two-Handed Sword | `2hs` | `items_weapon_sword_two_handed_sword` | 普通 | 2 to 9 | 5.5 Avg | 10 | 0 | 35 | 27 | 3 | 0 | 100/0 | — | 1H | 8 to 17 (12.5 Avg) | 4 | 60 |
 | Claymore | `clm` | `items_weapon_sword_claymore` | 普通 | 5 to 12 | 8.5 Avg | 17 | 0 | 47 | — | 4 | 0 | 100/0 | 10 | 1H | 13 to 30 (21.5 Avg) | 4 | 65 |
+
+#### Sword（65 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 双手 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Giant Sword | `gis` | `items_weapon_sword_giant_sword` | 普通 | 3 to 16 | 9.5 Avg | 22 | 0 | 56 | 34 | 4 | 0 | 100/0 | — | 1H | 9 to 28 (18.5 Avg) | 4 | 65 |
 | Bastard Sword | `bsw` | `items_weapon_sword_bastard_sword` | 普通 | 7 to 19 | 13.0 Avg | 25 | 0 | 62 | — | 4 | 0 | 100/0 | 10 | 1H | 20 to 28 (24.0 Avg) | 4 | 60 |
 | Flamberge | `flb` | `items_weapon_sword_flamberge` | 普通 | 9 to 15 | 12.0 Avg | 29 | 0 | 70 | 49 | 5 | 0 | 100/0 | -10 | 1H | 13 to 26 (19.5 Avg) | 4 | 65 |
@@ -484,6 +609,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Tulwar | `9fc` | `items_weapon_sword_falchion` | 扩展 | 18 to 37 | 27.5 Avg | 37 | 25 | 70 | 42 | 2 | 0 | 100/0 | 20 | 1H | — | 2 | 60 |
 | Dimensional Blade | `9cr` | `items_weapon_sword_crystal_sword` | 扩展 | 15 to 37 | 26.0 Avg | 38 | 25 | 85 | 60 | 6 | 0 | 100/0 | — | 1H | — | 2 | 60 |
 | Battle Sword | `9bs` | `items_weapon_sword_broad_sword` | 扩展 | 18 to 36 | 27.0 Avg | 42 | 25 | 92 | 43 | 4 | 0 | 100/0 | — | 1H | — | 2 | 60 |
+
+#### Sword（65 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 双手 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rune Sword | `9ls` | `items_weapon_sword_long_sword` | 扩展 | 12 to 44 | 28.0 Avg | 48 | 25 | 103 | 79 | 4 | 0 | 100/0 | -10 | 1H | — | 2 | 60 |
 | Ancient Sword | `9wd` | `items_weapon_sword_war_sword` | 扩展 | 20 to 45 | 32.5 Avg | 52 | 25 | 127 | 88 | 3 | 0 | 100/0 | — | 1H | — | 2 | 60 |
 | Espandon | `92h` | `items_weapon_sword_two_handed_sword` | 扩展 | 10 to 28 | 19.0 Avg | 35 | 25 | 73 | 61 | 3 | 0 | 100/0 | — | 1H | 22 to 44 (33.0 Avg) | 4 | 60 |
@@ -494,6 +624,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Executioner Sword | `9gd` | `items_weapon_sword_great_sword` | 扩展 | 26 to 42 | 34.0 Avg | 58 | 25 | 170 | 110 | 6 | 0 | 100/0 | 10 | 1H | 51 to 84 (67.5 Avg) | 4 | 65 |
 | Gladiator Blade | `0ss` | `items_weapon_sword_short_sword` | 精英 | 39 to 65 | 52.0 Avg | 55 | 42 | 150 | 88 | 3 | 0 | 100/0 | -10 | 1H | — | 2 | 60 |
 | Desert Sword | `0sm` | `items_weapon_sword_scimitar` | 精英 | 37 to 56 | 46.5 Avg | 59 | 45 | 138 | 95 | 3 | 0 | 100/0 | -20 | 1H | — | 2 | 60 |
+
+#### Sword（65 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 双手 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rapier | `0sb` | `items_weapon_sword_saber` | 精英 | 40 to 59 | 49.5 Avg | 60 | 47 | 109 | 122 | 3 | 0 | 100/0 | -10 | 1H | — | 2 | 60 |
 | Okrist | `0fc` | `items_weapon_sword_falchion` | 精英 | 38 to 74 | 56.0 Avg | 63 | 51 | 142 | 105 | 3 | 0 | 100/0 | 10 | 1H | — | 2 | 60 |
 | Jeweled Edge | `0cr` | `items_weapon_sword_crystal_sword` | 精英 | 36 to 54 | 45.0 Avg | 65 | 54 | 136 | 136 | 6 | 0 | 100/0 | -30 | 1H | — | 2 | 15 |
@@ -504,6 +639,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Titan's Dagger | `0cm` | `items_weapon_sword_claymore` | 精英 | 31 to 69 | 50.0 Avg | 67 | 49 | 171 | 104 | 4 | 0 | 100/75 | -5 | 1H | 78 to 169 (123.5 Avg) | 4 | 65 |
 | Lithe Blade | `0gs` | `items_weapon_sword_giant_sword` | 精英 | 25 to 63 | 44.0 Avg | 71 | 53 | 185 | 87 | 4 | 0 | 100/75 | -30 | 1H | 61 to 154 (107.5 Avg) | 4 | 65 |
 | Dark Sword | `0b0` | `items_weapon_sword_bastard_sword` | 精英 | 37 to 62 | 49.5 Avg | 74 | 57 | 163 | 103 | 4 | 0 | 100/75 | -10 | 1H | 91 to 154 (122.5 Avg) | 4 | 60 |
+
+#### Sword（65 件）（表5）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 双手 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hellfire Sword | `0fb` | `items_weapon_sword_flamberge` | 精英 | 38 to 74 | 56.0 Avg | 79 | 60 | 182 | 95 | 5 | 0 | 100/0 | 10 | 1H | 91 to 178 (134.5 Avg) | 4 | 65 |
 | Death Blade | `0gd` | `items_weapon_sword_great_sword` | 精英 | 40 to 69 | 54.5 Avg | 83 | 63 | 189 | 110 | 6 | 0 | 100/0 | 5 | 1H | 95 to 163 (129.0 Avg) | 4 | 65 |
 | Falcata | `7ss` | `items_weapon_sword_short_sword` | 精英 | 39 to 65 | 52.0 Avg | 55 | 42 | 150 | 88 | 2 | 0 | 100/75 | -10 | 1H | — | 2 | 60 |
@@ -514,6 +654,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Conquest Sword | `7bs` | `items_weapon_sword_broad_sword` | 精英 | 42 to 65 | 53.5 Avg | 67 | 58 | 142 | 112 | 4 | 0 | 100/0 | — | 1H | — | 2 | 60 |
 | Cryptic Sword | `7ls` | `items_weapon_sword_long_sword` | 精英 | 27 to 75 | 51.0 Avg | 73 | 61 | 144 | 109 | 4 | 0 | 100/0 | -10 | 1H | — | 2 | 60 |
 | Mythical Sword | `7wd` | `items_weapon_sword_war_sword` | 精英 | 38 to 70 | 54.0 Avg | 77 | 66 | 147 | 124 | 3 | 0 | 100/0 | 10 | 1H | — | 2 | 60 |
+
+#### Sword（65 件）（表6）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 双手 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Legend Sword | `72h` | `items_weapon_sword_two_handed_sword` | 精英 | 28 to 65 | 46.5 Avg | 60 | 44 | 175 | 100 | 3 | 0 | 100/0 | -15 | 1H | 71 to 159 (115.0 Avg) | 4 | 60 |
 | Highland Blade | `7cm` | `items_weapon_sword_claymore` | 精英 | 31 to 69 | 50.0 Avg | 67 | 49 | 171 | 104 | 4 | 0 | 100/0 | -5 | 1H | 78 to 169 (123.5 Avg) | 4 | 65 |
 | Balrog Blade | `7gs` | `items_weapon_sword_giant_sword` | 精英 | 25 to 63 | 44.0 Avg | 71 | 53 | 185 | 87 | 4 | 0 | 100/0 | -30 | 1H | 61 to 154 (107.5 Avg) | 4 | 65 |
@@ -524,6 +669,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Titan's Dagger | `q3b` | `items_weapon_sword_long_sword` | 精英 | 31 to 69 | 50.0 Avg | 67 | 49 | 171 | 104 | 4 | 0 | 100/0 | -5 | 1H | 78 to 169 (123.5 Avg) | 4 | 65 |
 | Lithe Blade | `q3c` | `items_weapon_sword_long_sword` | 精英 | 25 to 63 | 44.0 Avg | 71 | 53 | 185 | 87 | 4 | 0 | 100/0 | -30 | 1H | 61 to 154 (107.5 Avg) | 4 | 65 |
 | Dark Sword | `q3d` | `items_weapon_sword_long_sword` | 精英 | 37 to 62 | 49.5 Avg | 74 | 57 | 163 | 103 | 4 | 0 | 100/0 | -10 | 1H | 91 to 154 (122.5 Avg) | 4 | 60 |
+
+#### Sword（65 件）（表7）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 双手 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mythical Rapier | `m16` | `items_weapon_sword_saber` | 神话 | 44 to 65 | 54.5 Avg | 96 | 50 | 109 | 122 | 3 | 0 | 75/75 | -10 | 1H | — | 2 | 60 |
 | Mythical Jeweled Edge | `m46` | `items_weapon_sword_crystal_sword` | 神话 | 40 to 59 | 49.5 Avg | 96 | 57 | 136 | 136 | 6 | 0 | 100/0 | -30 | 1H | — | 3 | 15 |
 | Mythical Hellfire Sword | `m22` | `items_weapon_sword_flamberge` | 神话 | 42 to 81 | 61.5 Avg | 96 | 63 | 182 | 95 | 6 | 0 | 100/0 | 10 | 1H | 100 to 196 (148.0 Avg) | 4 | 65 |
@@ -546,6 +696,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Battle Axe | `btx` | `items_weapon_axe_battle_axe` | 普通 | 12 to 32 | 22.0 Avg | 17 | 0 | 54 | — | 5 | 0 | 110/0 | 10 | 2H | 4 | 60 |
 | Great Axe | `gax` | `items_weapon_axe_great_axe` | 普通 | 9 to 30 | 19.5 Avg | 25 | 0 | 63 | 39 | 6 | 0 | 110/0 | -10 | 2H | 4 | 65 |
 | Giant Axe | `gix` | `items_weapon_axe_giant_axe` | 普通 | 22 to 45 | 33.5 Avg | 29 | 0 | 70 | — | 6 | 0 | 110/0 | 10 | 2H | 4 | 65 |
+
+#### Axe（42 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Hatchet | `9ha` | `items_weapon_axe_hand_axe` | 扩展 | 12 to 23 | 17.5 Avg | 30 | 21 | 25 | 25 | 2 | 0 | 100/0 | — | 1H | 2 | 60 |
 | Cleaver | `9ax` | `items_weapon_axe_axe` | 扩展 | 12 to 35 | 23.5 Avg | 33 | 22 | 68 | — | 4 | 0 | 100/0 | 5 | 1H | 2 | 60 |
 | Twin Axe | `92a` | `items_weapon_axe_double_axe` | 扩展 | 15 to 40 | 27.5 Avg | 38 | 25 | 85 | — | 5 | 0 | 100/0 | 10 | 1H | 2 | 60 |
@@ -556,6 +711,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Tabar | `9bt` | `items_weapon_axe_battle_axe` | 扩展 | 28 to 81 | 54.5 Avg | 42 | 25 | 101 | — | 5 | 0 | 110/0 | 10 | 2H | 4 | 60 |
 | Gothic Axe | `9ga` | `items_weapon_axe_great_axe` | 扩展 | 22 to 74 | 48.0 Avg | 50 | 25 | 115 | 79 | 6 | 0 | 110/0 | -10 | 2H | 4 | 65 |
 | Ancient Axe | `9gi` | `items_weapon_axe_giant_axe` | 扩展 | 47 to 89 | 68.0 Avg | 54 | 25 | 125 | — | 6 | 0 | 110/0 | 10 | 2H | 4 | 65 |
+
+#### Axe（42 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Barbarian Tomahawk | `0ha` | `items_weapon_axe_hand_axe` | 精英 | 42 to 62 | 52.0 Avg | 57 | 42 | 125 | 67 | 2 | 0 | 100/0 | 0 | 1H | 2 | 60 |
 | Precision Cleaver | `0ax` | `items_weapon_axe_axe` | 精英 | 40 to 68 | 54.0 Avg | 59 | 45 | 115 | 83 | 4 | 0 | 100/0 | 5 | 1H | 2 | 60 |
 | Duo Axe | `82a` | `items_weapon_axe_double_axe` | 精英 | 43 to 69 | 56.0 Avg | 63 | 52 | 145 | 45 | 5 | 0 | 100/0 | 10 | 1H | 2 | 60 |
@@ -566,6 +726,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Split Axe | `0bt` | `items_weapon_axe_battle_axe` | 精英 | 91 to 174 | 132.5 Avg | 67 | 54 | 189 | 33 | 5 | 0 | 110/75 | 10 | 2H | 4 | 60 |
 | Guillotine Axe | `0ga` | `items_weapon_axe_great_axe` | 精英 | 89 to 156 | 122.5 Avg | 75 | 61 | 167 | 59 | 6 | 0 | 110/75 | -10 | 2H | 4 | 65 |
 | Slayer Axe | `0gi` | `items_weapon_axe_giant_axe` | 精英 | 103 to 166 | 134.5 Avg | 79 | 66 | 164 | 55 | 6 | 0 | 110/75 | 10 | 2H | 4 | 65 |
+
+#### Axe（42 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Tomahawk | `7ha` | `items_weapon_axe_hand_axe` | 精英 | 42 to 62 | 52.0 Avg | 57 | 42 | 125 | 67 | 2 | 0 | 100/0 | -10 | 1H | 2 | 60 |
 | Small Crescent | `7ax` | `items_weapon_axe_axe` | 精英 | 40 to 68 | 54.0 Avg | 59 | 45 | 115 | 83 | 4 | 0 | 100/0 | 5 | 1H | 2 | 60 |
 | Ettin Axe | `72a` | `items_weapon_axe_double_axe` | 精英 | 43 to 69 | 56.0 Avg | 63 | 52 | 145 | 45 | 6 | 0 | 100/0 | 10 | 1H | 2 | 60 |
@@ -576,6 +741,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Decapitator | `7bt` | `items_weapon_axe_battle_axe` | 精英 | 91 to 174 | 132.5 Avg | 67 | 54 | 189 | 33 | 5 | 0 | 110/0 | 10 | 2H | 4 | 60 |
 | Champion Axe | `7ga` | `items_weapon_axe_great_axe` | 精英 | 89 to 156 | 122.5 Avg | 75 | 61 | 167 | 59 | 6 | 0 | 110/0 | -10 | 2H | 4 | 65 |
 | Glorious Axe | `7gi` | `items_weapon_axe_giant_axe` | 精英 | 103 to 166 | 134.5 Avg | 79 | 66 | 164 | 55 | 6 | 0 | 110/75 | 10 | 2H | 4 | 65 |
+
+#### Axe（42 件）（表5）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mythical Razor Axe | `m21` | `items_weapon_axe_military_pick` | 神话 | 45 to 66 | 55.5 Avg | 96 | 62 | 133 | 54 | 6 | 0 | 100/0 | -10 | 1H | 2 | 60 |
 | Mythical Slayer Axe | `m40` | `items_weapon_axe_giant_axe` | 神话 | 113 to 183 | 148.0 Avg | 96 | 69 | 164 | 55 | 6 | 0 | 110/75 | 10 | 2H | 5 | 65 |
 
@@ -595,6 +765,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Long War Bow | `lwb` | `items_weapon_bow_long_war_bow` | 普通 | 3 to 23 | 13.0 Avg | 29 | 0 | 50 | 65 | 6 | 0 | 0/75 | 10 | 2H |
 | Edge Bow | `8sb` | `items_weapon_bow_short_bow` | 扩展 | 8 to 21 | 14.5 Avg | 29 | 21 | 25 | 43 | 3 | 0 | 0/75 | 5 | 2H |
 | Razor Bow | `8hb` | `items_weapon_bow_hunters_bow` | 扩展 | 10 to 24 | 17.0 Avg | 31 | 22 | 25 | 62 | 4 | 0 | 0/75 | -10 | 2H |
+
+#### Bow（35 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Cedar Bow | `8lb` | `items_weapon_bow_long_bow` | 扩展 | 12 to 31 | 21.5 Avg | 34 | 23 | 53 | 49 | 5 | 0 | 0/75 | — | 2H |
 | Double Bow | `8cb` | `items_weapon_bow_composite_bow` | 扩展 | 13 to 28 | 20.5 Avg | 37 | 25 | 58 | 73 | 4 | 0 | 0/75 | -10 | 2H |
 | Short Siege Bow | `8s8` | `items_weapon_bow_short_battle_bow` | 扩展 | 15 to 32 | 23.5 Avg | 43 | 25 | 65 | 80 | 5 | 0 | 0/75 | — | 2H |
@@ -605,6 +780,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Sharp Bow | `1hb` | `items_weapon_bow_hunters_bow` | 精英 | 38 to 57 | 47.5 Avg | 57 | 43 | 76 | 119 | 4 | 0 | 0/75 | -10 | 2H |
 | Shade Bow | `1lb` | `items_weapon_bow_long_bow` | 精英 | 33 to 67 | 50.0 Avg | 60 | 47 | 52 | 188 | 5 | 0 | 0/75 | — | 2H |
 | Dark Bow | `1cb` | `items_weapon_bow_composite_bow` | 精英 | 32 to 65 | 48.5 Avg | 62 | 51 | 121 | 107 | 4 | 0 | 0/75 | -10 | 2H |
+
+#### Bow（35 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Rogue Bow | `1s8` | `items_weapon_bow_short_battle_bow` | 精英 | 41 to 60 | 50.5 Avg | 68 | 54 | 89 | 132 | 5 | 0 | 0/75 | — | 2H |
 | Marksman Bow | `1l8` | `items_weapon_bow_long_battle_bow` | 精英 | 35 to 71 | 53.0 Avg | 73 | 57 | 97 | 121 | 6 | 0 | 0/75 | 10 | 2H |
 | Arcane Bow | `1sw` | `items_weapon_bow_short_war_bow` | 精英 | 34 to 69 | 51.5 Avg | 77 | 60 | 72 | 146 | 5 | 0 | 0/75 | — | 2H |
@@ -615,6 +795,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Great Bow | `6cb` | `items_weapon_bow_composite_bow` | 精英 | 32 to 65 | 48.5 Avg | 62 | 51 | 121 | 107 | 4 | 0 | 0/75 | -10 | 2H |
 | Diamond Bow | `6s7` | `items_weapon_bow_short_battle_bow` | 精英 | 41 to 60 | 50.5 Avg | 68 | 54 | 89 | 132 | 5 | 0 | 0/75 | -10 | 2H |
 | Crusader Bow | `6l7` | `items_weapon_bow_long_battle_bow` | 精英 | 35 to 71 | 53.0 Avg | 73 | 57 | 97 | 121 | 6 | 0 | 0/75 | 10 | 2H |
+
+#### Bow（35 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ward Bow | `6sw` | `items_weapon_bow_short_war_bow` | 精英 | 34 to 69 | 51.5 Avg | 77 | 60 | 72 | 146 | 5 | 0 | 0/75 | 10 | 2H |
 | Hydra Bow | `6lw` | `items_weapon_bow_long_war_bow` | 精英 | 29 to 79 | 54.0 Avg | 79 | 63 | 134 | 167 | 6 | 0 | 0/75 | 10 | 2H |
 | Mythical Shade Bow | `m24` | `items_weapon_bow_long_bow` | 神话 | 36 to 74 | 55.0 Avg | 96 | 50 | 52 | 188 | 6 | 0 | 0/75 | — | 2H |
@@ -637,6 +822,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Short Staff | `p55` | `items_weapon_staff_short_staff` | 普通 | 1 to 9 | 5.0 Avg | 1 | 0 | — | — | 2 | 1 | 100/0 | -10 | 2H | 5 | 60 | Sorceress |
 | Long Staff | `p56` | `items_weapon_staff_long_staff` | 普通 | 2 to 10 | 6.0 Avg | 8 | 0 | — | — | 3 | 1 | 100/0 | — | 2H | 5 | 60 | Sorceress |
 | Gnarled Staff | `p57` | `items_weapon_staff_gnarled_staff` | 普通 | 4 to 12 | 8.0 Avg | 12 | 0 | — | — | 4 | 1 | 100/0 | 10 | 2H | 5 | 60 | Sorceress |
+
+#### Staff（31 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Battle Staff | `p58` | `items_weapon_staff_battle_staff` | 普通 | 6 to 13 | 9.5 Avg | 17 | 0 | — | — | 4 | 1 | 100/0 | -10 | 2H | 5 | 60 | Sorceress |
 | War Staff | `p59` | `items_weapon_staff_war_staff` | 普通 | 12 to 28 | 20.0 Avg | 24 | 0 | — | — | 6 | 1 | 100/0 | — | 2H | 5 | 65 | Sorceress |
 | Jo Staff | `8ss` | `items_weapon_staff_short_staff` | 扩展 | 10 to 25 | 17.5 Avg | 29 | 21 | 25 | — | 2 | 1 | 100/0 | -10 | 2H | 3 | 60 | Sorceress |
@@ -647,6 +837,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Elder Cane | `1ss` | `items_weapon_staff_short_staff` | 精英 | 97 to 142 | 119.5 Avg | 57 | 43 | 25 | 15 | 2 | 1 | 100/0 | -10 | 2H | 3 | 60 | Sorceress |
 | Mystic Staff | `1ls` | `items_weapon_staff_long_staff` | 精英 | 99 to 151 | 125.0 Avg | 62 | 49 | 63 | 35 | 3 | 1 | 100/0 | — | 2H | 4 | 60 | Sorceress |
 | Petrified Staff | `1cs` | `items_weapon_staff_gnarled_staff` | 精英 | 102 to 165 | 133.5 Avg | 64 | 55 | 44 | 37 | 4 | 1 | 100/0 | 10 | 2H | 4 | 60 | Sorceress |
+
+#### Staff（31 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mage Staff | `1bs` | `items_weapon_staff_battle_staff` | 精英 | 92 to 155 | 123.5 Avg | 67 | 62 | 52 | 27 | 4 | 1 | 100/0 | -10 | 2H | 4 | 60 | Sorceress |
 | Arcane Staff | `1ws` | `items_weapon_staff_war_staff` | 精英 | 96 to 160 | 128.0 Avg | 74 | 66 | 34 | 15 | 6 | 1 | 100/0 | — | 2H | 4 | 60 | Sorceress |
 | Walking Stick | `6ss` | `items_weapon_staff_short_staff` | 精英 | 97 to 142 | 119.5 Avg | 57 | 43 | 25 | 15 | 2 | 1 | 100/0 | -10 | 2H | 3 | 60 | Sorceress |
@@ -657,6 +852,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Mythical Mystic Staff | `m50` | `items_weapon_staff_long_staff` | 神话 | 110 to 166 | 138.0 Avg | 96 | 52 | 63 | 35 | 4 | 1 | 100/0 | — | 2H | 5 | 60 | Sorceress |
 | Mythical Petrified Staff | `m29` | `items_weapon_staff_gnarled_staff` | 神话 | 112 to 181 | 146.5 Avg | 96 | 58 | 48 | 41 | 4 | 1 | 100/0 | 10 | 2H | 4 | 60 | Sorceress |
 | Mythical Mage Staff | `m36` | `items_weapon_staff_battle_staff` | 神话 | 101 to 171 | 136.0 Avg | 96 | 65 | 52 | 27 | 4 | 1 | 100/0 | -10 | 2H | 4 | 60 | Sorceress |
+
+#### Staff（31 件）（表4）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mythical Arcane Staff | `m11` | `items_weapon_staff_war_staff` | 神话 | 105 to 176 | 140.5 Avg | 96 | 69 | 34 | 15 | 6 | 0 | 100/0 | — | 2H | 7 | 60 | Sorceress |
 
 > **自动词缀（Automod）**：见各件明细，共 3 种不同配置。
@@ -675,6 +875,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Voulge | `p50` | `items_weapon_polearm_voulge` | 普通 | 6 to 21 | 13.5 Avg | 11 | 0 | 50 | — | 4 | 0 | 100/0 | — | 2H | 5 | 65 |
 | Lochaber Axe | `9b7` | `items_weapon_polearm_bardiche` | 扩展 | 10 to 62 | 36.0 Avg | 32 | 21 | 80 | — | 4 | 0 | 100/0 | 10 | 2H | 5 | 65 |
 | Bill | `9vo` | `items_weapon_polearm_voulge` | 扩展 | 18 to 57 | 37.5 Avg | 37 | 25 | 95 | — | 5 | 0 | 100/0 | 10 | 2H | 5 | 65 |
+
+#### Polearm（29 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Battle Scythe | `9s8` | `items_weapon_polearm_scythe` | 扩展 | 22 to 49 | 35.5 Avg | 40 | 25 | 65 | 65 | 6 | 0 | 100/0 | -10 | 2H | 5 | 80 |
 | Partizan | `9pa` | `items_weapon_polearm_poleaxe` | 扩展 | 38 to 79 | 58.5 Avg | 46 | 23 | 113 | 67 | 6 | 0 | 100/0 | 10 | 2H | 5 | 80 |
 | Bec-de-Corbin | `9h9` | `items_weapon_polearm_halberd` | 扩展 | 17 to 89 | 53.0 Avg | 53 | 25 | 133 | 91 | 6 | 0 | 100/0 | — | 2H | 5 | 70 |
@@ -685,6 +890,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Pole Gauche | `0vo` | `items_weapon_polearm_voulge` | 精英 | 67 to 197 | 132.0 Avg | 63 | 48 | 177 | 55 | 6 | 0 | 100/0 | 10 | 2H | 5 | 65 |
 | Shadow Scythe | `0s8` | `items_weapon_polearm_scythe` | 精英 | 66 to 177 | 121.5 Avg | 65 | 53 | 82 | 82 | 6 | 0 | 100/0 | -10 | 2H | 5 | 80 |
 | Royal Partizan | `0pa` | `items_weapon_polearm_poleaxe` | 精英 | 78 to 190 | 134.0 Avg | 71 | 59 | 165 | 103 | 6 | 0 | 100/0 | 10 | 2H | 5 | 80 |
+
+#### Polearm（29 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Guardian | `0h0` | `items_weapon_polearm_halberd` | 精英 | 86 to 170 | 128.0 Avg | 78 | 63 | 179 | 99 | 6 | 0 | 100/0 | — | 2H | 5 | 70 |
 | Death Reaper | `0wc` | `items_weapon_polearm_war_scythe` | 精英 | 86 to 161 | 123.5 Avg | 82 | 66 | 140 | 140 | 6 | 0 | 100/0 | -10 | 2H | 5 | 70 |
 | Ogre Axe | `7o7` | `items_weapon_polearm_bardiche` | 精英 | 60 to 180 | 120.0 Avg | 59 | 45 | 158 | 75 | 3 | 0 | 100/0 | 10 | 2H | 5 | 65 |
@@ -711,6 +921,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Repeating Crossbow | `p71` | `items_weapon_bow_repeating_crossbow` | 普通 | 7 to 14 | 10.5 Avg | 28 | 0 | 40 | 50 | 5 | 0 | 75/75 | -40 | 2H | 1.88s |
 | Arbalest | `8lx` | `items_weapon_bow_light_crossbow` | 扩展 | 21 to 38 | 29.5 Avg | 33 | 22 | 52 | 61 | 3 | 0 | 75/75 | -20 | 2H | 2.16s |
 | Siege Crossbow | `8mx` | `items_weapon_bow_crossbow` | 扩展 | 29 to 56 | 42.5 Avg | 41 | 25 | 80 | 70 | 4 | 0 | 75/75 | -10 | 2H | 2.28s |
+
+#### Crossbow（26 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 装填 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ballista | `8hx` | `items_weapon_bow_heavy_crossbow` | 扩展 | 45 to 73 | 59.0 Avg | 49 | 25 | 110 | 80 | 6 | 0 | 75/75 | 0 | 2H | 2.4s |
 | Chu-Ko-Nu | `8rx` | `items_weapon_bow_repeating_crossbow` | 扩展 | 24 to 48 | 36.0 Avg | 53 | 25 | 80 | 95 | 5 | 0 | 75/75 | -40 | 2H | 1.88s |
 | Arbalest | `q67` | `items_weapon_bow_light_crossbow` | 扩展 | 17 to 30 | 23.5 Avg | 33 | 22 | 52 | 61 | 3 | 0 | 75/75 | -20 | 2H | 2.16s |
@@ -721,6 +936,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Marksman Crossbow | `1mx` | `items_weapon_bow_crossbow` | 精英 | 74 to 124 | 99.0 Avg | 67 | 50 | 117 | 105 | 4 | 0 | 75/75 | -10 | 2H | 2.28s |
 | Odysseus Crossbow | `1hx` | `items_weapon_bow_heavy_crossbow` | 精英 | 76 to 131 | 103.5 Avg | 74 | 56 | 163 | 77 | 6 | 0 | 75/75 | 0 | 2H | 2.4s |
 | Assassin Crossbow | `1rx` | `items_weapon_bow_repeating_crossbow` | 精英 | 63 to 110 | 86.5 Avg | 78 | 63 | 141 | 98 | 5 | 0 | 75/75 | -40 | 2H | 1.88s |
+
+#### Crossbow（26 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 装填 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Pellet Bow | `6lx` | `items_weapon_bow_light_crossbow` | 精英 | 60 to 90 | 75.0 Avg | 60 | 42 | 83 | 155 | 3 | 0 | 75/75 | -20 | 2H | 2.16s |
 | Gorgon Crossbow | `6mx` | `items_weapon_bow_crossbow` | 精英 | 59 to 99 | 79.0 Avg | 67 | 50 | 117 | 105 | 4 | 0 | 75/75 | -10 | 2H | 2.28s |
 | Colossus Crossbow | `6hx` | `items_weapon_bow_heavy_crossbow` | 精英 | 61 to 105 | 83.0 Avg | 74 | 56 | 163 | 77 | 6 | 0 | 75/75 | 0 | 2H | 2.4s |
@@ -744,6 +964,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Simbilan | `9s9` | `items_weapon_javelin_short_spear` | 扩展 | 24 to 46 | 35.0 Avg | 40 | 25 | 80 | 80 | 3 | 0 | 75/75 | 10 | 1H | 2 | 60 | 24 to 46 (35.0 Avg) |
 | Spiculum | `9gl` | `items_weapon_javelin_glaive` | 扩展 | 28 to 56 | 42.0 Avg | 48 | 25 | 98 | 73 | 3 | 0 | 75/75 | 20 | 1H | 2 | 60 | 28 to 56 (42.0 Avg) |
 | Harpoon | `9ts` | `items_weapon_javelin_throwing_spear` | 扩展 | 14 to 50 | 32.0 Avg | 54 | 25 | 25 | 118 | 3 | 0 | 75/75 | -10 | 1H | 2 | 60 | 14 to 50 (32.0 Avg) |
+
+#### Javelin（23 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 弹药 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Ancient Shards | `0ja` | `items_weapon_javelin_javelin` | 精英 | 29 to 57 | 43.0 Avg | 59 | 42 | 98 | 123 | 3 | 0 | 75/75 | -10 | 1H | 2 | 60 | 29 to 57 (43.0 Avg) |
 | Dire Pilum | `0pi` | `items_weapon_javelin_pilum` | 精英 | 27 to 67 | 47.0 Avg | 62 | 46 | 118 | 112 | 3 | 0 | 75/75 | — | 1H | 2 | 60 | 27 to 67 (47.0 Avg) |
 | Lissom Spear | `0s9` | `items_weapon_javelin_short_spear` | 精英 | 36 to 64 | 50.0 Avg | 65 | 53 | 127 | 95 | 3 | 0 | 75/75 | 10 | 1H | 2 | 60 | 36 to 64 (50.0 Avg) |
@@ -754,6 +979,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Balrog Spear | `7s7` | `items_weapon_javelin_short_spear` | 精英 | 36 to 64 | 50.0 Avg | 65 | 53 | 127 | 95 | 3 | 0 | 75/75 | 10 | 1H | 2 | 60 | 36 to 64 (50.0 Avg) |
 | Ghost Glaive | `7gl` | `items_weapon_javelin_glaive` | 精英 | 36 to 72 | 54.0 Avg | 73 | 59 | 89 | 137 | 4 | 0 | 75/75 | 20 | 1H | 2 | 60 | 36 to 72 (54.0 Avg) |
 | Winged Harpoon | `7ts` | `items_weapon_javelin_throwing_spear` | 精英 | 23 to 67 | 45.0 Avg | 79 | 65 | 76 | 145 | 4 | 0 | 75/75 | -10 | 1H | 2 | 60 | 23 to 67 (45.0 Avg) |
+
+#### Javelin（23 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 弹药 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mythical Ancient Shards | `m33` | `items_weapon_javelin_javelin` | 神话 | 32 to 63 | 47.5 Avg | 96 | 45 | 98 | 123 | 3 | 0 | 75/75 | -10 | 1H | 2 | 60 | 32 to 63 (47.5 Avg) |
 | Mythical Whale Hunter | `m28` | `items_weapon_javelin_throwing_spear` | 神话 | 25 to 74 | 49.5 Avg | 96 | 68 | 76 | 145 | 4 | 0 | 75/75 | -10 | 1H | 2 | 60 | 25 to 74 (49.5 Avg) |
 | Mythical Whale Hunter | `m32` | `items_weapon_javelin_throwing_spear` | 神话 | 25 to 74 | 49.5 Avg | 96 | 68 | 76 | 145 | 4 | 0 | 75/75 | -10 | 1H | 2 | 60 | 25 to 74 (49.5 Avg) |
@@ -774,6 +1004,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | War Fork | `9br` | `items_weapon_spear_brandistock` | 扩展 | 20 to 44 | 32.0 Avg | 41 | 25 | 80 | 95 | 6 | 0 | 100/0 | -20 | 2H | 5 | 60 |
 | Yari | `9st` | `items_weapon_spear_spetum` | 扩展 | 33 to 63 | 48.0 Avg | 46 | 25 | 101 | — | 6 | 0 | 100/0 | — | 2H | 5 | 60 |
 | Lance | `9p9` | `items_weapon_spear_pike` | 扩展 | 31 to 118 | 74.5 Avg | 55 | 25 | 110 | 88 | 6 | 0 | 100/0 | 20 | 2H | 5 | 60 |
+
+#### Spear（21 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Guisarme | `0sr` | `items_weapon_spear_spear` | 精英 | 69 to 170 | 119.5 Avg | 58 | 43 | 135 | 100 | 5 | 0 | 100/0 | -10 | 2H | 5 | 60 |
 | Grapnel | `0tr` | `items_weapon_spear_trident` | 精英 | 64 to 186 | 125.0 Avg | 61 | 49 | 148 | 97 | 6 | 0 | 100/0 | — | 2H | 5 | 60 |
 | Dragon Spear | `0br` | `items_weapon_spear_brandistock` | 精英 | 73 to 155 | 114.0 Avg | 66 | 52 | 132 | 134 | 6 | 0 | 100/0 | -20 | 2H | 5 | 60 |
@@ -784,6 +1019,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Mancatcher | `7br` | `items_weapon_spear_brandistock` | 精英 | 73 to 155 | 114.0 Avg | 66 | 55 | 132 | 134 | 5 | 0 | 100/0 | -20 | 2H | 5 | 60 |
 | Ghost Spear | `7st` | `items_weapon_spear_spetum` | 精英 | 67 to 189 | 128.0 Avg | 71 | 60 | 145 | 114 | 6 | 0 | 100/0 | — | 2H | 5 | 60 |
 | War Pike | `7p7` | `items_weapon_spear_pike` | 精英 | 74 to 203 | 138.5 Avg | 80 | 66 | 165 | 106 | 6 | 0 | 100/0 | 20 | 2H | 5 | 60 |
+
+#### Spear（21 件）（表3）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mythical Impaler | `m48` | `items_weapon_spear_pike` | 神话 | 81 to 224 | 152.5 Avg | 96 | 69 | 165 | 106 | 6 | 0 | 100/0 | 20 | 2H | 6 | 60 |
 
 > **自动词缀（Automod）**：Tinkering Points: (25 to 35)
@@ -802,6 +1042,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Rondel | `9di` | `items_weapon_knife_dirk` | 扩展 | 12 to 28 | 20.0 Avg | 35 | 24 | 25 | 58 | 2 | 0 | 100/50 | 0 | 1H | 60 | Warlock |
 | Cinquedeas | `9kr` | `items_weapon_knife_kriss` | 扩展 | 17 to 33 | 25.0 Avg | 42 | 25 | 25 | 88 | 3 | 0 | 100/50 | -30 | 1H | 60 | Warlock |
 | Stiletto | `9bl` | `items_weapon_knife_blade` | 扩展 | 21 to 38 | 29.5 Avg | 48 | 25 | 47 | 97 | 2 | 0 | 100/50 | -10 | 1H | 60 | Warlock |
+
+#### Knife（19 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Carved Bone | `0dg` | `items_weapon_knife_dagger` | 精英 | 30 to 62 | 46.0 Avg | 57 | 43 | 38 | 75 | 2 | 0 | 100/50 | -20 | 1H | 60 | Warlock |
 | Mithral Knife | `0di` | `items_weapon_knife_dirk` | 精英 | 42 to 64 | 53.0 Avg | 61 | 52 | 55 | 98 | 2 | 0 | 100/50 | 0 | 1H | 70 | Warlock |
 | Fang Knife | `0kr` | `items_weapon_knife_kriss` | 精英 | 27 to 64 | 45.5 Avg | 67 | 62 | 42 | 86 | 3 | 0 | 100/50 | -30 | 1H | 60 | Warlock |
@@ -828,6 +1073,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Sparkling Ball | `ob9` | `items_weapon_orb_clasped_orb` | 扩展 | 15 to 34 | 24.5 Avg | 42 | 34 | 2 | 1 | 100/0 | -10 | 1H | — | 60 | Sorceress |
 | Swirling Crystal | `oba` | `items_weapon_orb_dragon_stone` | 扩展 | 20 to 44 | 32.0 Avg | 49 | 37 | 3 | 1 | 100/0 | 10 | 1H | 2 | 65 | Sorceress |
 | Cloudy Sphere | `ob8` | `items_weapon_orb_smoked_sphere` | 扩展 | 13 to 31 | 22.0 Avg | 38 | 30 | 2 | 1 | 100/0 | -10 | 1H | — | 60 | Sorceress |
+
+#### Orb（19 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Heavenly Stone | `obb` | `items_weapon_orb_eagle_orb` | 精英 | 39 to 59 | 49.0 Avg | 57 | 44 | 2 | 1 | 100/75 | -10 | 1H | — | 60 | Sorceress |
 | Eldritch Orb | `obc` | `items_weapon_orb_sacred_globe` | 精英 | 36 to 63 | 49.5 Avg | 62 | 50 | 2 | 1 | 100/75 | -10 | 1H | — | 60 | Sorceress |
 | Vortex Orb | `obe` | `items_weapon_orb_clasped_orb` | 精英 | 28 to 80 | 54.0 Avg | 67 | 63 | 2 | 1 | 100/75 | 10 | 1H | — | 60 | Sorceress |
@@ -854,6 +1104,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Consecrated Scepter | `9gp` | `items_weapon_scepter_great_scepter` | 扩展 | 20 to 42 | 31.0 Avg | 52 | 25 | 94 | 38 | 5 | 0 | 100/0 | -10 | 1H | 2 | 85 | Paladin |
 | Rune Scepter | `q15` | `items_weapon_scepter_scepter` | 扩展 | 15 to 26 | 20.5 Avg | 31 | 21 | 58 | — | 2 | 0 | 100/0 | — | 1H | 2 | 65 | Paladin |
 | Celestial Scepter | `5sc` | `items_weapon_scepter_scepter` | 精英 | 41 to 64 | 52.5 Avg | 56 | 46 | 108 | 65 | 3 | 0 | 100/0 | — | 1H | 2 | 65 | Paladin |
+
+#### Scepter（19 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Holy Scepter | `0qs` | `items_weapon_scepter_grand_scepter` | 精英 | 46 to 67 | 56.5 Avg | 65 | 57 | 125 | 69 | 3 | 0 | 100/0 | 10 | 1H | 2 | 75 | Paladin |
 | Blessed Scepter | `0ws` | `items_weapon_scepter_war_scepter` | 精英 | 41 to 61 | 51.0 Avg | 71 | 66 | 155 | 70 | 6 | 0 | 100/75 | -10 | 1H | 2 | 85 | Paladin |
 | Seraphic Scepter | `0gp` | `items_weapon_scepter_great_scepter` | 精英 | 38 to 58 | 48.0 Avg | 77 | 52 | 140 | 56 | 5 | 0 | 100/0 | -10 | 1H | 2 | 85 | Paladin |
@@ -880,6 +1135,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Grave Wand | `9gw` | `items_weapon_wand_grim_wand` | 扩展 | 15 to 31 | 23.0 Avg | 51 | 25 | 25 | — | 3 | 1 | 100/0 | -10 | 1H | 60 | Necromancer |
 | Sacred Wand | `0wn` | `items_weapon_wand_wand` | 精英 | 39 to 65 | 52.0 Avg | 57 | 42 | 25 | 15 | 3 | 1 | 100/50 | -30 | 1H | 60 | Necromancer |
 | Sepulcher Wand | `0yw` | `items_weapon_wand_yew_wand` | 精英 | 43 to 68 | 55.5 Avg | 64 | 48 | 25 | 15 | 3 | 1 | 100/75 | 10 | 1H | 60 | Necromancer |
+
+#### Wand（18 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Callous Wand | `0bw` | `items_weapon_wand_bone_wand` | 精英 | 38 to 57 | 47.5 Avg | 68 | 56 | 25 | 15 | 3 | 1 | 100/75 | -20 | 1H | 60 | Necromancer |
 | Demonic Wand | `0gw` | `items_weapon_wand_grim_wand` | 精英 | 40 to 62 | 51.0 Avg | 76 | 64 | 25 | 15 | 3 | 1 | 100/75 | -10 | 1H | 60 | Necromancer |
 | Polished Wand | `7wn` | `items_weapon_wand_wand` | 精英 | 39 to 65 | 52.0 Avg | 57 | 42 | 25 | 15 | 3 | 1 | 100/0 | -10 | 1H | 60 | Necromancer |
@@ -905,6 +1165,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Martel de Fer | `9gm` | `items_weapon_hammer_great_maul` | 扩展 | 65 to 103 | 84.0 Avg | 57 | 25 | 169 | — | 6 | 0 | 120/0 | 20 | 2H | 4 | 75 |
 | Military Hammer | `0wh` | `items_weapon_hammer_war_hammer` | 精英 | 49 to 71 | 60.0 Avg | 78 | 61 | 189 | 15 | 5 | 0 | 110/0 | 20 | 1H | 2 | 80 |
 | Ancient Maul | `0m0` | `items_weapon_hammer_maul` | 精英 | 105 to 160 | 132.5 Avg | 73 | 51 | 225 | 15 | 6 | 0 | 120/0 | 10 | 2H | 4 | 75 |
+
+#### Hammer（17 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Titan's Maul | `0gm` | `items_weapon_hammer_great_maul` | 精英 | 108 to 169 | 138.5 Avg | 82 | 65 | 253 | 15 | 6 | 0 | 120/0 | 20 | 2H | 4 | 75 |
 | Legendary Mallet | `7wh` | `items_weapon_hammer_war_hammer` | 精英 | 49 to 71 | 60.0 Avg | 78 | 61 | 189 | 15 | 5 | 0 | 110/0 | 20 | 1H | 2 | 80 |
 | Ogre Maul | `7m7` | `items_weapon_hammer_maul` | 精英 | 105 to 160 | 132.5 Avg | 73 | 51 | 225 | 15 | 6 | 0 | 120/0 | 10 | 2H | 4 | 75 |
@@ -929,6 +1194,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Battle Cestus | `7cs` | `items_weapon_h2h_hatchet_hands` | 精英 | 40 to 60 | 50.0 Avg | 65 | 54 | 110 | 110 | 3 | 0 | 75/75 | -10 | 1H | 2 | 87 | Assassin |
 | Feral Claws | `7lw` | `items_weapon_h2h_claws` | 精英 | 31 to 64 | 47.5 Avg | 68 | 58 | 113 | 113 | 3 | 0 | 75/75 | -20 | 1H | 2 | 67 | Assassin |
 | Runic Talons | `7tw` | `items_weapon_h2h_claws` | 精英 | 34 to 58 | 46.0 Avg | 71 | 60 | 115 | 115 | 3 | 0 | 75/75 | -30 | 1H | 2 | 84 | Assassin |
+
+#### Hand to Hand 2（14 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 | 杖模组 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Scissors Suwayyah | `7qr` | `items_weapon_h2h_scissors_katar` | 精英 | 40 to 62 | 51.0 Avg | 74 | 64 | 118 | 118 | 3 | 0 | 75/75 | -10 | 1H | 2 | 83 | Assassin |
 | Battle Cestus | `q75` | `items_weapon_h2h_hatchet_hands` | 精英 | 40 to 60 | 50.0 Avg | 65 | 54 | 110 | 110 | 2 | 0 | 75/75 | -10 | 1H | 2 | 87 | Assassin |
 | Mythical Runic Talons | `m58` | `items_weapon_h2h_claws` | 神话 | 37 to 64 | 50.5 Avg | 96 | 63 | 115 | 115 | 3 | 0 | 75/75 | -30 | 1H | 2 | 84 | Assassin |
@@ -950,6 +1220,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Serrated Star | `0mt` | `items_weapon_mace_morning_star` | 精英 | 44 to 68 | 56.0 Avg | 63 | 52 | 153 | 44 | 3 | 0 | 100/0 | 10 | 1H | 2 | 87 |
 | Dire Flail | `0fl` | `items_weapon_mace_flail` | 精英 | 25 to 74 | 49.5 Avg | 69 | 57 | 125 | 77 | 5 | 0 | 100/0 | -10 | 1H | 2 | 80 |
 | Reinforced Mace | `7ma` | `items_weapon_mace_mace` | 精英 | 43 to 63 | 53.0 Avg | 60 | 47 | 145 | 46 | 2 | 0 | 100/75 | -10 | 1H | 2 | 75 |
+
+#### Mace（13 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 | 范围 | 耐久 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Devil Star | `7mt` | `items_weapon_mace_morning_star` | 精英 | 44 to 68 | 56.0 Avg | 63 | 52 | 153 | 44 | 3 | 0 | 100/0 | 10 | 1H | 2 | 87 |
 | Scourge | `7fl` | `items_weapon_mace_flail` | 精英 | 25 to 74 | 49.5 Avg | 69 | 57 | 125 | 77 | 5 | 0 | 100/0 | -10 | 1H | 2 | 80 |
 | Mythical Dire Flail | `m43` | `items_weapon_mace_flail` | 神话 | 27 to 82 | 54.5 Avg | 96 | 60 | 125 | 77 | 6 | 0 | 100/0 | -10 | 1H | 3 | 80 |
@@ -970,6 +1245,11 @@ https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/images/<图�
 | Matriarchal Bow | `amb` | `items_weapon_bow_stag_bow` | 精英 | 34 to 62 | 48.0 Avg | 68 | 46 | 87 | 187 | 5 | 0 | 0/75 | -10 | 2H |
 | Grand Matron Bow | `amc` | `items_weapon_bow_reflex_bow` | 精英 | 27 to 80 | 53.5 Avg | 77 | 58 | 108 | 152 | 6 | 0 | 0/75 | 10 | 2H |
 | Mythical Matriarchal Bow | `m53` | `items_weapon_bow_stag_bow` | 神话 | 38 to 68 | 53.0 Avg | 96 | 49 | 87 | 187 | 6 | 0 | 0/75 | -10 | 2H |
+
+#### Amazon Bow（12 件）（表2）
+
+| 名称 | 代码 | 图片 | 阶级 | 伤害 | 均伤 | Qlvl | 需求等级 | 需求力量 | 需求敏捷 | 孔数 | 宝石类型 | 力/敏系数 | WSM | 手数 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Mythical Grand Matron Bow | `m54` | `items_weapon_bow_reflex_bow` | 神话 | 30 to 88 | 59.0 Avg | 96 | 61 | 108 | 152 | 6 | 0 | 0/75 | 10 | 2H |
 | Mythical Elven Bow | `m55` | `items_weapon_bow_pullspite` | 神话 | 29 to 86 | 57.5 Avg | 96 | 69 | 60 | 180 | 6 | 0 | 0/75 | — | 2H |
 

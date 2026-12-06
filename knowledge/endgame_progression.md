@@ -1,4 +1,4 @@
-# ESR 终局与进阶系统汇编
+# 终局与进阶系统汇编
 
 来源: 本机 `esr-wiki-overlay` 插件 `wiki-data.txt` 的 `vessel-of-souls` / `kill-ledger` / `endgame-maps` / `ascendancy` / `specializations` / `weapon-mastery` 六页
 数据基线: 本机 mod **3.3.04**
@@ -678,6 +678,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Brain<br>Jawbone<br>Quill | +1% Chance to Cast Level 60 Rain of Fire on Striking | -700 Souls |
 | 2x Heart<br>Jawbone<br>Scalp<br>Spleen | +1% Chance to Cast Level 60 Orb of Winter on Striking | -700 Souls |
 | 2x Heart<br>Jawbone<br>Tail<br>Quill | +1% Chance to Cast Level 60 Conflagrate on Striking | -700 Souls |
+
+#### Tier 1（表2）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Brain<br>Jawbone<br>Eye | +1% Chance to Cast Level 60 Monsoon on Striking | -700 Souls |
 | 2x Heart<br>Flag<br>Soul<br>Quill | +1% Chance to Cast Level 60 Permafrost on Striking | -700 Souls |
 | 2x Heart<br>Brain<br>Eye<br>Soul | +1% Chance to Cast Level 60 Cataclysm on Striking | -700 Souls |
@@ -688,6 +693,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Quill<br>Soul<br>Spleen | +1% Chance to Cast Level 60 Static Field on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Tail<br>Fang | +1% Chance to Cast Level 60 Time Stop on Striking | 350 Souls |
 | 2x Heart<br>Eye<br>Horn<br>Scalp | +2% Chance to Cast Level 60 Hell's Gate on Striking | 350 Souls |
+
+#### Tier 1（表3）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Eye<br>Scalp<br>Spleen | +2% Chance to Cast Level 60 Poison Nova on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Fang<br>Quill | +2% Chance to Cast Level 60 Bone Spear on Striking | 350 Souls |
 | 2x Heart<br>Jawbone<br>Quill<br>Spleen | +2% Chance to Cast Level 60 Bone Wave on Striking | 350 Souls |
@@ -698,6 +708,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Quill<br>Soul<br>Scalp | +2% Chance to Cast Level 60 Freezing Arrow on Striking | 350 Souls |
 | 2x Heart<br>Eye<br>Soul<br>Scalp | +2% Chance to Cast Level 60 Lightning Fury on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Eye<br>Spleen | +2% Chance to Cast Level 60 Fire Bolt on Striking | 350 Souls |
+
+#### Tier 1（表4）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Tail<br>Flag<br>Spleen | +2% Chance to Cast Level 60 Ice Bolt on Striking | 350 Souls |
 | 2x Heart<br>Horn<br>Tail<br>Scalp | +2% Chance to Cast Level 60 Fire Ball on Striking | 350 Souls |
 | 2x Heart<br>Jawbone<br>Flag<br>Soul | +2% Chance to Cast Level 60 Glacial Spike on Striking | 350 Souls |
@@ -708,6 +723,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Horn<br>Flag<br>Fang | +2% Chance to Cast Level 60 Call of the Ancients on Striking | 350 Souls |
 | 2x Heart<br>Horn<br>Tail<br>Flag | +2% Chance to Cast Level 60 Flameburst on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Flag | +2% Chance to Cast Level 60 Firestorm on Striking | 350 Souls |
+
+#### Tier 1（表5）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Horn<br>Tail<br>Spleen | +2% Chance to Cast Level 60 Twister on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Quill<br>Soul | +2% Chance to Cast Level 60 Shock Web on Striking | 350 Souls |
 | 2x Heart<br>Jawbone<br>Eye<br>Quill | +2% Chance to Cast Level 60 Raging Gale on Striking | 350 Souls |
@@ -718,6 +738,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Eye<br>Tail<br>Scalp | +2% Chance to Cast Level 60 Ice Fangs on Striking | 350 Souls |
 | 2x Heart<br>Flag<br>Fang<br>Scalp | +2% Chance to Cast Level 60 Cold Wave on Striking | 350 Souls |
 | 2x Heart<br>2x Jawbone<br>Scalp | +2% Chance to Cast Level 60 Scorch on Striking | 350 Souls |
+
+#### Tier 1（表6）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Flag<br>Spleen | +2% Chance to Cast Level 60 Zap on Striking | 350 Souls |
 | 2x Heart<br>Flag<br>Scalp<br>Spleen | +4% Chance to Cast Level 60 Conduit on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Eye<br>Scalp | +4% Chance to Cast Level 60 Whirlpool on Striking | 350 Souls |
@@ -728,6 +753,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Eye<br>Fang | +1% Chance to Cast Level 50 Decrepify on Striking | 350 Souls |
 | 2x Heart<br>Eye<br>Tail<br>Fang | +1% Chance to Cast Level 50 Lower Resist on Striking | 350 Souls |
 | 2x Heart<br>Eye<br>Horn<br>Quill | +1% Chance to Cast Level 50 Pierce Flesh & Bone on Striking | 350 Souls |
+
+#### Tier 1（表7）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Tail<br>Flag<br>Quill | +1% Chance to Cast Level 50 Inner Sight on Striking | 350 Souls |
 | 2x Heart<br>Brain<br>Fang<br>Scalp | +3% Chance to Cast Level 60 Fire Surge on Striking | 350 Souls |
 | 2x Heart<br>Eye<br>Horn<br>Soul | +3% Chance to Cast Level 60 Cold Surge on Striking | 350 Souls |
@@ -738,6 +768,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Brain<br>Tail<br>Eye | +1% Chance to Cast Level 60 Fists of Fire Discharge on Striking | -700 Souls |
 | 2x Heart<br>Eye<br>Quill<br>Spleen | +1% Chance to Cast Level 60 Claws of Thunder Discharge on Striking | -700 Souls |
 | 2x Heart<br>Horn<br>Quill<br>Scalp | +1% Chance to Cast Level 60 Blades of Ice Discharge on Striking | -700 Souls |
+
+#### Tier 1（表8）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Tail<br>Brain | +1% Chance to Cast Level 60 Wrath of the Ancients on Striking | -700 Souls |
 | 2x Heart<br>2x Tail<br>Jawbone | +1% Chance to Cast Level 60 War Cry on Striking | 350 Souls |
 | 2x Heart<br>2x Tail<br>Eye | +1% Chance to Cast Level 60 Abyss on Striking | -700 Souls |
@@ -748,6 +783,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Tail<br>Scalp | +1% Chance to Cast Level 60 Miasma Bolt on Striking | 350 Souls |
 | 2x Heart<br>2x Tail<br>Spleen | +1% Chance to Cast Level 60 Miasma Chains on Striking | 350 Souls |
 | 2x Heart<br>2x Tail<br>Soul | +2% Chance to Cast Level 60 Poison Arrow on Striking | 350 Souls |
+
+#### Tier 1（表9）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Spleen<br>Soul | +2% Chance to Cast Level 60 Lightning Arrow on Striking | 350 Souls |
 | 2x Heart<br>Eye<br>Flag<br>Quill | +6% Chance to Cast Level 15 Fire Enhanced Spike Nova when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Fang<br>Soul<br>Spleen | +6% Chance to Cast Level 15 Cold Enhanced Spike Nova when you Kill an Enemy | 350 Souls |
@@ -758,6 +798,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Tail<br>Quill<br>Scalp | +3% Chance to Cast Level 60 Storm Nexus when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Jawbone<br>Eye<br>Horn | +3% Chance to Cast Level 60 Rain of Fire when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Horn<br>Flag<br>Soul | +3% Chance to Cast Level 60 Orb of Winter when you Kill an Enemy | 350 Souls |
+
+#### Tier 1（表10）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Flag<br>Fang<br>Spleen | +3% Chance to Cast Level 60 Conflagrate when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Eye<br>Quill<br>Soul | +3% Chance to Cast Level 60 Monsoon when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Eye<br>Soul<br>Spleen | +3% Chance to Cast Level 60 Cataclysm when you Kill an Enemy | 350 Souls |
@@ -768,6 +813,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Tail<br>Fang<br>Quill | +6% Chance to Cast Level 60 Hell's Gate when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Tail<br>Scalp<br>Spleen | +6% Chance to Cast Level 60 Poison Nova when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Eye<br>Flag | +6% Chance to Cast Level 60 Bone Spear when you Kill an Enemy | 350 Souls |
+
+#### Tier 1（表11）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Brain<br>Jawbone<br>Scalp | +6% Chance to Cast Level 60 Bone Wave when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Eye<br>Horn | +6% Chance to Cast Level 60 Static Field when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Horn<br>Soul<br>Tail | +6% Chance to Cast Level 60 Firestorm when you Kill an Enemy | 350 Souls |
@@ -778,6 +828,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Eye<br>Soul | +8% Chance to Cast Level 60 Poison Surge when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>2x Horn<br>Tail | +8% Chance to Cast Level 60 Magic Surge when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Quill<br>Quill<br>Soul | +8% Chance to Cast Level 60 Wind Surge when you Kill an Enemy | 350 Souls |
+
+#### Tier 1（表12）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Spleen<br>Brain | +3% Chance to Cast Level 60 Wrath of the Ancients when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>2x Spleen<br>Jawbone | +6% Chance to Cast Level 60 War Cry when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>2x Spleen<br>Eye | +3% Chance to Cast Level 60 Abyss when you Kill an Enemy | 350 Souls |
@@ -788,6 +843,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Spleen<br>Scalp | +6% Chance to Cast Level 60 Miasma Bolt when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Tail<br>Flag<br>Soul | +6% Chance to Cast Level 60 Miasma Chains when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Jawbone<br>Tail | +3% Chance to Cast Level 60 Time Stop when you Kill an Enemy | 350 Souls |
+
+#### Tier 1（表13）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Brain<br>Soul<br>Spleen | +6% Chance to Cast Level 60 Fire Bolt when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Eye<br>Quill | +6% Chance to Cast Level 60 Raging Gale when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Jawbone<br>Eye<br>Scalp | +6% Chance to Cast Level 60 Scorch when you Kill an Enemy | 350 Souls |
@@ -798,6 +858,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Brain<br>Horn<br>Tail | +6% Chance to Cast Level 60 Fire Ball when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Jawbone<br>Horn<br>Tail | +6% Chance to Cast Level 60 Blaze when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Jawbone<br>Eye<br>Spleen | +6% Chance to Cast Level 60 Holy Bolt when you Kill an Enemy | 350 Souls |
+
+#### Tier 1（表14）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Jawbone<br>Flag<br>Fang | +6% Chance to Cast Level 60 Blessed Hammer when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Fang | +6% Chance to Cast Level 60 Call of the Ancients when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Spleen | +6% Chance to Cast Level 60 Twister when you Kill an Enemy | 350 Souls |
@@ -808,6 +873,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Flag<br>Scalp | +6% Chance to Cast Level 60 Conduit when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Scalp | +6% Chance to Cast Level 60 Whirlpool when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Eye<br>Flag<br>Fang | +6% Chance to Cast Level 60 Bone Spirit when you Kill an Enemy | 350 Souls |
+
+#### Tier 1（表15）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Horn<br>Tail<br>Quill | +6% Chance to Cast Level 60 Flameburst when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Eye<br>Horn<br>Spleen | +6% Chance to Cast Level 60 Nova when you Kill an Enemy | 350 Souls |
 | 2x Heart<br>Brain<br>Flag<br>Soul | +6% Chance to Cast Level 60 Shock Web when you Kill an Enemy | 350 Souls |
@@ -818,6 +888,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Fang<br>Scalp | +6% Chance to Cast Level 60 Poison Weapon on Melee Attack | 350 Souls |
 | 2x Heart<br>Jawbone<br>Tail<br>Spleen | +6% Chance to Cast Level 60 Zeal on Melee Attack | 350 Souls |
 | 2x Heart<br>Brain<br>Scalp<br>Spleen | +6% Chance to Cast Level 60 Vengeance on Melee Attack | 350 Souls |
+
+#### Tier 1（表16）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Brain<br>Eye<br>Fang | +6% Chance to Cast Level 60 Crucify on Melee Attack | 350 Souls |
 | 2x Heart<br>Fang<br>Soul<br>Scalp | +6% Chance to Cast Level 60 Overwhelm on Melee Attack | 350 Souls |
 | 2x Heart<br>Horn<br>Soul<br>Spleen | +6% Chance to Cast Level 60 Thunder Strike on Melee Attack | 350 Souls |
@@ -828,6 +903,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Tail<br>Quill<br>Spleen | +6% Chance to Cast Level 60 Dragon Blade on Melee Attack | 350 Souls |
 | 2x Heart<br>Flag<br>Quill<br>Spleen | +6% Chance to Cast Level 60 Psychic Hammer on Melee Attack | 350 Souls |
 | 2x Heart<br>Brain<br>Jawbone<br>Soul | +6% Chance to Cast Level 60 Dance of Death on Melee Attack | 350 Souls |
+
+#### Tier 1（表17）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Eye<br>Fang<br>Spleen | +6% Chance to Cast Level 60 Reap Souls on Melee Attack | 350 Souls |
 | 2x Heart<br>Horn<br>Fang<br>Spleen | +6% Chance to Cast Level 60 Freezing Claws on Melee Attack | 350 Souls |
 | 2x Heart<br>Eye<br>Tail<br>Spleen | +6% Chance to Cast Level 60 Charged Claws on Melee Attack | 350 Souls |
@@ -838,6 +918,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Quill<br>Quill<br>Spleen | +20% Chance to Cast Level 60 Magic Surge on Melee Attack | 350 Souls |
 | 2x Heart<br>2x Scalp<br>Soul | +20% Chance to Cast Level 60 Wind Surge on Melee Attack | 350 Souls |
 | 2x Soul<br>Fang<br>Scalp<br>Eye | +3% Chance to Cast Level 60 Storm Nexus on Casting a Skill | 350 Souls |
+
+#### Tier 1（表18）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Soul<br>Brain<br>Jawbone<br>Quill | +3% Chance to Cast Level 60 Rain of Fire on Casting a Skill | 350 Souls |
 | 2x Soul<br>Jawbone<br>Scalp<br>Brain | +3% Chance to Cast Level 60 Orb of Winter on Casting a Skill | 350 Souls |
 | 2x Soul<br>Jawbone<br>Tail<br>Quill | +3% Chance to Cast Level 60 Conflagrate on Casting a Skill | 350 Souls |
@@ -848,6 +933,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Soul<br>Brain<br>Horn<br>Quill | +3% Chance to Cast Level 60 Fist of the Heavens on Casting a Skill | 350 Souls |
 | 2x Soul<br>Eye<br>Scalp<br>Quill | +6% Chance to Cast Level 60 Poison Nova on Casting a Skill | 350 Souls |
 | 2x Soul<br>Brain<br>Fang<br>Quill | +6% Chance to Cast Level 60 Bone Spear on Casting a Skill | 350 Souls |
+
+#### Tier 1（表19）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Soul<br>Jawbone<br>Quill<br>Fang | +6% Chance to Cast Level 60 Bone Wave on Casting a Skill | 350 Souls |
 | 2x Soul<br>Quill<br>Spleen<br>Brain | +4% Chance to Cast Level 60 Static Field on Casting a Skill | 350 Souls |
 | 2x Soul<br>Brain<br>Eye<br>Flag | +6% Chance to Cast Level 60 Fire Bolt on Casting a Skill | 350 Souls |
@@ -858,6 +948,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Soul<br>Flag<br>Scalp<br>Jawbone | +10% Chance to Cast Level 60 Conduit on Casting a Skill | 350 Souls |
 | 2x Soul<br>Jawbone<br>Flag<br>Spleen | +6% Chance to Cast Level 60 Glacial Spike on Casting a Skill | 350 Souls |
 | 2x Soul<br>Eye<br>Tail<br>Flag | +6% Chance to Cast Level 60 Blizzard on Casting a Skill | 350 Souls |
+
+#### Tier 1（表20）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Soul<br>Jawbone<br>Eye<br>Fang | +6% Chance to Cast Level 60 Bone Spirit on Casting a Skill | 350 Souls |
 | 2x Soul<br>Jawbone<br>Eye<br>Spleen | +6% Chance to Cast Level 60 Holy Bolt on Casting a Skill | 350 Souls |
 | 2x Soul<br>Jawbone<br>Flag<br>Eye | +6% Chance to Cast Level 60 Blessed Hammer on Casting a Skill | 350 Souls |
@@ -868,6 +963,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Soul<br>Brain<br>Horn<br>Flag | +6% Chance to Cast Level 60 Firestorm on Casting a Skill | 350 Souls |
 | 2x Soul<br>Horn<br>Tail<br>Brain | +6% Chance to Cast Level 60 Twister on Casting a Skill | 350 Souls |
 | 2x Soul<br>Brain<br>Quill<br>Scalp | +6% Chance to Cast Level 60 Shock Web on Casting a Skill | 350 Souls |
+
+#### Tier 1（表21）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Soul<br>Brain<br>Tail<br>Fang | +4% Chance to Cast Level 60 Time Stop on Casting a Skill | 350 Souls |
 | 2x Soul<br>Jawbone<br>Eye<br>Quill | +6% Chance to Cast Level 60 Raging Gale on Casting a Skill | 350 Souls |
 | 2x Soul<br>Horn<br>Scalp<br>Spleen | +6% Chance to Cast Level 60 Nova on Casting a Skill | 350 Souls |
@@ -878,6 +978,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Soul<br>Flag<br>Fang<br>Scalp | +6% Chance to Cast Level 60 Cold Wave on Casting a Skill | 350 Souls |
 | 2x Soul<br>Eye<br>Horn<br>Spleen | +6% Chance to Cast Level 60 Scorch on Casting a Skill | 350 Souls |
 | 2x Soul<br>Flag<br>Spleen<br>Horn | +6% Chance to Cast Level 60 Zap on Casting a Skill | 350 Souls |
+
+#### Tier 1（表22）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Soul<br>2x Tail<br>Brain | +3% Chance to Cast Level 60 Wrath of the Ancients on Casting a Skill | 350 Souls |
 | 2x Soul<br>2x Tail<br>Jawbone | +6% Chance to Cast Level 60 War Cry on Casting a Skill | 350 Souls |
 | 2x Soul<br>2x Tail<br>Eye | +3% Chance to Cast Level 60 Abyss on Casting a Skill | 350 Souls |
@@ -902,6 +1007,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Eye<br>Flag<br>Spleen | +(80 to 100) to Energy | 42 Souls |
 | 2x Heart<br>Eye<br>Tail<br>Quill | Fire Resist +(75 to 90)% | 42 Souls |
 | 2x Heart<br>Eye<br>Horn<br>Tail | Cold Resist +(75 to 90)% | 42 Souls |
+
+#### Tier 2（表2）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Eye<br>Fang<br>Quill | Lightning Resist +(75 to 90)% | 42 Souls |
 | 2x Heart<br>Brain<br>Jawbone<br>Fang | Poison Resist +(75 to 90)% | 42 Souls |
 | 2x Heart<br>Jawbone<br>Tail<br>Soul | Magic Resist +(10 to 15)% | 42 Souls |
@@ -912,6 +1022,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Flag<br>Fang | +(3 to 4)% to Maximum Poison Resist | 42 Souls |
 | 2x Heart<br>Tail<br>Fang<br>Spleen | +(3 to 4)% to Maximum Magic Resist | 42 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Soul | Fire Absorb (3 to 4)% | 42 Souls |
+
+#### Tier 2（表3）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Flag<br>Soul<br>Spleen | Cold Absorb (3 to 4)% | 42 Souls |
 | 2x Heart<br>Brain<br>Fang<br>Soul | Lightning Absorb (3 to 4)% | 42 Souls |
 | 2x Heart<br>Jawbone<br>Fang<br>Spleen | Magic Absorb (3 to 4)% | 42 Souls |
@@ -922,6 +1037,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Flag<br>Quill | +(200 to 250)% Damage to Demons | 42 Souls |
 | 2x Heart<br>Horn<br>Flag<br>Spleen | +(30 to 40)% Chance of Crushing Blow | 42 Souls |
 | 2x Heart<br>Brain<br>Tail<br>Spleen | +(30 to 40)% Deadly Strike | 42 Souls |
+
+#### Tier 2（表4）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Horn<br>Quill<br>Spleen | +(75 to 90)% Extra Gold from Monsters | +(75 to 90)% Better Chance of Getting Magic Items |
 | 2x Heart<br>Eye<br>Flag<br>Scalp | Increase Maximum Life +(30 to 40)% | 42 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Fang | Increase Maximum Mana +(30 to 40)% | 42 Souls |
@@ -943,6 +1063,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Quill<br>Soul | +(25 to 35)% to Summon Life | 7 Souls |
 | 2x Heart<br>Brain<br>Flag<br>Spleen | +(10 to 15)% to Summon Resists | 7 Souls |
 | 2x Heart<br>Fang<br>Quill<br>Scalp | +(5 to 7)% to Summon Physical and Magic Resists | 7 Souls |
+
+#### Tier 3（表2）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Fang<br>Quill<br>Spleen | +(20 to 30)% to Summon Damage | 7 Souls |
 | 2x Heart<br>Eye<br>Flag<br>Fang | +(35 to 50)% Increased Attack Speed | 7 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Spleen | +(35 to 50)% Faster Cast Rate | 7 Souls |
@@ -953,6 +1078,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Brain<br>Eye | +(40 to 50)% to Fire Spell Damage | 7 Souls |
 | 2x Heart<br>Brain<br>Horn<br>Flag | +(40 to 50)% to Cold Spell Damage | 7 Souls |
 | 2x Heart<br>2x Fang<br>Quill | +(40 to 50)% to Lightning Spell Damage | 7 Souls |
+
+#### Tier 3（表3）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Brain<br>Soul<br>Scalp | +(40 to 50)% to Poison Spell Damage | 7 Souls |
 | 2x Heart<br>Tail<br>Soul<br>Spleen | +(40 to 50)% to Physical Spell Damage | 7 Souls |
 | 2x Heart<br>2x Quill<br>Eye | +(40 to 50)% to Magic Spell Damage | 7 Souls |
@@ -971,6 +1101,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Jawbone<br>Soul<br>Scalp | Cannot Be Frozen | -1 Souls (Only works once) |
 | 2x Heart<br>Tail<br>Quill<br>Scalp | Freezes target +5 | -1 Soul |
 | 2x Heart<br>2x Brain<br>Horn | Curse Duration Reduced by (30 to 40)% | -3 Souls |
+
+#### Tier 4（表2）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Brain<br>Flag | Ignore Target's Defense | -1 Souls (Only works once) |
 | 2x Heart<br>Tail<br>Quill<br>Spleen | Slows Target by +(15 to 20)% | -2 Souls |
 | 2x Heart<br>Tail<br>Fang<br>Quill | Attacks Ignore All Resistances of Demons | -2 Souls |
@@ -981,6 +1116,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Fang<br>Brain<br>Eye | Adds 400%-500% Bleed Damage over 2 seconds | -3 Souls |
 | 2x Heart<br>2x Brain<br>Quill | +(1 to 5) To Teleport | -5 Souls |
 | 2x Heart<br>2x Brain<br>Spleen | +(1 to 10) To Fire Mastery | -5 Souls |
+
+#### Tier 4（表3）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Eye<br>Tail<br>Flag | +(1 to 10) To Cold Mastery | -5 Souls |
 | 2x Heart<br>Brain<br>Tail<br>Scalp | +(1 to 10) To Lightning Mastery | -5 Souls |
 | 2x Heart<br>Brain<br>Jawbone<br>Horn | +(1 to 10) To Poison Mastery | -5 Souls |
@@ -991,6 +1131,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>Eye<br>Tail<br>Spleen | +(1 to 10) To Athulua's Power | -5 Souls |
 | 2x Heart<br>Jawbone<br>Tail<br>Quill | +(1 to 10) To Soul Shiver | -5 Souls |
 | 2x Heart<br>2x Brain<br>Jawbone | +(1 to 10) To Burst of Speed | -5 Souls |
+
+#### Tier 4（表4）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>Eye<br>Horn<br>Fang | +(1 to 10) To Fade | -5 Souls |
 | 2x Heart<br>Jawbone<br>Fang<br>Scalp | +(1 to 10) To Shade Armor | -5 Souls |
 | 2x Heart<br>2x Eye<br>Quill | +(1 to 10) To Molten Focus | -5 Souls |
@@ -1001,6 +1146,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Flag<br>Brain | +(1 to 10) To Spearstorm | -2 Souls |
 | 2x Heart<br>2x Flag<br>Eye | +(1 to 10) To Fend | -2 Souls |
 | 2x Heart<br>2x Flag<br>Fang | +(1 to 10) To Dance of Death | -2 Souls |
+
+#### Tier 4（表5）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Flag<br>Horn | +(1 to 10) To Inferno Fury | -2 Souls |
 | 2x Heart<br>2x Flag<br>Jawbone | +(1 to 10) To Hailstorm | -2 Souls |
 | 2x Heart<br>2x Flag<br>Quill | +(1 to 10) To Maelstrom Cascade | -2 Souls |
@@ -1011,6 +1161,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Fang<br>Flag | +(1 to 10) To Magic Arrow | -2 Souls |
 | 2x Heart<br>2x Fang<br>Horn | +(1 to 10) To Cold Arrow | -2 Souls |
 | 2x Heart<br>2x Fang<br>Jawbone | +(1 to 10) To Exploding Arrow | -2 Souls |
+
+#### Tier 4（表6）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Fang<br>Scalp | +(1 to 10) To Dragon Blade | -2 Souls |
 | 2x Heart<br>2x Fang<br>Soul | +(1 to 10) To Flurry of Shurikens | -2 Souls |
 | 2x Heart<br>2x Fang<br>Spleen | +(1 to 10) To Shuriken Trap | -2 Souls |
@@ -1021,6 +1176,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Horn<br>Jawbone | +(1 to 10) To Stampede | -2 Souls |
 | 2x Heart<br>2x Horn<br>Quill | +(1 to 10) To Berserk Fury | -2 Souls |
 | 2x Heart<br>2x Horn<br>Soul | +(1 to 10) To Frenzy | -2 Souls |
+
+#### Tier 4（表7）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Horn<br>Spleen | +(1 to 10) To Whirlwind | -2 Souls |
 | 2x Heart<br>2x Jawbone<br>Brain | +(1 to 10) To Stun | -2 Souls |
 | 2x Heart<br>2x Jawbone<br>Eye | +(1 to 10) To Concentrate | -2 Souls |
@@ -1031,6 +1191,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Jawbone<br>Soul | +(1 to 10) To Feral Rage | -2 Souls |
 | 2x Heart<br>2x Jawbone<br>Spleen | +(1 to 10) To Rabies | -2 Souls |
 | 2x Heart<br>2x Jawbone<br>Tail | +(1 to 10) To Fury | -2 Souls |
+
+#### Tier 4（表8）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Quill<br>Brain | +(1 to 10) To Maul | -2 Souls |
 | 2x Heart<br>2x Quill<br>Flag | +(1 to 10) To Shock Wave | -2 Souls |
 | 2x Heart<br>2x Quill<br>Fang | +(1 to 10) To Primal Savagery | -2 Souls |
@@ -1041,6 +1206,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Scalp<br>Brain | +(1 to 10) To Poison Dagger | -2 Souls |
 | 2x Heart<br>2x Scalp<br>Eye | +(1 to 10) To Reap Souls | -2 Souls |
 | 2x Heart<br>2x Scalp<br>Flag | +(1 to 10) To Soul Reaper Mastery | -2 Souls |
+
+#### Tier 4（表9）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Scalp<br>Fang | +(1 to 10) To Zeal | -2 Souls |
 | 2x Heart<br>2x Scalp<br>Horn | +(1 to 10) To Crucify | -2 Souls |
 | 2x Heart<br>2x Scalp<br>Jawbone | +(1 to 10) To Vengeance | -2 Souls |
@@ -1051,6 +1221,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>2x Soul<br>Eye | +(1 to 10) To Enchant | -2 Souls |
 | 2x Heart<br>2x Soul<br>Flag | +(1 to 10) To Meteor Shower | -2 Souls |
 | 2x Heart<br>2x Soul<br>Fang | +(1 to 10) To Hex: Bane | -2 Souls |
+
+#### Tier 4（表10）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>2x Soul<br>Horn | +(1 to 10) To Cleave | -2 Souls |
 | 2x Heart<br>2x Soul<br>Jawbone | +(1 to 10) To Sigil: Lethargy | -2 Souls |
 | 2x Heart<br>2x Soul<br>Quill | +(1 to 10) To Sigil: Rancor | -2 Souls |
@@ -1061,6 +1236,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | 2x Heart<br>3x Eye | +(1 to 10) To Hex: Siphon | -2 Souls |
 | 2x Heart<br>3x Flag | +(1 to 10) To Sigil: Death | -2 Souls |
 | 2x Heart<br>3x Fang | +(1 to 10) To Death Mark | -2 Souls |
+
+#### Tier 4（表11）
+
+| Organs | Effect | Soul cost |
+|---|---|---|
 | 2x Heart<br>3x Horn | +(1 to 10) To Eldritch Blast | -2 Souls |
 | 2x Heart<br>3x Jawbone | +(1 to 10) To Consume | -2 Souls |
 | 2x Heart<br>3x Quill | +(1 to 10) To Bind Monster | -2 Souls |
@@ -1080,6 +1260,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | Blemished Amethist<br>Blemished Topaz<br>Blemished Emerald | Mythical Whale Hunter | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Ruby<br>Blemished Amethist<br>Blemished Diamond | Mythical Kagekiri | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Sapphire<br>Blemished Ruby<br>Blemished Amethist | Mythical Slayer Axe | All Applied Bonuses +(50 to 75) Tinkering Points |
+
+#### Completion（表2）
+
+| Blemished ingredients | Mythical base | Bonus |
+|---|---|---|
 | Blemished Skull<br>Blemished Diamond<br>Blemished Obsidian | Mythical Thorned Club | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Sapphire<br>Blemished Ruby<br>Blemished Topaz | Mythical Blessed Scepter | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Amethyst<br>Blemished Topaz<br>Blemished Obsidian | Mythical Dire Flail | All Applied Bonuses +(50 to 75) Tinkering Points |
@@ -1090,6 +1275,11 @@ Vessel of Souls cannot be worn as an amulet. You need to complete its crafting p
 | Blemished Emerald<br>Blemished Skull<br>Blemished Obsidian | Mythical Impaler | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Skull<br>Blemished Saphire<br>Blemished Ruby | Mythical Death Reaper | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Saphire<br>Blemished Topaz<br>Blemished Amethyst | Mythical Mystic Staff | All Applied Bonuses +(50 to 75) Tinkering Points |
+
+#### Completion（表3）
+
+| Blemished ingredients | Mythical base | Bonus |
+|---|---|---|
 | Blemished Topaz<br>Blemished Obsidian<br>Blemished Ruby | Mythical Raging Knuckle | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Topaz<br>Blemished Obsidian<br>Blemished Diamond | Mythical Wrecking Arm | All Applied Bonuses +(50 to 75) Tinkering Points |
 | Blemished Sapphire<br>Blemished Emerald<br>Blemished Obsidian | Mythical Matriarchal Bow | All Applied Bonuses +(50 to 75) Tinkering Points |
@@ -1314,6 +1504,11 @@ Needless to say, each bonus is attainable only once.
 | 2x Flawed Tomb Jade | The Taskmaster | +10% Summon Damage |
 | 2x Flawed Shadow Quartz | Baal's Disfigured Harbinger of Destruction | Magic Damage Reduced by 20 |
 | 2x Flawed Dark Azurite | Arbiter of Souls | Magic Absorb +2% |
+
+#### Boss Bonuses（表2）
+
+| Ingredients | Boss | Bonus |
+|---|---|---|
 | 2x Flawed Burning Sulphur<br>Perfect Topaz | Mephisto the Invincible | Lightning Absorb +2% |
 | 2x Flawed Bleeding Stone<br>Perfect Ruby | Diablo the Invincible | Fire Absorb +2% |
 | 2x Flawed Dark Azurite<br>Perfect Sapphire | Baal the Invincible | Cold Absorb +2% |
