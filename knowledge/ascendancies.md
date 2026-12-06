@@ -1,9 +1,9 @@
 # ESR 升华职业（Ascendancy Classes）中英对照
 
-来源: d2r.dpdns.org /ascendancies（英文数据来自 easternsunresurrected.com/ascendancies.htm）
-中文阶级加成来源: 社区中文页面文本（pages_raw/ascendancy_zh_user.txt）
-「如何进行升华」部分来源: /ascendancy-challenges 官方中英对照页面
-更新（2026-12）: 第 4/5 阶挑战描述、巫妖王加成、简中译名对照来自官方 3.6 简中/英文页 easternsunresurrected.com/zhCN/ascendancies.htm（pages_raw/ascendancies_zhcn_official.html / ascendancies_us_official.html）
+来源: https://easternsunresurrected.com/zhCN/ascendancies.htm
+中文阶级加成来源: 官方简中页（pages_raw/ascendancies_zhcn_official.html）
+「如何进行升华」部分来源: 升华挑战条件已并入官方进阶职业页 https://easternsunresurrected.com/zhCN/ascendancies.htm
+更新（2026-12-06）: 原来源 d2r.dpdns.org 已失效（仅剩 494 字节空壳），全部链接改指官方站 easternsunresurrected.com/zhCN
 格式: 中文为主, 英文原文附于括号内, 便于中英文检索。
 
 ## 如何进行升华（How to Unlock and Upgrade Ascendancies）

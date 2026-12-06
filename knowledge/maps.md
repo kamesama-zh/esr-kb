@@ -143,4 +143,6 @@ _These special areas (like the Secret Cow Level) grant the best experience and d
 
 > **重要提示**：以上节点名称按网页图示自上而下的视觉顺序列出。完整的路径连接箭头、分支路线、传送点位置等细节，请以网页中的可视化地图为准。  
 > 
-> **🔗 攻略站链接**：https://d2r.dpdns.org/pages/maps/
+> **🔗 官方地图页**：https://easternsunresurrected.com/zhCN/Eastern%20Sun%20Resurrected%20Maps.html
+>
+> 旧攻略站 `d2r.dpdns.org/pages/maps/` 已失效（仅剩 494 字节空壳），请使用上方官方链接。

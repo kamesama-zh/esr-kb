@@ -1,6 +1,8 @@
 # ESR 道具介绍 (Materials) 中英对照
 
-来源: d2r.dpdns.org (Eastern Sun Resurrected 官方数据库 iframe /pages 页面)
+来源: 官方站无对应页面（旧攻略站 d2r.dpdns.org 已失效）
+更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
+注意: 官方站导航中无独立的「材料」页面；本文件数据需以本机 misc.txt（1247 行）与 cubemain.txt 重新核对
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
 
 ## 翻译小知识（Translation Notes）

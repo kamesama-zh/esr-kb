@@ -1,6 +1,7 @@
 # ESR 盒子公式 (Cube Recipes) 中英对照
 
-来源: d2r.dpdns.org (Eastern Sun Resurrected 官方数据库 iframe /pages 页面)
+来源: https://easternsunresurrected.com/zhCN/Eastern%20Sun%20Resurrected%20Cube%20Recipes.html
+更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
 
 大多数需要重新投入的配方，若输入物品带有锻造效果，则无法使用。 若发现配方无法使用，请检查输入物品是否带有锻造效果。

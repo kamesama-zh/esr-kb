@@ -1,6 +1,7 @@
 # ESR 技能介绍 (Skill Information) 中英对照
 
-来源: d2r.dpdns.org (Eastern Sun Resurrected 官方数据库 iframe /pages 页面)
+来源: https://easternsunresurrected.com/zhCN/skill_information.htm
+更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
 
 你可以在此找到关于佣兵与各种 Oskill 的资讯。 若你认为此处可以补充内容，请在 Discord 上联系我，我会将其加入。 注意：D2RLAN 存在一个持续的错误（限制），导致无法查看每名佣兵拥有什么技能。作为权宜之计，部分佣兵价格会稍高，你可以从其购买价格推断他们使用的技能，如下表所示。

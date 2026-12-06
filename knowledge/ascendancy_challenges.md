@@ -1,6 +1,8 @@
 # ESR 升华试炼 (Ascendancy Trials) 中英对照
 
-来源: d2r.dpdns.org (Eastern Sun Resurrected 官方数据库 iframe /pages 页面)
+来源: https://easternsunresurrected.com/zhCN/ascendancies.htm
+更新: 2026-12-06 链接改指 easternsunresurrected.com/zhCN（官方 3.11 站）；原 d2r.dpdns.org 已失效（仅剩 494 字节空壳）
+注意: 升华挑战条件已并入进阶职业页
 格式: 中文为主, 英文原名附于括号内, 便于中英文检索。
 
 如何获得 升华石 ，你需要在地狱难度击败 5 个分散在各处的特殊超级独特怪物， 每个怪物都会掉落一种元素宝珠，将这些宝珠进行合成后可获得 创造宝珠 。 接着，你可以使用 创造宝珠 与特定颜色的宝石进行融合，从而解锁你所选择的升华能力。
