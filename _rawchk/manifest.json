@@ -1,0 +1,245 @@
+{
+  "name": "ESR 中文知识库",
+  "repo": "kamesama-zh/esr-kb",
+  "branch": "main",
+  "language": "zh-CN",
+  "description": "东日（Eastern Sun Resurrected）Mod 群问答知识库，中文为主、英文原名括注，供 AI 远程拉取。",
+  "persona_prompt": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/persona_prompt.md",
+  "file_count": 26,
+  "files": [
+    {
+      "file": "knowledge/anointments.md",
+      "name_zh": "装备祝福",
+      "category": "装备强化",
+      "description": "祝福之球/独特咒符 31 条祝福配方",
+      "lines": 105,
+      "bytes": 13036,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/anointments.md"
+    },
+    {
+      "file": "knowledge/ascendancies.md",
+      "name_zh": "升华职业",
+      "category": "升华职业/专精",
+      "description": "升华流程 + 15 职业 75 阶级加成中英对照；含官网 3.6 巫妖王加成与第4/5阶自动解锁更新",
+      "lines": 629,
+      "bytes": 35689,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancies.md"
+    },
+    {
+      "file": "knowledge/ascendancy_challenges.md",
+      "name_zh": "升华试炼",
+      "category": "终局内容",
+      "description": "12 表/99 行，含击杀笔记 7+17 条配方",
+      "lines": 101,
+      "bytes": 10429,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancy_challenges.md"
+    },
+    {
+      "file": "knowledge/corruptions.md",
+      "name_zh": "装备腐化",
+      "category": "装备强化",
+      "description": "世界石碎片腐化 272 条腐化配方",
+      "lines": 828,
+      "bytes": 90261,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/corruptions.md"
+    },
+    {
+      "file": "knowledge/cube_recipes.md",
+      "name_zh": "盒子公式（美化版）",
+      "category": "盒子公式与道具",
+      "description": "d2r 美化版，26 表/2367 行",
+      "lines": 2368,
+      "bytes": 203128,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes.md"
+    },
+    {
+      "file": "knowledge/cube_recipes_official.md",
+      "name_zh": "盒子公式（官方3.6版）",
+      "category": "盒子公式与道具",
+      "description": "24 章节/641 配方，含 D-Stoning/Tinkering/Base Upgrades 三个新增章节",
+      "lines": 2257,
+      "bytes": 210484,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes_official.md"
+    },
+    {
+      "file": "knowledge/endgame_maps.md",
+      "name_zh": "终局地图",
+      "category": "终局内容",
+      "description": "BOSS/终局地图 2 表/98 行",
+      "lines": 99,
+      "bytes": 71681,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/endgame_maps.md"
+    },
+    {
+      "file": "knowledge/gems.md",
+      "name_zh": "宝石与汉符",
+      "category": "符文之语与宝石",
+      "description": "178 颗宝石 + 15 处汉符概念符文说明",
+      "lines": 902,
+      "bytes": 45101,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/gems.md"
+    },
+    {
+      "file": "knowledge/kill_ledger.md",
+      "name_zh": "击杀记录",
+      "category": "击杀记录/武器精通",
+      "description": "死亡笔记简介 + 击杀奖励 7 条+BOSS 奖励 17 条",
+      "lines": 89,
+      "bytes": 9151,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/kill_ledger.md"
+    },
+    {
+      "file": "knowledge/maps.md",
+      "name_zh": "通关地图",
+      "category": "通关地图/套装",
+      "description": "第 2/3/5 幕路线 49 节点 + 任务地点与注记（图文对照）",
+      "lines": 148,
+      "bytes": 7490,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/maps.md"
+    },
+    {
+      "file": "knowledge/materials.md",
+      "name_zh": "道具介绍",
+      "category": "盒子公式与道具",
+      "description": "12 表/441 行",
+      "lines": 443,
+      "bytes": 30335,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/materials.md"
+    },
+    {
+      "file": "knowledge/runewords.md",
+      "name_zh": "符文之语",
+      "category": "符文之语与宝石",
+      "description": "383 条符文之语配方",
+      "lines": 2461,
+      "bytes": 225069,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/runewords.md"
+    },
+    {
+      "file": "knowledge/sets.md",
+      "name_zh": "套装",
+      "category": "通关地图/套装",
+      "description": "69 套装×241 成员属性 + 部分/完整加成",
+      "lines": 498,
+      "bytes": 101556,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sets.md"
+    },
+    {
+      "file": "knowledge/skill_information.md",
+      "name_zh": "技能系统",
+      "category": "技能系统",
+      "description": "佣兵技能+Oskill+3 表/203 行",
+      "lines": 204,
+      "bytes": 17553,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/skill_information.md"
+    },
+    {
+      "file": "knowledge/specializations.md",
+      "name_zh": "专精",
+      "category": "升华职业/专精",
+      "description": "4 种专精×15 天赋中英对照，含神秘超立方体解锁与点数规则",
+      "lines": 95,
+      "bytes": 13098,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/specializations.md"
+    },
+    {
+      "file": "knowledge/unique_armors.md",
+      "name_zh": "独特护甲",
+      "category": "独特装备",
+      "description": "371 件独特护甲属性",
+      "lines": 1999,
+      "bytes": 227528,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_armors.md"
+    },
+    {
+      "file": "knowledge/unique_mythicals.md",
+      "name_zh": "神话装备",
+      "category": "神话装备",
+      "description": "40 件神话装备，含 Vessel of Souls 吞噬器官加成",
+      "lines": 245,
+      "bytes": 33378,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_mythicals.md"
+    },
+    {
+      "file": "knowledge/unique_others.md",
+      "name_zh": "其它独特",
+      "category": "独特装备",
+      "description": "戒指/护符/珠宝/护身符等 106 件",
+      "lines": 620,
+      "bytes": 62817,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_others.md"
+    },
+    {
+      "file": "knowledge/unique_weapons.md",
+      "name_zh": "独特武器",
+      "category": "独特装备",
+      "description": "554 件独特武器属性",
+      "lines": 2867,
+      "bytes": 337327,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_weapons.md"
+    },
+    {
+      "file": "knowledge/weapon_mastery.md",
+      "name_zh": "武器精通",
+      "category": "击杀记录/武器精通",
+      "description": "代币获取、通用配方 3 条+专精 18 条",
+      "lines": 76,
+      "bytes": 14569,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/weapon_mastery.md"
+    },
+    {
+      "file": "knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md",
+      "name_zh": "ESR/D2RLoader 插件知识库（本机快照）",
+      "category": "运维/插件工具链",
+      "description": "本机 22 个全局插件 + 3 个 mod 级插件（ESR Wiki Overlay/护身符背包/Loot Filter）用途与用法、过滤器规则语法速查、维护踩坑、更新检查清单、工程索引；路径已全部相对化",
+      "lines": 202,
+      "bytes": 21077,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ESR-D2RLoader-全局插件知识库-2026-12-05.md"
+    },
+    {
+      "file": "knowledge/sanctifications.md",
+      "name_zh": "圣化配方",
+      "category": "装备强化",
+      "description": "用路西恩的圣化遗物与护身符/珠宝/装备转化获得独特加成，651 条中英对照",
+      "lines": 1961,
+      "bytes": 231859,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sanctifications.md"
+    },
+    {
+      "file": "knowledge/hero_banners.md",
+      "name_zh": "英雄旗帜升级",
+      "category": "装备强化",
+      "description": "用英雄旗帜与特定暗金护身符转化一次性升级加成，12 条中英对照",
+      "lines": 44,
+      "bytes": 3571,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/hero_banners.md"
+    },
+    {
+      "file": "knowledge/gemwords.md",
+      "name_zh": "宝石之语",
+      "category": "符文之语与宝石",
+      "description": "官网 gemwords 页 737 条宝石之语（5列结构），宝石名中文映射，中英对照",
+      "lines": 4429,
+      "bytes": 783453,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/gemwords.md"
+    },
+    {
+      "file": "knowledge/official_links.md",
+      "name_zh": "官方推荐链接总表",
+      "category": "导航/链接",
+      "description": "官方站 easternsunresurrected.com/zhCN 全部 26 个子页面按 7 个主题分组；含旧攻略站 d2r.dpdns.org 失效证据与 8 条待核对项",
+      "lines": 170,
+      "bytes": 11865,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/official_links.md"
+    },
+    {
+      "file": "knowledge/mod_gameplay_guide.md",
+      "name_zh": "Mod 游玩内容分段梳理",
+      "category": "综合指南",
+      "description": "以本机 3.3.04 数据为准的 8 模块梳理：装备体系/合成/伤害类型与加成/上限覆盖/符文宝石/职业/战斗流程/待核对项",
+      "lines": 911,
+      "bytes": 44261,
+      "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/mod_gameplay_guide.md"
+    }
+  ]
+}

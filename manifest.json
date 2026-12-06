@@ -13,7 +13,7 @@
       "category": "装备强化",
       "description": "祝福之球/独特咒符 31 条祝福配方",
       "lines": 105,
-      "bytes": 13036,
+      "bytes": 13141,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/anointments.md"
     },
     {
@@ -22,7 +22,7 @@
       "category": "升华职业/专精",
       "description": "升华流程 + 15 职业 75 阶级加成中英对照；含官网 3.6 巫妖王加成与第4/5阶自动解锁更新",
       "lines": 629,
-      "bytes": 35689,
+      "bytes": 36318,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancies.md"
     },
     {
@@ -31,7 +31,7 @@
       "category": "终局内容",
       "description": "12 表/99 行，含击杀笔记 7+17 条配方",
       "lines": 101,
-      "bytes": 10429,
+      "bytes": 10530,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/ascendancy_challenges.md"
     },
     {
@@ -49,7 +49,7 @@
       "category": "盒子公式与道具",
       "description": "d2r 美化版，26 表/2367 行",
       "lines": 2368,
-      "bytes": 203128,
+      "bytes": 205496,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes.md"
     },
     {
@@ -58,7 +58,7 @@
       "category": "盒子公式与道具",
       "description": "24 章节/641 配方，含 D-Stoning/Tinkering/Base Upgrades 三个新增章节",
       "lines": 2257,
-      "bytes": 210484,
+      "bytes": 212741,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes_official.md"
     },
     {
@@ -67,7 +67,7 @@
       "category": "终局内容",
       "description": "BOSS/终局地图 2 表/98 行",
       "lines": 99,
-      "bytes": 71681,
+      "bytes": 71780,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/endgame_maps.md"
     },
     {
@@ -85,7 +85,7 @@
       "category": "击杀记录/武器精通",
       "description": "死亡笔记简介 + 击杀奖励 7 条+BOSS 奖励 17 条",
       "lines": 89,
-      "bytes": 9151,
+      "bytes": 9240,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/kill_ledger.md"
     },
     {
@@ -94,7 +94,7 @@
       "category": "通关地图/套装",
       "description": "第 2/3/5 幕路线 49 节点 + 任务地点与注记（图文对照）",
       "lines": 148,
-      "bytes": 7490,
+      "bytes": 7638,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/maps.md"
     },
     {
@@ -103,7 +103,7 @@
       "category": "盒子公式与道具",
       "description": "12 表/441 行",
       "lines": 443,
-      "bytes": 30335,
+      "bytes": 30778,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/materials.md"
     },
     {
@@ -112,7 +112,7 @@
       "category": "符文之语与宝石",
       "description": "383 条符文之语配方",
       "lines": 2461,
-      "bytes": 225069,
+      "bytes": 227530,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/runewords.md"
     },
     {
@@ -121,7 +121,7 @@
       "category": "通关地图/套装",
       "description": "69 套装×241 成员属性 + 部分/完整加成",
       "lines": 498,
-      "bytes": 101556,
+      "bytes": 102054,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sets.md"
     },
     {
@@ -130,7 +130,7 @@
       "category": "技能系统",
       "description": "佣兵技能+Oskill+3 表/203 行",
       "lines": 204,
-      "bytes": 17553,
+      "bytes": 17757,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/skill_information.md"
     },
     {
@@ -139,7 +139,7 @@
       "category": "升华职业/专精",
       "description": "4 种专精×15 天赋中英对照，含神秘超立方体解锁与点数规则",
       "lines": 95,
-      "bytes": 13098,
+      "bytes": 13193,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/specializations.md"
     },
     {
@@ -148,7 +148,7 @@
       "category": "独特装备",
       "description": "371 件独特护甲属性",
       "lines": 1999,
-      "bytes": 227528,
+      "bytes": 229527,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_armors.md"
     },
     {
@@ -157,7 +157,7 @@
       "category": "神话装备",
       "description": "40 件神话装备，含 Vessel of Souls 吞噬器官加成",
       "lines": 245,
-      "bytes": 33378,
+      "bytes": 33623,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_mythicals.md"
     },
     {
@@ -166,7 +166,7 @@
       "category": "独特装备",
       "description": "戒指/护符/珠宝/护身符等 106 件",
       "lines": 620,
-      "bytes": 62817,
+      "bytes": 63437,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_others.md"
     },
     {
@@ -175,7 +175,7 @@
       "category": "独特装备",
       "description": "554 件独特武器属性",
       "lines": 2867,
-      "bytes": 337327,
+      "bytes": 340194,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/unique_weapons.md"
     },
     {
@@ -184,7 +184,7 @@
       "category": "击杀记录/武器精通",
       "description": "代币获取、通用配方 3 条+专精 18 条",
       "lines": 76,
-      "bytes": 14569,
+      "bytes": 14645,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/weapon_mastery.md"
     },
     {
