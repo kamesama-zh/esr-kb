@@ -156,8 +156,8 @@
       "name_zh": "盒子公式（美化版）",
       "category": "盒子公式与道具",
       "description": "d2r 美化版，26 表/2367 行",
-      "lines": 2376,
-      "bytes": 205770,
+      "lines": 4245,
+      "bytes": 246629,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/cube_recipes.md"
     },
     {
@@ -210,8 +210,8 @@
       "name_zh": "宝石之语图文表",
       "category": "符文之语与宝石",
       "description": "1408 条宝石之语 = 21 个名称 × 8 部位 × 6 档宝石品质；同部位品质越高属性递增（如 Holy 的 Magic Surge 从 Chipped 2%/Lv1 到 Perfect 8%/Lv10）",
-      "lines": 2478,
-      "bytes": 1250208,
+      "lines": 54322,
+      "bytes": 1486179,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/gemwords_visual.md"
     },
     {
@@ -327,8 +327,8 @@
       "name_zh": "圣化配方",
       "category": "装备强化",
       "description": "用路西恩的圣化遗物与护身符/珠宝/装备转化获得独特加成，651 条中英对照",
-      "lines": 1961,
-      "bytes": 233783,
+      "lines": 3914,
+      "bytes": 274626,
       "raw_url": "https://raw.githubusercontent.com/kamesama-zh/esr-kb/main/knowledge/sanctifications.md"
     },
     {
