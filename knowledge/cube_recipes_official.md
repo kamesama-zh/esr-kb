@@ -1800,6 +1800,8 @@ _The number of sockets can't exceed the max sockets of the base item. The items 
 - **输入 (Input)**: 老兵的奇异护符 1 颗完美宝石 镶孔甜甜圈（Veteran's Odd Charm 1 Perfect Gem Socket Donut）
   **输出 (Output)**: 相同物品 增加： 插槽（1）* （*最大插槽数为 3。宝石类型视为头盔。 符文之语必须先拆下）（The Same Item Adds Gem Socket (1)* (*Max Socket is 3. Gem type is Helm. Runewords must be unsocketed first)）
 
+> **前置**：只有**老兵（Veteran's）**奇异护符能打孔；**新手（Noob's）**奇异护符不能打孔，必须先用秘密配方 49（古代卷轴 49）升级成老兵奇异护符。另：奇异护符必须放进护符背包才生效。
+
 - **输入 (Input)**: 3 孔老兵的奇异护符 解冻药水（3 Socket Veteran's Odd Charm Thawing Potion）
   **输出 (Output)**: 重设插槽数量与技能加成 2 颗完美宝石 （镶嵌物必须先取出）（Resets the socket number and skill bonus 2 Perfect Gems (Socketables must be unsocketed first)）
 

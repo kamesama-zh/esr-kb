@@ -3351,6 +3351,8 @@ _The number of sockets can't exceed the max sockets of the base item. The items 
 
 ### 配方511 · 莉莉丝的契约 1 完美宝石 镶孔甜甜圈
 
+> **前置**：只有**契约（老兵 / Veteran's）**板子能打孔；**低语（新手 / Noob's）板子不能打孔**，必须先用配方608（49 号古代卷轴）升级成契约板子。
+
 **输入 (Input)**: 莉莉丝的契约 1 完美宝石 镶孔甜甜圈（Veteran's Odd Charm 1 Perfect Gem Socket Donut）
 **输出 (Output)**: 相同物品 增加 宝石镶孔 (1)* (*最大镶孔数为 3。宝石类型为头盔。 符文之语需先取出镶嵌物)（The Same Item Adds Gem Socket (1)* (*Max Socket is 3. Gem type is Helm. Runewords must be unsocketed first)）
 
@@ -4133,10 +4135,12 @@ _Secret Recipe 48_
 _Secret Recipe 49_
 
 
-### 配方608 · 莉莉丝的低语 7 稀有咒符 灵药 枫叶 古代解密者
+### 配方608 · 莉莉丝的低语 7 稀有咒符 灵药 枫叶 古代卷轴 49
 
-**输入 (Input)**: 莉莉丝的低语 7 稀有咒符 灵药 枫叶 古代解密者（Noob's Odd Charm 7 Rare Charms Elixir Maple Leaf Ancient Decipherer）
+**输入 (Input)**: 莉莉丝的低语 7 稀有咒符 灵药 枫叶 古代卷轴 49（Noob's Odd Charm 7 Rare Charms Elixir Maple Leaf Ancient Scroll 49）
 **输出 (Output)**: 莉莉丝的契约 宝石镶孔 (1) 最多可有 3 个镶孔的老兵奇异咒符 你只能同时携带一个新手或老兵奇异咒符。（Veteran's Odd Charm Gem Socket (1) Veteran's Odd Charm that can have up to 3 sockets You can carry only one of Noob's or Veteran's Odd Charm）
+
+> **注意（新版规则）**：低语（新手 / Noob's）板子**只能通过 49 号古代卷轴升级**成契约（老兵 / Veteran's）板子；**只有契约（老兵）板子才能进行下面的打孔公式**，低语（新手）板子不能直接打孔。另：板子必须放进护符背包才生效（见 D2RLoader 护身符背包插件）。
 
 
 ### 配方609 · 莉莉丝的契约 魔法珠宝

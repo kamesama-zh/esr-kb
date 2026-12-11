@@ -97,7 +97,8 @@
 |---|---|
 | 文件 | `d2rl-charm-inv.dll` + 数据 `d2rl-charm-inv.mpq`（`data/global/excel/d2rloader/charm-inv/charminv`、`charminvtypes` 自定义表） |
 | 有什么用 | **独立的护符背包**：身上的护符不占普通背包格子，腾出主背包空间 |
-| 怎么用 | 打开背包面板 → 使用新增的护符区放/取护符；护符栏的可用类型由 `charminvtypes` 表定义（加载日志可见 `Custom table ready: d2rloader/charm-inv/charminv (RotW, 1 rows x 66 bytes)`） |
+| **关键前提（新版必读）** | **板子 / 符咒必须放进护符背包才生效**——只放在普通主背包里是**不生效**的。回答「板子/符咒为什么没效果 / 没生效」类问题时先确认这一点 |
+| 怎么用 | 两种开启方式：① 玩家背包旁边的按钮里有「**打开符咒背包**」按钮；② 在设置里绑定**快捷键**打开。护符背包由插件生成，是玩家背包**之外**的独立背包。打开后用新增的护符区放/取护符；护符栏的可用类型由 `charminvtypes` 表定义（加载日志可见 `Custom table ready: d2rloader/charm-inv/charminv (RotW, 1 rows x 66 bytes)`） |
 | 关联插件 | `d2rl-celestialrayone-charm-dedup.dll`（CelestialRayOne）负责护符去重/叠加规则，两者常一起用 |
 | 注意 | 它是 mod 级插件 + 自定义数据表，**换 ESR 版本后要同步更新 mpq**，否则表结构不匹配会不生效或报错 |
 
